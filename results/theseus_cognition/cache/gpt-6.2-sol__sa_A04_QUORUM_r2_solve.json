@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A04_QUORUM_r2_solve",
+  "prompt_sha256": "c24e5ccc5e89a17d950000f600905780ca2b15af8471b171d1ce1fd1e71c6531",
+  "latency_ms": 2967,
+  "usage": {
+    "input_tokens": 5304,
+    "input_tokens_details": {
+      "cached_tokens": 3373,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 62,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5366,
+    "attribution": {
+      "items": {
+        "msg_0d03c35a47a8d96b016b3248ef9b5c87d085fff88a9d5b4c17": {
+          "input_tokens": 234,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 234,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d03c35a47a8d96b016b3248ef9b5c87d0b2100b94cbf5473e": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d03c35a47a8d96b016b3248ef9b5c87d0b24294d68acb9c91": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d03c35a47a8d96b016b3248f029e487d081a6b02c30ed3f1d": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 62,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 62
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":100.0,\"reasoning\":\"The Executive SLA Card specifies 100 ms for the full Checkout-SLA pipeline. Today's 62 ms microbenchmark covers only the framing and commit steps, so the records do not establish today's measured end-to-end latency.\"}"
+}

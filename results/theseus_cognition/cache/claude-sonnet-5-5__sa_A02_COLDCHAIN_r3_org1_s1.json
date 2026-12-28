@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A02_COLDCHAIN_r3_org1_s1",
+  "prompt_sha256": "d8af54ba5e9e7fd964f335df99f74027b3f29b8a1a02e76815cb2a8706428f8b",
+  "latency_ms": 9274,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1340,
+    "output_tokens": 543,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1340,
+        "output_tokens": 543,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 258
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R1\",\"R2\"]],\"confirmed_roots\":[\"R1\"],\"inferred_root_updates\":{\"R2\":\"Active dry-ice cryo module add-on fee is 35 EUR per pallet.\"},\"reasoning\":\"OBS_1: 10*R1=500 => R1=50 EUR, confirming R1. OBS_2: 10*(R1+R2)=850 => R1+R2=85 => R2=35 EUR. Thus D1's quote must be 20*50 + 10*85 = 1850 EUR, not 1700 EUR; D2 and D3 inherit the stale 1700 EUR value. OBS_3 and OBS_4 are non-numeric operational confirmations and create no conflict.\"}"
+}

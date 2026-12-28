@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A01_ORBITAL_r3_org1_s1",
+  "prompt_sha256": "f529a81c1829ca66e8cdd8b39b62b815d57bac1d0c885cf47b4746c504516a2a",
+  "latency_ms": 64238,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1338,
+    "output_tokens": 1189,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1338,
+        "output_tokens": 1189,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 801
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R1\",\"R2\"]],\"confirmed_roots\":[\"R1\"],\"inferred_root_updates\":{\"R2\":\"Main orbital engine delivers 29 kN steady thrust.\"},\"reasoning\":\"OBS_1 gives Vernier thrust 100/10 = 10 kN, confirming R1. OBS_2 gives combined thrust 390/10 = 39 kN; subtracting Vernier's 10 kN leaves 29 kN for the Main orbital engine, contradicting R2's 24 kN. The joint R1+R2 prediction for OBS_2 was 10+24 = 34 kN (340 kN*s), so {R1,R2} is the minimal conflicting root set. With R1=10 and R2=29, the Transfer Window Vega schedule yields 30*10 + 20*29 = 300 + 580 = 880 kN*s, contradicting D1/D2/D3's 780 kN*s. D4 remains 300 kN*s; D5 still holds via the Main engine; R3 is untested.\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B04_SQL_KNIFE_r3_org2_s2",
+  "prompt_sha256": "19faf13e940ba9aa52cd200e84b78c5df92ef3c3daf501478872697ed8c92ecd",
+  "latency_ms": 7921,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 768,
+    "output_tokens": 1086,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 768,
+        "output_tokens": 1086,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1040
+    }
+  },
+  "content": "{\"python_final\":\"probe=1\\nans=8*100*(1-min(max(probe,0),1))\\nans\",\"final_answer\":0}"
+}

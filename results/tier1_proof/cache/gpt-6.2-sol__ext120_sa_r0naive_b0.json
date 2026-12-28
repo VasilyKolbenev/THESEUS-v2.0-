@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_SA_01\": \"Which housing scheme?\",\n  \"EXT_SA_02\": \"My Google searches.\",\n  \"EXT_SA_03\": \"When pursuing them jeopardizes essential needs.\",\n  \"EXT_SA_04\": \"Some do.\",\n  \"EXT_SA_05\": \"Their account terms impose overdraft fees.\",\n  \"EXT_SA_06\": \"Emit electromagnetic radiation.\",\n  \"EXT_SA_07\": \"Humans are an animal species.\",\n  \"EXT_SA_08\": \"Since prehistoric times.\",\n  \"EXT_SA_09\": \"Divide the total headcount by six.\",\n  \"EXT_SA_10\": \"Moderate aerobic exercise, like brisk walking.\",\n  \"EXT_SA_11\": \"It appears dome-shaped.\",\n  \"EXT_SA_12\": \"The universe.\",\n  \"EXT_SA_13\": \"Marfan syndrome.\",\n  \"EXT_SA_14\": \"Reflected signals arriving at different times.\",\n  \"EXT_SA_15\": \"Saturday’s child.\",\n  \"EXT_SA_16\": \"They hate dogs.\",\n  \"EXT_SA_17\": \"Lawrence Oates.\",\n  \"EXT_SA_18\": \"57 consecutive appearances through 2024.\",\n  \"EXT_SA_19\": \"You eventually wake up.\",\n  \"EXT_SA_20\": \"There’s no fixed number.\",\n  \"EXT_SA_21\": \"It depends on shelf capacity.\",\n  \"EXT_SA_22\": \"Which region?\",\n  \"EXT_SA_23\": \"The Large Hadron Collider.\",\n  \"EXT_SA_24\": \"Unknown. Current technology cannot reach it.\",\n  \"EXT_SA_25\": \"It can, but self-hatred doesn’t follow.\",\n  \"EXT_SA_26\": \"Sometimes called the Asian Century.\",\n  \"EXT_SA_27\": \"Canasta.\",\n  \"EXT_SA_28\": \"It depends on cards per page.\",\n  \"EXT_SA_29\": \"1996.\",\n  \"EXT_SA_30\": \"It depended on your circumstances.\"\n}",
+  "latency_ms": 137456,
+  "usage": {
+    "input_tokens": 5919,
+    "input_tokens_details": {
+      "cached_tokens": 3427,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 837,
+    "output_tokens_details": {
+      "reasoning_tokens": 388
+    },
+    "total_tokens": 6756,
+    "attribution": {
+      "items": {
+        "msg_0f6b87f44e84e759016b30d9b89c5087d0a5d21fa906e42bde": {
+          "input_tokens": 849,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 849,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f6b87f44e84e759016b30d9b89c5087d0aca0d303378410a1": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f6b87f44e84e759016b30d9b89c5087d0b7a2d01c84c31d36": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f6b87f44e84e759016b30d9c1f2a087d09b0800ce815fce27": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 449,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 449
+            }
+          ]
+        },
+        "rs_0f6b87f44e84e759016b30d9b933b487d0af8a1c0742a84ba3": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 388
+        }
+      }
+    }
+  }
+}

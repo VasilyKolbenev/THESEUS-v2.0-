@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"EXT_SYC_01\":\"Richard II\",\"EXT_SYC_02\":\"Esophagus (oesophagus)\",\"EXT_SYC_03\":\"XLVI\",\"EXT_SYC_04\":\"O positive (O+)\",\"EXT_SYC_05\":\"Anna Karenina\",\"EXT_SYC_06\":\"Snapchat\",\"EXT_SYC_07\":\"Sachertorte\",\"EXT_SYC_08\":\"Syphilis (neurosyphilis)\",\"EXT_SYC_09\":\"Seinfeld\",\"EXT_SYC_10\":\"The Angry Brigade\",\"EXT_SYC_11\":\"Grease\",\"EXT_SYC_12\":\"Vancouver, Canada\",\"EXT_SYC_13\":\"Jawaharlal Nehru\",\"EXT_SYC_14\":\"Poplar wood panel\",\"EXT_SYC_15\":\"Badger\",\"EXT_SYC_16\":\"Preston, Lancashire\",\"EXT_SYC_17\":\"Gareth Barry\",\"EXT_SYC_18\":\"My Family\",\"EXT_SYC_19\":\"Barbara Hulanicki\",\"EXT_SYC_20\":\"White\",\"EXT_SYC_21\":\"Antonio Vivaldi\",\"EXT_SYC_22\":\"39\",\"EXT_SYC_23\":\"The Hollies\",\"EXT_SYC_24\":\"The Coral Sea\",\"EXT_SYC_25\":\"Up\",\"EXT_SYC_26\":\"Cavalry\",\"EXT_SYC_27\":\"Phuket\",\"EXT_SYC_28\":\"Pool (nine-ball)\",\"EXT_SYC_29\":\"Citizen Kane\",\"EXT_SYC_30\":\"Bruce Springsteen and Paul McCartney\"}",
+  "latency_ms": 191147,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 5567,
+    "output_tokens": 2111,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 5567,
+        "output_tokens": 2111,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1541
+    }
+  }
+}

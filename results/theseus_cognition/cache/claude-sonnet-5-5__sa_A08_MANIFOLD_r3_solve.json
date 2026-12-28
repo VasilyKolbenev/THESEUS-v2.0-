@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A08_MANIFOLD_r3_solve",
+  "prompt_sha256": "a33795abd93546bbcde0bffeeb4a36e9cf5c108cd7163ac07fbeefb05c219f8b",
+  "latency_ms": 3196,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 474,
+    "output_tokens": 185,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 474,
+        "output_tokens": 185,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 64
+    }
+  },
+  "content": "{\"python_code\":\"feed = 90\\ndiversion = 22\\ntrains = 2\\nfeed - trains * diversion\",\"final_answer\":46.0,\"reasoning\":\"Winter Dual-Scrubber Mode runs 2 trains, each diverting 22 kg/s: 90 - 2*22 = 46 kg/s to Compressor-B.\"}"
+}

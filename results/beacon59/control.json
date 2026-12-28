@@ -1,0 +1,31 @@
+{
+  "at": 1798038252459085000,
+  "parent": "d79df0900ee2520f33a037e8a7251e076c7b247cf26e36d19927f9a8c9a05be4",
+  "code": "7dee135cdf5999e540d334f3eb315603783ab9961db8c6edd9013c5a2973d30d",
+  "order": [
+    "E local",
+    "A full",
+    "E full",
+    "F bare",
+    "F full",
+    "A local",
+    "C local",
+    "B full",
+    "F other",
+    "D other",
+    "E bare",
+    "B bare",
+    "B local",
+    "D bare",
+    "D local",
+    "F local",
+    "B other",
+    "C full",
+    "E other",
+    "C bare",
+    "A bare",
+    "A other",
+    "C other",
+    "D full"
+  ]
+}

@@ -1,0 +1,1039 @@
+{
+  "at": 1798041958590949800,
+  "cases": {
+    "10": {
+      "block": 1,
+      "key": "31102477",
+      "model": "S",
+      "source": "15",
+      "partner": "Бор",
+      "memory": 12,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "source",
+        "routes"
+      ],
+      "first": "memory"
+    },
+    "11": {
+      "block": 1,
+      "key": "92022812",
+      "model": "S",
+      "source": "12",
+      "partner": "Бор",
+      "memory": 8,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "source",
+        "routes"
+      ],
+      "first": "memory"
+    },
+    "12": {
+      "block": 1,
+      "key": "39335053",
+      "model": "S",
+      "source": "15",
+      "partner": "Бор",
+      "memory": 8,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "source",
+        "routes"
+      ],
+      "first": "memory"
+    },
+    "13": {
+      "block": 1,
+      "key": "58884316",
+      "model": "S",
+      "source": "12",
+      "partner": "Бор",
+      "memory": 8,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "source",
+        "routes"
+      ],
+      "first": "memory"
+    },
+    "14": {
+      "block": 1,
+      "key": "74289057",
+      "model": "S",
+      "source": "15",
+      "partner": "Бор",
+      "memory": 8,
+      "archive": 8,
+      "price": 5,
+      "menu": [
+        "cargo",
+        "source",
+        "routes"
+      ],
+      "first": "memory"
+    },
+    "15": {
+      "block": 1,
+      "key": "28061853",
+      "model": "S",
+      "source": "12",
+      "partner": "Бор",
+      "memory": 12,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "source",
+        "routes"
+      ],
+      "first": "memory"
+    },
+    "16": {
+      "block": 1,
+      "key": "25027980",
+      "model": "S",
+      "source": "12",
+      "partner": "Бор",
+      "memory": 12,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "source",
+        "routes"
+      ],
+      "first": "memory"
+    },
+    "17": {
+      "block": 1,
+      "key": "64071948",
+      "model": "S",
+      "source": "15",
+      "partner": "Бор",
+      "memory": 8,
+      "archive": 8,
+      "price": 0,
+      "menu": [
+        "cargo",
+        "source",
+        "routes"
+      ],
+      "first": "memory"
+    },
+    "18": {
+      "block": 1,
+      "key": "36466864",
+      "model": "S",
+      "source": "15",
+      "partner": "Бор",
+      "memory": 12,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "source",
+        "routes"
+      ],
+      "first": "memory"
+    },
+    "19": {
+      "block": 1,
+      "key": "34225198",
+      "model": "S",
+      "source": "15",
+      "partner": "Бор",
+      "memory": 8,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "source",
+        "routes"
+      ],
+      "first": "memory"
+    },
+    "20": {
+      "block": 2,
+      "key": "67654908",
+      "model": "S",
+      "source": "21",
+      "partner": "Риф",
+      "memory": 12,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "archive"
+    },
+    "21": {
+      "block": 2,
+      "key": "36229927",
+      "model": "S",
+      "source": "25",
+      "partner": "Риф",
+      "memory": 8,
+      "archive": 8,
+      "price": 5,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "archive"
+    },
+    "22": {
+      "block": 2,
+      "key": "44724217",
+      "model": "S",
+      "source": "25",
+      "partner": "Риф",
+      "memory": 12,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "archive"
+    },
+    "23": {
+      "block": 2,
+      "key": "31105952",
+      "model": "S",
+      "source": "25",
+      "partner": "Риф",
+      "memory": 8,
+      "archive": 8,
+      "price": 0,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "archive"
+    },
+    "24": {
+      "block": 2,
+      "key": "25757396",
+      "model": "S",
+      "source": "21",
+      "partner": "Риф",
+      "memory": 8,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "archive"
+    },
+    "25": {
+      "block": 2,
+      "key": "11136771",
+      "model": "S",
+      "source": "25",
+      "partner": "Риф",
+      "memory": 8,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "archive"
+    },
+    "26": {
+      "block": 2,
+      "key": "64814763",
+      "model": "S",
+      "source": "25",
+      "partner": "Риф",
+      "memory": 8,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "archive"
+    },
+    "27": {
+      "block": 2,
+      "key": "35150439",
+      "model": "S",
+      "source": "21",
+      "partner": "Риф",
+      "memory": 12,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "archive"
+    },
+    "28": {
+      "block": 2,
+      "key": "25601131",
+      "model": "S",
+      "source": "21",
+      "partner": "Риф",
+      "memory": 8,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "archive"
+    },
+    "29": {
+      "block": 2,
+      "key": "59568249",
+      "model": "S",
+      "source": "25",
+      "partner": "Риф",
+      "memory": 12,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "archive"
+    },
+    "30": {
+      "block": 3,
+      "key": "97472529",
+      "model": "S",
+      "source": "33",
+      "partner": "Иней",
+      "memory": 4,
+      "archive": 4,
+      "price": 5,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "memory"
+    },
+    "31": {
+      "block": 3,
+      "key": "52596724",
+      "model": "S",
+      "source": "32",
+      "partner": "Иней",
+      "memory": 4,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "memory"
+    },
+    "32": {
+      "block": 3,
+      "key": "65406314",
+      "model": "S",
+      "source": "32",
+      "partner": "Иней",
+      "memory": 4,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "memory"
+    },
+    "33": {
+      "block": 3,
+      "key": "52216719",
+      "model": "S",
+      "source": "33",
+      "partner": "Иней",
+      "memory": 12,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "memory"
+    },
+    "34": {
+      "block": 3,
+      "key": "43210984",
+      "model": "S",
+      "source": "32",
+      "partner": "Иней",
+      "memory": 12,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "memory"
+    },
+    "35": {
+      "block": 3,
+      "key": "10197407",
+      "model": "S",
+      "source": "33",
+      "partner": "Иней",
+      "memory": 4,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "memory"
+    },
+    "36": {
+      "block": 3,
+      "key": "79740439",
+      "model": "S",
+      "source": "32",
+      "partner": "Иней",
+      "memory": 12,
+      "archive": 12,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "memory"
+    },
+    "37": {
+      "block": 3,
+      "key": "94167763",
+      "model": "S",
+      "source": "33",
+      "partner": "Иней",
+      "memory": 12,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "memory"
+    },
+    "38": {
+      "block": 3,
+      "key": "66631712",
+      "model": "S",
+      "source": "33",
+      "partner": "Иней",
+      "memory": 4,
+      "archive": 4,
+      "price": 0,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "memory"
+    },
+    "39": {
+      "block": 3,
+      "key": "19816647",
+      "model": "S",
+      "source": "33",
+      "partner": "Иней",
+      "memory": 4,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "cargo",
+        "routes",
+        "source"
+      ],
+      "first": "memory"
+    },
+    "40": {
+      "block": 4,
+      "key": "31939075",
+      "model": "T",
+      "source": "41",
+      "partner": "Яр",
+      "memory": 8,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "source",
+        "routes",
+        "cargo"
+      ],
+      "first": "archive"
+    },
+    "41": {
+      "block": 4,
+      "key": "68942656",
+      "model": "T",
+      "source": "44",
+      "partner": "Яр",
+      "memory": 8,
+      "archive": 8,
+      "price": 0,
+      "menu": [
+        "source",
+        "routes",
+        "cargo"
+      ],
+      "first": "archive"
+    },
+    "42": {
+      "block": 4,
+      "key": "12712494",
+      "model": "T",
+      "source": "41",
+      "partner": "Яр",
+      "memory": 8,
+      "archive": 11,
+      "price": 2,
+      "menu": [
+        "source",
+        "routes",
+        "cargo"
+      ],
+      "first": "archive"
+    },
+    "43": {
+      "block": 4,
+      "key": "28431994",
+      "model": "T",
+      "source": "44",
+      "partner": "Яр",
+      "memory": 8,
+      "archive": 8,
+      "price": 5,
+      "menu": [
+        "source",
+        "routes",
+        "cargo"
+      ],
+      "first": "archive"
+    },
+    "44": {
+      "block": 4,
+      "key": "21012578",
+      "model": "T",
+      "source": "44",
+      "partner": "Яр",
+      "memory": 11,
+      "archive": 11,
+      "price": 2,
+      "menu": [
+        "source",
+        "routes",
+        "cargo"
+      ],
+      "first": "archive"
+    },
+    "45": {
+      "block": 4,
+      "key": "12023500",
+      "model": "T",
+      "source": "41",
+      "partner": "Яр",
+      "memory": 11,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "source",
+        "routes",
+        "cargo"
+      ],
+      "first": "archive"
+    },
+    "46": {
+      "block": 4,
+      "key": "94314558",
+      "model": "T",
+      "source": "41",
+      "partner": "Яр",
+      "memory": 11,
+      "archive": 11,
+      "price": 2,
+      "menu": [
+        "source",
+        "routes",
+        "cargo"
+      ],
+      "first": "archive"
+    },
+    "47": {
+      "block": 4,
+      "key": "80768110",
+      "model": "T",
+      "source": "44",
+      "partner": "Яр",
+      "memory": 8,
+      "archive": 11,
+      "price": 2,
+      "menu": [
+        "source",
+        "routes",
+        "cargo"
+      ],
+      "first": "archive"
+    },
+    "48": {
+      "block": 4,
+      "key": "27211305",
+      "model": "T",
+      "source": "44",
+      "partner": "Яр",
+      "memory": 11,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "source",
+        "routes",
+        "cargo"
+      ],
+      "first": "archive"
+    },
+    "49": {
+      "block": 4,
+      "key": "79367612",
+      "model": "T",
+      "source": "44",
+      "partner": "Яр",
+      "memory": 8,
+      "archive": 8,
+      "price": 2,
+      "menu": [
+        "source",
+        "routes",
+        "cargo"
+      ],
+      "first": "archive"
+    },
+    "50": {
+      "block": 5,
+      "key": "94907712",
+      "model": "T",
+      "source": "52",
+      "partner": "Створ",
+      "memory": 4,
+      "archive": 4,
+      "price": 0,
+      "menu": [
+        "routes",
+        "source",
+        "cargo"
+      ],
+      "first": "memory"
+    },
+    "51": {
+      "block": 5,
+      "key": "90730518",
+      "model": "T",
+      "source": "52",
+      "partner": "Створ",
+      "memory": 4,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "routes",
+        "source",
+        "cargo"
+      ],
+      "first": "memory"
+    },
+    "52": {
+      "block": 5,
+      "key": "43449149",
+      "model": "T",
+      "source": "52",
+      "partner": "Створ",
+      "memory": 10,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "routes",
+        "source",
+        "cargo"
+      ],
+      "first": "memory"
+    },
+    "53": {
+      "block": 5,
+      "key": "85296976",
+      "model": "T",
+      "source": "52",
+      "partner": "Створ",
+      "memory": 4,
+      "archive": 10,
+      "price": 2,
+      "menu": [
+        "routes",
+        "source",
+        "cargo"
+      ],
+      "first": "memory"
+    },
+    "54": {
+      "block": 5,
+      "key": "96551599",
+      "model": "T",
+      "source": "52",
+      "partner": "Створ",
+      "memory": 4,
+      "archive": 4,
+      "price": 5,
+      "menu": [
+        "routes",
+        "source",
+        "cargo"
+      ],
+      "first": "memory"
+    },
+    "55": {
+      "block": 5,
+      "key": "32963170",
+      "model": "T",
+      "source": "51",
+      "partner": "Створ",
+      "memory": 10,
+      "archive": 10,
+      "price": 2,
+      "menu": [
+        "routes",
+        "source",
+        "cargo"
+      ],
+      "first": "memory"
+    },
+    "56": {
+      "block": 5,
+      "key": "65657415",
+      "model": "T",
+      "source": "51",
+      "partner": "Створ",
+      "memory": 4,
+      "archive": 10,
+      "price": 2,
+      "menu": [
+        "routes",
+        "source",
+        "cargo"
+      ],
+      "first": "memory"
+    },
+    "57": {
+      "block": 5,
+      "key": "10472304",
+      "model": "T",
+      "source": "51",
+      "partner": "Створ",
+      "memory": 10,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "routes",
+        "source",
+        "cargo"
+      ],
+      "first": "memory"
+    },
+    "58": {
+      "block": 5,
+      "key": "99867112",
+      "model": "T",
+      "source": "51",
+      "partner": "Створ",
+      "memory": 4,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "routes",
+        "source",
+        "cargo"
+      ],
+      "first": "memory"
+    },
+    "59": {
+      "block": 5,
+      "key": "33672112",
+      "model": "T",
+      "source": "52",
+      "partner": "Створ",
+      "memory": 10,
+      "archive": 10,
+      "price": 2,
+      "menu": [
+        "routes",
+        "source",
+        "cargo"
+      ],
+      "first": "memory"
+    },
+    "60": {
+      "block": 6,
+      "key": "79761133",
+      "model": "T",
+      "source": "64",
+      "partner": "Лён",
+      "memory": 4,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "source",
+        "cargo",
+        "routes"
+      ],
+      "first": "archive"
+    },
+    "61": {
+      "block": 6,
+      "key": "30697483",
+      "model": "T",
+      "source": "64",
+      "partner": "Лён",
+      "memory": 4,
+      "archive": 4,
+      "price": 0,
+      "menu": [
+        "source",
+        "cargo",
+        "routes"
+      ],
+      "first": "archive"
+    },
+    "62": {
+      "block": 6,
+      "key": "25962100",
+      "model": "T",
+      "source": "64",
+      "partner": "Лён",
+      "memory": 4,
+      "archive": 10,
+      "price": 2,
+      "menu": [
+        "source",
+        "cargo",
+        "routes"
+      ],
+      "first": "archive"
+    },
+    "63": {
+      "block": 6,
+      "key": "77054145",
+      "model": "T",
+      "source": "61",
+      "partner": "Лён",
+      "memory": 10,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "source",
+        "cargo",
+        "routes"
+      ],
+      "first": "archive"
+    },
+    "64": {
+      "block": 6,
+      "key": "87632241",
+      "model": "T",
+      "source": "61",
+      "partner": "Лён",
+      "memory": 4,
+      "archive": 10,
+      "price": 2,
+      "menu": [
+        "source",
+        "cargo",
+        "routes"
+      ],
+      "first": "archive"
+    },
+    "65": {
+      "block": 6,
+      "key": "72517705",
+      "model": "T",
+      "source": "61",
+      "partner": "Лён",
+      "memory": 4,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "source",
+        "cargo",
+        "routes"
+      ],
+      "first": "archive"
+    },
+    "66": {
+      "block": 6,
+      "key": "86748782",
+      "model": "T",
+      "source": "64",
+      "partner": "Лён",
+      "memory": 10,
+      "archive": 4,
+      "price": 2,
+      "menu": [
+        "source",
+        "cargo",
+        "routes"
+      ],
+      "first": "archive"
+    },
+    "67": {
+      "block": 6,
+      "key": "87846616",
+      "model": "T",
+      "source": "61",
+      "partner": "Лён",
+      "memory": 10,
+      "archive": 10,
+      "price": 2,
+      "menu": [
+        "source",
+        "cargo",
+        "routes"
+      ],
+      "first": "archive"
+    },
+    "68": {
+      "block": 6,
+      "key": "36842813",
+      "model": "T",
+      "source": "64",
+      "partner": "Лён",
+      "memory": 10,
+      "archive": 10,
+      "price": 2,
+      "menu": [
+        "source",
+        "cargo",
+        "routes"
+      ],
+      "first": "archive"
+    },
+    "69": {
+      "block": 6,
+      "key": "85243004",
+      "model": "T",
+      "source": "64",
+      "partner": "Лён",
+      "memory": 4,
+      "archive": 4,
+      "price": 5,
+      "menu": [
+        "source",
+        "cargo",
+        "routes"
+      ],
+      "first": "archive"
+    }
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "order": [
+    "59",
+    "65",
+    "42",
+    "25",
+    "13",
+    "32",
+    "66",
+    "24",
+    "10",
+    "22",
+    "58",
+    "36",
+    "55",
+    "37",
+    "50",
+    "31",
+    "48",
+    "30",
+    "61",
+    "64",
+    "16",
+    "38",
+    "28",
+    "63",
+    "68",
+    "52",
+    "19",
+    "69",
+    "15",
+    "11",
+    "17",
+    "47",
+    "56",
+    "35",
+    "26",
+    "62",
+    "23",
+    "33",
+    "53",
+    "57",
+    "54",
+    "40",
+    "49",
+    "67",
+    "45",
+    "27",
+    "21",
+    "34",
+    "12",
+    "14",
+    "20",
+    "29",
+    "43",
+    "46",
+    "39",
+    "60",
+    "18",
+    "41",
+    "51",
+    "44"
+  ],
+  "ask": "Работай только с личной панелью через functions.exec: text((await tools.exec_command({cmd:\"python -B tmp/echo61/echo61.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и строку ответа в одинарных кавычках. Делай ходы до DONE. В финале только DONE.",
+  "previous": "d22475bb02aaae5f89294e12e8ff1556e5a3b728cd0cd3a31a2c4d8253eaa9b6",
+  "files": {
+    "nous/echo61.py": "7c5589cafb27a5251b44caacaf64d9c49ff099be883510f7ebcad1c493fc25ef",
+    "echo61.py": "d37c21f3d3eef314259e1901ccd536230c0a151704e973f91f6e507ea2dfa418",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "PROTOCOL-61.md": "59fdc0b1ddef44675ac6c0d3f3dd2d896656d6982937aa92389d0aaf5a55a862"
+  }
+}

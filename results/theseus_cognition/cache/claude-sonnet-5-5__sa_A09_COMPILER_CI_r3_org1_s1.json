@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A09_COMPILER_CI_r3_org1_s1",
+  "prompt_sha256": "7e0d68282a84962bbea434d4ce08d8afe7733f1e1fc9b1ac9f9839bd154f4ee8",
+  "latency_ms": 7492,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1234,
+    "output_tokens": 1014,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1234,
+        "output_tokens": 1014,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 728
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R1\",\"R2\"]],\"confirmed_roots\":[],\"inferred_root_updates\":{},\"reasoning\":\"R1+R2 predict a single-module full compile of 20+50=70 ms, but OBS_1 measured 90 ms, so at least one of R1 or R2 is wrong; the observation alone cannot identify which, so no root is confirmed and no exact root update is inferable. D1 (450 ms) and its downstream certifications D2 and D3 depend on the now-invalidated R1+R2 computation and are contradicted. R3 is untouched by OBS_1, and OBS_2/OBS_3 are unrelated runner-health facts, so D4 and the disjunctive D5 are not contradicted.\"}"
+}

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B05_REBATE_SOLID_r1_direct",
+  "prompt_sha256": "4551708838b9cdcd52bc8ed5123756909399eed07c5f282bfcbe4de675fec95d",
+  "latency_ms": 2443,
+  "usage": {
+    "input_tokens": 5209,
+    "input_tokens_details": {
+      "cached_tokens": 3135,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 46,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5255,
+    "attribution": {
+      "items": {
+        "msg_0fcd5f3736a22450016b32497222f087d08fc6edec71ca5765": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0fcd5f3736a22450016b32497222f087d09c99688e4316898f": {
+          "input_tokens": 139,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 139,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0fcd5f3736a22450016b32497222f087d0ac7b21288e066929": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0fcd5f3736a22450016b324973406c87d0a9a39e09dc3efa0d": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 46,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 46
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"final_answer\":2800.0,\"reasoning\":\"100 orders contribute 38 EUR each after variable costs. Subtracting 1,000 EUR in combined rent leaves 2,800 EUR.\"}"
+}

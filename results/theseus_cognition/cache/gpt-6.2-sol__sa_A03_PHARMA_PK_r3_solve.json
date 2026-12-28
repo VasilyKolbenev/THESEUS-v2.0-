@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A03_PHARMA_PK_r3_solve",
+  "prompt_sha256": "962483adc0c5df54dcf250b53af18ad0c4e5815c5b1bc2b9bb2d0760f7a5cf18",
+  "latency_ms": 2931,
+  "usage": {
+    "input_tokens": 5291,
+    "input_tokens_details": {
+      "cached_tokens": 3032,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 68,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5359,
+    "attribution": {
+      "items": {
+        "msg_04e732909fa87df3016b324913051c87d087189d6d24bf040d": {
+          "input_tokens": 221,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 221,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04e732909fa87df3016b324913051c87d099921bdb9a399a5c": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04e732909fa87df3016b324913051c87d0a1beec47b684942a": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04e732909fa87df3016b324913833487d0b8a845fd48c401db": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 68,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 68
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"\",\n  \"final_answer\": null,\n  \"reasoning\": \"The total is 100 mg plus eight hours of maintenance infusion. The infusion rate in mg/hour is missing. The 18 L/hour figure is hemofiltration clearance, so the exact administered mass cannot be determined.\"\n}"
+}

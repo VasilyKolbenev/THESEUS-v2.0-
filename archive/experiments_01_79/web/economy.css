@@ -1,0 +1,18 @@
+#model{font:600 16px/1.35 'Segoe UI',sans-serif;color:#f4eacd;white-space:nowrap}
+#feed{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:4px;width:95%}
+#feed[hidden]{display:none}
+#feed div{font:600 13px/1.45 'Segoe UI',sans-serif;box-shadow:0 3px 12px #11222c33;background:#0d252bf0;color:#e3eee4;border:1px solid #fff3;border-radius:20px;padding:7px 15px}
+#feed em{font:600 12px var(--mono);color:#ffc579;margin-right:8px}
+#panel p{line-height:1.55}#panel h2{margin-bottom:5px}.notice p:last-child{margin-bottom:1px}
+#panel .note{border-left:2px solid #80d7fe;margin:12px 0;padding:2px 0 2px 13px;color:#c7e3eb}
+#panel .line{gap:10px}#panel .line>b{text-align:right}
+#panel .bal{font:600 13px var(--mono);color:var(--a)}#panel .kicker{letter-spacing:.06em}
+#panel .stats{margin-top:11px}.notice h3{margin-top:6px}
+#panel .jobs{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0}
+.jobs span{padding:5px 8px;border-radius:6px;border:1px solid #38595d;color:#aac0bb;font-size:12px}
+.jobs .on{background:#234c42;color:#b9f4d0;border-color:#50917c}
+#modal button.mode{display:flex;flex-direction:column;text-align:left;align-items:start;padding:14px;gap:5px;margin:7px 0}
+button.mode[aria-pressed=true]{border-color:#f7ca7b;color:#ffd082}
+#panel details p{font-size:13px}#panel small{line-height:1.45}#branch{max-width:40vw}
+@media(min-width:741px) and (max-width:1190px){#feed{bottom:59px}#feed div:nth-child(n+2){display:none}}
+@media(max-width:740px){#model{font-size:13px}#feed{bottom:42px}#feed div{font-size:11px;padding:4px 8px}#feed div:nth-child(n+2){display:none}#branch{font-size:11px}#panel{padding-top:13px}}

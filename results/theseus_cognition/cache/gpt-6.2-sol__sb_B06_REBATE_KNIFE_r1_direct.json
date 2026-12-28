@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B06_REBATE_KNIFE_r1_direct",
+  "prompt_sha256": "ba936aae6de343f2f4213328c282bc53d485cd91c8b24837532ca4ad96f4c982",
+  "latency_ms": 2455,
+  "usage": {
+    "input_tokens": 5227,
+    "input_tokens_details": {
+      "cached_tokens": 2921,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 56,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5283,
+    "attribution": {
+      "items": {
+        "msg_0da16cd78b814b00016b32497e179c87d09322092cf55bc419": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0da16cd78b814b00016b32497e179c87d0a9761444e41715ff": {
+          "input_tokens": 157,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 157,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0da16cd78b814b00016b32497e179c87d0b75e07b607d5794b": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0da16cd78b814b00016b32497ebd0c87d0b2b7a30009070bc1": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 56,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 56
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"final_answer\":null,\"reasoning\":\"Combined profit is 2800 EUR if both branches fulfill 40 to 60 orders, and 3300 EUR if one branch exceeds 60 orders. The branch split is needed to determine the exact amount.\"}"
+}

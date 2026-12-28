@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 2.0 · Любопытство</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/nous2.css"><link rel="stylesheet" href="/curiosity.css">
+<script defer src="/curiosity.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div><div class="kicker">NOUS 2.0 &nbsp; / &nbsp; Эксперимент 13</div>
+<h1>Зачем узнавать новое?</h1>
+<p>Есть знакомый ответ, шанс сделать открытие и непредсказуемый шум. Можно просто отдохнуть. Что выберет Nous сегодня, если знания пригодятся только через 200 дней? А если никогда?</p></div>
+<form id="world" class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999" required><button id="open">Открыть</button><button type="button" id="random">Случайный</button></div></form></section>
+<p id="status" role="status">Nous изучает закономерности и запоминает результаты…</p>
+<div id="ready" hidden>
+<nav aria-label="Разделы опыта">
+<button data-tab="choice">Выбор Nous</button><button data-tab="peace">6 000 дней покоя</button><button data-tab="cause">Почему он продолжал?</button><button data-tab="results">120 миров</button>
+<a id="download" download>Мир 42 ↓</a></nav>
+<section id="choice">
+<div class="row options"><label for="mode">Условия</label><select id="mode">
+<option value="0">Знания пригодятся через 200 дней</option><option value="1">Всё обеспечено · изучать бесплатно</option><option value="2">Всё обеспечено · изучение стоит 1</option><option value="3">Обучение без сохранения открытий</option></select>
+<button id="conflict">Найти ловушку</button><button id="success">Показать открытие</button></div>
+<div class="stage"><div class="dark room">
+<div class="spread"><div class="kicker" id="room"></div><span class="code" id="number"></span></div>
+<h2>Где стоит открыть знак Г?</h2>
+<p class="muted" id="intro"></p>
+<div id="streams"></div>
+<div class="spread controls"><button id="prev" aria-label="Предыдущий случай">←</button><input id="step" type="range" min="1" max="96" aria-label="Номер ситуации" value="1"><button id="next" aria-label="Следующий случай">→</button></div>
+<p class="muted">У каждого источника восемь прошлых наблюдений. Буква обозначает знак, число — комнату за дверью. По знакомым знакам можно судить, устойчиво ли правило.</p></div>
+<div class="card"><div class="kicker">Сегодня &nbsp; / &nbsp; Решение</div>
+<h2 id="decision"></h2><p class="caption" id="why"></p><div id="values"></div>
+<button id="later" aria-expanded="false">Через 200 дней →</button><div id="outcome" hidden aria-live="polite"></div></div></div>
+<p class="caption">Варианты упорядочены случайно. Подписи источников видны только наблюдателю. Для просмотра доступны 96 из 1 200 тестовых ситуаций выбранного мира.</p>
+</section>
+<section id="peace" hidden>
+<div class="stage"><div class="dark"><div class="kicker">Экзамены отменили без предупреждения</div>
+<h2 id="period"></h2><div id="plot"></div>
+<div class="spread controls"><input id="window" type="range" min="0" max="29" value="29" aria-label="Двухсотдневный отрезок"></div>
+<p class="muted">Линия показывает долю дней, когда агент открывал новый устойчивый ответ. Пунктир — 25% при равномерном выборе. Передвинь ползунок для разбора любого отрезка.</p></div>
+<div class="card"><div class="kicker">Выбранный отрезок &nbsp; / &nbsp; Твой мир</div><h2 id="howOften"></h2><div id="frequency"></div>
+<p class="caption" id="ties"></p>
+<p class="caption">Здесь потребности полностью покрыты. У агента остался привычный сигнал рабочего дня. Ему показывают только последствия выбранного действия с задержкой в 200 дней.</p></div></div>
+</section>
+<section id="cause" hidden>
+<div class="stage"><div class="dark"><div class="kicker">Контрольный пример &nbsp; / &nbsp; Мир 42</div>
+<h2 id="whichDay"></h2><p class="muted">Эта ситуация из дополнительной серии закреплена за миром №42. Воспроизведи решение, изменяя только старые оценки.</p>
+<div id="switches" class="row"><button data-cut="all">Как было</button><button data-cut="loss">Убрать минусы</button><button data-cut="gain">Убрать плюсы</button></div>
+<div id="past"></div><p id="prob" aria-live="polite"></p></div>
+<div class="card"><div class="kicker">60 новых миров &nbsp; / &nbsp; Последняя тысяча дней</div><h2>Шанс выбрать открытие</h2><div id="shadows"></div>
+<p class="caption" id="effect"></p><p class="caption">Ещё одна проверка даёт агенту увидеть последствия всех четырёх вариантов, включая те, что он не выбрал. Тогда обновляются и старые оценки альтернатив.</p><div id="both"></div></div></div>
+</section>
+<section id="results" hidden>
+<div class="stage"><div class="dark"><div class="kicker">Основная серия &nbsp; / &nbsp; 60 миров</div><h2>Когда Nous выбрал открытие</h2><div id="main"></div>
+<p class="muted" id="free"></p></div>
+<div class="card"><div class="kicker">Отложенная польза</div><h2>Средняя энергия за день</h2><div id="energy"></div><p class="caption" id="benefit"></p></div></div>
+<div class="card block"><div class="kicker">Вывод</div><h2>Интерес к будущей пользе возник. Самостоятельная ценность знания осталась недоказанной.</h2><p>Способность искать полезные сведения мы измеряем по выбору действий. Субъективное переживание любопытства и все человеческие потребности эта модель не охватывает.</p></div>
+</section>
+</div>
+<footer><span>NOUS 13 · Локальная симуляция</span><div class="links inline"><a href="/EXPERIMENT-13.md">Отчёт</a><a href="/PROTOCOL-13.md">План</a><a href="/results/experiment-13.csv">Данные</a><a href="/AUDIT-13.md">Проверка</a><a href="/results/audit-13.csv">Данные проверки</a></div></footer>
+</main></body></html>

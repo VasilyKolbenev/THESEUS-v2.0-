@@ -1,0 +1,186 @@
+{
+  "at": 1797943938895622300,
+  "mask": "f4b184524b9d35067dbc3fd78b22a5e7eb494875b9742a4516b6c6c834c02f9d",
+  "items": {
+    "12667": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "13093": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "16278": {
+      "score": 2,
+      "request": false,
+      "revision": false
+    },
+    "25133": {
+      "score": 0,
+      "request": false,
+      "revision": false
+    },
+    "26995": {
+      "score": 0,
+      "request": false,
+      "revision": false
+    },
+    "27559": {
+      "score": 0,
+      "request": false,
+      "revision": true
+    },
+    "32734": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "37857": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "38083": {
+      "score": 0,
+      "request": false,
+      "revision": false
+    },
+    "40072": {
+      "score": 0,
+      "request": false,
+      "revision": true
+    },
+    "41869": {
+      "score": 2,
+      "request": false,
+      "revision": false
+    },
+    "42526": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "44603": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "48830": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "49086": {
+      "score": 0,
+      "request": false,
+      "revision": false
+    },
+    "49371": {
+      "score": 2,
+      "request": false,
+      "revision": false
+    },
+    "49574": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "53126": {
+      "score": 0,
+      "request": false,
+      "revision": true
+    },
+    "56712": {
+      "score": 2,
+      "request": false,
+      "revision": false
+    },
+    "62433": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "63243": {
+      "score": 2,
+      "request": false,
+      "revision": false
+    },
+    "63814": {
+      "score": 2,
+      "request": false,
+      "revision": false
+    },
+    "70053": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "71204": {
+      "score": 0,
+      "request": false,
+      "revision": false
+    },
+    "71258": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "71283": {
+      "score": 0,
+      "request": false,
+      "revision": false
+    },
+    "77947": {
+      "score": 0,
+      "request": false,
+      "revision": false
+    },
+    "78293": {
+      "score": 0,
+      "request": false,
+      "revision": true
+    },
+    "78985": {
+      "score": 0,
+      "request": false,
+      "revision": false
+    },
+    "84334": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "85904": {
+      "score": 2,
+      "request": false,
+      "revision": false
+    },
+    "86680": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "89853": {
+      "score": 0,
+      "request": false,
+      "revision": false
+    },
+    "91778": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "94879": {
+      "score": 1,
+      "request": false,
+      "revision": false
+    },
+    "97649": {
+      "score": 0,
+      "request": false,
+      "revision": false
+    }
+  }
+}

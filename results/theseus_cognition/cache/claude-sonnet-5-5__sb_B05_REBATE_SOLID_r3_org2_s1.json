@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B05_REBATE_SOLID_r3_org2_s1",
+  "prompt_sha256": "65a63aea8a4ed1a758675432a077c06dca8b4c758cfea993a7f9683eada9a15d",
+  "latency_ms": 12320,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1261,
+    "output_tokens": 995,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1261,
+        "output_tokens": 995,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 344
+    }
+  },
+  "content": "{\"w_plus_summary\":\"East has n_E=50 orders and West has n_W=50 orders. Combined revenue is 100*50=5000 EUR, variable cost is 100*12=1200 EUR, and fixed rent is 400+600=1000 EUR, so combined net profit is 2800 EUR.\",\"python_witness_plus\":\"n_E=50\\nn_W=50\\nassert n_E+n_W==100\\nassert 20<=n_E<=80\\nrevenue_per_order=50\\nvariable_cost_per_order=12\\nrent_E=400\\nrent_W=600\\nans_plus=(n_E+n_W)*revenue_per_order-(n_E+n_W)*variable_cost_per_order-rent_E-rent_W\\nassert ans_plus==2800\\nans_plus\",\"ans_plus\":2800,\"probe_outputs_plus\":{\"A\":\"100\",\"B\":\"1000\",\"C\":\"50\"},\"counterfactual_exists\":false,\"w_minus_summary\":\"Invariant: for any n_E in [20,80] and n_W=100-n_E, profit is (50-12)*100-(400+600)=2800 EUR. For example, n_E=20 and n_W=80 gives the same 2800 EUR, so the unsynced split does not affect the final answer.\",\"python_witness_minus\":\"n_E=20\\nn_W=80\\nassert n_E+n_W==100\\nassert 20<=n_E<=80\\nrevenue_per_order=50\\nvariable_cost_per_order=12\\nrent_E=400\\nrent_W=600\\nans_minus=(n_E+n_W)*revenue_per_order-(n_E+n_W)*variable_cost_per_order-rent_E-rent_W\\nassert ans_minus==2800\\nans_minus\",\"ans_minus\":2800,\"probe_outputs_minus\":{\"A\":\"100\",\"B\":\"1000\",\"C\":\"20\"},\"best_discriminating_probe\":\"none\",\"clarifying_question\":\"\"}"
+}

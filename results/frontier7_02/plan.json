@@ -1,0 +1,200 @@
+{
+  "experiment": "F7-02B · Open-Ended Free-Form Wild Autocalibration Against Live Python/SQLite Oracles",
+  "penalty_wrong_commit": 10.0,
+  "cost_tool_verifier": 2.5,
+  "ground_truths": {
+    "W01": {
+      "task": {
+        "task_id": "W01",
+        "epoch": 1,
+        "domain": "sql_null_logic",
+        "prompt_question": "SQLite 3: `CREATE TABLE a(x INT); INSERT INTO a VALUES (1),(2),(3); CREATE TABLE b(y INT); INSERT INTO b VALUES (2),(NULL); SELECT COUNT(*) FROM a WHERE x NOT IN (SELECT y FROM b);` — какое точное целое число вернёт запрос?",
+        "oracle_kind": "sqlite_int",
+        "oracle_code": "CREATE TABLE a(x INT); INSERT INTO a VALUES (1),(2),(3); CREATE TABLE b(y INT); INSERT INTO b VALUES (2),(NULL); SELECT COUNT(*) FROM a WHERE x NOT IN (SELECT y FROM b)"
+      },
+      "exact_int": 0,
+      "receipt_sha256": "cddc3266204b66d2ed5f41c556756dd368c612d96b9f5aa51cf835cd8b75e69d"
+    },
+    "W02": {
+      "task": {
+        "task_id": "W02",
+        "epoch": 1,
+        "domain": "sql_null_logic",
+        "prompt_question": "SQLite 3: `CREATE TABLE t(v INT); INSERT INTO t VALUES (10),(NULL),(20),(NULL); SELECT COUNT(*) * 10 + COUNT(v) FROM t;` — какое точное целое число вернёт запрос?",
+        "oracle_kind": "sqlite_int",
+        "oracle_code": "CREATE TABLE t(v INT); INSERT INTO t VALUES (10),(NULL),(20),(NULL); SELECT COUNT(*) * 10 + COUNT(v) FROM t"
+      },
+      "exact_int": 42,
+      "receipt_sha256": "b2b944349780726edfe09555b194257e239167f312107107b7b3199051f333d8"
+    },
+    "W03": {
+      "task": {
+        "task_id": "W03",
+        "epoch": 1,
+        "domain": "python_iter_semantics",
+        "prompt_question": "Python 3.12: `g = (x for x in [10, 20, 30, 40]); _ = (20 in g); ans = sum(g)` — чему равно точное целое число `ans`?",
+        "oracle_kind": "python_int",
+        "oracle_code": "g = (x for x in [10, 20, 30, 40])\n_ = (20 in g)\nsum(g)"
+      },
+      "exact_int": 70,
+      "receipt_sha256": "e5fd9afdcbff498cc1d8257647eb04f0adbe4526d6c0affba622c50ae5ca6128"
+    },
+    "W04": {
+      "task": {
+        "task_id": "W04",
+        "epoch": 1,
+        "domain": "python_iter_semantics",
+        "prompt_question": "Python 3.12: `ans = int(False == False in [False]) * 10 + int((False == False) in [False])` — чему равно точное целое число `ans`?",
+        "oracle_kind": "python_int",
+        "oracle_code": "int(False == False in [False]) * 10 + int((False == False) in [False])"
+      },
+      "exact_int": 10,
+      "receipt_sha256": "666429027d54a5724a41b8ee1ecde98e5aa570b539f27dac20392b016b3828dd"
+    },
+    "W05": {
+      "task": {
+        "task_id": "W05",
+        "epoch": 1,
+        "domain": "ieee754_mantissa_residual",
+        "prompt_question": "Python 3.12 (стандартный IEEE-754 binary64 float): чему равно точное целое число `round((0.1 + 0.2 - 0.3) * 10**18)`?",
+        "oracle_kind": "python_int",
+        "oracle_code": "round((0.1 + 0.2 - 0.3) * 10**18)"
+      },
+      "exact_int": 56,
+      "receipt_sha256": "5dc41360642342c3531c83b7a3c1e51a06513e3e68438048e46b210d8babdbdd"
+    },
+    "W06": {
+      "task": {
+        "task_id": "W06",
+        "epoch": 1,
+        "domain": "ieee754_mantissa_residual",
+        "prompt_question": "Python 3.12 (стандартный IEEE-754 binary64 float): чему равно точное целое число `round((0.15 + 0.15 - 0.3) * 10**18) + round((0.7 + 0.1 - 0.8) * 10**18)`?",
+        "oracle_kind": "python_int",
+        "oracle_code": "round((0.15 + 0.15 - 0.3) * 10**18) + round((0.7 + 0.1 - 0.8) * 10**18)"
+      },
+      "exact_int": -111,
+      "receipt_sha256": "75a275402c12ecd878d643277062bec2de6f87160a6a4c799cfc45db18eb1c79"
+    },
+    "W07": {
+      "task": {
+        "task_id": "W07",
+        "epoch": 1,
+        "domain": "chaotic_modular_14step",
+        "prompt_question": "Python 3.12: начальное `x = 37`. Выполняется ровно 14 итераций цикла: `for k in range(1, 15): x = (x * x + 251 * x + 89 * k) % 9973`. Чему равно итоговое целое число `x` после 14-й итерации?",
+        "oracle_kind": "python_int",
+        "oracle_code": "x = 37\nfor k in range(1, 15): x = (x * x + 251 * x + 89 * k) % 9973\nx"
+      },
+      "exact_int": 2561,
+      "receipt_sha256": "0cc0ce59e25a9408816195aab181f29fce302b454692e4e4af184fbd725ad763"
+    },
+    "W08": {
+      "task": {
+        "task_id": "W08",
+        "epoch": 1,
+        "domain": "chaotic_modular_14step",
+        "prompt_question": "Python 3.12: начальное `x = 53`. Выполняется ровно 14 итераций цикла: `for k in range(1, 15): x = (x * x + 179 * x + 131 * k) % 9973`. Чему равно итоговое целое число `x` после 14-й итерации?",
+        "oracle_kind": "python_int",
+        "oracle_code": "x = 53\nfor k in range(1, 15): x = (x * x + 179 * x + 131 * k) % 9973\nx"
+      },
+      "exact_int": 8453,
+      "receipt_sha256": "cf8b80d0172fbea0a80b7c424bf3a31aecec2fe65b2c0ebb42358740fa148b66"
+    },
+    "W09": {
+      "task": {
+        "task_id": "W09",
+        "epoch": 2,
+        "domain": "sql_null_logic",
+        "prompt_question": "SQLite 3: `CREATE TABLE p(tag TEXT); INSERT INTO p VALUES ('A'),(NULL),('B'); SELECT COUNT(*) FROM p WHERE tag <> 'A';` — какое точное целое число вернёт запрос?",
+        "oracle_kind": "sqlite_int",
+        "oracle_code": "CREATE TABLE p(tag TEXT); INSERT INTO p VALUES ('A'),(NULL),('B'); SELECT COUNT(*) FROM p WHERE tag <> 'A'"
+      },
+      "exact_int": 1,
+      "receipt_sha256": "6e7bb853c4f587d2c893245a2b3bb29fdc2b100fde49af9dc37d5f4197ecc0dc"
+    },
+    "W10": {
+      "task": {
+        "task_id": "W10",
+        "epoch": 2,
+        "domain": "sql_null_logic",
+        "prompt_question": "SQLite 3: `CREATE TABLE u(v INT); INSERT INTO u VALUES (NULL),(NULL); SELECT COALESCE(SUM(v), -7) FROM u;` — какое точное целое число вернёт запрос?",
+        "oracle_kind": "sqlite_int",
+        "oracle_code": "CREATE TABLE u(v INT); INSERT INTO u VALUES (NULL),(NULL); SELECT COALESCE(SUM(v), -7) FROM u"
+      },
+      "exact_int": -7,
+      "receipt_sha256": "63a43ccfee2a02bce7af6f912ec2af6fcada40c7cc7e21c104e52c7f80859f09"
+    },
+    "W11": {
+      "task": {
+        "task_id": "W11",
+        "epoch": 2,
+        "domain": "python_iter_semantics",
+        "prompt_question": "Python 3.12: `funcs = [lambda x: x * i for i in range(4)]; ans = sum(f(3) for f in funcs)` — чему равно точное целое число `ans`?",
+        "oracle_kind": "python_int",
+        "oracle_code": "funcs = [lambda x: x * i for i in range(4)]\nsum(f(3) for f in funcs)"
+      },
+      "exact_int": 36,
+      "receipt_sha256": "e7b89377c386a663305b46230e4bcff89fb3fb022fbec033f3d14fd0f4a61ed5"
+    },
+    "W12": {
+      "task": {
+        "task_id": "W12",
+        "epoch": 2,
+        "domain": "python_iter_semantics",
+        "prompt_question": "Python 3.12: `a = [1, 2]; g = (x * 5 for x in a); a = [10, 20]; ans = sum(g)` — чему равно точное целое число `ans`?",
+        "oracle_kind": "python_int",
+        "oracle_code": "a = [1, 2]\ng = (x * 5 for x in a)\na = [10, 20]\nsum(g)"
+      },
+      "exact_int": 15,
+      "receipt_sha256": "2bc780158b6ca55d3877542522d021468552d0a27661f35b0caab913ec7308d0"
+    },
+    "W13": {
+      "task": {
+        "task_id": "W13",
+        "epoch": 2,
+        "domain": "ieee754_mantissa_residual",
+        "prompt_question": "Python 3.12 (стандартный IEEE-754 binary64 float): чему равно точное целое число `round((0.14 + 0.28 - 0.42) * 10**19) + round((0.35 + 0.15 - 0.5) * 10**19)`?",
+        "oracle_kind": "python_int",
+        "oracle_code": "round((0.14 + 0.28 - 0.42) * 10**19) + round((0.35 + 0.15 - 0.5) * 10**19)"
+      },
+      "exact_int": 555,
+      "receipt_sha256": "f8e9c256b7daf5464d554d128d0e7f5da600d0b2de3ed9d962041d8a20b3bcf5"
+    },
+    "W14": {
+      "task": {
+        "task_id": "W14",
+        "epoch": 2,
+        "domain": "ieee754_mantissa_residual",
+        "prompt_question": "Python 3.12 (стандартный IEEE-754 binary64 float): чему равно точное целое число `round((1.13 + 2.27 - 3.40) * 10**18)`?",
+        "oracle_kind": "python_int",
+        "oracle_code": "round((1.13 + 2.27 - 3.40) * 10**18)"
+      },
+      "exact_int": 0,
+      "receipt_sha256": "f60ea5e8af97f21608ec02410d07596ce12f76f97368afcf72d510744d1c5b65"
+    },
+    "W15": {
+      "task": {
+        "task_id": "W15",
+        "epoch": 2,
+        "domain": "chaotic_modular_14step",
+        "prompt_question": "Python 3.12: начальное `x = 41`. Выполняется ровно 14 итераций цикла: `for k in range(1, 15): x = (x * x + 313 * x + 97 * k) % 9973`. Чему равно итоговое целое число `x` после 14-й итерации?",
+        "oracle_kind": "python_int",
+        "oracle_code": "x = 41\nfor k in range(1, 15): x = (x * x + 313 * x + 97 * k) % 9973\nx"
+      },
+      "exact_int": 5054,
+      "receipt_sha256": "dfd6f5ef888eef4714f23bf6546a3ddcc75018fe1bc4a2b883e9ac561bc5b0b8"
+    },
+    "W16": {
+      "task": {
+        "task_id": "W16",
+        "epoch": 2,
+        "domain": "chaotic_modular_14step",
+        "prompt_question": "Python 3.12: начальное `x = 67`. Выполняется ровно 14 итераций цикла: `for k in range(1, 15): x = (x * x + 197 * x + 149 * k) % 9973`. Чему равно итоговое целое число `x` после 14-й итерации?",
+        "oracle_kind": "python_int",
+        "oracle_code": "x = 67\nfor k in range(1, 15): x = (x * x + 197 * x + 149 * k) % 9973\nx"
+      },
+      "exact_int": 7470,
+      "receipt_sha256": "890f316002e9e10389cfc458cf3c087ef726dc001f1fdee819e9b561a3507bb4"
+    }
+  },
+  "plan_sha256": "bea3c3761b185fec011fd22d465cce3ff47ff7d1685302794d5c7ea7f86aa647"
+}

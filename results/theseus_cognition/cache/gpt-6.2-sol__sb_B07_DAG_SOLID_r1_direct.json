@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B07_DAG_SOLID_r1_direct",
+  "prompt_sha256": "96a446788beb2130a84fd3ead54ab0b3b06d546cc46f5417a6f31ef1e22c2885",
+  "latency_ms": 2456,
+  "usage": {
+    "input_tokens": 5270,
+    "input_tokens_details": {
+      "cached_tokens": 2990,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 53,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5323,
+    "attribution": {
+      "items": {
+        "msg_026ef070fa99b996016b324982bd8887d093ceea7f329b39fa": {
+          "input_tokens": 200,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 200,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_026ef070fa99b996016b324982bd8887d0a84bcfe2ed527872": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_026ef070fa99b996016b324982bd8887d0b2f922e1d04a13e9": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_026ef070fa99b996016b3249834cc087d0ba602eece8fba57e": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 53,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 53
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"final_answer\":62.0,\"reasoning\":\"The jobs run sequentially with no idle time, so their durations add. The skew terms cancel, leaving 10 + 15 + 25 + 12 = 62 seconds.\"}"
+}

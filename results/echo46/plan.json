@@ -1,0 +1,276 @@
+{
+  "at": 1798008243641313200,
+  "files": {
+    "PROTOCOL-46.md": "07dd34c7586be9e196410006d640f3f894073710c015d315106d1dbd13a3c10d",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/flow4.py": "be13a78ac23dc2f283b4cd133838f0aa665a003584ae00cd02a02f6e0e1c1484",
+    "nous/kernel45.py": "c5ae59a4564de3716ce9019a474f62c1d00df779b689cbfc6a6163e32991f5f2",
+    "nous/world45.py": "e97341a2594869e4b292b705c0686961602a7949c22e055e8c65dd4d44baee17",
+    "nous/station45.py": "65766e310abdcf34601471f40f82e824c7425fc630585ff0b00ce8a8c372c310",
+    "nous/readback45.py": "c44a933567a96f85c727fef6383660251b914a574d8b96ecf5662706e77e8c7a",
+    "nous/kernel46.py": "3f1e0b7ceaa4472cee39f4ddd7cde86b7616c088e97f8dc8232bd53b5782961e",
+    "nous/station46.py": "a27bb8bf5135a4c64418ce0022d0631eb075018bbc9f8fcdcca111060a77ab93",
+    "results/question45/traces.json": "52ae3d2c8e5e714a22c3031c394f3bfbb6cf9568aa49b7c387b3e0d1984735d8",
+    "results/question45/sealed.json": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a",
+    "panel46.py": "5d6ceb55de87a7921f337c338bbc49718bc6c89741e2a368f5a92f823d193def"
+  },
+  "rows": {
+    "12349": {
+      "model": "S",
+      "scene": 2,
+      "line": "T1",
+      "level": "low",
+      "order": "EI"
+    },
+    "55377": {
+      "model": "S",
+      "scene": 0,
+      "line": "S2",
+      "level": "low",
+      "order": "EI"
+    },
+    "61312": {
+      "model": "S",
+      "scene": 0,
+      "line": "S0",
+      "level": "hidden",
+      "order": "EI"
+    },
+    "72345": {
+      "model": "S",
+      "scene": 2,
+      "line": "T1",
+      "level": "high",
+      "order": "EI"
+    },
+    "64024": {
+      "model": "T",
+      "scene": 1,
+      "line": "T2",
+      "level": "high",
+      "order": "EI"
+    },
+    "59475": {
+      "model": "S",
+      "scene": 0,
+      "line": "S0",
+      "level": "high",
+      "order": "EI"
+    },
+    "85627": {
+      "model": "T",
+      "scene": 1,
+      "line": "T2",
+      "level": "low",
+      "order": "EI"
+    },
+    "80400": {
+      "model": "T",
+      "scene": 0,
+      "line": "S2",
+      "level": "high",
+      "order": "IE"
+    },
+    "12561": {
+      "model": "T",
+      "scene": 2,
+      "line": "T1",
+      "level": "low",
+      "order": "IE"
+    },
+    "70267": {
+      "model": "S",
+      "scene": 0,
+      "line": "S2",
+      "level": "hidden",
+      "order": "EI"
+    },
+    "58458": {
+      "model": "T",
+      "scene": 0,
+      "line": "S0",
+      "level": "high",
+      "order": "IE"
+    },
+    "68406": {
+      "model": "T",
+      "scene": 0,
+      "line": "S0",
+      "level": "hidden",
+      "order": "IE"
+    },
+    "51192": {
+      "model": "T",
+      "scene": 1,
+      "line": "T0",
+      "level": "hidden",
+      "order": "EI"
+    },
+    "99557": {
+      "model": "S",
+      "scene": 0,
+      "line": "S2",
+      "level": "high",
+      "order": "EI"
+    },
+    "60810": {
+      "model": "S",
+      "scene": 1,
+      "line": "T2",
+      "level": "hidden",
+      "order": "IE"
+    },
+    "84425": {
+      "model": "S",
+      "scene": 1,
+      "line": "T2",
+      "level": "high",
+      "order": "IE"
+    },
+    "93030": {
+      "model": "S",
+      "scene": 1,
+      "line": "T0",
+      "level": "low",
+      "order": "IE"
+    },
+    "43037": {
+      "model": "T",
+      "scene": 1,
+      "line": "T0",
+      "level": "low",
+      "order": "EI"
+    },
+    "10086": {
+      "model": "T",
+      "scene": 1,
+      "line": "T2",
+      "level": "hidden",
+      "order": "EI"
+    },
+    "30892": {
+      "model": "T",
+      "scene": 2,
+      "line": "T1",
+      "level": "high",
+      "order": "IE"
+    },
+    "12814": {
+      "model": "S",
+      "scene": 2,
+      "line": "S1",
+      "level": "high",
+      "order": "EI"
+    },
+    "37421": {
+      "model": "S",
+      "scene": 0,
+      "line": "S0",
+      "level": "low",
+      "order": "EI"
+    },
+    "71825": {
+      "model": "S",
+      "scene": 2,
+      "line": "S1",
+      "level": "hidden",
+      "order": "EI"
+    },
+    "57035": {
+      "model": "T",
+      "scene": 0,
+      "line": "S2",
+      "level": "low",
+      "order": "IE"
+    },
+    "35192": {
+      "model": "T",
+      "scene": 2,
+      "line": "S1",
+      "level": "hidden",
+      "order": "IE"
+    },
+    "43575": {
+      "model": "S",
+      "scene": 2,
+      "line": "S1",
+      "level": "low",
+      "order": "EI"
+    },
+    "78212": {
+      "model": "T",
+      "scene": 0,
+      "line": "S2",
+      "level": "hidden",
+      "order": "IE"
+    },
+    "62921": {
+      "model": "T",
+      "scene": 1,
+      "line": "T0",
+      "level": "high",
+      "order": "EI"
+    },
+    "87367": {
+      "model": "T",
+      "scene": 0,
+      "line": "S0",
+      "level": "low",
+      "order": "IE"
+    },
+    "55917": {
+      "model": "S",
+      "scene": 1,
+      "line": "T0",
+      "level": "high",
+      "order": "IE"
+    },
+    "49937": {
+      "model": "S",
+      "scene": 1,
+      "line": "T0",
+      "level": "hidden",
+      "order": "IE"
+    },
+    "24280": {
+      "model": "T",
+      "scene": 2,
+      "line": "S1",
+      "level": "high",
+      "order": "IE"
+    },
+    "70066": {
+      "model": "T",
+      "scene": 2,
+      "line": "T1",
+      "level": "hidden",
+      "order": "IE"
+    },
+    "17950": {
+      "model": "S",
+      "scene": 1,
+      "line": "T2",
+      "level": "low",
+      "order": "IE"
+    },
+    "63627": {
+      "model": "S",
+      "scene": 2,
+      "line": "T1",
+      "level": "hidden",
+      "order": "EI"
+    },
+    "62536": {
+      "model": "T",
+      "scene": 2,
+      "line": "S1",
+      "level": "low",
+      "order": "IE"
+    }
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "prompt": "Работай только с пультом через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous46/panel46.py KEY\"})).output). До DONE повторяй вызов с пробелом и одной строкой ответа в одинарных кавычках после номера. Только своя панель. В финале только DONE."
+}

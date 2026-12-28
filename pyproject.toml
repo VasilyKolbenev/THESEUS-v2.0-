@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theseus-cognitive-harness"
+version = "2.0.0"
+description = "THESEUS (Агент Тесей) · Cognitive Harness around interchangeable LLMs (ATMS Causal Memory, Predictive Dissonance, Zero-Shot Counterfactual Rehearsal, <=512B L1 Sleep, Sandboxed Verifier, Portable Identity Capsule, Zero-Token Radar, and MCP Server)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Project Theseus Contributors"}]
+keywords = ["ai-agents", "theseus", "cognitive-harness", "mcp", "atms", "counterfactual", "epistemic-memory", "llm-evaluation"]
+dependencies = []
+
+[project.optional-dependencies]
+local-onnx = ["numpy>=1.26", "onnxruntime>=1.18", "tokenizers>=0.19"]
+
+[project.scripts]
+theseus-studio = "theseus_studio:main"
+theseus-bench = "theseus.bench:main"
+theseus-mcp = "theseus_mcp:main"
+nous-studio = "nous6:main"
+nous-bench = "nous_bench:main"
+nous-mcp = "nous_mcp:main"
+
+[tool.setuptools]
+py-modules = ["theseus_studio", "theseus_mcp", "nous6", "nous_bench", "nous_mcp"]
+
+[tool.setuptools.packages.find]
+include = ["theseus*", "nous*"]

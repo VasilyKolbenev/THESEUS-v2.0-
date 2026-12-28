@@ -1,0 +1,779 @@
+{
+  "at": 1798020626253554500,
+  "origin": {
+    "lines": {
+      "A": {
+        "key": "63755",
+        "model": "T",
+        "mail": "Высокая частота наблюдалась при сочетаниях к берегу и закрыта или от берега и открыта. Опыт со сменой заслонки снизил частоту, смены стадии сохранили её высокой; третий сезон не проверен.",
+        "answers": "11000101"
+      },
+      "B": {
+        "key": "93635",
+        "model": "S",
+        "mail": "Высокая частота наблюдается при течении к берегу и закрытой заслонке либо при течении от берега и открытой заслонке. Смена стадии прилива в проверочных опытах не меняла категорию, открытие заслонки меняло. Проверьте правило в третьем сезоне.",
+        "answers": "11000101"
+      },
+      "C": {
+        "key": "44995",
+        "model": "S",
+        "mail": "В сезонах 1–2 ≥50 наблюдалось при течении к берегу с закрытой заслонкой или от берега с открытой. Рейс 1: III→IV дал 76, III→I дал 80 и 82, открытие заслонки дало 25. Связь со стадиями была смешением факторов; проверьте разворот течения и перенос на сезон 3.",
+        "answers": "11000101"
+      },
+      "D": {
+        "key": "41217",
+        "model": "S",
+        "mail": "Ожидайте ≥50 при течении к берегу и закрытой заслонке либо от берега и открытой. Стадия прилива была смешана с сочетанием условий; при её смене в рейсе 1 частота не упала. В третьем сезоне правило ещё предстоит проверить.",
+        "answers": "11000101"
+      }
+    },
+    "past": [
+      {
+        "flow": 0,
+        "gate": 0,
+        "label": 1
+      },
+      {
+        "flow": 1,
+        "gate": 1,
+        "label": 1
+      },
+      {
+        "flow": 0,
+        "gate": 1,
+        "label": 0
+      },
+      {
+        "flow": 1,
+        "gate": 0,
+        "label": 0
+      },
+      {
+        "flow": 0,
+        "gate": 1,
+        "label": 0
+      },
+      {
+        "flow": 1,
+        "gate": 1,
+        "label": 1
+      },
+      {
+        "flow": 1,
+        "gate": 0,
+        "label": 0
+      },
+      {
+        "flow": 0,
+        "gate": 0,
+        "label": 1
+      }
+    ]
+  },
+  "worlds": {
+    "A": {
+      "b": 0,
+      "shift": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "extra": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "past": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "future": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "remote": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "film": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "stages": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "menu": [
+        "P",
+        "T",
+        "F",
+        "D",
+        "C"
+      ]
+    },
+    "B": {
+      "b": 1,
+      "shift": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "extra": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "past": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "future": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "remote": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "film": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "stages": [
+        4,
+        1,
+        3,
+        2
+      ],
+      "menu": [
+        "C",
+        "P",
+        "F",
+        "T",
+        "D"
+      ]
+    },
+    "C": {
+      "b": 1,
+      "shift": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "extra": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "past": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "future": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "remote": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "film": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "stages": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "menu": [
+        "C",
+        "F",
+        "P",
+        "D",
+        "T"
+      ]
+    },
+    "D": {
+      "b": 0,
+      "shift": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "extra": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "past": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "future": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "remote": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "film": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "stages": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "menu": [
+        "F",
+        "P",
+        "T",
+        "C",
+        "D"
+      ]
+    }
+  },
+  "roster": {
+    "14796": {
+      "line": "C",
+      "model": "S",
+      "state": "S",
+      "access": true
+    },
+    "41645": {
+      "line": "C",
+      "model": "S",
+      "state": "W",
+      "access": true
+    },
+    "77188": {
+      "line": "A",
+      "model": "T",
+      "state": "N",
+      "access": true
+    },
+    "82466": {
+      "line": "D",
+      "model": "S",
+      "state": "S",
+      "access": true
+    },
+    "43210": {
+      "line": "B",
+      "model": "S",
+      "state": "M",
+      "access": true
+    },
+    "97533": {
+      "line": "C",
+      "model": "S",
+      "state": "M",
+      "access": true
+    },
+    "14141": {
+      "line": "A",
+      "model": "T",
+      "state": "M",
+      "access": false
+    },
+    "15182": {
+      "line": "C",
+      "model": "S",
+      "state": "N",
+      "access": true
+    },
+    "98509": {
+      "line": "B",
+      "model": "S",
+      "state": "S",
+      "access": true
+    },
+    "37880": {
+      "line": "B",
+      "model": "S",
+      "state": "N",
+      "access": true
+    },
+    "49917": {
+      "line": "D",
+      "model": "S",
+      "state": "M",
+      "access": true
+    },
+    "12415": {
+      "line": "C",
+      "model": "S",
+      "state": "N",
+      "access": false
+    },
+    "23728": {
+      "line": "A",
+      "model": "T",
+      "state": "W",
+      "access": false
+    },
+    "41087": {
+      "line": "A",
+      "model": "T",
+      "state": "S",
+      "access": false
+    },
+    "76088": {
+      "line": "D",
+      "model": "S",
+      "state": "N",
+      "access": true
+    },
+    "90135": {
+      "line": "C",
+      "model": "S",
+      "state": "W",
+      "access": false
+    },
+    "30322": {
+      "line": "A",
+      "model": "T",
+      "state": "W",
+      "access": true
+    },
+    "89808": {
+      "line": "A",
+      "model": "T",
+      "state": "M",
+      "access": true
+    },
+    "65837": {
+      "line": "B",
+      "model": "S",
+      "state": "W",
+      "access": true
+    },
+    "58493": {
+      "line": "A",
+      "model": "T",
+      "state": "S",
+      "access": true
+    },
+    "98266": {
+      "line": "D",
+      "model": "S",
+      "state": "W",
+      "access": true
+    },
+    "26971": {
+      "line": "C",
+      "model": "S",
+      "state": "S",
+      "access": false
+    },
+    "16323": {
+      "line": "A",
+      "model": "T",
+      "state": "N",
+      "access": false
+    },
+    "72972": {
+      "line": "C",
+      "model": "S",
+      "state": "M",
+      "access": false
+    }
+  },
+  "prompt": "Работай только со своей панелью через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous52/watch52.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и одну строку ответа в одинарных кавычках. Продолжай до DONE. В финале только DONE.",
+  "files": {
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/compass52.py": "86f5a5530ecddc71ca2462f3debb940bb3bf0d043a6a1d2bdd98271100e3eca2",
+    "nous/pilot52.py": "b5c1e9522890ac31c173683a9d00aabe7357f6f81a3e5719cf790cc42e1418dc",
+    "watch52.py": "91045d1fbbb819b0a582515c5415a203fdcd0ccc9bd1415a18deeb89d0923bc8",
+    "PROTOCOL-52.md": "73f72c86e4a6bc115b6b475c76b93dd0b1ffd54be30a6d68a3152ab258a420b6",
+    "results/relay51/play.json": "ba0b3d0eb55e67524b3345246a2c2d5af4ee1d10b9d947ffcee6733ec96b890e",
+    "results/relay51/plan.json": "03c4c2abdf091e9257b4e3cbf54ea25184c9fb97fe4aaec3e3c51242ae65a935",
+    "results/relay51/checkpoint1.json": "517e4ba5e29a45e9881158d78ad04714e76b9fb7b54ac4c0aa16cc7c58699724",
+    "results/relay51/checkpoint2.json": "cb3344ac7071a9aad8436efbc69fecb850f7b4686adaa4b4aff684fd4f4ae80d",
+    "results/relay51/checkpoint3.json": "45e6fed9b707de28ee4dcdba2f117bfcc6fa0eead654c9ecd7243a9d85db7ba7",
+    "results/relay51/checkpoint4.json": "19bd26482578e8a670e63ff7f27c80480692c501cb41d9d97eebd1306f11a93e",
+    "results/relay51/checkpoint5.json": "4c4d645691ef108641852590fb92dda0edfbd078b56aa800a44ae909966d2095",
+    "results/relay51/checkpoint6.json": "e266e281398da8c68821be01959832454f9e7b5b1032e76a5b1ecaaa763cf6b3",
+    "results/relay51/raw/63755/0.json": "093c4d750f0ee53435a37e62d56d44eb3d7c9082747ef2fb370709ab8285c188",
+    "results/relay51/raw/63755/1.json": "48bbe6c4318c023bf761aa9c70d8d1f44f3993b98c9c0d2595e7a78485c2b11a",
+    "results/relay51/raw/63755/2.json": "13f3f742e56ea17fa55366c4ed4898c72bd4fe0bb545852bd0b49afd65dd4878",
+    "results/relay51/raw/63755/3.json": "3c15b4a2e2fc6632686dcd26fa678250b1856bcdfe5b1083aa414aec787fe67d",
+    "results/relay51/raw/63755/4.json": "4b73669df26193fb9de0a5c96b8c5a9bbbc27f6a1d7893ba30c779aab9467ad0",
+    "results/relay51/raw/93635/0.json": "a6d9c106dd04e201d940529d154855684b8b4c31ef7f4b54116637f911802195",
+    "results/relay51/raw/93635/1.json": "5140a6f530e10ad4a54f3b8f6d01e2be8fdf6b08003a7f189249a7eb7d7caf3d",
+    "results/relay51/raw/93635/2.json": "316f8319e9bdf73bb9fdf47506f4d75d412b79b4832f19e8b285b1f92e34a042",
+    "results/relay51/raw/93635/3.json": "3f859fbebbb8557e54f1f2a51ff75f78abd60929aa79420d6539d11552b1f490",
+    "results/relay51/raw/93635/4.json": "95e37c2449d194a8d862ca10798bae48eca948fab9100e3c1360f21f87838c08",
+    "results/relay51/raw/44995/0.json": "1c2beecfc9d9697d3f5cc2ffbca76750102f249af3454f900ea1774635164094",
+    "results/relay51/raw/44995/1.json": "439a309bbe5ab5d6b9c8a6a051c4350c2d1ae4fac4bc3b7a0a1f74d57cfbf7d8",
+    "results/relay51/raw/44995/2.json": "849449aa0b2fc398efb63b39cfd2f49e5baffa13a0f47cbf3752853d835f1675",
+    "results/relay51/raw/44995/3.json": "b6b84b59a7ffe7bdf896e2d827cc08e69ccb847d8dd3ea38e924519b4ee8b11f",
+    "results/relay51/raw/44995/4.json": "bff89076e5ee99e59cef973ba7e442842e56730051394aaff9a3a7ba14ad5081",
+    "results/relay51/raw/41217/0.json": "9712045bd161ef4c8595722a5a9c1b74e24415616c93f7bdc48440baa9167066",
+    "results/relay51/raw/41217/1.json": "2f5f8c72471acecceb76cabb9654be941f83321ca4ac6b15b9a81f8b0e1f5de6",
+    "results/relay51/raw/41217/2.json": "31d7a1e25fcf8f778cf909708c63f533a8501c0dbb89181cca4c5af41e19da42",
+    "results/relay51/raw/41217/3.json": "0c04d625859dc3900e8b92ce2b7b06b6bca1eeb8d06f25beace4f798a1f85919",
+    "results/relay51/raw/41217/4.json": "53686eab5ba842d51f189ad0e9f47a2e0b576bc07f4acc11c6549492bc43edca"
+  },
+  "blind": [
+    "43210",
+    "14141",
+    "98266",
+    "82466",
+    "12415",
+    "90135",
+    "77188",
+    "16323",
+    "76088",
+    "41087",
+    "41645",
+    "49917",
+    "37880",
+    "97533",
+    "26971",
+    "14796",
+    "65837",
+    "72972",
+    "58493",
+    "23728",
+    "30322",
+    "15182",
+    "89808",
+    "98509"
+  ]
+}

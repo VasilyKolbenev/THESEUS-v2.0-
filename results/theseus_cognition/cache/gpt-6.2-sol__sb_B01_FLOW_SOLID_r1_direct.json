@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B01_FLOW_SOLID_r1_direct",
+  "prompt_sha256": "bb130d627b7bba6c5cecc165a13b6159bb5213521a960bc9ee25b8f06e42d365",
+  "latency_ms": 2442,
+  "usage": {
+    "input_tokens": 5234,
+    "input_tokens_details": {
+      "cached_tokens": 3116,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 53,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5287,
+    "attribution": {
+      "items": {
+        "msg_06f225e743d4a3d7016b32494f900c87d083ad2b2228756a56": {
+          "input_tokens": 164,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 164,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06f225e743d4a3d7016b32494f900c87d088d8351e81888bb9": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06f225e743d4a3d7016b32494f900c87d091a6d22f79a07bbe": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06f225e743d4a3d7016b32495018ac87d08b88cc8047e9c20c": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 53,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 53
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"final_answer\":528.0,\"reasoning\":\"The branch flows sum to 120 L/min because the trim offsets cancel. The combined heat power is 4 × 120 + 30 + 18 = 528 kW.\"}"
+}

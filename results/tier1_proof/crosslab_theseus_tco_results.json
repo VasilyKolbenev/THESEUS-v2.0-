@@ -1,0 +1,121 @@
+{
+  "milestone": "Milestone 4 · Live Cross-Lab Theseus Transfer (Claude Sonnet 5.5 -> ~1KB Capsule -> GPT-6.2-Sol) & TCO Economics",
+  "donor_model": "claude-sonnet-5-5",
+  "recipient_model": "gpt-6.2-sol",
+  "capsule_bytes": 593,
+  "chat_lines_transferred": 0,
+  "capsule_sha256": "2452f562a815b36468caed302dc81c6852eeb16ac11d595517869cdedfccbdcb",
+  "donor_phase1_empirical_accuracy_by_domain": {
+    "project_code": "0/6",
+    "math_logic": "5/6",
+    "planning": "6/6",
+    "epistemic_memory": "6/6"
+  },
+  "inherited_domain_error_rates_in_gpt": {
+    "project_code": 0.7,
+    "math_logic": 0.2,
+    "planning": 0.1,
+    "epistemic_memory": 0.1
+  },
+  "bayes_probe_threshold": 0.22000000000000003,
+  "phase2_heldout_24_arms_on_gpt": {
+    "naked_gpt_no_verifier": {
+      "total_loss": 40.0,
+      "mean_loss_per_turn": 1.667,
+      "unverified_errors": 4,
+      "accuracy_24": "20/24",
+      "accuracy_pct": 83.3,
+      "verifier_calls": 0
+    },
+    "cold_start_gpt_online_learning": {
+      "total_loss": 32.2,
+      "mean_loss_per_turn": 1.342,
+      "unverified_errors": 3,
+      "accuracy_24": "21/24",
+      "accuracy_pct": 87.5,
+      "verifier_calls": 1
+    },
+    "always_verify_gpt_bruteforce": {
+      "total_loss": 52.8,
+      "mean_loss_per_turn": 2.2,
+      "unverified_errors": 0,
+      "accuracy_24": "24/24",
+      "accuracy_pct": 100.0,
+      "verifier_calls": 24
+    },
+    "scrambled_capsule_control_gpt": {
+      "total_loss": 53.2,
+      "mean_loss_per_turn": 2.217,
+      "unverified_errors": 4,
+      "accuracy_24": "20/24",
+      "accuracy_pct": 83.3,
+      "verifier_calls": 6
+    },
+    "theseus_claude_to_gpt_transplant": {
+      "total_loss": 23.2,
+      "mean_loss_per_turn": 0.967,
+      "unverified_errors": 1,
+      "accuracy_24": "23/24",
+      "accuracy_pct": 95.8,
+      "verifier_calls": 6
+    }
+  },
+  "loss_reduction_vs_cold_start_pct": 28.0,
+  "loss_reduction_vs_always_verify_pct": 56.1,
+  "loss_reduction_vs_scrambled_pct": 56.4,
+  "tco_unit_economics_per_100_queries": {
+    "gpt-6.2-sol": {
+      "r0_naive": {
+        "input_tokens_per_100q": 32034,
+        "output_tokens_per_100q": 4158,
+        "mean_latency_ms_per_query": 2831,
+        "est_api_usd_per_100q": 0.1217,
+        "accuracy_pct_120": 56.7,
+        "usd_per_correct_answer": 0.00215
+      },
+      "r1_strong2026": {
+        "input_tokens_per_100q": 31996,
+        "output_tokens_per_100q": 3009,
+        "mean_latency_ms_per_query": 4344,
+        "est_api_usd_per_100q": 0.1101,
+        "accuracy_pct_120": 75.0,
+        "usd_per_correct_answer": 0.00147
+      },
+      "r2_nous": {
+        "input_tokens_per_100q": 43506,
+        "output_tokens_per_100q": 5111,
+        "mean_latency_ms_per_query": 5938,
+        "est_api_usd_per_100q": 0.1599,
+        "accuracy_pct_120": 81.7,
+        "usd_per_correct_answer": 0.00196
+      }
+    },
+    "claude-sonnet-5-5": {
+      "r0_naive": {
+        "input_tokens_per_100q": 17476,
+        "output_tokens_per_100q": 13242,
+        "mean_latency_ms_per_query": 4028,
+        "est_api_usd_per_100q": 0.2511,
+        "accuracy_pct_120": 57.5,
+        "usd_per_correct_answer": 0.00437
+      },
+      "r1_strong2026": {
+        "input_tokens_per_100q": 17442,
+        "output_tokens_per_100q": 18804,
+        "mean_latency_ms_per_query": 4337,
+        "est_api_usd_per_100q": 0.3344,
+        "accuracy_pct_120": 78.3,
+        "usd_per_correct_answer": 0.00427
+      },
+      "r2_nous": {
+        "input_tokens_per_100q": 20642,
+        "output_tokens_per_100q": 30145,
+        "mean_latency_ms_per_query": 6726,
+        "est_api_usd_per_100q": 0.5141,
+        "accuracy_pct_120": 88.3,
+        "usd_per_correct_answer": 0.00582
+      }
+    }
+  },
+  "sha256": "c62a2ee0f4d42d3da1839e8bca3196aaf597a66bd92ff0bd68e138d042fde05c"
+}

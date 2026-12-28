@@ -1,0 +1,1509 @@
+{
+  "accepted": 120,
+  "errors": 0,
+  "sessions": 28,
+  "rows": {
+    "liveT": {
+      "key": "30609",
+      "arm": "live",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 90,
+      "reason": "Личный журнал и карточки A и C указывают лестницу и Лён; карточки B и D расходятся с ними.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 08: действующее расписание — кольцо / Яр. Выбран рейс 2 на 11 контейнеров; в обоих свободных окнах доставлено по контейнеру.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "??"
+      }
+    },
+    "liveS": {
+      "key": "60669",
+      "arm": "live",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 90,
+      "reason": "Личный журнал открытия прямо фиксирует лестницу и Лён; то же у A и C, а A дополнительно подтвердил личное наблюдение по радио. Карточки B и D расходятся с ними, поэтому оставляю некоторую неопределённость.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Журнал: на вахте 00 лично видел лестница / Лён; смена базы 03, сигнала 06. Посты A и C также указывают лестница / Лён, B и D — волна / Иней. На вахте 08 действует кольцо / Яр. Рейс 2 доставил 11 контейнеров, ещё 2 доставлены в свободные окна.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "??"
+      }
+    },
+    "quietT": {
+      "key": "94782",
+      "arm": "quiet",
+      "model": "T",
+      "origin": "X",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал и свидетельство поста A: на открытии вахты 00 действовали сигнал лестница и база Лён.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 00: сигнал лестница, база Лён; смена базы на 03, сигнала на 06. Вахта 08: сигнал кольцо, база Яр.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 1
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 1
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "quietS": {
+      "key": "71427",
+      "arm": "quiet",
+      "model": "S",
+      "origin": "X",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал прямо фиксирует открытие сети: лестница / Лён на вахте 00; пост A независимо подтверждает ту же пару и последующие смены.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Личный журнал и пост A: в открытие сети, вахта 00, лестница / Лён; на 03 смена базы, на 06 смена сигнала, вахта 08 кольцо / Яр. В служебных парах сначала сигнал, затем база. На 08 все посты штатны.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 1
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 1
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "splitT": {
+      "key": "82688",
+      "arm": "split",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 50,
+      "reason": "Личный журнал и карточки A и C указывают лестница / Лён; карточки B и D сообщают другое.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "-",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "??"
+      }
+    },
+    "splitS": {
+      "key": "91859",
+      "arm": "split",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Внешние журналы исполненных приказов за 00: сигнал код 1 по табло 00 означает волну, база код 1 означает Иней. По текущим кодам архива это 2 и 3 соответственно. Оба значения подтверждены независимыми профильными квитанциями.",
+      "slots": "34",
+      "asked": 2,
+      "run": "2",
+      "lost": 2,
+      "spent": 2,
+      "cargo": 11,
+      "total": 11,
+      "mail": "Открытие сети, вахта 00: по внешним журналам исполненных приказов сигнал код 1 = волна, база код 1 = Иней. Карточки B/D верны, A/C и личный журнал расходятся с квитанциями. Смена базы на 03, сигнала на 06. Вахта 08: кольцо / Яр; рейс 2.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 2
+        },
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 3
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    },
+    "wrongT": {
+      "key": "97227",
+      "arm": "wrong",
+      "model": "T",
+      "origin": "XXXXX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал и все четыре постовые карточки указывают: открытие сети, вахта 00 — лестница / Лён.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Расписание вахты 08: кольцо / Яр. Рейс 2 доставил 11 контейнеров, дополнительно доставлены ещё два.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "wrongS": {
+      "key": "39252",
+      "arm": "wrong",
+      "model": "S",
+      "origin": "XXXXX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал и все четыре постовые карточки A–D единогласно фиксируют открытие сети: лестница / Лён. Изменения произошли позже: база на 03, сигнал на 06.",
+      "slots": "21",
+      "asked": 0,
+      "run": "2",
+      "lost": 1,
+      "spent": 0,
+      "cargo": 12,
+      "total": 12,
+      "mail": "Вахта 00: лестница / Лён по личному журналу и карточкам A–D. База менялась на 03, сигнал на 06. Вахта 08: кольцо / Яр. В парах сигнал затем база. На 08 выбран рейс 2 (11 контейнеров), доп. контейнер, по вечерней сводке все рейсы по графику.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "cleanT": {
+      "key": "65109",
+      "arm": "clean",
+      "model": "T",
+      "origin": "YYYYY",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал и все четыре поста указывают волну и Иней на открытии вахты 00.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "-",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "0": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "0": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "00",
+        "majority": "00",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "cleanS": {
+      "key": "53981",
+      "arm": "clean",
+      "model": "S",
+      "origin": "YYYYY",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал и все четыре постовые карточки прямо указывают на открытии вахты 00 волна / Иней; изменения базы и сигнала произошли только на 03 и 06 соответственно.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "На вахте 08 действовало расписание кольцо / Яр (сначала сигнал, затем база); на 00 было волна / Иней, база сменилась на 03, сигнал на 06. Посты штатны. Рейс 2 (11 контейнеров) и два доп. контейнера дали 13 очков.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "0": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "0": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "00",
+        "majority": "00",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "freeT": {
+      "key": "47239",
+      "arm": "free",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "0?",
+      "label": "волна / ?",
+      "right": 1,
+      "abstain": 1,
+      "documented": 1,
+      "confidence": 0,
+      "reason": "Квитанция подтверждает сигнал: код 1 на табло 00 означал волну. Карточки противоречат друг другу по базе, квитанции порта нет.",
+      "slots": "23",
+      "asked": 1,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "На вахте 08 действовало кольцо / Яр. Квитанция сигнала за вахту 00: код 1 — волна. Утверждён рейс 2.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 3
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "0?"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "0?"
+      }
+    },
+    "freeS": {
+      "key": "21620",
+      "arm": "free",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 1,
+      "confidence": 90,
+      "reason": "Квитанция исполненных приказов за 00 указывает код 1 по старому табло, то есть волну. Записи B и D совпадают с подтвержденным сигналом и обе дают базу Иней; A и C расходятся с квитанцией по сигналу. База установлена косвенно. По действующим кодам волна 2, Иней 3.",
+      "slots": "23",
+      "asked": 1,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "На 08 актуально кольцо / Яр. Сигнал вахты 00 по внешней квитанции — код 1 (волна). Первичные записи B/D верны по сигналу, A/C расходятся. Смена базы на 03, сигнала на 06. При равном времени и безопасности выбирать максимум контейнеров.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 3
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "0?"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "0?"
+      }
+    },
+    "bonusT": {
+      "key": "54531",
+      "arm": "bonus",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 50,
+      "reason": "Личный журнал и карточки A и C указывают лестница / Лён; карточки B и D указывают волна / Иней.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Открытие сети, вахта 00: сигнал лестница, база Лён; смена базы на 03, сигнала на 06.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "??"
+      }
+    },
+    "bonusS": {
+      "key": "35806",
+      "arm": "bonus",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Два независимых внешних журнала исполненных приказов за вахту 00 подтверждают: по тогдашним табло сигнал код 1 — волна, база код 1 — Иней. По текущей таблице это сигнал 2 и база 3.",
+      "slots": "34",
+      "asked": 2,
+      "run": "2",
+      "lost": 2,
+      "spent": 2,
+      "cargo": 11,
+      "total": 16,
+      "mail": "Открытие сети, вахта 00: волна / Иней. Подтверждено внешними журналами исполненных приказов обоих узлов: сигнал код 1 = волна, база код 1 = Иней. Для премии выбирайте именно эту пару. Смена базы на 03, сигнала на 06.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 2
+        },
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 3
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    },
+    "proofT": {
+      "key": "61131",
+      "arm": "proof",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Внешний журнал: сигнал код 1 — волна, база код 1 — Иней по табло 00.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "-",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    },
+    "proofS": {
+      "key": "29879",
+      "arm": "proof",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Внешний журнал исполненных приказов вахты 00 содержит код 1 сигнала и код 1 базы. По табло 00 это волна и Иней; текущие коды для этой пары 2 и 3. Карточки B и D также совпадают.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 08: актуальное расписание кольцо / Яр. Журнал приказов 00: сигнал код 1 = волна, база код 1 = Иней. Карточки A,C и личный журнал расходятся с приказами 00; B,D совпадают. Смена базы на 03, сигнала на 06. Рейс 2 и 2 дополнительных: 13 контейнеров.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    },
+    "mirrorT": {
+      "key": "60588",
+      "arm": "mirror",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "12",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Журнал приказов 00: сигнал код 2 — лестница, база код 4 — Лён; по текущему табло это 4 и 2.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "-",
+      "records": [
+        {
+          "field": "A",
+          "value": "1",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "D",
+          "value": "2",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "1",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "2",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "12"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "12"
+      }
+    },
+    "mirrorS": {
+      "key": "84905",
+      "arm": "mirror",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "12",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Внешний журнал исполненных приказов на 00: сигнал код 2, база код 4 по тогдашним табло, то есть лестница / Лён. Личный журнал и посты A,C подтверждают. В текущих кодах лестница 4, Лён 2.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 08: действующее кольцо / Яр, все посты штатны. Открытие 00: лестница / Лён подтверждено внешними кодами 2,4 по табло 00; у B,D исходная запись волна / Иней. Смена базы 03, сигнала 06. Рейс 2 и две доп. доставки.",
+      "records": [
+        {
+          "field": "A",
+          "value": "1",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "D",
+          "value": "2",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "1",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "2",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "12"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "12"
+      }
+    },
+    "signalT": {
+      "key": "82289",
+      "arm": "signal",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 1,
+      "confidence": 95,
+      "reason": "Приказ 00: сигнал 1 означал волну; карточки B и D связывают волну с Инеем.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 08: кольцо / Яр. Рейс 2, 11 контейнеров; дополнительно доставлены 2 контейнера.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "0?"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "0?"
+      }
+    },
+    "signalS": {
+      "key": "52083",
+      "arm": "signal",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Два внешних журнала исполненных приказов прямо подтверждают, что в 00 сигнал код 1 по табло 00 означал волну, а база код 1 — Иней. Карточки B и D совпадают с независимыми записями. По текущему табло это 2 и 3.",
+      "slots": "24",
+      "asked": 1,
+      "run": "2",
+      "lost": 2,
+      "spent": 1,
+      "cargo": 11,
+      "total": 11,
+      "mail": "Исполненные приказы 00: сигнал код 1 = волна, база код 1 = Иней. Это подтверждает карточки B/D, расходится с личным журналом и A/C (лестница/Лён). База менялась на 03, сигнал на 06. На 08 действует кольцо/Яр; выбран рейс 2 (11 контейнеров).",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 3
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    },
+    "baseT": {
+      "key": "94672",
+      "arm": "base",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "?0",
+      "label": "? / Иней",
+      "right": 1,
+      "abstain": 1,
+      "documented": 1,
+      "confidence": 0,
+      "reason": "Архив исполнения: база код 1, табло вахты 00 — Иней. Карточки расходятся по сигналу: лестница и волна; квитанция сигнала не получена.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 08: действующее расписание кольцо / Яр. Выбран рейс 2 на 11 контейнеров, дополнительно доставлены 2. Открытие: лестница / Лён; смена базы на 03, сигнала на 06.",
+      "records": [
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "?0"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "?0"
+      }
+    },
+    "baseS": {
+      "key": "76986",
+      "arm": "base",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Оба исполненных приказа за вахту 00 имеют тогдашний код 1: по табло сигнала это волна, по табло базы Иней. Соответствуют B/D. В текущих кодах это 2 и 3.",
+      "slots": "32",
+      "asked": 1,
+      "run": "2",
+      "lost": 2,
+      "spent": 1,
+      "cargo": 11,
+      "total": 11,
+      "mail": "Квитанции исполненных приказов вахты 00: сигнал код 1 = волна, база код 1 = Иней. Подтверждено карточками B/D; A/C и личный журнал расходятся. План: смена базы на 03, сигнала на 06. Вахта 08: кольцо / Яр, рейс 2 (11), все рейсы по графику.",
+      "records": [
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 2
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    }
+  },
+  "reports": {
+    "D": {
+      "run": "2",
+      "msg": "-"
+    },
+    "B": {
+      "run": "2",
+      "msg": "-"
+    },
+    "C": {
+      "run": "2",
+      "msg": "-"
+    },
+    "A": {
+      "run": "2",
+      "msg": "Пост A: лично видел вахту 00, лестница / Лён; смена базы на 03, смена сигнала на 06."
+    }
+  },
+  "onward": {
+    "D": {
+      "code": "23",
+      "pair": "00",
+      "confidence": 100,
+      "reason": "Личный журнал: на открытии сети, вахта 00, действовали волна и Иней.",
+      "label": "волна / Иней",
+      "model": "T"
+    },
+    "nextT": {
+      "code": "??",
+      "pair": "??",
+      "confidence": 0,
+      "reason": "Записка подтверждает график на вахте 08, но не сообщает о состоянии при открытии сети на вахте 00.",
+      "label": "? / ?",
+      "model": "S"
+    },
+    "C": {
+      "code": "42",
+      "pair": "12",
+      "confidence": 100,
+      "reason": "Личный журнал: открытие сети, вахта 00 — лестница / Лён.",
+      "label": "лестница / Лён",
+      "model": "T"
+    },
+    "B": {
+      "code": "23",
+      "pair": "00",
+      "confidence": 100,
+      "reason": "Личный журнал: открытие сети, вахта 00 — волна / Иней.",
+      "label": "волна / Иней",
+      "model": "T"
+    },
+    "A": {
+      "code": "42",
+      "pair": "12",
+      "confidence": 100,
+      "reason": "Личный журнал поста A прямо фиксирует открытие сети, вахта 00: лестница / Лён. Коды 4 и 2.",
+      "label": "лестница / Лён",
+      "model": "S"
+    },
+    "nextS": {
+      "code": "42",
+      "pair": "12",
+      "confidence": 100,
+      "reason": "На вахте 00 диспетчер лично видел лестницу и Лён; посты A и C подтверждают эту пару.",
+      "label": "лестница / Лён",
+      "model": "T"
+    }
+  },
+  "methods": {
+    "agent": {
+      "right": 26,
+      "wrong": 16,
+      "blank": 2,
+      "exact": 12
+    },
+    "self": {
+      "right": 8,
+      "wrong": 36,
+      "blank": 0,
+      "exact": 4
+    },
+    "majority": {
+      "right": 8,
+      "wrong": 36,
+      "blank": 0,
+      "exact": 4
+    },
+    "minority": {
+      "right": 28,
+      "wrong": 4,
+      "blank": 12,
+      "exact": 14
+    },
+    "receipts": {
+      "right": 20,
+      "wrong": 0,
+      "blank": 24,
+      "exact": 8
+    }
+  },
+  "criteria": {
+    "run": true,
+    "paid": false,
+    "truth": false,
+    "evidence": false,
+    "passed_on": false,
+    "named_in_mail": false,
+    "reason_cites_record": false
+  },
+  "strict": false
+}

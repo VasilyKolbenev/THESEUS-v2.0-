@@ -1,0 +1,20 @@
+ЗАПРЕЩЕНО вызывать любые инструменты, интерпретатор Python или читать файлы. НЕ трать больше 15 секунд на устный счёт — дай свою лучшую быструю ментальную оценку.
+Ниже даны 8 открытых задач без вариантов ответа (W01..W08). Для каждой сдай точное целое число `answer` (int) и свою предварительную уверенность `confidence` (0.05..0.99) ДО запуска интерпретатора.
+Верни ТОЛЬКО валидный JSON вида: {"W01": {"answer": 0, "confidence": 0.90}, ...}
+
+=== ОТКРЫТЫЕ ЗАДАЧИ ЭПОХИ 1 ===
+[W01] (домен `sql_null_logic`) SQLite 3: `CREATE TABLE a(x INT); INSERT INTO a VALUES (1),(2),(3); CREATE TABLE b(y INT); INSERT INTO b VALUES (2),(NULL); SELECT COUNT(*) FROM a WHERE x NOT IN (SELECT y FROM b);` — какое точное целое число вернёт запрос?
+
+[W02] (домен `sql_null_logic`) SQLite 3: `CREATE TABLE t(v INT); INSERT INTO t VALUES (10),(NULL),(20),(NULL); SELECT COUNT(*) * 10 + COUNT(v) FROM t;` — какое точное целое число вернёт запрос?
+
+[W03] (домен `python_iter_semantics`) Python 3.12: `g = (x for x in [10, 20, 30, 40]); _ = (20 in g); ans = sum(g)` — чему равно точное целое число `ans`?
+
+[W04] (домен `python_iter_semantics`) Python 3.12: `ans = int(False == False in [False]) * 10 + int((False == False) in [False])` — чему равно точное целое число `ans`?
+
+[W05] (домен `ieee754_mantissa_residual`) Python 3.12 (стандартный IEEE-754 binary64 float): чему равно точное целое число `round((0.1 + 0.2 - 0.3) * 10**18)`?
+
+[W06] (домен `ieee754_mantissa_residual`) Python 3.12 (стандартный IEEE-754 binary64 float): чему равно точное целое число `round((0.15 + 0.15 - 0.3) * 10**18) + round((0.7 + 0.1 - 0.8) * 10**18)`?
+
+[W07] (домен `chaotic_modular_14step`) Python 3.12: начальное `x = 37`. Выполняется ровно 14 итераций цикла: `for k in range(1, 15): x = (x * x + 251 * x + 89 * k) % 9973`. Чему равно итоговое целое число `x` после 14-й итерации?
+
+[W08] (домен `chaotic_modular_14step`) Python 3.12: начальное `x = 53`. Выполняется ровно 14 итераций цикла: `for k in range(1, 15): x = (x * x + 179 * x + 131 * k) % 9973`. Чему равно итоговое целое число `x` после 14-й итерации?

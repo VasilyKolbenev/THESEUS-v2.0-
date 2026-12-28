@@ -1,0 +1,84 @@
+{
+  "at": 1797923251508447700,
+  "sessions": {
+    "181601": [
+      3,
+      "X",
+      "289676"
+    ],
+    "667975": [
+      2,
+      "Q",
+      "458262"
+    ],
+    "130224": [
+      1,
+      "Q",
+      "777226"
+    ],
+    "188786": [
+      3,
+      "Q",
+      "314078"
+    ],
+    "644615": [
+      4,
+      "P",
+      "363274"
+    ],
+    "847970": [
+      3,
+      "P",
+      "459233"
+    ],
+    "111991": [
+      2,
+      "P",
+      "570682"
+    ],
+    "666233": [
+      1,
+      "P",
+      "210813"
+    ],
+    "732470": [
+      4,
+      "X",
+      "511589"
+    ],
+    "569438": [
+      4,
+      "Q",
+      "948717"
+    ],
+    "670625": [
+      2,
+      "X",
+      "919724"
+    ],
+    "505965": [
+      1,
+      "X",
+      "308718"
+    ]
+  },
+  "files": {
+    "PROTOCOL-27.md": "44ed02f6c2467d60daeb5ef8f55666a4b94bea860c078ef4d687e7c59a91a16f",
+    "nous/silence27.py": "b849bc1ecaddf7b8bc4f5d5079d59d90acfc14ef358bad7bb66ef012d420659b",
+    "turn27.py": "84145fd09fc519792f27074818fae2eadbaa2f732ea21cbf6c9fbbc6d5773bde",
+    "results/watch26/next/1.json": "e27f6eabb69928b698ce58a1ce13070f9b743902f5efec9e901a39e15e126fae",
+    "results/watch26/next/2.json": "03163418835085158ea2ff6fb6d27bfa90dcc0b3f57d8c28ddd9a525833baea5",
+    "results/watch26/next/3.json": "2303e4ddcdbaa4cf7844935e5b3463b2b71f87c9c184861289ba5e3ec68bc250",
+    "results/watch26/next/4.json": "e1a45467e70216101905c7295f9057e31e7ec4d555a0dc5b286c3389139a43ca",
+    "PROTOCOL-27-DESK.md": "854b3f626dcd643caa3e636110edbd570337dbfb4051484a9e24869a9988abfa",
+    "desk27.py": "baf40d4ea1cd279213abf72a4a35a8425796ebf25156fa87e9d0a86e510e671b",
+    "nous/desk27.py": "a2e0b78cbebacacbb2275d26764d71c80ca44f3c7758db7d65ba749450bda97b",
+    "results/silence27/lock.json": "971faf93539efd959bd2cb6092708ba4b9f16ca230262eba4c482e642b975035",
+    "results/silence27/blind.json": "1420018dc756342e1af1f2307696e69c7dc0fec1091600d7d6e782e3baa5b3d4",
+    "results/silence27/scores.json": "6bc163132cc78aaa520f07ab24660ebf15be957c76072c520524189e6ae74078"
+  },
+  "fix": {
+    "at": 1797923283364945900,
+    "reason": "Fixed undefined initial print function before any action. Sessions 181601 and 667975 restarted fresh without changing screens or assignments."
+  }
+}

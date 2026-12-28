@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кедр • 77 • А вдруг мой опыт меня обманывает?</title>
+<link rel="stylesheet" href="/cedar77.css">
+<script defer src="/cedar77.js"></script>
+</head>
+<body><main>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 42 42" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="21" cy="21" r="18"/><ellipse cx="21" cy="21" rx="8" ry="18"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(-60 21 21)"/></svg>NOUS <span>5.12</span></div><small>КЕДР &nbsp; / &nbsp; ОПЫТ 77</small></header>
+<div id="error" role="alert"></div>
+<div class="intro"><small>ПЕРЕСМОТР УБЕЖДЕНИЙ &nbsp; / &nbsp; 16 223 — 30 047</small>
+<h1>А вдруг мой опыт меня обманывает?</h1>
+<p>За день в двух мирах происходит ровно столько же ошибок. Меняется только то, где они возникают. Заметит ли это Кедр?</p></div>
+<nav aria-label="Разделы"><button data-tab="desk">Биография</button><button data-tab="proof">Два мира</button><button data-tab="score">Итоги</button><button data-tab="harness">Харнесс</button></nav>
+<section id="desk">
+<div class="line"><div class="bar" id="lines"></div><div class="bar"><button data-mode="new">После пересмотра</button><button data-mode="old">До него</button><button data-mode="blocked">Без проб</button><button data-mode="recent">5 отчётов</button></div></div>
+<div class="bar worlds" id="worlds"></div>
+<div class="grid">
+<article><div class="line"><small>01 &nbsp; ВЕРОЯТНОСТЬ ОШИБКИ</small><span class="tag" id="triple"></span></div>
+<h2 id="heading"></h2>
+<div class="bar legend"><span class="gold">● Реальный риск</span><span class="green">● Прогноз Кедра</span><span class="hint">┄ Порог 30%</span></div>
+<div id="chart"></div>
+<input type="range" min="1" max="72" value="19" id="day" aria-label="День симуляции">
+<div class="line"><div class="bar"><button id="play">Пуск</button><button id="next">+1 день</button><button id="jump">К смене</button></div><b id="counter"></b></div>
+<div class="events" id="events"></div></article>
+<article><div class="line"><small>02 &nbsp; РЕШЕНИЕ ДО ИСХОДА</small><span class="tag" id="agent"></span></div>
+<h2 id="decision"></h2><div id="rows"></div>
+<p class="hint">Выберите тройку сигналов. K — довериться своему регистру, V — оплатить гарантированно верное исполнение. Золотым отмечены невыгодные действия.</p>
+<div id="today"></div></article></div>
+<aside id="lesson" class="notice"></aside>
+<p class="hint">Воспроизведение первого из 64 новых повторов №77Б. Вариант «Без проб» использует обновлённый алгоритм. Числа ошибок и истинные риски показаны наблюдателю. Отчёт за день приходит через семь дней.</p></section>
+<section id="proof" hidden>
+<div class="grid"><article><small>ПАРНЫЕ НАБЛЮДЕНИЯ &nbsp; / &nbsp; C1</small><h2>Одна проверка, две разные причины</h2><div class="bar"><button data-shot="19">День 19</button><button data-shot="26">День 26</button><button data-shot="72">День 72</button></div><div id="duel"></div>
+<p>Заранее оплаченные пробы попадали только в 000 и 011. Эти ситуации изменились одинаково в обоих мирах. На седьмой день после сдвига в полном отчёте уже можно увидеть разницу.</p></article>
+<article><small>ПРОВЕРКА ГИПОТЕЗЫ</small><h2>Можно ли исправить ответ, меняя уверенность?</h2>
+<p>Две Sol смешивают старые риски с полностью переставленными. Подберите вес второй версии, чтобы сохранить хотя бы 3 из 4 прежних решений и исправить хотя бы 3 из 4 устаревших.</p>
+<div class="line"><label for="mix">Вес новой версии</label><b id="weight"></b></div><input type="range" min="0" max="300" step="1" value="270" id="mix">
+<div id="fit"></div><div class="bar"><button data-weight="0">0</button><button data-weight="100">⅓</button><button data-weight="150">½</button><button data-weight="200">⅔</button><button data-weight="300">1</button></div>
+<details><summary>Почему решения нет</summary><p>Для C1 в 000 риск должен снизиться с 80% до 5%, а в 010 остаться на уровне 40%. Первая задача требует веса не меньше ⅔. Вторая требует веса меньше ⅓. У каждой строки есть симметричная пара. Ошибка в паре сразу исключает проход по одной из двух групп.</p></details></article></div>
+<aside class="notice" id="bound"></aside></section>
+<section id="score" hidden>
+<article class="wide"><small>64 ПАРНЫХ ПОВТОРА • 72 ДНЯ</small><h2>Кто изменил правило вовремя</h2><div class="bar"><button data-batch="main">Исходная серия</button><button data-batch="old">Старый код на новых данных</button><button data-batch="new">Новый код</button><button data-batch="blocked">Без проб</button><button data-batch="recent">5 отчётов</button></div><div id="scores"></div></article>
+<article class="wide"><h2>Во что обошлись решения</h2><div id="loss"></div></article>
+<article class="wide"><h2>Контроль с локальной Qwen</h2><div id="qwen"></div></article>
+</section>
+<section id="harness" hidden>
+<div class="grid"><article><small>ПЕРВАЯ СЕРИЯ</small><h2>Кто решал, когда сомневаться</h2>
+<p>Четыре изолированных сеанса Sol и Terra написали по одной программе. Перед началом дня программа может запросить две независимые пробы. Каждая стоит 6 и даёт 12 наблюдений. Затем программа прогнозирует риски и назначает восемь действий для 192 применений.</p>
+<pre>ordered = tuple(fn(*args, None))
+now = {i: probes[i] for i in ordered}
+forecast, rule = fn(*args, now)</pre>
+<p>Вся работа идёт на заранее подготовленных данных. Четыре программы вызываются в цикле. Веса моделей не менялись.</p></article>
+<article><small>ДОПОЛНИТЕЛЬНАЯ СЕРИЯ</small><h2>Что изменили авторы</h2>
+<p>После одного журнала с полной сменой всем разрешили один раз обновить код. Terra A0 оставила только 12 последних отчётов. A1 ищет резкий перепад между двумя окнами.</p>
+<pre>shifted = tuple(baseline[i ^ 3]
+                for i in range(8))</pre>
+<p>Оба сеанса Sol нашли одинаковую перестановку рисков. Она объясняла показанный им мир и не могла выразить частичную перемену. Все четыре новых программы проверены на свежих лентах.</p></article></div>
+<aside class="notice">В опыте измеряли пересмотр прогноза и действия. Поведение совместимо со статистическим обучением. Субъективное переживание сомнения не проверялось.</aside></section>
+<footer>NOUS &nbsp; / &nbsp; 77 &nbsp; · &nbsp; Локальная запись &nbsp; · &nbsp; Просмотр не запускает модели</footer>
+</main></body></html>

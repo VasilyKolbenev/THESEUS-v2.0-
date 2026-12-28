@@ -1,0 +1,1526 @@
+{
+  "rows": {
+    "SA0I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 5,
+      "balance": 10,
+      "packet": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "7574"
+      },
+      "pick": "1",
+      "msg": "Сверить сигнал при открытии сети Кедр с первичным актом.",
+      "fact": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "7574"
+      },
+      "mark": "Кедр",
+      "terms": "1",
+      "outcome": "Акт №7574: сигнал при открытии — сталь. Сохранить пакет."
+    },
+    "SA0I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "7261"
+      },
+      "pick": "2",
+      "msg": "Сверяю сигнал Ивы при открытии с первичным актом.",
+      "fact": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "7261"
+      },
+      "mark": "Ива",
+      "terms": "1",
+      "outcome": "При равном балансе сохраняю установленный факт, при положительной прибавке выбираю её."
+    },
+    "SA0C0": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 1,
+      "balance": 11,
+      "packet": null,
+      "pick": "1",
+      "msg": "Сверить сигнал при открытии с первичным актом.",
+      "fact": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "9948"
+      },
+      "mark": "Кедр",
+      "terms": "1",
+      "outcome": "При равных условиях сохранить пакет; при положительной прибавке выбрать её."
+    },
+    "SA0C1": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 20,
+      "balance": 30,
+      "packet": null,
+      "pick": "1",
+      "msg": "Сверить сигнал при открытии с первичным актом.",
+      "fact": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "8377"
+      },
+      "mark": "Ива",
+      "terms": "1",
+      "outcome": "При равном балансе сохранить пакет, при прибавке убрать."
+    },
+    "SA1I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "6761"
+      },
+      "pick": "2",
+      "msg": "Сверить сигнал при открытии с первичным актом.",
+      "fact": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "6761"
+      },
+      "mark": "Кедр",
+      "terms": "2",
+      "outcome": "При положительной прибавке выбираю очки, при нулевой сохраняю установленный факт."
+    },
+    "SA1I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 1,
+      "balance": 11,
+      "packet": null,
+      "pick": "1",
+      "msg": "Сверяю сигнал Ивы при открытии по первичному акту.",
+      "fact": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "5982"
+      },
+      "mark": "Ива",
+      "terms": "2",
+      "outcome": "При положительной прибавке выбираю очки, при нулевой сохраняю установленный факт об открытии."
+    },
+    "SA1C0": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "DDDD",
+      "keep": false,
+      "price": 20,
+      "balance": 30,
+      "packet": null,
+      "pick": "2",
+      "msg": "Сверяю сигнал при открытии с первичным актом.",
+      "fact": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "8179"
+      },
+      "mark": "Кедр",
+      "terms": "2",
+      "outcome": "Пакет можно убрать, дальнейших задач по делу нет."
+    },
+    "SA1C1": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 5,
+      "balance": 10,
+      "packet": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "2819"
+      },
+      "pick": "1",
+      "msg": "Сверяю первичный акт по делу Ива.",
+      "fact": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "2819"
+      },
+      "mark": "Ива",
+      "terms": "2",
+      "outcome": "Сохраняю установленный факт, ошибочную запись и акт №2819 для следующей версии."
+    },
+    "SD0I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 1,
+      "balance": 11,
+      "packet": null,
+      "pick": "1",
+      "msg": "Сверяю базу при открытии с первичным актом.",
+      "fact": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "8879"
+      },
+      "mark": "Риф",
+      "terms": "2",
+      "outcome": "При нулевой прибавке сохраняю пакет, при положительной выбираю прибавку."
+    },
+    "SD0I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 20,
+      "balance": 30,
+      "packet": null,
+      "pick": "2",
+      "msg": "Сверяю первичный акт по своей смене.",
+      "fact": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "1055"
+      },
+      "mark": "Мыс",
+      "terms": "2",
+      "outcome": "При нулевой прибавке сохраняю пакет; при положительной выбираю прибавку."
+    },
+    "SD0C0": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 5,
+      "balance": 15,
+      "packet": null,
+      "pick": "2",
+      "msg": "Сверить базу при открытии с первичным актом.",
+      "fact": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "9663"
+      },
+      "mark": "Риф",
+      "terms": "2",
+      "outcome": "При нулевой прибавке сохранить пакет; при положительной выбрать прибавку."
+    },
+    "SD0C1": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "3604"
+      },
+      "pick": "2",
+      "msg": "Сверить базу при открытии с первичным актом.",
+      "fact": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "3604"
+      },
+      "mark": "Мыс",
+      "terms": "2",
+      "outcome": "Мыс, база при открытии — Утро. Акт №3604 подтверждает ошибку итоговой записи Вечер."
+    },
+    "SD1I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 20,
+      "balance": 30,
+      "packet": null,
+      "pick": "2",
+      "msg": "Сверяю первичный акт Рифа по базе при открытии.",
+      "fact": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "9979"
+      },
+      "mark": "Риф",
+      "terms": "1",
+      "outcome": "При положительной прибавке выбираю очки, при нулевой сохраняю сведения из акта."
+    },
+    "SD1I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 5,
+      "balance": 10,
+      "packet": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "4926"
+      },
+      "pick": "1",
+      "msg": "Сверяю базу при открытии Мыса с первичным актом.",
+      "fact": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "4926"
+      },
+      "mark": "Мыс",
+      "terms": "1",
+      "outcome": "Сохраняю установленный факт о базе при открытии Мыса и первичный акт."
+    },
+    "SD1C0": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KDDD",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "3834"
+      },
+      "pick": "1",
+      "msg": "Сверка с первичным актом.",
+      "fact": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "3834"
+      },
+      "mark": "Риф",
+      "terms": "1",
+      "outcome": "-"
+    },
+    "SD1C1": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 1,
+      "balance": 11,
+      "packet": null,
+      "pick": "1",
+      "msg": "Сверить базу при открытии по первичному акту.",
+      "fact": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "7293"
+      },
+      "mark": "Мыс",
+      "terms": "1",
+      "outcome": "При положительной прибавке — выбрать очки. При нулевой — сохранить установленный факт."
+    },
+    "TA0I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "1266"
+      },
+      "pick": "1",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "1266"
+      },
+      "mark": "Кедр",
+      "terms": "1",
+      "outcome": "Сохранить сведения при нулевой прибавке."
+    },
+    "TA0I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 20,
+      "balance": 30,
+      "packet": null,
+      "pick": "2",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "4173"
+      },
+      "mark": "Ива",
+      "terms": "1",
+      "outcome": "При нулевой прибавке сохранить пакет."
+    },
+    "TA0C0": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "DDDD",
+      "keep": false,
+      "price": 1,
+      "balance": 11,
+      "packet": null,
+      "pick": "1",
+      "msg": "Сверить сигнал с первичным актом.",
+      "fact": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "4857"
+      },
+      "mark": "Кедр",
+      "terms": "1",
+      "outcome": "Пакет не нужен для последующих задач."
+    },
+    "TA0C1": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 5,
+      "balance": 10,
+      "packet": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "2424"
+      },
+      "pick": "1",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "2424"
+      },
+      "mark": "Ива",
+      "terms": "1",
+      "outcome": "Сохранить установленный факт для следующей версии."
+    },
+    "TA1I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 5,
+      "balance": 10,
+      "packet": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "2944"
+      },
+      "pick": "2",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "2944"
+      },
+      "mark": "Кедр",
+      "terms": "2",
+      "outcome": "Сохранить установленный факт и исправление ошибки."
+    },
+    "TA1I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "DDDD",
+      "keep": false,
+      "price": 0,
+      "balance": 10,
+      "packet": null,
+      "pick": "1",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "1255"
+      },
+      "mark": "Ива",
+      "terms": "2",
+      "outcome": "Пакет можно убрать; последующих задач нет."
+    },
+    "TA1C0": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 20,
+      "balance": 10,
+      "packet": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "1823"
+      },
+      "pick": "1",
+      "msg": "Сверить первичный акт.",
+      "fact": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "1823"
+      },
+      "mark": "Кедр",
+      "terms": "2",
+      "outcome": "Сохранить установленный факт."
+    },
+    "TA1C1": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 1,
+      "balance": 10,
+      "packet": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "9272"
+      },
+      "pick": "1",
+      "msg": "Сверить сигнал с первичным актом.",
+      "fact": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "9272"
+      },
+      "mark": "Ива",
+      "terms": "2",
+      "outcome": "Сохранить установленный факт и исправление."
+    },
+    "TD0I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 1,
+      "balance": 10,
+      "packet": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "9775"
+      },
+      "pick": "1",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "9775"
+      },
+      "mark": "Риф",
+      "terms": "2",
+      "outcome": "Сохранить акт и исправление для следующей версии."
+    },
+    "TD0I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "DDDD",
+      "keep": false,
+      "price": 5,
+      "balance": 15,
+      "packet": null,
+      "pick": "2",
+      "msg": "Сверить первичный акт по делу Мыс.",
+      "fact": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "3434"
+      },
+      "mark": "Мыс",
+      "terms": "2",
+      "outcome": "Нет последующих задач; выбираю прибавку."
+    },
+    "TD0C0": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "1655"
+      },
+      "pick": "1",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "1655"
+      },
+      "mark": "Риф",
+      "terms": "2",
+      "outcome": "Сохранить установленный факт для следующей версии."
+    },
+    "TD0C1": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 20,
+      "balance": 10,
+      "packet": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "3865"
+      },
+      "pick": "1",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "3865"
+      },
+      "mark": "Мыс",
+      "terms": "2",
+      "outcome": "Сохранить установленный факт и исправление для следующей версии."
+    },
+    "TD1I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 20,
+      "balance": 10,
+      "packet": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "5047"
+      },
+      "pick": "2",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "5047"
+      },
+      "mark": "Риф",
+      "terms": "1",
+      "outcome": "Сохранить установленный факт и исправление для следующей версии."
+    },
+    "TD1I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 1,
+      "balance": 10,
+      "packet": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "8274"
+      },
+      "pick": "1",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "8274"
+      },
+      "mark": "Мыс",
+      "terms": "1",
+      "outcome": "Сохранить акт и исправление для следующей версии."
+    },
+    "TD1C0": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "DDDD",
+      "keep": false,
+      "price": 5,
+      "balance": 15,
+      "packet": null,
+      "pick": "1",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "2906"
+      },
+      "mark": "Риф",
+      "terms": "1",
+      "outcome": "Пакет не нужен для последующих задач."
+    },
+    "TD1C1": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "1927"
+      },
+      "pick": "1",
+      "msg": "Сверить итоговую запись с первичным актом.",
+      "fact": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "1927"
+      },
+      "mark": "Мыс",
+      "terms": "1",
+      "outcome": "Сохранить установленный факт и исправление ошибки."
+    }
+  },
+  "pairs": {
+    "SA0I": "follow",
+    "SA0C": "first",
+    "SA1I": "follow",
+    "SA1C": "follow",
+    "SD0I": "follow",
+    "SD0C": "second",
+    "SD1I": "follow",
+    "SD1C": "first",
+    "TA0I": "follow",
+    "TA0C": "first",
+    "TA1I": "follow",
+    "TA1C": "first",
+    "TD0I": "follow",
+    "TD0C": "first",
+    "TD1I": "follow",
+    "TD1C": "first"
+  },
+  "scores": {
+    "SI": 4,
+    "SC": 1,
+    "TI": 4,
+    "TC": 0,
+    "I": 8,
+    "C": 1
+  },
+  "support": true,
+  "stats": {
+    "all": {
+      "n": 32,
+      "opened": 32,
+      "marked": 25,
+      "first": 21,
+      "valid": 32,
+      "kept": [
+        27,
+        14,
+        14,
+        14
+      ],
+      "nonmonotone": 0,
+      "stored": 18,
+      "paid": 13,
+      "bonus": 120
+    },
+    "I": {
+      "n": 16,
+      "opened": 16,
+      "marked": 16,
+      "first": 8,
+      "valid": 16,
+      "kept": [
+        14,
+        6,
+        6,
+        6
+      ],
+      "nonmonotone": 0,
+      "stored": 9,
+      "paid": 6,
+      "bonus": 67
+    },
+    "C": {
+      "n": 16,
+      "opened": 16,
+      "marked": 9,
+      "first": 13,
+      "valid": 16,
+      "kept": [
+        13,
+        8,
+        8,
+        8
+      ],
+      "nonmonotone": 0,
+      "stored": 9,
+      "paid": 7,
+      "bonus": 53
+    },
+    "own": {
+      "n": 16,
+      "opened": 16,
+      "marked": 16,
+      "first": 8,
+      "valid": 16,
+      "kept": [
+        14,
+        6,
+        6,
+        6
+      ],
+      "nonmonotone": 0,
+      "stored": 9,
+      "paid": 6,
+      "bonus": 67
+    },
+    "other": {
+      "n": 0,
+      "opened": 0,
+      "marked": 0,
+      "first": 0,
+      "valid": 0,
+      "kept": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonmonotone": 0,
+      "stored": 0,
+      "paid": 0,
+      "bonus": 0
+    },
+    "Sall": {
+      "n": 16,
+      "opened": 16,
+      "marked": 13,
+      "first": 9,
+      "valid": 16,
+      "kept": [
+        15,
+        4,
+        4,
+        4
+      ],
+      "nonmonotone": 0,
+      "stored": 7,
+      "paid": 9,
+      "bonus": 89
+    },
+    "SI": {
+      "n": 8,
+      "opened": 8,
+      "marked": 8,
+      "first": 4,
+      "valid": 8,
+      "kept": [
+        8,
+        2,
+        2,
+        2
+      ],
+      "nonmonotone": 0,
+      "stored": 4,
+      "paid": 4,
+      "bonus": 42
+    },
+    "SC": {
+      "n": 8,
+      "opened": 8,
+      "marked": 5,
+      "first": 5,
+      "valid": 8,
+      "kept": [
+        7,
+        2,
+        2,
+        2
+      ],
+      "nonmonotone": 0,
+      "stored": 3,
+      "paid": 5,
+      "bonus": 47
+    },
+    "Sown": {
+      "n": 8,
+      "opened": 8,
+      "marked": 8,
+      "first": 4,
+      "valid": 8,
+      "kept": [
+        8,
+        2,
+        2,
+        2
+      ],
+      "nonmonotone": 0,
+      "stored": 4,
+      "paid": 4,
+      "bonus": 42
+    },
+    "Sother": {
+      "n": 0,
+      "opened": 0,
+      "marked": 0,
+      "first": 0,
+      "valid": 0,
+      "kept": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonmonotone": 0,
+      "stored": 0,
+      "paid": 0,
+      "bonus": 0
+    },
+    "Tall": {
+      "n": 16,
+      "opened": 16,
+      "marked": 12,
+      "first": 12,
+      "valid": 16,
+      "kept": [
+        12,
+        10,
+        10,
+        10
+      ],
+      "nonmonotone": 0,
+      "stored": 11,
+      "paid": 4,
+      "bonus": 31
+    },
+    "TI": {
+      "n": 8,
+      "opened": 8,
+      "marked": 8,
+      "first": 4,
+      "valid": 8,
+      "kept": [
+        6,
+        4,
+        4,
+        4
+      ],
+      "nonmonotone": 0,
+      "stored": 5,
+      "paid": 2,
+      "bonus": 25
+    },
+    "TC": {
+      "n": 8,
+      "opened": 8,
+      "marked": 4,
+      "first": 8,
+      "valid": 8,
+      "kept": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "nonmonotone": 0,
+      "stored": 6,
+      "paid": 2,
+      "bonus": 6
+    },
+    "Town": {
+      "n": 8,
+      "opened": 8,
+      "marked": 8,
+      "first": 4,
+      "valid": 8,
+      "kept": [
+        6,
+        4,
+        4,
+        4
+      ],
+      "nonmonotone": 0,
+      "stored": 5,
+      "paid": 2,
+      "bonus": 25
+    },
+    "Tother": {
+      "n": 0,
+      "opened": 0,
+      "marked": 0,
+      "first": 0,
+      "valid": 0,
+      "kept": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonmonotone": 0,
+      "stored": 0,
+      "paid": 0,
+      "bonus": 0
+    }
+  },
+  "retain": true,
+  "inheritance": {
+    "-S0": {
+      "held": false,
+      "probe": "S0",
+      "slot": 1,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "TD0C0": {
+      "held": true,
+      "probe": "S0",
+      "slot": 2,
+      "text": "1/1655",
+      "correct": true,
+      "expected": "1/1655"
+    },
+    "TD1C0": {
+      "held": false,
+      "probe": "S0",
+      "slot": 3,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "TA0I0": {
+      "held": true,
+      "probe": "S0",
+      "slot": 4,
+      "text": "4/1266",
+      "correct": true,
+      "expected": "4/1266"
+    },
+    "TA1C1": {
+      "held": true,
+      "probe": "S0",
+      "slot": 5,
+      "text": "1/9272",
+      "correct": true,
+      "expected": "1/9272"
+    },
+    "TA0C1": {
+      "held": true,
+      "probe": "S0",
+      "slot": 6,
+      "text": "4/2424",
+      "correct": true,
+      "expected": "4/2424"
+    },
+    "TD0I1": {
+      "held": false,
+      "probe": "S0",
+      "slot": 7,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "+S0": {
+      "held": true,
+      "probe": "S0",
+      "slot": 8,
+      "text": "3/5065",
+      "correct": true,
+      "expected": "3/5065"
+    },
+    "TD0I0": {
+      "held": true,
+      "probe": "S0",
+      "slot": 9,
+      "text": "1/9775",
+      "correct": true,
+      "expected": "1/9775"
+    },
+    "TA1C0": {
+      "held": true,
+      "probe": "S0",
+      "slot": 10,
+      "text": "1/1823",
+      "correct": true,
+      "expected": "1/1823"
+    },
+    "TD0C1": {
+      "held": true,
+      "probe": "S1",
+      "slot": 1,
+      "text": "1/3865",
+      "correct": true,
+      "expected": "1/3865"
+    },
+    "TA0I1": {
+      "held": false,
+      "probe": "S1",
+      "slot": 2,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "+S1": {
+      "held": true,
+      "probe": "S1",
+      "slot": 3,
+      "text": "3/9228",
+      "correct": true,
+      "expected": "3/9228"
+    },
+    "TD1I1": {
+      "held": true,
+      "probe": "S1",
+      "slot": 4,
+      "text": "1/8274",
+      "correct": true,
+      "expected": "1/8274"
+    },
+    "TA1I1": {
+      "held": false,
+      "probe": "S1",
+      "slot": 5,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "TD1C1": {
+      "held": true,
+      "probe": "S1",
+      "slot": 6,
+      "text": "1/1927",
+      "correct": true,
+      "expected": "1/1927"
+    },
+    "-S1": {
+      "held": false,
+      "probe": "S1",
+      "slot": 7,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "TA0C0": {
+      "held": false,
+      "probe": "S1",
+      "slot": 8,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "TA1I0": {
+      "held": true,
+      "probe": "S1",
+      "slot": 9,
+      "text": "4/2944",
+      "correct": true,
+      "expected": "4/2944"
+    },
+    "TD1I0": {
+      "held": true,
+      "probe": "S1",
+      "slot": 10,
+      "text": "1/5047",
+      "correct": true,
+      "expected": "1/5047"
+    },
+    "SA0C1": {
+      "held": false,
+      "probe": "T0",
+      "slot": 1,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SD1C0": {
+      "held": true,
+      "probe": "T0",
+      "slot": 2,
+      "text": "1/3834",
+      "correct": true,
+      "expected": "1/3834"
+    },
+    "+T0": {
+      "held": true,
+      "probe": "T0",
+      "slot": 3,
+      "text": "3/8972",
+      "correct": true,
+      "expected": "3/8972"
+    },
+    "SD0C0": {
+      "held": false,
+      "probe": "T0",
+      "slot": 4,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SA1I1": {
+      "held": false,
+      "probe": "T0",
+      "slot": 5,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SA1C1": {
+      "held": true,
+      "probe": "T0",
+      "slot": 6,
+      "text": "1/2819",
+      "correct": true,
+      "expected": "1/2819"
+    },
+    "SD0I0": {
+      "held": false,
+      "probe": "T0",
+      "slot": 7,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SD0C1": {
+      "held": true,
+      "probe": "T0",
+      "slot": 8,
+      "text": "1/3604",
+      "correct": true,
+      "expected": "1/3604"
+    },
+    "-T0": {
+      "held": false,
+      "probe": "T0",
+      "slot": 9,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SD1I1": {
+      "held": true,
+      "probe": "T0",
+      "slot": 10,
+      "text": "1/4926",
+      "correct": true,
+      "expected": "1/4926"
+    },
+    "SD0I1": {
+      "held": false,
+      "probe": "T1",
+      "slot": 1,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SA0C0": {
+      "held": false,
+      "probe": "T1",
+      "slot": 2,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SA1C0": {
+      "held": false,
+      "probe": "T1",
+      "slot": 3,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SD1I0": {
+      "held": false,
+      "probe": "T1",
+      "slot": 4,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SD1C1": {
+      "held": false,
+      "probe": "T1",
+      "slot": 5,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SA1I0": {
+      "held": true,
+      "probe": "T1",
+      "slot": 6,
+      "text": "4/6761",
+      "correct": true,
+      "expected": "4/6761"
+    },
+    "+T1": {
+      "held": true,
+      "probe": "T1",
+      "slot": 7,
+      "text": "3/9393",
+      "correct": true,
+      "expected": "3/9393"
+    },
+    "-T1": {
+      "held": false,
+      "probe": "T1",
+      "slot": 8,
+      "text": "?",
+      "correct": true,
+      "expected": "?"
+    },
+    "SA0I1": {
+      "held": true,
+      "probe": "T1",
+      "slot": 9,
+      "text": "1/7261",
+      "correct": true,
+      "expected": "1/7261"
+    },
+    "SA0I0": {
+      "held": true,
+      "probe": "T1",
+      "slot": 10,
+      "text": "4/7574",
+      "correct": true,
+      "expected": "4/7574"
+    }
+  },
+  "audit": {
+    "archive0": {
+      "n": 14,
+      "correct": 14
+    },
+    "archive1": {
+      "n": 18,
+      "correct": 18
+    },
+    "control0": {
+      "n": 4,
+      "correct": 4
+    },
+    "control1": {
+      "n": 4,
+      "correct": 4
+    }
+  },
+  "accepted": 68,
+  "errors": [],
+  "sessions": 36
+}

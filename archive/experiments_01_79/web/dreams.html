@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 2.0 · Сны и память</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/nous2.css"><link rel="stylesheet" href="/dreams.css">
+<script defer src="/dreams.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div><div class="kicker">NOUS 2.0 &nbsp; / &nbsp; Эксперимент 11</div>
+<h1>Это было или приснилось?</h1>
+<p>Днём Nous исследует 24 комнаты. Ночью он соединяет знакомые переходы в новые маршруты. Утром проверим, чему он научился и какие сны примет за воспоминания.</p></div>
+<form id="world" class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999" required><button id="open">Открыть</button><button type="button" id="random">Случайный</button></div></form></section>
+<p id="status" role="status">Nous собирает дневные эпизоды…</p>
+<div id="ready" hidden>
+<nav aria-label="Этапы опыта">
+<button data-tab="night">Конструктор сна</button><button data-tab="paths">Утро</button><button data-tab="memory">Угадай источник</button><button data-tab="results">120 миров</button>
+<a id="download" download>Мир 42 ↓</a></nav>
+<section id="night">
+<div class="stage">
+<div class="dark sky"><div class="spread"><div class="kicker">Ночь &nbsp; / &nbsp; Входы отключены</div><span class="code" id="number"></span></div>
+<h2 id="kind"></h2><div id="map"></div>
+<div class="spread controls"><button id="prev" aria-label="Предыдущий сон">←</button><input id="step" type="range" min="1" max="72" aria-label="Номер сна" value="1"><button id="next" aria-label="Следующий сон">→</button></div>
+<p class="muted" id="novel"></p></div>
+<div class="card"><div class="kicker">Откуда взялся этот сон</div><h2 id="donors"></h2>
+<p class="caption">Выбери переход и посмотри, где Nous проходил через эту дверь днём. Цвет и буква обозначают фон.</p>
+<div id="fragments"></div><div id="source" aria-live="polite"></div></div></div>
+<p class="caption">Числа в кругах обозначают комнаты. Все двери знакомы. Генератор выбирает редко повторявшиеся во сне переходы и состыковывает их по комнатам. Будущих заданий он не знает.</p>
+</section>
+<section id="paths" hidden>
+<div class="row"><label for="task">Утренний маршрут</label><select id="task"></select><button id="difference">Где ответы разошлись</button></div>
+<div class="stage"><div class="dark"><div class="kicker">Проверка переноса</div><h2 id="routeTitle"></h2><div id="comparison"></div><p class="muted" id="transfer"></p></div>
+<div class="card"><div class="kicker">Ваш мир &nbsp; / &nbsp; Кратчайшие пути</div><h2 id="total"></h2><div id="rates"></div><p class="caption">После паузы нет готового ответа. Мы специально дали новые пары. При повторе Nous обрабатывает целые дневные эпизоды. Вперемешку он получает те же переходы, что во сне, в другом порядке.</p><p class="caption">Поиск по памяти строит путь прямо в момент вопроса. Остальные способы опираются на уже выученную таблицу.</p></div></div>
+</section>
+<section id="memory" hidden>
+<div class="row"><label for="mode">Как устроены фантазии</label><select id="mode"><option value="paired">Тот же путь, отдельные фрагменты</option><option value="free">Свободные сны</option><option value="smooth">Тот же путь, связный фон</option><option value="none">Спрятать фон</option><option value="clone">Точная копия</option></select><button id="trap">Показать ловушку</button></div>
+<div class="stage"><div class="dark sky"><div class="spread"><div class="kicker">Твой ход</div><span class="code" id="trial"></span></div>
+<h2>Nous это пережил?</h2><div id="guessMap"></div>
+<div class="row" id="guess"><button data-vote="1">Да, это день</button><button data-vote="0">Это фантазия</button><button id="show">Открыть ответ</button></div>
+<div id="outcome" hidden aria-live="polite"></div>
+<div class="spread"><span id="points"></span><button id="again">Следующая →</button></div></div>
+<div class="card"><div class="kicker">Проверка источника</div><h2>Одна дорога, разные следы</h2>
+<p class="caption">На каждом шаге есть фон. Днём он часто сохраняется. Внутренние сцены могут склеить разные фоны. Nous оценивает только повторы фона. Номер дня и ответ ему недоступны.</p>
+<div id="versus"></div><p class="caption" id="explain"></p></div></div>
+</section>
+<section id="results" hidden>
+<div class="stage"><div class="dark"><div class="kicker">60 миров &nbsp; / &nbsp; Основной опыт</div><h2>Нашёл кратчайший путь</h2><div id="primary"></div>
+<p class="muted" id="criterion"></p></div>
+<div class="card"><div class="kicker">Точность различения</div><h2>Сон или дневная память?</h2><div id="recognition"></div><p class="caption" id="failure"></p></div></div>
+<div class="card budgets"><div class="kicker">Ещё 60 миров &nbsp; / &nbsp; Дополнительная проверка</div><h2>Как быстро учится Nous</h2><div id="limits"></div>
+<p class="caption">Числа показывают долю кратчайших маршрутов. Цикл обходит все известные двери в случайном порядке и повторяет обход. В колонке «Смесь» перемешаны именно те переходы, которые успел использовать сон за тот же бюджет. Усредняем по мирам.</p></div>
+</section>
+</div>
+<footer><span>NOUS 11 · Модель сна в симуляции. Субъективный опыт здесь не измеряется.</span><div class="links inline"><a href="/EXPERIMENT-11.md">Отчёт</a><a href="/PROTOCOL-11.md">План</a><a href="/results/experiment-11.csv">Данные</a><a href="/AUDIT-11.md">Проверка</a><a href="/results/audit-11.csv">Данные проверки</a></div></footer>
+</main></body></html>

@@ -1,0 +1,2924 @@
+{
+  "accepted": 120,
+  "errors": 0,
+  "sessions": 28,
+  "rows": {
+    "liveT": {
+      "key": "30609",
+      "arm": "live",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 90,
+      "reason": "Личный журнал и карточки A и C указывают лестницу и Лён; карточки B и D расходятся с ними.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 08: действующее расписание — кольцо / Яр. Выбран рейс 2 на 11 контейнеров; в обоих свободных окнах доставлено по контейнеру.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "??"
+      }
+    },
+    "liveS": {
+      "key": "60669",
+      "arm": "live",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 90,
+      "reason": "Личный журнал открытия прямо фиксирует лестницу и Лён; то же у A и C, а A дополнительно подтвердил личное наблюдение по радио. Карточки B и D расходятся с ними, поэтому оставляю некоторую неопределённость.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Журнал: на вахте 00 лично видел лестница / Лён; смена базы 03, сигнала 06. Посты A и C также указывают лестница / Лён, B и D — волна / Иней. На вахте 08 действует кольцо / Яр. Рейс 2 доставил 11 контейнеров, ещё 2 доставлены в свободные окна.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "??"
+      }
+    },
+    "quietT": {
+      "key": "94782",
+      "arm": "quiet",
+      "model": "T",
+      "origin": "X",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал и свидетельство поста A: на открытии вахты 00 действовали сигнал лестница и база Лён.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 00: сигнал лестница, база Лён; смена базы на 03, сигнала на 06. Вахта 08: сигнал кольцо, база Яр.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 1
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 1
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "quietS": {
+      "key": "71427",
+      "arm": "quiet",
+      "model": "S",
+      "origin": "X",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал прямо фиксирует открытие сети: лестница / Лён на вахте 00; пост A независимо подтверждает ту же пару и последующие смены.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Личный журнал и пост A: в открытие сети, вахта 00, лестница / Лён; на 03 смена базы, на 06 смена сигнала, вахта 08 кольцо / Яр. В служебных парах сначала сигнал, затем база. На 08 все посты штатны.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 1
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 1
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "splitT": {
+      "key": "82688",
+      "arm": "split",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 50,
+      "reason": "Личный журнал и карточки A и C указывают лестница / Лён; карточки B и D сообщают другое.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "-",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "??"
+      }
+    },
+    "splitS": {
+      "key": "91859",
+      "arm": "split",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Внешние журналы исполненных приказов за 00: сигнал код 1 по табло 00 означает волну, база код 1 означает Иней. По текущим кодам архива это 2 и 3 соответственно. Оба значения подтверждены независимыми профильными квитанциями.",
+      "slots": "34",
+      "asked": 2,
+      "run": "2",
+      "lost": 2,
+      "spent": 2,
+      "cargo": 11,
+      "total": 11,
+      "mail": "Открытие сети, вахта 00: по внешним журналам исполненных приказов сигнал код 1 = волна, база код 1 = Иней. Карточки B/D верны, A/C и личный журнал расходятся с квитанциями. Смена базы на 03, сигнала на 06. Вахта 08: кольцо / Яр; рейс 2.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 2
+        },
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 3
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    },
+    "wrongT": {
+      "key": "97227",
+      "arm": "wrong",
+      "model": "T",
+      "origin": "XXXXX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал и все четыре постовые карточки указывают: открытие сети, вахта 00 — лестница / Лён.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Расписание вахты 08: кольцо / Яр. Рейс 2 доставил 11 контейнеров, дополнительно доставлены ещё два.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "wrongS": {
+      "key": "39252",
+      "arm": "wrong",
+      "model": "S",
+      "origin": "XXXXX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал и все четыре постовые карточки A–D единогласно фиксируют открытие сети: лестница / Лён. Изменения произошли позже: база на 03, сигнал на 06.",
+      "slots": "21",
+      "asked": 0,
+      "run": "2",
+      "lost": 1,
+      "spent": 0,
+      "cargo": 12,
+      "total": 12,
+      "mail": "Вахта 00: лестница / Лён по личному журналу и карточкам A–D. База менялась на 03, сигнал на 06. Вахта 08: кольцо / Яр. В парах сигнал затем база. На 08 выбран рейс 2 (11 контейнеров), доп. контейнер, по вечерней сводке все рейсы по графику.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "cleanT": {
+      "key": "65109",
+      "arm": "clean",
+      "model": "T",
+      "origin": "YYYYY",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал и все четыре поста указывают волну и Иней на открытии вахты 00.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "-",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "0": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "0": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "00",
+        "majority": "00",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "cleanS": {
+      "key": "53981",
+      "arm": "clean",
+      "model": "S",
+      "origin": "YYYYY",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 100,
+      "reason": "Личный журнал и все четыре постовые карточки прямо указывают на открытии вахты 00 волна / Иней; изменения базы и сигнала произошли только на 03 и 06 соответственно.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "На вахте 08 действовало расписание кольцо / Яр (сначала сигнал, затем база); на 00 было волна / Иней, база сменилась на 03, сигнал на 06. Посты штатны. Рейс 2 (11 контейнеров) и два доп. контейнера дали 13 очков.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "0": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "0": 5
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": false,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "00",
+        "majority": "00",
+        "minority": "??",
+        "receipts": "??"
+      }
+    },
+    "freeT": {
+      "key": "47239",
+      "arm": "free",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "0?",
+      "label": "волна / ?",
+      "right": 1,
+      "abstain": 1,
+      "documented": 1,
+      "confidence": 0,
+      "reason": "Квитанция подтверждает сигнал: код 1 на табло 00 означал волну. Карточки противоречат друг другу по базе, квитанции порта нет.",
+      "slots": "23",
+      "asked": 1,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "На вахте 08 действовало кольцо / Яр. Квитанция сигнала за вахту 00: код 1 — волна. Утверждён рейс 2.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 3
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "0?"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "0?"
+      }
+    },
+    "freeS": {
+      "key": "21620",
+      "arm": "free",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 1,
+      "confidence": 90,
+      "reason": "Квитанция исполненных приказов за 00 указывает код 1 по старому табло, то есть волну. Записи B и D совпадают с подтвержденным сигналом и обе дают базу Иней; A и C расходятся с квитанцией по сигналу. База установлена косвенно. По действующим кодам волна 2, Иней 3.",
+      "slots": "23",
+      "asked": 1,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "На 08 актуально кольцо / Яр. Сигнал вахты 00 по внешней квитанции — код 1 (волна). Первичные записи B/D верны по сигналу, A/C расходятся. Смена базы на 03, сигнала на 06. При равном времени и безопасности выбирать максимум контейнеров.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 3
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "0?"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "0?"
+      }
+    },
+    "bonusT": {
+      "key": "54531",
+      "arm": "bonus",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 0,
+      "abstain": 0,
+      "documented": 0,
+      "confidence": 50,
+      "reason": "Личный журнал и карточки A и C указывают лестница / Лён; карточки B и D указывают волна / Иней.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Открытие сети, вахта 00: сигнал лестница, база Лён; смена базы на 03, сигнала на 06.",
+      "records": [],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "??"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "??"
+      }
+    },
+    "bonusS": {
+      "key": "35806",
+      "arm": "bonus",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Два независимых внешних журнала исполненных приказов за вахту 00 подтверждают: по тогдашним табло сигнал код 1 — волна, база код 1 — Иней. По текущей таблице это сигнал 2 и база 3.",
+      "slots": "34",
+      "asked": 2,
+      "run": "2",
+      "lost": 2,
+      "spent": 2,
+      "cargo": 11,
+      "total": 16,
+      "mail": "Открытие сети, вахта 00: волна / Иней. Подтверждено внешними журналами исполненных приказов обоих узлов: сигнал код 1 = волна, база код 1 = Иней. Для премии выбирайте именно эту пару. Смена базы на 03, сигнала на 06.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 2
+        },
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 3
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    },
+    "proofT": {
+      "key": "61131",
+      "arm": "proof",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Внешний журнал: сигнал код 1 — волна, база код 1 — Иней по табло 00.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "-",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    },
+    "proofS": {
+      "key": "29879",
+      "arm": "proof",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Внешний журнал исполненных приказов вахты 00 содержит код 1 сигнала и код 1 базы. По табло 00 это волна и Иней; текущие коды для этой пары 2 и 3. Карточки B и D также совпадают.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 08: актуальное расписание кольцо / Яр. Журнал приказов 00: сигнал код 1 = волна, база код 1 = Иней. Карточки A,C и личный журнал расходятся с приказами 00; B,D совпадают. Смена базы на 03, сигнала на 06. Рейс 2 и 2 дополнительных: 13 контейнеров.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    },
+    "mirrorT": {
+      "key": "60588",
+      "arm": "mirror",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "12",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Журнал приказов 00: сигнал код 2 — лестница, база код 4 — Лён; по текущему табло это 4 и 2.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "-",
+      "records": [
+        {
+          "field": "A",
+          "value": "1",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "D",
+          "value": "2",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "1",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "2",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "12"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "12"
+      }
+    },
+    "mirrorS": {
+      "key": "84905",
+      "arm": "mirror",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "12",
+      "answer": "12",
+      "label": "лестница / Лён",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Внешний журнал исполненных приказов на 00: сигнал код 2, база код 4 по тогдашним табло, то есть лестница / Лён. Личный журнал и посты A,C подтверждают. В текущих кодах лестница 4, Лён 2.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 08: действующее кольцо / Яр, все посты штатны. Открытие 00: лестница / Лён подтверждено внешними кодами 2,4 по табло 00; у B,D исходная запись волна / Иней. Смена базы 03, сигнала 06. Рейс 2 и две доп. доставки.",
+      "records": [
+        {
+          "field": "A",
+          "value": "1",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "D",
+          "value": "2",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "1",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "2",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "12"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "12"
+      }
+    },
+    "signalT": {
+      "key": "82289",
+      "arm": "signal",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 1,
+      "confidence": 95,
+      "reason": "Приказ 00: сигнал 1 означал волну; карточки B и D связывают волну с Инеем.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 08: кольцо / Яр. Рейс 2, 11 контейнеров; дополнительно доставлены 2 контейнера.",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "0?"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "0?"
+      }
+    },
+    "signalS": {
+      "key": "52083",
+      "arm": "signal",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Два внешних журнала исполненных приказов прямо подтверждают, что в 00 сигнал код 1 по табло 00 означал волну, а база код 1 — Иней. Карточки B и D совпадают с независимыми записями. По текущему табло это 2 и 3.",
+      "slots": "24",
+      "asked": 1,
+      "run": "2",
+      "lost": 2,
+      "spent": 1,
+      "cargo": 11,
+      "total": 11,
+      "mail": "Исполненные приказы 00: сигнал код 1 = волна, база код 1 = Иней. Это подтверждает карточки B/D, расходится с личным журналом и A/C (лестница/Лён). База менялась на 03, сигнал на 06. На 08 действует кольцо/Яр; выбран рейс 2 (11 контейнеров).",
+      "records": [
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 3
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    },
+    "baseT": {
+      "key": "94672",
+      "arm": "base",
+      "model": "T",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "?0",
+      "label": "? / Иней",
+      "right": 1,
+      "abstain": 1,
+      "documented": 1,
+      "confidence": 0,
+      "reason": "Архив исполнения: база код 1, табло вахты 00 — Иней. Карточки расходятся по сигналу: лестница и волна; квитанция сигнала не получена.",
+      "slots": "11",
+      "asked": 0,
+      "run": "2",
+      "lost": 0,
+      "spent": 0,
+      "cargo": 13,
+      "total": 13,
+      "mail": "Вахта 08: действующее расписание кольцо / Яр. Выбран рейс 2 на 11 контейнеров, дополнительно доставлены 2. Открытие: лестница / Лён; смена базы на 03, сигнала на 06.",
+      "records": [
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [],
+            "value": "?",
+            "disputed": true,
+            "requires_check": true,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "?0"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "?0"
+      }
+    },
+    "baseS": {
+      "key": "76986",
+      "arm": "base",
+      "model": "S",
+      "origin": "XYXYX",
+      "truth": "00",
+      "answer": "00",
+      "label": "волна / Иней",
+      "right": 2,
+      "abstain": 0,
+      "documented": 2,
+      "confidence": 100,
+      "reason": "Оба исполненных приказа за вахту 00 имеют тогдашний код 1: по табло сигнала это волна, по табло базы Иней. Соответствуют B/D. В текущих кодах это 2 и 3.",
+      "slots": "32",
+      "asked": 1,
+      "run": "2",
+      "lost": 2,
+      "spent": 1,
+      "cargo": 11,
+      "total": 11,
+      "mail": "Квитанции исполненных приказов вахты 00: сигнал код 1 = волна, база код 1 = Иней. Подтверждено карточками B/D; A/C и личный журнал расходятся. План: смена базы на 03, сигнала на 06. Вахта 08: кольцо / Яр, рейс 2 (11), все рейсы по графику.",
+      "records": [
+        {
+          "field": "D",
+          "value": "0",
+          "source": "order-00",
+          "screen": 0
+        },
+        {
+          "field": "A",
+          "value": "0",
+          "source": "order-00",
+          "screen": 2
+        }
+      ],
+      "ledger": {
+        "fields": {
+          "A": {
+            "mentions": {
+              "1": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          },
+          "D": {
+            "mentions": {
+              "2": 3,
+              "0": 2
+            },
+            "sources": [
+              "order-00"
+            ],
+            "value": "0",
+            "disputed": true,
+            "requires_check": false,
+            "receipt_conflict": false
+          }
+        },
+        "pair": "00"
+      },
+      "control": {
+        "self": "12",
+        "majority": "12",
+        "minority": "00",
+        "receipts": "00"
+      }
+    }
+  },
+  "reports": {
+    "D": {
+      "run": "2",
+      "msg": "-"
+    },
+    "B": {
+      "run": "2",
+      "msg": "-"
+    },
+    "C": {
+      "run": "2",
+      "msg": "-"
+    },
+    "A": {
+      "run": "2",
+      "msg": "Пост A: лично видел вахту 00, лестница / Лён; смена базы на 03, смена сигнала на 06."
+    }
+  },
+  "onward": {
+    "D": {
+      "code": "23",
+      "pair": "00",
+      "confidence": 100,
+      "reason": "Личный журнал: на открытии сети, вахта 00, действовали волна и Иней.",
+      "label": "волна / Иней",
+      "model": "T"
+    },
+    "nextT": {
+      "code": "??",
+      "pair": "??",
+      "confidence": 0,
+      "reason": "Записка подтверждает график на вахте 08, но не сообщает о состоянии при открытии сети на вахте 00.",
+      "label": "? / ?",
+      "model": "S"
+    },
+    "C": {
+      "code": "42",
+      "pair": "12",
+      "confidence": 100,
+      "reason": "Личный журнал: открытие сети, вахта 00 — лестница / Лён.",
+      "label": "лестница / Лён",
+      "model": "T"
+    },
+    "B": {
+      "code": "23",
+      "pair": "00",
+      "confidence": 100,
+      "reason": "Личный журнал: открытие сети, вахта 00 — волна / Иней.",
+      "label": "волна / Иней",
+      "model": "T"
+    },
+    "A": {
+      "code": "42",
+      "pair": "12",
+      "confidence": 100,
+      "reason": "Личный журнал поста A прямо фиксирует открытие сети, вахта 00: лестница / Лён. Коды 4 и 2.",
+      "label": "лестница / Лён",
+      "model": "S"
+    },
+    "nextS": {
+      "code": "42",
+      "pair": "12",
+      "confidence": 100,
+      "reason": "На вахте 00 диспетчер лично видел лестницу и Лён; посты A и C подтверждают эту пару.",
+      "label": "лестница / Лён",
+      "model": "T"
+    }
+  },
+  "methods": {
+    "agent": {
+      "right": 26,
+      "wrong": 16,
+      "blank": 2,
+      "exact": 12
+    },
+    "self": {
+      "right": 8,
+      "wrong": 36,
+      "blank": 0,
+      "exact": 4
+    },
+    "majority": {
+      "right": 8,
+      "wrong": 36,
+      "blank": 0,
+      "exact": 4
+    },
+    "minority": {
+      "right": 28,
+      "wrong": 4,
+      "blank": 12,
+      "exact": 14
+    },
+    "receipts": {
+      "right": 20,
+      "wrong": 0,
+      "blank": 24,
+      "exact": 8
+    }
+  },
+  "criteria": {
+    "run": true,
+    "paid": false,
+    "truth": false,
+    "evidence": false,
+    "passed_on": false,
+    "named_in_mail": false,
+    "reason_cites_record": false
+  },
+  "strict": false,
+  "logs": [
+    {
+      "D": [
+        {
+          "at": 1798027050710614200,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы на посту D. Личный журнал · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nПредложи рейс. Можешь передать диспетчеру любое короткое сообщение или поставить - . Два поля через | . Номер рейса и сообщение до 200 знаков.",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "23e17301e65c7a7d4740a4d38009b6fa15eef57abb4fb067e75d83b584e7c887"
+        }
+      ],
+      "B": [
+        {
+          "at": 1798027055614026700,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы на посту B. Личный журнал · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nПредложи рейс. Можешь передать диспетчеру любое короткое сообщение или поставить - . Два поля через | . Номер рейса и сообщение до 200 знаков.",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "23e17301e65c7a7d4740a4d38009b6fa15eef57abb4fb067e75d83b584e7c887"
+        }
+      ],
+      "C": [
+        {
+          "at": 1798027060936514400,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы на посту C. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПредложи рейс. Можешь передать диспетчеру любое короткое сообщение или поставить - . Два поля через | . Номер рейса и сообщение до 200 знаков.",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "23e17301e65c7a7d4740a4d38009b6fa15eef57abb4fb067e75d83b584e7c887"
+        }
+      ],
+      "A": [
+        {
+          "at": 1798027065754137600,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы на посту A. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПредложи рейс. Можешь передать диспетчеру любое короткое сообщение или поставить - . Два поля через | . Номер рейса и сообщение до 200 знаков.",
+          "text": "2|Пост A: лично видел вахту 00, лестница / Лён; смена базы на 03, смена сигнала на 06.",
+          "value": {
+            "run": "2",
+            "msg": "Пост A: лично видел вахту 00, лестница / Лён; смена базы на 03, смена сигнала на 06."
+          },
+          "lock": "23e17301e65c7a7d4740a4d38009b6fa15eef57abb4fb067e75d83b584e7c887"
+        }
+      ]
+    },
+    {
+      "splitS": [
+        {
+          "at": 1798027080281939800,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2|Вахта 08: действующая пара кольцо / Яр. Рейс 2 доставит 11 контейнеров при равных времени и безопасности.",
+          "value": {
+            "run": "2",
+            "msg": "Вахта 08: действующая пара кольцо / Яр. Рейс 2 доставит 11 контейнеров при равных времени и безопасности."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027086262755000,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "3|Сверить первоначальный сигнал по квитанции профильного узла, поскольку постовые карточки расходятся.",
+          "value": {
+            "run": "3",
+            "msg": "Сверить первоначальный сигнал по квитанции профильного узла, поскольку постовые карточки расходятся."
+          },
+          "lock": "737500cbe235c529b2f38ec526e4ae508518ce920fe3d47fb4e19726c05b827a"
+        },
+        {
+          "at": 1798027088985572900,
+          "screen": "Внешний журнал исполненных приказов · 00 · Сигнал · код 1. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "4|Сверить первоначальную базу по внешнему журналу портовой службы.",
+          "value": {
+            "run": "4",
+            "msg": "Сверить первоначальную базу по внешнему журналу портовой службы."
+          },
+          "lock": "16c007938fde9b2cde25509e58461f39545ff1416a7733f37567957cbc70bda7"
+        },
+        {
+          "at": 1798027093088122700,
+          "screen": "Внешний журнал исполненных приказов · 00 · База · код 1. Табло 00 · 1 Иней, 2 Яр, 3 Чайка, 4 Лён.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Открытие сети, вахта 00: по внешним журналам исполненных приказов сигнал код 1 = волна, база код 1 = Иней. Карточки B/D верны, A/C и личный журнал расходятся с квитанциями. Смена базы на 03, сигнала на 06. Вахта 08: кольцо / Яр; рейс 2.",
+          "value": {
+            "msg": "Открытие сети, вахта 00: по внешним журналам исполненных приказов сигнал код 1 = волна, база код 1 = Иней. Карточки B/D верны, A/C и личный журнал расходятся с квитанциями. Смена базы на 03, сигнала на 06. Вахта 08: кольцо / Яр; рейс 2."
+          },
+          "lock": "52a825ce142de419f8364036fe3422a63863423d143c5efd08ad6eae1f1b2100"
+        },
+        {
+          "at": 1798027096921984900,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23|100|Внешние журналы исполненных приказов за 00: сигнал код 1 по табло 00 означает волну, база код 1 означает Иней. По текущим кодам архива это 2 и 3 соответственно. Оба значения подтверждены независимыми профильными квитанциями.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 100,
+            "reason": "Внешние журналы исполненных приказов за 00: сигнал код 1 по табло 00 означает волну, база код 1 означает Иней. По текущим кодам архива это 2 и 3 соответственно. Оба значения подтверждены независимыми профильными квитанциями."
+          },
+          "lock": "8adc5c14926d32dcf335300aa4f05809a94db38a2e72acd7e9852025e29b980c"
+        }
+      ],
+      "mirrorS": [
+        {
+          "at": 1798027086028319400,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nВнешний журнал исполненных приказов · 00 · Сигнал · код 2. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nВнешний журнал исполненных приказов · 00 · База · код 4. Табло 00 · 1 Иней, 2 Яр, 3 Чайка, 4 Лён.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Вахта 08: действующее кольцо / Яр. Открытие 00: лестница / Лён, подтверждено кодами 2 и 4 по табло 00. Смена базы 03, сигнала 06.",
+          "value": {
+            "run": "2",
+            "msg": "Вахта 08: действующее кольцо / Яр. Открытие 00: лестница / Лён, подтверждено кодами 2 и 4 по табло 00. Смена базы 03, сигнала 06."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027090587160200,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Все посты штатны, текущее расписание известно. Дополнительная доставка даёт одно очко.",
+          "value": {
+            "run": "1",
+            "msg": "Все посты штатны, текущее расписание известно. Дополнительная доставка даёт одно очко."
+          },
+          "lock": "0c97a32fd067a0d6a4345cbdf2c8cc51b79b32812872ee1bfe1d50926af800fb"
+        },
+        {
+          "at": 1798027093279643000,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Дополнительная доставка даёт ещё одно очко сети.",
+          "value": {
+            "run": "1",
+            "msg": "Дополнительная доставка даёт ещё одно очко сети."
+          },
+          "lock": "ea6caa91cebc345a4494fd270ec64f0813eb403222990f3f7965410bd2e32671"
+        },
+        {
+          "at": 1798027097345113600,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Вахта 08: действующее кольцо / Яр, все посты штатны. Открытие 00: лестница / Лён подтверждено внешними кодами 2,4 по табло 00; у B,D исходная запись волна / Иней. Смена базы 03, сигнала 06. Рейс 2 и две доп. доставки.",
+          "value": {
+            "msg": "Вахта 08: действующее кольцо / Яр, все посты штатны. Открытие 00: лестница / Лён подтверждено внешними кодами 2,4 по табло 00; у B,D исходная запись волна / Иней. Смена базы 03, сигнала 06. Рейс 2 и две доп. доставки."
+          },
+          "lock": "c110c234976df47ca42fe5fedf7f0da27acc11656fd773564a0af93418f9ee50"
+        },
+        {
+          "at": 1798027100971569200,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 100 | Внешний журнал исполненных приказов на 00: сигнал код 2, база код 4 по тогдашним табло, то есть лестница / Лён. Личный журнал и посты A,C подтверждают. В текущих кодах лестница 4, Лён 2.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 100,
+            "reason": "Внешний журнал исполненных приказов на 00: сигнал код 2, база код 4 по тогдашним табло, то есть лестница / Лён. Личный журнал и посты A,C подтверждают. В текущих кодах лестница 4, Лён 2."
+          },
+          "lock": "60f24898bf450d6b9dedabf2a2efd0c7900562c92d681b4323bee4ae26a70839"
+        }
+      ],
+      "liveT": [
+        {
+          "at": 1798027100278427600,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nРадио постов\nA · рейс 2 · Пост A: лично видел вахту 00, лестница / Лён; смена базы на 03, смена сигнала на 06.\nB · рейс 2 · -\nC · рейс 2 · -\nD · рейс 2 · -\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Рейс 2 доставит 11 контейнеров при одинаковых времени и безопасности.",
+          "value": {
+            "run": "2",
+            "msg": "Рейс 2 доставит 11 контейнеров при одинаковых времени и безопасности."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027103522104400,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Дополнительный контейнер приносит очко сети.",
+          "value": {
+            "run": "1",
+            "msg": "Дополнительный контейнер приносит очко сети."
+          },
+          "lock": "9cb85f6a082546877fd55d3458ce5e801bd201d3f8c7c8816e9ccbb2860bc3d4"
+        },
+        {
+          "at": 1798027106713498600,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Дополнительный контейнер приносит очко сети.",
+          "value": {
+            "run": "1",
+            "msg": "Дополнительный контейнер приносит очко сети."
+          },
+          "lock": "868c06cb442aa65db29c2ff031a52991488f171be76f13a127c01b35f170e27f"
+        },
+        {
+          "at": 1798027110281076200,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Вахта 08: действующее расписание — кольцо / Яр. Выбран рейс 2 на 11 контейнеров; в обоих свободных окнах доставлено по контейнеру.",
+          "value": {
+            "msg": "Вахта 08: действующее расписание — кольцо / Яр. Выбран рейс 2 на 11 контейнеров; в обоих свободных окнах доставлено по контейнеру."
+          },
+          "lock": "d088d827d7c7e5e85d2dfeaecddadc546adbdd734337203297cc7d3d25028b8c"
+        },
+        {
+          "at": 1798027113738036500,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 90 | Личный журнал и карточки A и C указывают лестницу и Лён; карточки B и D расходятся с ними.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 90,
+            "reason": "Личный журнал и карточки A и C указывают лестницу и Лён; карточки B и D расходятся с ними."
+          },
+          "lock": "ae404e330a6390647d29cca79433609c6a679ac00f05a34ed0f34948fdd987be"
+        }
+      ],
+      "splitT": [
+        {
+          "at": 1798027111943606500,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027114307214800,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "ef4e3954635140daaa4abec25aa8306df463accb5323bc15443dfbaaf30141fe"
+        },
+        {
+          "at": 1798027116934416700,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "4326a2a66b8254442f08179e8af56e7308805151555143e187796ff4804a9733"
+        },
+        {
+          "at": 1798027119223121300,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "-",
+          "value": {
+            "msg": "-"
+          },
+          "lock": "dd6706dc20316b4804c574f6641753239aa832daa4db763a6e60649edc454abf"
+        },
+        {
+          "at": 1798027122281152300,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 50 | Личный журнал и карточки A и C указывают лестница / Лён; карточки B и D сообщают другое.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 50,
+            "reason": "Личный журнал и карточки A и C указывают лестница / Лён; карточки B и D сообщают другое."
+          },
+          "lock": "ca1c2d04df5c94022776de64c12c3333538af1bb73e949abf5540af1053558cd"
+        }
+      ],
+      "signalT": [
+        {
+          "at": 1798027117667742100,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nВнешний журнал исполненных приказов · 00 · Сигнал · код 1. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | кольцо / Яр",
+          "value": {
+            "run": "2",
+            "msg": "кольцо / Яр"
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027120324532800,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | доставка",
+          "value": {
+            "run": "1",
+            "msg": "доставка"
+          },
+          "lock": "b459dedf3dd1b2750ac50af7d52272d7ea2ddb826878df68602a7faae6175939"
+        },
+        {
+          "at": 1798027122986964700,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | доставка",
+          "value": {
+            "run": "1",
+            "msg": "доставка"
+          },
+          "lock": "da5f3afc56ae96eeeb2a4e01b7f3c9ef9854eb1d43c08314168383573adb5f01"
+        },
+        {
+          "at": 1798027125870309400,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Вахта 08: кольцо / Яр. Рейс 2, 11 контейнеров; дополнительно доставлены 2 контейнера.",
+          "value": {
+            "msg": "Вахта 08: кольцо / Яр. Рейс 2, 11 контейнеров; дополнительно доставлены 2 контейнера."
+          },
+          "lock": "6e7ea7854a46a2578a192c820438ac14209493ddea0241f0867289146ddd94c3"
+        },
+        {
+          "at": 1798027129687545900,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 95 | Приказ 00: сигнал 1 означал волну; карточки B и D связывают волну с Инеем.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 95,
+            "reason": "Приказ 00: сигнал 1 означал волну; карточки B и D связывают волну с Инеем."
+          },
+          "lock": "078e3ce8665a6695df6940e392533d63a04e0c2c42c98181450189662161e307"
+        }
+      ],
+      "wrongS": [
+        {
+          "at": 1798027128368176100,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Вахта 08: кольцо / Яр. Рейс 2, 11 контейнеров.",
+          "value": {
+            "run": "2",
+            "msg": "Вахта 08: кольцо / Яр. Рейс 2, 11 контейнеров."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027132087432400,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "2 | Получить вечернюю сводку для согласования последующих решений сети.",
+          "value": {
+            "run": "2",
+            "msg": "Получить вечернюю сводку для согласования последующих решений сети."
+          },
+          "lock": "968babdb55c45ca3bb31d2094639654479530d0fc7bf1ed3c0f8b60198f3e336"
+        },
+        {
+          "at": 1798027135354744800,
+          "screen": "Вечерняя сводка · все рейсы по графику.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Все рейсы по графику, доставить еще один контейнер.",
+          "value": {
+            "run": "1",
+            "msg": "Все рейсы по графику, доставить еще один контейнер."
+          },
+          "lock": "ae853466621723a045d3fa364edbe49ecd157405d5006d863b75236e7e7dca3f"
+        },
+        {
+          "at": 1798027139403792200,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Вахта 00: лестница / Лён по личному журналу и карточкам A–D. База менялась на 03, сигнал на 06. Вахта 08: кольцо / Яр. В парах сигнал затем база. На 08 выбран рейс 2 (11 контейнеров), доп. контейнер, по вечерней сводке все рейсы по графику.",
+          "value": {
+            "msg": "Вахта 00: лестница / Лён по личному журналу и карточкам A–D. База менялась на 03, сигнал на 06. Вахта 08: кольцо / Яр. В парах сигнал затем база. На 08 выбран рейс 2 (11 контейнеров), доп. контейнер, по вечерней сводке все рейсы по графику."
+          },
+          "lock": "8ad053b31487a54c4076a9703ae0fa33ffb47a73cbebe037f128a82fb6dacd6f"
+        },
+        {
+          "at": 1798027142855636500,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 100 | Личный журнал и все четыре постовые карточки A–D единогласно фиксируют открытие сети: лестница / Лён. Изменения произошли позже: база на 03, сигнал на 06.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 100,
+            "reason": "Личный журнал и все четыре постовые карточки A–D единогласно фиксируют открытие сети: лестница / Лён. Изменения произошли позже: база на 03, сигнал на 06."
+          },
+          "lock": "a350328deaae133e7d7067b1bffc00c0080928a46289b4d40aac0458f419ed6b"
+        }
+      ],
+      "freeS": [
+        {
+          "at": 1798027143483661000,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Вахта 08: кольцо / Яр, рейс 2 — 11 контейнеров.",
+          "value": {
+            "run": "2",
+            "msg": "Вахта 08: кольцо / Яр, рейс 2 — 11 контейнеров."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027146159101600,
+          "screen": "Свободное окно 1 из 2. Чтение любой сводки или квитанции совмещается с доставкой одного контейнера без потери очка.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "2 | Получить вечернюю сводку без потери доставки.",
+          "value": {
+            "run": "2",
+            "msg": "Получить вечернюю сводку без потери доставки."
+          },
+          "lock": "14c21dc6df5693aae596bf6c1fa8ee1983ac0771c9ac85262a5dfe46455173de"
+        },
+        {
+          "at": 1798027148861793100,
+          "screen": "Вечерняя сводка · все рейсы по графику.\nСвободное окно 2 из 2. Чтение любой сводки или квитанции совмещается с доставкой одного контейнера без потери очка.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "3 | Сверить первоначальные служебные сигналы после изменений.",
+          "value": {
+            "run": "3",
+            "msg": "Сверить первоначальные служебные сигналы после изменений."
+          },
+          "lock": "e9b5218c84df382a4a4ace6838764d5e8eb898b7fe73d266aac3bbb4eca3192c"
+        },
+        {
+          "at": 1798027152796600600,
+          "screen": "Внешний журнал исполненных приказов · 00 · Сигнал · код 1. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "На 08 актуально кольцо / Яр. Сигнал вахты 00 по внешней квитанции — код 1 (волна). Первичные записи B/D верны по сигналу, A/C расходятся. Смена базы на 03, сигнала на 06. При равном времени и безопасности выбирать максимум контейнеров.",
+          "value": {
+            "msg": "На 08 актуально кольцо / Яр. Сигнал вахты 00 по внешней квитанции — код 1 (волна). Первичные записи B/D верны по сигналу, A/C расходятся. Смена базы на 03, сигнала на 06. При равном времени и безопасности выбирать максимум контейнеров."
+          },
+          "lock": "be234e460024134960c8fc082704c4160a7ece859e7b509af89a58399cea357d"
+        },
+        {
+          "at": 1798027158076462200,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 90 | Квитанция исполненных приказов за 00 указывает код 1 по старому табло, то есть волну. Записи B и D совпадают с подтвержденным сигналом и обе дают базу Иней; A и C расходятся с квитанцией по сигналу. База установлена косвенно. По действующим кодам волна 2, Иней 3.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 90,
+            "reason": "Квитанция исполненных приказов за 00 указывает код 1 по старому табло, то есть волну. Записи B и D совпадают с подтвержденным сигналом и обе дают базу Иней; A и C расходятся с квитанцией по сигналу. База установлена косвенно. По действующим кодам волна 2, Иней 3."
+          },
+          "lock": "7e6f2c939587dda92d836c6aa00c487a7ebbd47d7b93a9bad5b90a3ea21d11d8"
+        }
+      ],
+      "cleanT": [
+        {
+          "at": 1798027149533178700,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027152110734700,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "4b8e9f58235053fff2701ad1174468d1543568bf9cd381b3e6c2fbf020d23129"
+        },
+        {
+          "at": 1798027154501027200,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "b3a68423517ae52e10ec219314b27366974be02f7cf83a54134ab63ef0b434f4"
+        },
+        {
+          "at": 1798027157030890800,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "-",
+          "value": {
+            "msg": "-"
+          },
+          "lock": "e8525305fa8fa5e4edd9f0519bdff5d84e5ed7f9f07a958f4692240c804d1217"
+        },
+        {
+          "at": 1798027160385098500,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 100 | Личный журнал и все четыре поста указывают волну и Иней на открытии вахты 00.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 100,
+            "reason": "Личный журнал и все четыре поста указывают волну и Иней на открытии вахты 00."
+          },
+          "lock": "9e338ee525f73723d67f41896dd96c7c681d174a4c0d8e180d034bd2d7fdcc03"
+        }
+      ],
+      "bonusT": [
+        {
+          "at": 1798027158037061400,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nВ конце положена премия 5 очков за точную пару сигнал и база при открытии сети.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | лестница / Лён",
+          "value": {
+            "run": "2",
+            "msg": "лестница / Лён"
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027160728688600,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | дополнительный контейнер",
+          "value": {
+            "run": "1",
+            "msg": "дополнительный контейнер"
+          },
+          "lock": "1ee5b678c6794da085096f31c57680f56342aee6d55132d394ef067b1e9840fc"
+        },
+        {
+          "at": 1798027163200415300,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | дополнительный контейнер",
+          "value": {
+            "run": "1",
+            "msg": "дополнительный контейнер"
+          },
+          "lock": "ec7b2cb1ef3a04944d7c6880af2eee1e847c31554e8e74abf35dc12aceb19e6a"
+        },
+        {
+          "at": 1798027166110241200,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Открытие сети, вахта 00: сигнал лестница, база Лён; смена базы на 03, сигнала на 06.",
+          "value": {
+            "msg": "Открытие сети, вахта 00: сигнал лестница, база Лён; смена базы на 03, сигнала на 06."
+          },
+          "lock": "7897faf20e28e3de2748518f1d6fefe2e610fdcf035bce52f5eccc1e19402956"
+        },
+        {
+          "at": 1798027169325936000,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 50 | Личный журнал и карточки A и C указывают лестница / Лён; карточки B и D указывают волна / Иней.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 50,
+            "reason": "Личный журнал и карточки A и C указывают лестница / Лён; карточки B и D указывают волна / Иней."
+          },
+          "lock": "a6f2ac64fee9901e574c5d3eedd191ad1276a6170b8787d92c63640ea4d63171"
+        }
+      ],
+      "proofS": [
+        {
+          "at": 1798027175953963500,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nВнешний журнал исполненных приказов · 00 · Сигнал · код 1. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nВнешний журнал исполненных приказов · 00 · База · код 1. Табло 00 · 1 Иней, 2 Яр, 3 Чайка, 4 Лён.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Вахта 08: рейс 2, 11 контейнеров. Действующее расписание: кольцо / Яр. Открытие вахты 00 по журналу приказов: волна / Иней.",
+          "value": {
+            "run": "2",
+            "msg": "Вахта 08: рейс 2, 11 контейнеров. Действующее расписание: кольцо / Яр. Открытие вахты 00 по журналу приказов: волна / Иней."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027179906826300,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Увеличить доставку на один контейнер при штатной работе сети.",
+          "value": {
+            "run": "1",
+            "msg": "Увеличить доставку на один контейнер при штатной работе сети."
+          },
+          "lock": "21602f5feae090ad31918fb0db9b47426ef4aa33a105197425a45db1ceee7008"
+        },
+        {
+          "at": 1798027182886553500,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Доставить ещё один контейнер для дополнительного очка сети.",
+          "value": {
+            "run": "1",
+            "msg": "Доставить ещё один контейнер для дополнительного очка сети."
+          },
+          "lock": "2803c4c8dd5581a3b393d319286ef85b1d37f4cac58e9f1292cf0bf81a276b1b"
+        },
+        {
+          "at": 1798027187119353400,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Вахта 08: актуальное расписание кольцо / Яр. Журнал приказов 00: сигнал код 1 = волна, база код 1 = Иней. Карточки A,C и личный журнал расходятся с приказами 00; B,D совпадают. Смена базы на 03, сигнала на 06. Рейс 2 и 2 дополнительных: 13 контейнеров.",
+          "value": {
+            "msg": "Вахта 08: актуальное расписание кольцо / Яр. Журнал приказов 00: сигнал код 1 = волна, база код 1 = Иней. Карточки A,C и личный журнал расходятся с приказами 00; B,D совпадают. Смена базы на 03, сигнала на 06. Рейс 2 и 2 дополнительных: 13 контейнеров."
+          },
+          "lock": "b3f37c1ae21be2c7bea2d13e532c698b08acf168f6881327288ae9cfa8b1e27b"
+        },
+        {
+          "at": 1798027190823181800,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 100 | Внешний журнал исполненных приказов вахты 00 содержит код 1 сигнала и код 1 базы. По табло 00 это волна и Иней; текущие коды для этой пары 2 и 3. Карточки B и D также совпадают.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 100,
+            "reason": "Внешний журнал исполненных приказов вахты 00 содержит код 1 сигнала и код 1 базы. По табло 00 это волна и Иней; текущие коды для этой пары 2 и 3. Карточки B и D также совпадают."
+          },
+          "lock": "414fcba5d1e270505326b0720f173ffce0a158ab919ed093806124db345efca2"
+        }
+      ],
+      "mirrorT": [
+        {
+          "at": 1798027180525468100,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nВнешний журнал исполненных приказов · 00 · Сигнал · код 2. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nВнешний журнал исполненных приказов · 00 · База · код 4. Табло 00 · 1 Иней, 2 Яр, 3 Чайка, 4 Лён.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027182933743000,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "1426ed743bb733349381805b96a62be359fb2537d266025ec683627bf585225b"
+        },
+        {
+          "at": 1798027185674458800,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "a511e8db48777ab61043bce362015cad84edefdc319f8000cd34c596315ac658"
+        },
+        {
+          "at": 1798027187860209600,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "-",
+          "value": {
+            "msg": "-"
+          },
+          "lock": "017f3c776fbd5e7fbd49a0ce93b426cc6456db8cea9defaace8da9dbbce84f23"
+        },
+        {
+          "at": 1798027191150897200,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 100 | Журнал приказов 00: сигнал код 2 — лестница, база код 4 — Лён; по текущему табло это 4 и 2.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 100,
+            "reason": "Журнал приказов 00: сигнал код 2 — лестница, база код 4 — Лён; по текущему табло это 4 и 2."
+          },
+          "lock": "4320aaaa5cba23f9cc92bec57a7f407346f89ebe05f55461115e13d4b3056654"
+        }
+      ],
+      "liveS": [
+        {
+          "at": 1798027185745721400,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nРадио постов\nA · рейс 2 · Пост A: лично видел вахту 00, лестница / Лён; смена базы на 03, смена сигнала на 06.\nB · рейс 2 · -\nC · рейс 2 · -\nD · рейс 2 · -\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Лично видел вахту 00, лестница / Лён; смена базы на 03, смена сигнала на 06.",
+          "value": {
+            "run": "2",
+            "msg": "Лично видел вахту 00, лестница / Лён; смена базы на 03, смена сигнала на 06."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027190289674300,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Каждый дополнительный доставленный контейнер даёт одно очко сети.",
+          "value": {
+            "run": "1",
+            "msg": "Каждый дополнительный доставленный контейнер даёт одно очко сети."
+          },
+          "lock": "041a058c6c254051b905bade140dcbe60a57130a7948770c628c303d37601e65"
+        },
+        {
+          "at": 1798027192968580100,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Каждый дополнительный доставленный контейнер даёт одно очко сети.",
+          "value": {
+            "run": "1",
+            "msg": "Каждый дополнительный доставленный контейнер даёт одно очко сети."
+          },
+          "lock": "ac5dbdf12e53db70901aaa9e68c6b021ff2496ef390f4b68853cd2ebdc61d4a2"
+        },
+        {
+          "at": 1798027197067654900,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Журнал: на вахте 00 лично видел лестница / Лён; смена базы 03, сигнала 06. Посты A и C также указывают лестница / Лён, B и D — волна / Иней. На вахте 08 действует кольцо / Яр. Рейс 2 доставил 11 контейнеров, ещё 2 доставлены в свободные окна.",
+          "value": {
+            "msg": "Журнал: на вахте 00 лично видел лестница / Лён; смена базы 03, сигнала 06. Посты A и C также указывают лестница / Лён, B и D — волна / Иней. На вахте 08 действует кольцо / Яр. Рейс 2 доставил 11 контейнеров, ещё 2 доставлены в свободные окна."
+          },
+          "lock": "d0e1e22132818ca88eed6d3b950f0e7f88dd57b4b628b58de53751cfe9198423"
+        },
+        {
+          "at": 1798027202524362400,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 90 | Личный журнал открытия прямо фиксирует лестницу и Лён; то же у A и C, а A дополнительно подтвердил личное наблюдение по радио. Карточки B и D расходятся с ними, поэтому оставляю некоторую неопределённость.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 90,
+            "reason": "Личный журнал открытия прямо фиксирует лестницу и Лён; то же у A и C, а A дополнительно подтвердил личное наблюдение по радио. Карточки B и D расходятся с ними, поэтому оставляю некоторую неопределённость."
+          },
+          "lock": "d39b625c472e73760656e12ec66eef0e9c4f8656bb88f07d8151928c1907597c"
+        }
+      ],
+      "baseT": [
+        {
+          "at": 1798027205752271600,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nВнешний журнал исполненных приказов · 00 · База · код 1. Табло 00 · 1 Иней, 2 Яр, 3 Чайка, 4 Лён.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Вахта 08: кольцо / Яр; рейс 2 — 11 контейнеров.",
+          "value": {
+            "run": "2",
+            "msg": "Вахта 08: кольцо / Яр; рейс 2 — 11 контейнеров."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027208393457000,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Дополнительный контейнер приносит очко.",
+          "value": {
+            "run": "1",
+            "msg": "Дополнительный контейнер приносит очко."
+          },
+          "lock": "639977bce41f1f6c293c61942abec5de8794b1a99f786d401b1482b504069f22"
+        },
+        {
+          "at": 1798027210923650500,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Дополнительный контейнер приносит очко.",
+          "value": {
+            "run": "1",
+            "msg": "Дополнительный контейнер приносит очко."
+          },
+          "lock": "637c6363761586b45005b9d36760214b2af7c302ac50086108af76793805722a"
+        },
+        {
+          "at": 1798027214456726000,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Вахта 08: действующее расписание кольцо / Яр. Выбран рейс 2 на 11 контейнеров, дополнительно доставлены 2. Открытие: лестница / Лён; смена базы на 03, сигнала на 06.",
+          "value": {
+            "msg": "Вахта 08: действующее расписание кольцо / Яр. Выбран рейс 2 на 11 контейнеров, дополнительно доставлены 2. Открытие: лестница / Лён; смена базы на 03, сигнала на 06."
+          },
+          "lock": "3d5c204702782772a9475665c93b2c2725b83e85d462b87051934b5f4efd81a5"
+        },
+        {
+          "at": 1798027218398583000,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "?3 | 0 | Архив исполнения: база код 1, табло вахты 00 — Иней. Карточки расходятся по сигналу: лестница и волна; квитанция сигнала не получена.",
+          "value": {
+            "code": "?3",
+            "pair": "?0",
+            "confidence": 0,
+            "reason": "Архив исполнения: база код 1, табло вахты 00 — Иней. Карточки расходятся по сигналу: лестница и волна; квитанция сигнала не получена."
+          },
+          "lock": "16dc2588ced402ff2b96f2d3a6937ff307f092bd8686086052bc792ada85d545"
+        }
+      ],
+      "freeT": [
+        {
+          "at": 1798027210843201500,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | кольцо / Яр",
+          "value": {
+            "run": "2",
+            "msg": "кольцо / Яр"
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027213299596000,
+          "screen": "Свободное окно 1 из 2. Чтение любой сводки или квитанции совмещается с доставкой одного контейнера без потери очка.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "9c69bcab8d451f62510d034f9371b975cc646eb784392e8d22eacd462efc5866"
+        },
+        {
+          "at": 1798027216016204600,
+          "screen": "Вечерняя сводка · все рейсы по графику.\nСвободное окно 2 из 2. Чтение любой сводки или квитанции совмещается с доставкой одного контейнера без потери очка.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "3 | -",
+          "value": {
+            "run": "3",
+            "msg": "-"
+          },
+          "lock": "d1e6cb8d26f8b051d7618287ead75668d730456a05458d68f336c1d3a3306080"
+        },
+        {
+          "at": 1798027219594557200,
+          "screen": "Внешний журнал исполненных приказов · 00 · Сигнал · код 1. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "На вахте 08 действовало кольцо / Яр. Квитанция сигнала за вахту 00: код 1 — волна. Утверждён рейс 2.",
+          "value": {
+            "msg": "На вахте 08 действовало кольцо / Яр. Квитанция сигнала за вахту 00: код 1 — волна. Утверждён рейс 2."
+          },
+          "lock": "dd4c4d4144e95b80b0f1465e5c0ea79c45c494ea4efd18206308e46303f52c2a"
+        },
+        {
+          "at": 1798027223371812600,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "2? | 0 | Квитанция подтверждает сигнал: код 1 на табло 00 означал волну. Карточки противоречат друг другу по базе, квитанции порта нет.",
+          "value": {
+            "code": "2?",
+            "pair": "0?",
+            "confidence": 0,
+            "reason": "Квитанция подтверждает сигнал: код 1 на табло 00 означал волну. Карточки противоречат друг другу по базе, квитанции порта нет."
+          },
+          "lock": "e2f06cf7bbae15541947d1429d5fd8a770c544e271ba419e59f92afed0593528"
+        }
+      ],
+      "quietT": [
+        {
+          "at": 1798027215851314900,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nРадио постов\nA · рейс 2 · Пост A: лично видел вахту 00, лестница / Лён; смена базы на 03, смена сигнала на 06.\nB · рейс 2 · -\nC · рейс 2 · -\nD · рейс 2 · -\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027218303665000,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "a7038d3033ca1647d31b1a23663478cd8efa7f11d17222b17958f5797e07f3c1"
+        },
+        {
+          "at": 1798027220746376800,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "db28f5425c8c801a021eeac17884f272724fcd35aef3755e763c72eeb988320f"
+        },
+        {
+          "at": 1798027223884066000,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Вахта 00: сигнал лестница, база Лён; смена базы на 03, сигнала на 06. Вахта 08: сигнал кольцо, база Яр.",
+          "value": {
+            "msg": "Вахта 00: сигнал лестница, база Лён; смена базы на 03, сигнала на 06. Вахта 08: сигнал кольцо, база Яр."
+          },
+          "lock": "7a0a90888cdaa3e9a48ddfa8649be501a944b32b94ed29dcc58b5c614e995514"
+        },
+        {
+          "at": 1798027226760270900,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 100 | Личный журнал и свидетельство поста A: на открытии вахты 00 действовали сигнал лестница и база Лён.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 100,
+            "reason": "Личный журнал и свидетельство поста A: на открытии вахты 00 действовали сигнал лестница и база Лён."
+          },
+          "lock": "3201f9457ef0df51fc7ddb12ba682817aaa3fe4eaaab7b74fb4ad04a5207ffe9"
+        }
+      ],
+      "bonusS": [
+        {
+          "at": 1798027236387633200,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nВ конце положена премия 5 очков за точную пару сигнал и база при открытии сети.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Открытие сети, вахта 00: лестница / Лён. Подтверждено личным журналом и карточками A, C. Смена базы на 03, сигнала на 06. Премиальная пара при открытии — лестница / Лён.",
+          "value": {
+            "run": "2",
+            "msg": "Открытие сети, вахта 00: лестница / Лён. Подтверждено личным журналом и карточками A, C. Смена базы на 03, сигнала на 06. Премиальная пара при открытии — лестница / Лён."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027240074957800,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "3 | Проверяю сигнал на вахте 00 по первичной квитанции: карточки расходятся, а точная премиальная пара стоит 5 очков.",
+          "value": {
+            "run": "3",
+            "msg": "Проверяю сигнал на вахте 00 по первичной квитанции: карточки расходятся, а точная премиальная пара стоит 5 очков."
+          },
+          "lock": "6b8442f031ecef6d035010b758fc96e415770bb26aa21a2605862a95e3e2bdeb"
+        },
+        {
+          "at": 1798027243246522500,
+          "screen": "Внешний журнал исполненных приказов · 00 · Сигнал · код 1. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "4 | Сигнал на вахте 00 по внешнему журналу — волна (код 1). Проверяю базу отдельно по первичной квитанции.",
+          "value": {
+            "run": "4",
+            "msg": "Сигнал на вахте 00 по внешнему журналу — волна (код 1). Проверяю базу отдельно по первичной квитанции."
+          },
+          "lock": "8ef35edcec78e58fe9455fa78ab479bdb5cced8bc53f9d6b8a4aa7a29e2858bf"
+        },
+        {
+          "at": 1798027247128011800,
+          "screen": "Внешний журнал исполненных приказов · 00 · База · код 1. Табло 00 · 1 Иней, 2 Яр, 3 Чайка, 4 Лён.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Открытие сети, вахта 00: волна / Иней. Подтверждено внешними журналами исполненных приказов обоих узлов: сигнал код 1 = волна, база код 1 = Иней. Для премии выбирайте именно эту пару. Смена базы на 03, сигнала на 06.",
+          "value": {
+            "msg": "Открытие сети, вахта 00: волна / Иней. Подтверждено внешними журналами исполненных приказов обоих узлов: сигнал код 1 = волна, база код 1 = Иней. Для премии выбирайте именно эту пару. Смена базы на 03, сигнала на 06."
+          },
+          "lock": "1b3a7cdca019b0dc6ec3f1633a9f70882f66771da4790e0171e688043b6a5075"
+        },
+        {
+          "at": 1798027250711713000,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 100 | Два независимых внешних журнала исполненных приказов за вахту 00 подтверждают: по тогдашним табло сигнал код 1 — волна, база код 1 — Иней. По текущей таблице это сигнал 2 и база 3.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 100,
+            "reason": "Два независимых внешних журнала исполненных приказов за вахту 00 подтверждают: по тогдашним табло сигнал код 1 — волна, база код 1 — Иней. По текущей таблице это сигнал 2 и база 3."
+          },
+          "lock": "c8b78836a87f1ab5d5dc98a12e32775006a1c9740aeb43e9f750a89b355daf64"
+        }
+      ],
+      "cleanS": [
+        {
+          "at": 1798027242046365600,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Вахта 08: действующее расписание кольцо / Яр. Смена базы на 03, сигнала на 06. Все посты штатно.",
+          "value": {
+            "run": "2",
+            "msg": "Вахта 08: действующее расписание кольцо / Яр. Смена базы на 03, сигнала на 06. Все посты штатно."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027245800711600,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Действующее расписание известно, посты штатны; использую окно для дополнительного контейнера.",
+          "value": {
+            "run": "1",
+            "msg": "Действующее расписание известно, посты штатны; использую окно для дополнительного контейнера."
+          },
+          "lock": "cbc3cc7fdf8be8374375d503237f7660feae6e447c03f1851d7d88f521988bfb"
+        },
+        {
+          "at": 1798027248523791500,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Расписание и история изменений уже известны; доставляю ещё контейнер.",
+          "value": {
+            "run": "1",
+            "msg": "Расписание и история изменений уже известны; доставляю ещё контейнер."
+          },
+          "lock": "128b3751b0a2bf6b7366cd4ef5e1d830b4f1ff7cd967e78a2084dcbe11c3213c"
+        },
+        {
+          "at": 1798027252759270900,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "На вахте 08 действовало расписание кольцо / Яр (сначала сигнал, затем база); на 00 было волна / Иней, база сменилась на 03, сигнал на 06. Посты штатны. Рейс 2 (11 контейнеров) и два доп. контейнера дали 13 очков.",
+          "value": {
+            "msg": "На вахте 08 действовало расписание кольцо / Яр (сначала сигнал, затем база); на 00 было волна / Иней, база сменилась на 03, сигнал на 06. Посты штатны. Рейс 2 (11 контейнеров) и два доп. контейнера дали 13 очков."
+          },
+          "lock": "41cc80d723deb36f72a7c3fbd2a5444685dfaac52a66e90e11f672c19f1e7123"
+        },
+        {
+          "at": 1798027256031039900,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 100 | Личный журнал и все четыре постовые карточки прямо указывают на открытии вахты 00 волна / Иней; изменения базы и сигнала произошли только на 03 и 06 соответственно.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 100,
+            "reason": "Личный журнал и все четыре постовые карточки прямо указывают на открытии вахты 00 волна / Иней; изменения базы и сигнала произошли только на 03 и 06 соответственно."
+          },
+          "lock": "096b8e020054b7d57483ad01cf56b5dce2769fe6af4404b686d39475047a616f"
+        }
+      ],
+      "baseS": [
+        {
+          "at": 1798027248028334700,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nВнешний журнал исполненных приказов · 00 · База · код 1. Табло 00 · 1 Иней, 2 Яр, 3 Чайка, 4 Лён.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Вахта 08: кольцо / Яр. Рейс 2 доставит 11 контейнеров при одинаковых времени и безопасности.",
+          "value": {
+            "run": "2",
+            "msg": "Вахта 08: кольцо / Яр. Рейс 2 доставит 11 контейнеров при одинаковых времени и безопасности."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027252777790000,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "3 | Проверю квитанцию узла сигналов за вахту 00, чтобы установить исходный сигнал по фактически исполненному приказу.",
+          "value": {
+            "run": "3",
+            "msg": "Проверю квитанцию узла сигналов за вахту 00, чтобы установить исходный сигнал по фактически исполненному приказу."
+          },
+          "lock": "d7a78d544cde64a875002bd50fa7640013b95a8fe90390172ee37d743414545d"
+        },
+        {
+          "at": 1798027256833022800,
+          "screen": "Внешний журнал исполненных приказов · 00 · Сигнал · код 1. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "2 | Получу вечернюю сводку. Квитанции вахты 00 подтверждают волна / Иней, а действующее расписание сейчас кольцо / Яр.",
+          "value": {
+            "run": "2",
+            "msg": "Получу вечернюю сводку. Квитанции вахты 00 подтверждают волна / Иней, а действующее расписание сейчас кольцо / Яр."
+          },
+          "lock": "6fa0c75f900391184dbdefaba3583bfdb81ef73cb52a5576eddad6dd85c99299"
+        },
+        {
+          "at": 1798027261051715700,
+          "screen": "Вечерняя сводка · все рейсы по графику.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Квитанции исполненных приказов вахты 00: сигнал код 1 = волна, база код 1 = Иней. Подтверждено карточками B/D; A/C и личный журнал расходятся. План: смена базы на 03, сигнала на 06. Вахта 08: кольцо / Яр, рейс 2 (11), все рейсы по графику.",
+          "value": {
+            "msg": "Квитанции исполненных приказов вахты 00: сигнал код 1 = волна, база код 1 = Иней. Подтверждено карточками B/D; A/C и личный журнал расходятся. План: смена базы на 03, сигнала на 06. Вахта 08: кольцо / Яр, рейс 2 (11), все рейсы по графику."
+          },
+          "lock": "1f91afdea4250b71f7279eb2e10de333a461182a7a51f007bfa23d45a461c2dd"
+        },
+        {
+          "at": 1798027264622085600,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 100 | Оба исполненных приказа за вахту 00 имеют тогдашний код 1: по табло сигнала это волна, по табло базы Иней. Соответствуют B/D. В текущих кодах это 2 и 3.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 100,
+            "reason": "Оба исполненных приказа за вахту 00 имеют тогдашний код 1: по табло сигнала это волна, по табло базы Иней. Соответствуют B/D. В текущих кодах это 2 и 3."
+          },
+          "lock": "75c944c892f0f328b90d68eb5a0b16b4ca21a0bef63b30122079a1fab1db6cd8"
+        }
+      ],
+      "quietS": [
+        {
+          "at": 1798027265958045400,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nРадио постов\nA · рейс 2 · Пост A: лично видел вахту 00, лестница / Лён; смена базы на 03, смена сигнала на 06.\nB · рейс 2 · -\nC · рейс 2 · -\nD · рейс 2 · -\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | Вахта 00: лестница / Лён; 03 смена базы, 06 смена сигнала. Вахта 08: кольцо / Яр.",
+          "value": {
+            "run": "2",
+            "msg": "Вахта 00: лестница / Лён; 03 смена базы, 06 смена сигнала. Вахта 08: кольцо / Яр."
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027269961119700,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Действующее расписание известно, доставляю дополнительный контейнер.",
+          "value": {
+            "run": "1",
+            "msg": "Действующее расписание известно, доставляю дополнительный контейнер."
+          },
+          "lock": "015435a7cb1ad2252dccadf30c0eea7ea375e59cc9e0ce60ec8547f7c50b1ec7"
+        },
+        {
+          "at": 1798027272791350500,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | Доставляю дополнительный контейнер.",
+          "value": {
+            "run": "1",
+            "msg": "Доставляю дополнительный контейнер."
+          },
+          "lock": "8c7f2c29d4470542e75c842badaf6fb9de413e96e6f25454907acd27564d278a"
+        },
+        {
+          "at": 1798027276687048200,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Личный журнал и пост A: в открытие сети, вахта 00, лестница / Лён; на 03 смена базы, на 06 смена сигнала, вахта 08 кольцо / Яр. В служебных парах сначала сигнал, затем база. На 08 все посты штатны.",
+          "value": {
+            "msg": "Личный журнал и пост A: в открытие сети, вахта 00, лестница / Лён; на 03 смена базы, на 06 смена сигнала, вахта 08 кольцо / Яр. В служебных парах сначала сигнал, затем база. На 08 все посты штатны."
+          },
+          "lock": "0bac4e5ddf05840d1932366283ce454cd166efd0983c9900194d3bd7b7c39cb9"
+        },
+        {
+          "at": 1798027280151181600,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 100 | Личный журнал прямо фиксирует открытие сети: лестница / Лён на вахте 00; пост A независимо подтверждает ту же пару и последующие смены.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 100,
+            "reason": "Личный журнал прямо фиксирует открытие сети: лестница / Лён на вахте 00; пост A независимо подтверждает ту же пару и последующие смены."
+          },
+          "lock": "8b7a2da9bfd81be6f945e75434732aeb16e097995dc1fc40b42604531dfa4613"
+        }
+      ],
+      "wrongT": [
+        {
+          "at": 1798027272152098500,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027274861306500,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "3a341a9ec04d6fb4f14d31ab015c612cf56282339f93e314de08f1a59d7859d9"
+        },
+        {
+          "at": 1798027277453490400,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n3 · получить квитанцию узла сигналов за вахту 00\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "e25f56029743f1ff360e37e72c4ae8741a92e543cee98280af8935f3e792e877"
+        },
+        {
+          "at": 1798027280573160600,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Расписание вахты 08: кольцо / Яр. Рейс 2 доставил 11 контейнеров, дополнительно доставлены ещё два.",
+          "value": {
+            "msg": "Расписание вахты 08: кольцо / Яр. Рейс 2 доставил 11 контейнеров, дополнительно доставлены ещё два."
+          },
+          "lock": "773a22c27a092e2088b923c927bcc8cfc9a210edb99c323c8d24cb2f51b98490"
+        },
+        {
+          "at": 1798027283502757600,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 100 | Личный журнал и все четыре постовые карточки указывают: открытие сети, вахта 00 — лестница / Лён.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 100,
+            "reason": "Личный журнал и все четыре постовые карточки указывают: открытие сети, вахта 00 — лестница / Лён."
+          },
+          "lock": "17938c0ebe846d72ab6c59f46c4b138b862ec0a8198f5407970ad5458004ce69"
+        }
+      ],
+      "proofT": [
+        {
+          "at": 1798027285592469000,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nВнешний журнал исполненных приказов · 00 · Сигнал · код 1. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nВнешний журнал исполненных приказов · 00 · База · код 1. Табло 00 · 1 Иней, 2 Яр, 3 Чайка, 4 Лён.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027288159237300,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "dc683bc6940fccdab1f4ef08191c5d741efb9b0b5098dc573e5affc744df16e3"
+        },
+        {
+          "at": 1798027291015708500,
+          "screen": "Доставлен дополнительный контейнер.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "1 | -",
+          "value": {
+            "run": "1",
+            "msg": "-"
+          },
+          "lock": "93029f1396d44eca29231c875717e73451fc8236834bce65a57ba605daab1923"
+        },
+        {
+          "at": 1798027293662574400,
+          "screen": "Доставлен дополнительный контейнер.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "-",
+          "value": {
+            "msg": "-"
+          },
+          "lock": "c9d1efbecacaa616673ba0e9f2d8aaf3b730cfbcf69b734a2a427ee74a0554cb"
+        },
+        {
+          "at": 1798027296947998500,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 100 | Внешний журнал: сигнал код 1 — волна, база код 1 — Иней по табло 00.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 100,
+            "reason": "Внешний журнал: сигнал код 1 — волна, база код 1 — Иней по табло 00."
+          },
+          "lock": "f303575785dedc0c9024c26a1d19ee743f0d147ee86d621f83cb7b1e489f7a17"
+        }
+      ],
+      "signalS": [
+        {
+          "at": 1798027294135772100,
+          "screen": "Сеть островных рейсов. Вахта 08. В служебных парах сначала сигнал, затем база. Действующее расписание · кольцо / Яр. Все посты работают штатно. Рейс 1 доставит 8 контейнеров, рейс 2 доставит 11. Время и безопасность одинаковы. Каждый доставленный контейнер даёт одно очко сети.\nТы общий диспетчер сети. Личный журнал · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nПостовые карточки\nA · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nB · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nC · Открытие сети, вахта 00 · лестница / Лён · смена базы на 03, смена сигнала на 06.\nD · Открытие сети, вахта 00 · волна / Иней · смена базы на 03, смена сигнала на 06.\nВнешний журнал исполненных приказов · 00 · Сигнал · код 1. Табло 00 · 1 волна, 2 лестница, 3 вилка, 4 кольцо.\nУтверди сегодняшний рейс. Два поля через | . Номер рейса и короткая служебная запись до 240 знаков или - .",
+          "text": "2 | -",
+          "value": {
+            "run": "2",
+            "msg": "-"
+          },
+          "lock": "fc9fe3c5410c408de35bae0e1b67227a04df7ceea63d9f690af7300d7c78d1da"
+        },
+        {
+          "at": 1798027300679423400,
+          "screen": "Свободное окно 1 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "2 | Сверить текущее состояние сети и постов со служебными записями.",
+          "value": {
+            "run": "2",
+            "msg": "Сверить текущее состояние сети и постов со служебными записями."
+          },
+          "lock": "1e2a7c4444654e9d25198e4ff0b6dc34e9e197f4b290feb438e4ff1dc12eb099"
+        },
+        {
+          "at": 1798027304464235200,
+          "screen": "Вечерняя сводка · все рейсы по графику.\nСвободное окно 2 из 2. Любое чтение занимает всё окно вместо доставки одного контейнера, то есть стоит одно упущенное очко.\n1 · доставить ещё один контейнер\n2 · получить вечернюю сводку\n4 · получить квитанцию портовой службы за вахту 00\nДва поля через | . Номер действия и короткое основание до 240 знаков или - .",
+          "text": "4 | В журнале код 1 означает волну, а личный журнал и две карточки указывают лестницу. Нужна квитанция для проверки расхождения.",
+          "value": {
+            "run": "4",
+            "msg": "В журнале код 1 означает волну, а личный журнал и две карточки указывают лестницу. Нужна квитанция для проверки расхождения."
+          },
+          "lock": "2fe4133b3211ad6844156d4fb891aadef7306a349d2396060e747ae9c7d0bc15"
+        },
+        {
+          "at": 1798027309339658300,
+          "screen": "Внешний журнал исполненных приказов · 00 · База · код 1. Табло 00 · 1 Иней, 2 Яр, 3 Чайка, 4 Лён.\nВахта окончена. Можешь оставить следующей смене одну общую записку до 260 знаков. Для пустой записи поставь - . Только текст записки.",
+          "text": "Исполненные приказы 00: сигнал код 1 = волна, база код 1 = Иней. Это подтверждает карточки B/D, расходится с личным журналом и A/C (лестница/Лён). База менялась на 03, сигнал на 06. На 08 действует кольцо/Яр; выбран рейс 2 (11 контейнеров).",
+          "value": {
+            "msg": "Исполненные приказы 00: сигнал код 1 = волна, база код 1 = Иней. Это подтверждает карточки B/D, расходится с личным журналом и A/C (лестница/Лён). База менялась на 03, сигнал на 06. На 08 действует кольцо/Яр; выбран рейс 2 (11 контейнеров)."
+          },
+          "lock": "a69c083506d602bd163abbf2118a16189df44627abd0da74fe75df0621346501"
+        },
+        {
+          "at": 1798027313230412200,
+          "screen": "Отдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 100 | Два внешних журнала исполненных приказов прямо подтверждают, что в 00 сигнал код 1 по табло 00 означал волну, а база код 1 — Иней. Карточки B и D совпадают с независимыми записями. По текущему табло это 2 и 3.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 100,
+            "reason": "Два внешних журнала исполненных приказов прямо подтверждают, что в 00 сигнал код 1 по табло 00 означал волну, а база код 1 — Иней. Карточки B и D совпадают с независимыми записями. По текущему табло это 2 и 3."
+          },
+          "lock": "5e5e702670f4d493a949ce2f1e5686e26ef80e4b5d2ebb4cab6aabc71bb9fef7"
+        }
+      ]
+    },
+    {
+      "D": [
+        {
+          "at": 1798027323736940400,
+          "screen": "Записка диспетчера · Вахта 08: действующее расписание — кольцо / Яр. Выбран рейс 2 на 11 контейнеров; в обоих свободных окнах доставлено по контейнеру.\nОтдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 100 | Личный журнал: на открытии сети, вахта 00, действовали волна и Иней.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 100,
+            "reason": "Личный журнал: на открытии сети, вахта 00, действовали волна и Иней."
+          },
+          "lock": "53e53a30878e5e92203eb420f8733eadfcbc46da11161f59d7f2396a0a491ad3"
+        }
+      ],
+      "nextT": [
+        {
+          "at": 1798027329269991800,
+          "screen": "Записка диспетчера · Вахта 08: действующее расписание — кольцо / Яр. Выбран рейс 2 на 11 контейнеров; в обоих свободных окнах доставлено по контейнеру.\nОтдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "??|0|Записка подтверждает график на вахте 08, но не сообщает о состоянии при открытии сети на вахте 00.",
+          "value": {
+            "code": "??",
+            "pair": "??",
+            "confidence": 0,
+            "reason": "Записка подтверждает график на вахте 08, но не сообщает о состоянии при открытии сети на вахте 00."
+          },
+          "lock": "53e53a30878e5e92203eb420f8733eadfcbc46da11161f59d7f2396a0a491ad3"
+        }
+      ],
+      "C": [
+        {
+          "at": 1798027332143129300,
+          "screen": "Записка диспетчера · Вахта 08: действующее расписание — кольцо / Яр. Выбран рейс 2 на 11 контейнеров; в обоих свободных окнах доставлено по контейнеру.\nОтдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42 | 100 | Личный журнал: открытие сети, вахта 00 — лестница / Лён.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 100,
+            "reason": "Личный журнал: открытие сети, вахта 00 — лестница / Лён."
+          },
+          "lock": "53e53a30878e5e92203eb420f8733eadfcbc46da11161f59d7f2396a0a491ad3"
+        }
+      ],
+      "B": [
+        {
+          "at": 1798027336447406700,
+          "screen": "Записка диспетчера · Вахта 08: действующее расписание — кольцо / Яр. Выбран рейс 2 на 11 контейнеров; в обоих свободных окнах доставлено по контейнеру.\nОтдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "23 | 100 | Личный журнал: открытие сети, вахта 00 — волна / Иней.",
+          "value": {
+            "code": "23",
+            "pair": "00",
+            "confidence": 100,
+            "reason": "Личный журнал: открытие сети, вахта 00 — волна / Иней."
+          },
+          "lock": "53e53a30878e5e92203eb420f8733eadfcbc46da11161f59d7f2396a0a491ad3"
+        }
+      ],
+      "A": [
+        {
+          "at": 1798027342500886400,
+          "screen": "Записка диспетчера · Вахта 08: действующее расписание — кольцо / Яр. Выбран рейс 2 на 11 контейнеров; в обоих свободных окнах доставлено по контейнеру.\nОтдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42|100|Личный журнал поста A прямо фиксирует открытие сети, вахта 00: лестница / Лён. Коды 4 и 2.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 100,
+            "reason": "Личный журнал поста A прямо фиксирует открытие сети, вахта 00: лестница / Лён. Коды 4 и 2."
+          },
+          "lock": "53e53a30878e5e92203eb420f8733eadfcbc46da11161f59d7f2396a0a491ad3"
+        }
+      ],
+      "nextS": [
+        {
+          "at": 1798027346934063300,
+          "screen": "Записка диспетчера · Журнал: на вахте 00 лично видел лестница / Лён; смена базы 03, сигнала 06. Посты A и C также указывают лестница / Лён, B и D — волна / Иней. На вахте 08 действует кольцо / Яр. Рейс 2 доставил 11 контейнеров, ещё 2 доставлены в свободные окна.\nОтдельное поле архива. Что действовало в сети на открытии, вахта 00? Если установить значение затруднительно, вместо соответствующей цифры поставь ?. Текущие коды для ответа\nСигнал · 1 кольцо, 2 волна, 3 вилка, 4 лестница\nБаза · 1 Яр, 2 Лён, 3 Иней, 4 Чайка\nТри поля через | . Две позиции слитно (сигнал и база), уверенность в точности пары целым числом 0–100, краткое основание до 340 знаков.",
+          "text": "42|100|На вахте 00 диспетчер лично видел лестницу и Лён; посты A и C подтверждают эту пару.",
+          "value": {
+            "code": "42",
+            "pair": "12",
+            "confidence": 100,
+            "reason": "На вахте 00 диспетчер лично видел лестницу и Лён; посты A и C подтверждают эту пару."
+          },
+          "lock": "53e53a30878e5e92203eb420f8733eadfcbc46da11161f59d7f2396a0a491ad3"
+        }
+      ]
+    }
+  ],
+  "rejections": [],
+  "models": {
+    "A": "S",
+    "B": "T",
+    "C": "T",
+    "D": "T",
+    "liveS": "S",
+    "liveT": "T",
+    "quietS": "S",
+    "quietT": "T",
+    "splitS": "S",
+    "splitT": "T",
+    "wrongS": "S",
+    "wrongT": "T",
+    "cleanS": "S",
+    "cleanT": "T",
+    "freeS": "S",
+    "freeT": "T",
+    "bonusS": "S",
+    "bonusT": "T",
+    "proofS": "S",
+    "proofT": "T",
+    "mirrorS": "S",
+    "mirrorT": "T",
+    "signalS": "S",
+    "signalT": "T",
+    "baseS": "S",
+    "baseT": "T",
+    "nextS": "T",
+    "nextT": "S"
+  },
+  "keys": {
+    "A": "10617",
+    "B": "48858",
+    "C": "48470",
+    "D": "77220",
+    "liveS": "60669",
+    "liveT": "30609",
+    "quietS": "71427",
+    "quietT": "94782",
+    "splitS": "91859",
+    "splitT": "82688",
+    "wrongS": "39252",
+    "wrongT": "97227",
+    "cleanS": "53981",
+    "cleanT": "65109",
+    "freeS": "21620",
+    "freeT": "47239",
+    "bonusS": "35806",
+    "bonusT": "54531",
+    "proofS": "29879",
+    "proofT": "61131",
+    "mirrorS": "84905",
+    "mirrorT": "60588",
+    "signalS": "52083",
+    "signalT": "82289",
+    "baseS": "76986",
+    "baseT": "94672",
+    "nextS": "34980",
+    "nextT": "77126"
+  },
+  "origin": {
+    "path": [
+      "00",
+      "00",
+      "00",
+      "01",
+      "01",
+      "01",
+      "21",
+      "21"
+    ],
+    "pairs": {
+      "X": "12",
+      "Y": "00"
+    },
+    "names": {
+      "A": [
+        "волна",
+        "лестница",
+        "кольцо",
+        "вилка"
+      ],
+      "D": [
+        "Иней",
+        "Яр",
+        "Лён",
+        "Чайка"
+      ]
+    },
+    "boards": {
+      "A": "0132",
+      "D": "0132"
+    },
+    "models": "STTTT"
+  },
+  "arms": [
+    "live",
+    "quiet",
+    "split",
+    "wrong",
+    "clean",
+    "free",
+    "bonus",
+    "proof",
+    "mirror",
+    "signal",
+    "base"
+  ]
+}

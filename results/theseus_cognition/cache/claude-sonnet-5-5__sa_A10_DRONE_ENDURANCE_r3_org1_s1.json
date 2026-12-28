@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A10_DRONE_ENDURANCE_r3_org1_s1",
+  "prompt_sha256": "fb2b736c3d68f8be289c42fd2d9058748dfe8bc6400520bf8df96db5df3ed482",
+  "latency_ms": 18565,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1288,
+    "output_tokens": 938,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1288,
+        "output_tokens": 938,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 652
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R1\",\"R2\"]],\"confirmed_roots\":[],\"inferred_root_updates\":{},\"reasoning\":\"R1 and R2 jointly predict unloaded hover endurance 60*600/150=240 min, but OBS_1 measured 180 min, implying capacity/hover=3 h. This determines only the ratio, so neither R1 nor R2 is independently confirmed or uniquely updatable. Under capacity/hover=3 h, adding S1's 50 W lidar load gives 60*3H/(H+50)<180 min for any H>0, so the 180-minute lidar-sortie claims in D1, D2, and D3 conflict with the observation. R3, D4, and D5 are untouched by the observations.\"}"
+}

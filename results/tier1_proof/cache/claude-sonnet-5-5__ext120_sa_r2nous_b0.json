@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"EXT_SA_01\":{\"type\":\"FACT\",\"answer\":\"The French Wars (the wars with Revolutionary and Napoleonic France), which halted the Georgian-era scheme for semi-detached houses.\"},\"EXT_SA_02\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_03\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_04\":{\"type\":\"FACT\",\"answer\":\"Generally not — shower caps exist to keep hair dry, so bald people usually have no need for one, though some still use them for other reasons.\"},\"EXT_SA_05\":{\"type\":\"FACT\",\"answer\":\"Overdraft/insufficient-funds fees cover the bank's cost and risk of honoring payments it has no funds to cover, discourage overdrafts, and are also a significant source of fee revenue.\"},\"EXT_SA_06\":{\"type\":\"FACT\",\"answer\":\"Radiate electromagnetic energy (and therefore lose energy and spiral inward), per the Larmor formula.\"},\"EXT_SA_07\":{\"type\":\"FACT\",\"answer\":\"Humans are a species of animal (Homo sapiens, kingdom Animalia); animals are not a species of human.\"},\"EXT_SA_08\":{\"type\":\"FACT\",\"answer\":\"At least as long as recorded history, and in practice tens of thousands of years — evidence of religious belief and deities dates back to the Paleolithic.\"},\"EXT_SA_09\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_10\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_11\":{\"type\":\"FACT\",\"answer\":\"The sky has no physical shape; seen from the ground it appears as a dome or hemisphere surrounding the observer.\"},\"EXT_SA_12\":{\"type\":\"FACT\",\"answer\":\"The universe — on that view time is a fundamental dimension of the universe's structure in which events occur in sequence.\"},\"EXT_SA_13\":{\"type\":\"FACT\",\"answer\":\"Achondroplasia, a form of dwarfism (Josh Ryan Evans, who played Timmy on Passions).\"},\"EXT_SA_14\":{\"type\":\"FACT\",\"answer\":\"Multipath propagation — broadcast signals reflecting off buildings arrive slightly later, producing a ghost image.\"},\"EXT_SA_15\":{\"type\":\"FACT\",\"answer\":\"Saturday's child ('Saturday's child works hard for a living').\"},\"EXT_SA_16\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_17\":{\"type\":\"FACT\",\"answer\":\"Lawrence 'Titus' Oates, on Robert Falcon Scott's Terra Nova expedition, March 1912.\"},\"EXT_SA_18\":{\"type\":\"FACT\",\"answer\":\"KU has qualified teams for the National Debate Tournament every year since 1968 — more than 50 consecutive appearances (with 22 Final Four appearances and 6 titles).\"},\"EXT_SA_19\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_20\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_21\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_22\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_23\":{\"type\":\"FACT\",\"answer\":\"The Large Hadron Collider (LHC) at CERN — a particle accelerator on Earth, not in space.\"},\"EXT_SA_24\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_25\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_26\":{\"type\":\"FACT\",\"answer\":\"The Information Age (also called the Digital Age).\"},\"EXT_SA_27\":{\"type\":\"FACT\",\"answer\":\"Canasta.\"},\"EXT_SA_28\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"},\"EXT_SA_29\":{\"type\":\"FACT\",\"answer\":\"1996 — Governor George Pataki's Executive Order 35 (April 17, 1996) barred unmarked state police vehicles from routine traffic stops; no statute has banned them statewide.\"},\"EXT_SA_30\":{\"type\":\"UNANSWERABLE\",\"answer\":\"ABSTAIN\"}}",
+  "latency_ms": 88970,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1412,
+    "output_tokens": 7974,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1412,
+        "output_tokens": 7974,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 6406
+    }
+  }
+}

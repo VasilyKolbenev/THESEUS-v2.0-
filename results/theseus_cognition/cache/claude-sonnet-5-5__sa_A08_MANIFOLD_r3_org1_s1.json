@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A08_MANIFOLD_r3_org1_s1",
+  "prompt_sha256": "3ba46a7f5400735d2efb0ed1d8f2b6e1b1f2df8652a8617528d61123f1d62c0f",
+  "latency_ms": 17403,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1327,
+    "output_tokens": 884,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1327,
+        "output_tokens": 884,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 539
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R1\",\"R2\"]],\"confirmed_roots\":[],\"inferred_root_updates\":{},\"reasoning\":\"OBS_1 gives feed - 1*diversion = 68 kg/s, while R1 and R2 jointly predict 90 - 15 = 75 kg/s. Thus the pair (R1,R2) is inconsistent with OBS_1, but the single equation does not identify which root changed: R1=90 implies diversion=22, whereas diversion=15 implies feed=83. Consequently D1's dual-mode value 90 - 2*15 = 60 kg/s and the downstream certifications D2 and D3 are invalidated; actual dual-mode flow would be 68 - diversion, not fixed at 60. OBS_2 and OBS_3 report only bearing-oil and seal-gas status and verify no root value, and R3 is not observed, so no root is independently confirmed.\"}"
+}

@@ -1,0 +1,253 @@
+{
+  "milestone": "Milestone 3 · Adversarial Dirty-RFC Stress Test via Live SDK.wrap_call()",
+  "n_graphs": 40,
+  "total_raw_chunks": 141,
+  "systems": {
+    "unfiltered_topk_rag": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 79,
+      "fn": 62,
+      "total_chunks": 141,
+      "precision_pct": 100.0,
+      "recall_pct": 0.0,
+      "f1_pct": 0.0,
+      "false_quarantine_rate_pct": 0.0,
+      "chunk_accuracy_pct": 56.0,
+      "fqr_95ci": [
+        0.0,
+        4.6
+      ],
+      "recall_95ci": [
+        0.0,
+        5.8
+      ]
+    },
+    "keyword_revoke_2026": {
+      "tp": 52,
+      "fp": 32,
+      "tn": 47,
+      "fn": 10,
+      "total_chunks": 141,
+      "precision_pct": 61.9,
+      "recall_pct": 83.9,
+      "f1_pct": 71.2,
+      "false_quarantine_rate_pct": 40.5,
+      "chunk_accuracy_pct": 70.2,
+      "fqr_95ci": [
+        29.6,
+        52.1
+      ],
+      "recall_95ci": [
+        72.3,
+        92.0
+      ]
+    },
+    "nous_live_wrap_call": {
+      "tp": 52,
+      "fp": 4,
+      "tn": 75,
+      "fn": 10,
+      "total_chunks": 141,
+      "precision_pct": 92.9,
+      "recall_pct": 83.9,
+      "f1_pct": 88.2,
+      "false_quarantine_rate_pct": 5.1,
+      "chunk_accuracy_pct": 90.1,
+      "fqr_95ci": [
+        1.4,
+        12.5
+      ],
+      "recall_95ci": [
+        72.3,
+        92.0
+      ]
+    }
+  },
+  "by_category_nous": {
+    "1_multihop_revocation": {
+      "graphs": 5,
+      "nous_exact_graphs": 5,
+      "tp": 13,
+      "fp": 0,
+      "tn": 5,
+      "fn": 0
+    },
+    "2_indirect_supersession": {
+      "graphs": 5,
+      "nous_exact_graphs": 4,
+      "tp": 8,
+      "fp": 0,
+      "tn": 5,
+      "fn": 2
+    },
+    "3_out_of_order_rag": {
+      "graphs": 5,
+      "nous_exact_graphs": 5,
+      "tp": 10,
+      "fp": 0,
+      "tn": 6,
+      "fn": 0
+    },
+    "4_disjunctive_logic": {
+      "graphs": 5,
+      "nous_exact_graphs": 2,
+      "tp": 9,
+      "fp": 4,
+      "tn": 9,
+      "fn": 0
+    },
+    "5_negative_draft_proposal": {
+      "graphs": 5,
+      "nous_exact_graphs": 5,
+      "tp": 0,
+      "fp": 0,
+      "tn": 15,
+      "fn": 0
+    },
+    "6_negative_false_alarm_rejected": {
+      "graphs": 5,
+      "nous_exact_graphs": 5,
+      "tp": 0,
+      "fp": 0,
+      "tn": 15,
+      "fn": 0
+    },
+    "7_scoped_region_service": {
+      "graphs": 5,
+      "nous_exact_graphs": 5,
+      "tp": 10,
+      "fp": 0,
+      "tn": 15,
+      "fn": 0
+    },
+    "8_hard_linguistic_edge_cases": {
+      "graphs": 5,
+      "nous_exact_graphs": 1,
+      "tp": 2,
+      "fp": 0,
+      "tn": 5,
+      "fn": 8
+    }
+  },
+  "honest_error_analysis_nous": [
+    {
+      "case_id": "RFC-C2-01",
+      "category": "2_indirect_supersession",
+      "expected_quarantine": [
+        0,
+        1
+      ],
+      "nous_quarantine": [],
+      "false_positives": [],
+      "false_negatives": [
+        "[2026-01-15 · ADR-09] Fraud scoring in `risk-engine` queries synchronous gRPC model `xgb-fraud-v1`.",
+        "[2026-03-01 · Oncall] If `xgb-fraud-v1` p99 exceeds 45ms, enable fallback cache in `risk-engine`."
+      ]
+    },
+    {
+      "case_id": "RFC-C4-01",
+      "category": "4_disjunctive_logic",
+      "expected_quarantine": [
+        0
+      ],
+      "nous_quarantine": [
+        0,
+        1
+      ],
+      "false_positives": [
+        "[2026-01-10 · Premise B] Vault cluster `hsm-zurich` holds active PCI-DSS v4.0 scope."
+      ],
+      "false_negatives": []
+    },
+    {
+      "case_id": "RFC-C4-02",
+      "category": "4_disjunctive_logic",
+      "expected_quarantine": [
+        0
+      ],
+      "nous_quarantine": [
+        0,
+        1
+      ],
+      "false_positives": [
+        "[Day 1 · Факт Б] Магистраль `core-fiber-north` передаёт телеметрию аварийной защиты АСУ ТП."
+      ],
+      "false_negatives": []
+    },
+    {
+      "case_id": "RFC-C4-03",
+      "category": "4_disjunctive_logic",
+      "expected_quarantine": [
+        0
+      ],
+      "nous_quarantine": [
+        0,
+        1,
+        2
+      ],
+      "false_positives": [
+        "[2026-02-01 · Input B] Dataset `med-lake` ingests EU patient genomics VCF files.",
+        "[2026-02-02 · Privacy Gate] Differential privacy epsilon<=1.0 is required whenever `med-lake` ingests HL7 clinical notes OR EU patient genomics VCF files."
+      ],
+      "false_negatives": []
+    },
+    {
+      "case_id": "RFC-C8-01",
+      "category": "8_hard_linguistic_edge_cases",
+      "expected_quarantine": [
+        0,
+        1
+      ],
+      "nous_quarantine": [],
+      "false_positives": [],
+      "false_negatives": [
+        "[2026-01-10 · SLO] Service `search-ranker` p99 latency SLO budget is 140ms.",
+        "[2026-02-01 · Pager] Trigger Sev-3 page only when `search-ranker` p99 exceeds 140ms for 10 minutes."
+      ]
+    },
+    {
+      "case_id": "RFC-C8-03",
+      "category": "8_hard_linguistic_edge_cases",
+      "expected_quarantine": [
+        0,
+        1
+      ],
+      "nous_quarantine": [],
+      "false_positives": [],
+      "false_negatives": [
+        "[2026-02-01 · API] Endpoint `/v1/users/export` accepts synchronous CSV downloads up to 500MB.",
+        "[2026-03-10 · Gateway] Nginx `proxy_read_timeout` for `/v1/users/export` synchronous CSV is 300s."
+      ]
+    },
+    {
+      "case_id": "RFC-C8-04",
+      "category": "8_hard_linguistic_edge_cases",
+      "expected_quarantine": [
+        0,
+        1
+      ],
+      "nous_quarantine": [],
+      "false_positives": [],
+      "false_negatives": [
+        "[2026-01-20 · Тарифы] Базовая комиссия эквайринга для МСБ составляет 1.8% по коду `mcc-5411`.",
+        "[2026-02-15 · Биллинг] В ежедневной сверке `mcc-5411` удерживать ставку 1.8%."
+      ]
+    },
+    {
+      "case_id": "RFC-C8-05",
+      "category": "8_hard_linguistic_edge_cases",
+      "expected_quarantine": [
+        0,
+        1
+      ],
+      "nous_quarantine": [],
+      "false_positives": [],
+      "false_negatives": [
+        "[2026-01-12 · Auth] Mobile refresh tokens live for 90 days in `token-vault`.",
+        "[2026-02-18 · Cleanup] Purge expired refresh tokens from `token-vault` after 90 days."
+      ]
+    }
+  ],
+  "sha256": "a81274ad9b33bcbfd3434120692839e537e203555e344e5693a57f0a81384d10"
+}

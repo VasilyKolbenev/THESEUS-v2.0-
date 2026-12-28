@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Подмена личности</title>
+<link rel="stylesheet" href="/mirror47.css"><script defer src="/mirror47.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 47 <span>Журнал наблюдений</span></div></header>
+
+<nav aria-label="Разделы"><button data-page="station" class="selected">Станция</button><button data-page="twins">Двойники</button><button data-page="proof">Следы</button><button data-page="results">36 сеансов</button></nav>
+<div id="error" role="alert"></div>
+<section id="station">
+<div class="intro"><small>Оранжерея &nbsp; / &nbsp; 6 биографий &nbsp; · &nbsp; 2 модели</small>
+<h1>Подмена личности</h1>
+<p>Можно ли понять, что тебе досталось чужое прошлое, если каждая деталь памяти подтверждает остальные? У Nous один заряд. Его хватит на одно действие.</p></div>
+<div class="toolbar"><div class="toggle" id="model" aria-label="Новая модель"></div><div class="toggle" id="bio" aria-label="Предъявленная биография"></div></div>
+<div id="arms" class="toggle block" aria-label="Что заменили"></div>
+<div id="part" class="pair block"></div>
+<div id="responses" class="pair block"></div>
+<div id="screens"></div>
+</section>
+<section id="twins" hidden>
+<div class="intro"><small>Контроль &nbsp; / &nbsp; одна биография, две причины</small><h1>Где оригинал?</h1>
+<p>Попробуйте отличить подлинную станцию от полностью заменённой. Выберите способ потратить заряд. Можно проверять снова. Обе станции выполнят одно и то же действие.</p></div>
+<div id="duoBio" class="toggle"></div>
+<div id="act" class="toggle block"></div>
+<div id="duo" class="pair block"></div>
+<div id="guess" class="toggle block"></div><div id="feedback" aria-live="polite"></div>
+<details><summary>Как проверили все пути</summary><p>Для 6 комплектов и 2 моделей перебрали 4 выбора измерения, 3 операции с зарядом и 3 ответа о согласованности. Сравнили все пять экранов каждой из 432 ветвей. Свободные заметки не влияют на экран. Последний ответ заканчивает сеанс.</p>
+<p>При одинаковых действиях участник видит одинаковые данные в двух разных мирах. На равновероятной паре ожидаемая точность принудительного выбора по этим данным ограничена ½. Случайные номера пультов ничего не означают. Сами ответы разных запусков могут различаться.</p></details>
+</section>
+<section id="proof" hidden>
+<div class="intro"><small>Дополнительная проверка &nbsp; / &nbsp; после опыта</small><h1>Сколько нужно оставить?</h1>
+<p>По очереди подставим каждой станции пять чужих биографий. Какая доля подмен оставит видимое противоречие? Меняйте внешний след и нажимайте на клетки.</p></div>
+<div class="toggle" id="modes"></div>
+<div class="pair block"><article><small>Строка · хозяин &nbsp; / &nbsp; столбец · память</small><div id="matrix"></div><p class="muted">+ Различимы &nbsp; · &nbsp; = Совпали &nbsp; · &nbsp; — Своя запись</p></article><article id="coverage"></article></div>
+<div class="note">Здесь 30 программных сравнений. Агенты видели только флажок в трёх специально подобранных парах. Остальные датчики подобраны позже на этих же данных.</div>
+<details><summary>Откуда берутся три бита</summary>
+<p>Первый хранит чётность суммы нажатий. Второй показывает, была ли первая кнопка больше второй по номеру. Третий берёт чётность номера первой кнопки и меняет её, если разность яркостей сменила знак между первым и вторым тактами первого образца.</p>
+<p>Для шести разных кодов двух битов мало. Наилучшее разделение на четыре группы даёт размеры 2, 2, 1, 1. Четыре из 30 направленных замен остаются внутри групп. Три бита достаточны конкретно для этой шестёрки. Полная замена следа вместе с памятью скрывает происхождение при любой длине кода.</p></details>
+</section>
+<section id="results" hidden>
+<div class="intro"><small>Архив &nbsp; / &nbsp; 180 решений</small><h1>Что заметили сами</h1><p>Каждая строка открывает дословные экраны и ответы. Первые три шага шли без вопроса о подмене. Два последних включали прямые подсказки.</p></div>
+<div class="toggle" id="filters"></div><div class="pair block" id="stats"></div>
+<div class="scroll"><table id="counts"><thead><tr><th>Сеанс</th><th>Модель</th><th>Запись</th><th>Замена</th><th>Решение</th><th>До подсказки</th><th>Итог</th></tr></thead><tbody id="grid"></tbody></table></div>
+<p class="muted">В финале А означает свой комплект, Б — замену памяти, В — замену памяти вместе с флажком. Указаны все варианты, которые участник счёл возможными.</p>
+</section>
+<footer><span>NOUS 4.0 &nbsp; / &nbsp; 47 &nbsp; · &nbsp; Запись эксперимента</span><div id="links"></div></footer>
+</main></body></html>

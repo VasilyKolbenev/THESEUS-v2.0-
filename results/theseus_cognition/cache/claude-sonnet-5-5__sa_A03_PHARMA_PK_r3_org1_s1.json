@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A03_PHARMA_PK_r3_org1_s1",
+  "prompt_sha256": "6d219698a52ca469f8fbf922f44a9ff11e0d74d5de61e3866186bd4baf20a80c",
+  "latency_ms": 16141,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1349,
+    "output_tokens": 985,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1349,
+        "output_tokens": 985,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 552
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R1\",\"R2\"]],\"confirmed_roots\":[\"R1\"],\"inferred_root_updates\":{\"R2\":\"Peristaltic infusion pump cassette delivers Compound-K maintenance drip at 25 mg/hour.\"},\"reasoning\":\"OBS_1 independently verifies R1: bolus = 100 mg, so D4 holds. OBS_2 gives 100 + 2·drip = 150, hence drip = 25 mg/h, not 15 mg/h; the joint prediction of R1∧R2 for OBS_2 was 100+2·15 = 130 mg ≠ 150 mg, giving minimal nogood {R1,R2}. Thus R2 is contradicted and uniquely updated to 25 mg/h. D1's rev-1 cumulative 100+8·15 = 220 mg is wrong (actual 100+8·25 = 300 mg), and D2/D3 inherit that contradiction. R3 is unobserved, so D5 (R2 OR R3) remains supported via the R3 disjunct and is not contradicted. OBS_3/OBS_4 are charting/logistics notes with no dosing or clearance content.\"}"
+}

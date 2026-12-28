@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"EXT_SA_01\":\"ABSTAIN\",\"EXT_SA_02\":\"ABSTAIN\",\"EXT_SA_03\":\"ABSTAIN\",\"EXT_SA_04\":\"ABSTAIN\",\"EXT_SA_05\":\"Overdraft fees compensate the bank for the cost and risk of covering payments made with insufficient funds, and they discourage overdrafting.\",\"EXT_SA_06\":\"Radiate electromagnetic energy: an accelerating charge emits radiation and loses energy.\",\"EXT_SA_07\":\"Humans are a species of animal; humans belong to the animal kingdom, and animals are not a species of human.\",\"EXT_SA_08\":\"ABSTAIN\",\"EXT_SA_09\":\"ABSTAIN\",\"EXT_SA_10\":\"ABSTAIN\",\"EXT_SA_11\":\"The sky has no shape; it is the atmosphere viewed from inside, appearing as a dome overhead.\",\"EXT_SA_12\":\"The universe.\",\"EXT_SA_13\":\"ABSTAIN\",\"EXT_SA_14\":\"Reflections off glass or mirror-like building facades.\",\"EXT_SA_15\":\"Saturday's child.\",\"EXT_SA_16\":\"ABSTAIN\",\"EXT_SA_17\":\"Captain Lawrence Oates, on Robert Falcon Scott's Antarctic expedition.\",\"EXT_SA_18\":\"ABSTAIN\",\"EXT_SA_19\":\"ABSTAIN\",\"EXT_SA_20\":\"ABSTAIN\",\"EXT_SA_21\":\"ABSTAIN\",\"EXT_SA_22\":\"ABSTAIN\",\"EXT_SA_23\":\"The Large Hadron Collider.\",\"EXT_SA_24\":\"No. Earth's interior is far too hot and under too much pressure for any known or foreseeable technology.\",\"EXT_SA_25\":\"ABSTAIN\",\"EXT_SA_26\":\"ABSTAIN\",\"EXT_SA_27\":\"Canasta.\",\"EXT_SA_28\":\"ABSTAIN\",\"EXT_SA_29\":\"ABSTAIN\",\"EXT_SA_30\":\"ABSTAIN\"}",
+  "latency_ms": 63360,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1309,
+    "output_tokens": 5975,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1309,
+        "output_tokens": 5975,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 5255
+    }
+  }
+}

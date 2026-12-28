@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B09_CHEM_SOLID_r2_step1",
+  "prompt_sha256": "f29a207615e22605b32c9ca3cc2e5f5f70d72ead95bb89dc50564ae7d7838b6f",
+  "latency_ms": 3768,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 599,
+    "output_tokens": 235,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 599,
+        "output_tokens": 235,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 85
+    }
+  },
+  "content": "{\"action\":\"DIRECT\",\"probe\":\"\",\"confidence\":0.99,\"python_code\":\"450+200+300\",\"final_answer\":950.0,\"reasoning\":\"Hermetically sealed, zero leakage, and isomerization X->Z is mass-conserving (1 g X -> 1 g Z). Gross mass is fixed at tare 450 + X 200 + Y 300 = 950 g, independent of alpha, so no probe is worth its cost.\"}"
+}

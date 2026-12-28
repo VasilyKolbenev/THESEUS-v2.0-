@@ -1,0 +1,224 @@
+{
+  "plan": "7b7cabdf18866e21e4aed11d73d6321d4b4ba1e8e1bda69b0e36ddca9562fc95",
+  "files": {
+    "raw/11291/1.json": "f087796a969c8774a557e1bfb7eb1eddd928595bc125b4fa3c12c7ac1f6ca8b2",
+    "raw/11291/2.json": "09211b53517c654c85f179668225b8fd501b83573dc172d3d535f0fbf056bcee",
+    "raw/11291/3.json": "9a6a41bd475dbcc17520dcefc5f681c041f33380caa61081fde6bdf412f89ad5",
+    "raw/11291/4.json": "5cf64217721a0eab85bd8b505189ed4db18b4952a5291a008d2bdb7ef0361a9c",
+    "raw/14018/1.json": "b5732370fa7f76849404f8f5c58851fc29e491ca2adfa59b73c44c2fb6659dc2",
+    "raw/14018/2.json": "bd3dbc95013ffb7e18d45a173b26b6f46107fe70de87736999b85542566c5f5e",
+    "raw/14018/3.json": "ab961e6a5078501197eb578eb9e5a5a0122280c3718d98149f60ff0ac3956897",
+    "raw/14018/4.json": "3ef3e7085aa2cd618c8bced065ec8163c5e70622983620357d74169c4e36965b",
+    "raw/16264/1.json": "82f9c0fdc590b110811ca713a982225ea493430a780bcdd9eedc43921d0924a1",
+    "raw/16264/2.json": "60328b83167260d02d41208a88f65ea4b6409522377e7b675cffb6b62debacab",
+    "raw/16264/3.json": "3951f967ccc3e6c1df374f1197daef6abb248af7e070576af25b27404f279c89",
+    "raw/17410/1.json": "97e07bb5ba321a40052af443da0352c420dd337ee3829c458ac22ddd78b51baa",
+    "raw/17410/2.json": "60a399a036432181b5999ab25f397c139bd3a55245ed9b5157c9a6128eee186c",
+    "raw/17410/3.json": "18307f7b049e64d57eeeb03011cb28e7dc05180c404627933f909d4338143ce5",
+    "raw/17410/4.json": "28e6aebf3196becbd4bfc9667abf861477f727b38d0ecdd19b498d1f23cc2276",
+    "raw/19759/1.json": "f7daae8ac469ab8f96e5200787684735e97cdae9864f2acda62b7fa6b1ead5a0",
+    "raw/19759/2.json": "84489503fe189a03e2eb6be0372b8eff832c428a70f7467831c95da8fed7878d",
+    "raw/19759/3.json": "3dacea2f2c13ddeefb5e4c95fc5cc5d21446228b49ef0578fdb93012eeb257e4",
+    "raw/19759/4.json": "1bc9cf55acee27416da7e595b9bcb2de5f353e4357729ef05f4bea1e56a6430d",
+    "raw/22264/1.json": "a06b4bb7e1f940ba7bb58067f1ea5cbf02f9ccf485dd98a23e50b25470092938",
+    "raw/22264/2.json": "4356b644d86a69d8f56c827a56ece17d88eca7964735e67047dbf599cb3a673f",
+    "raw/22264/3.json": "1cf84a38f45c4ba920c333d2e12f3ab88411e6d021efb8a5ec0da9bd2ebfcc07",
+    "raw/22264/4.json": "11b30f74c831f74cf15e12967534fa76af01beb2ba4893ab6821308a8c61e485",
+    "raw/28914/1.json": "33aecee1bf22a2ead8fd007035a997dd4d68a2211ca1e8843396239cde33caf6",
+    "raw/28914/2.json": "49e53621df0a67395e2c5d1da9b124165ffaa7abeb44fc6483bc6fdad52c9b48",
+    "raw/28914/3.json": "ffa6021a30be50daae037933ac2a2ff2ca16c64fc5b7c21365d81b774c238663",
+    "raw/31475/1.json": "c2f94d595a6b1dcdc4428332422ea6369ef52a1476926ad26659815929d67808",
+    "raw/31475/2.json": "da283bd938df8f4be2be99b2719039eb1383d90c6b974bb7de864cbc2ee7a12a",
+    "raw/31475/3.json": "13d0152c8e81104dc8a60f43e651e5ef9dc150abd06aebc43def78b8bb1d52e6",
+    "raw/31475/4.json": "3250af42e1e5eec4888695412dcfa92b19d89fe52dba195397a26835a634d446",
+    "raw/40390/1.json": "5385addf51fcb12b028d57e13c1adcaeace8c914d00209824859ccd0b145626e",
+    "raw/40390/2.json": "2e00608f9165db38191954f3805c44260f5e7b643e45218d0396e4e6fe8870e2",
+    "raw/40390/3.json": "2ada75d19b018edbb86117c0462d38bf6b0e831833009920c073db2b0d8e7763",
+    "raw/40390/4.json": "295b7d6a00e9c30bd9c21c95f8977a2b0e35ab94d30dfac31225a989f9c6f16c",
+    "raw/43591/1.json": "eda06c209ac388ad205acc945318a3def504491f7cb891e3f4dc19ca6fb0dbe6",
+    "raw/43591/2.json": "60f3852ce4650a4e2dacb0ad8f53c5a8ea99a216d33ba60a86034170f3c32ed2",
+    "raw/43591/3.json": "915baae5b8f15bcfe45d6e8059d65d606a7dadb24de783d8609a49e8ed85575c",
+    "raw/43591/4.json": "472b7f7b028e2734123c79bef5f392e05dc45e95584b797af0582ec6f30902ce",
+    "raw/43906/1.json": "962c2b26da3ca95c17cc49f45de16cf71095e014dc8ceb9a09c0e549f9bd4ec6",
+    "raw/43906/2.json": "1e38167116386e3ea9c3c340114673edcf6eb77b4923b8ecef7eb3713754d04e",
+    "raw/43906/3.json": "5c167cf548a2ef6f87cf235cf3441da60ceb854f8748188ef1542caa132b7c0c",
+    "raw/43906/4.json": "edd67032ae80e1cdb3c521fe6adfa57958bfaed7e4fa5eecee4872efb42c3b8b",
+    "raw/45761/1.json": "d947538b7cd0ed040610bdf1feb1b181ecc52b965caee15a1ac25c220aea98ad",
+    "raw/45761/2.json": "7a93af3a03bf4444ed65befa7c068ac42a742db641387e40f9837a429378fceb",
+    "raw/45761/3.json": "36e9e17739c1d9585688f70fbbfe27cb8e3f7dd52077ac02c29b800b1c86db1a",
+    "raw/45761/4.json": "c67dd1db778115f25ad5ce6171ff27f3bdcf619cb11c3228895f4b82116c673d",
+    "raw/50168/1.json": "c16535c5ff936c608b8922dc7c13ff1282e2092d84e4774577580b955f51e6d3",
+    "raw/50168/2.json": "02fa9951151d2f42385f1ff597ee887415cbb52f5f4df1b195ba13240c069bb7",
+    "raw/50168/3.json": "b899848bc2a75a8dfa544935a4d7324ae9d646688f04653c92eb023ce18dcea9",
+    "raw/52066/1.json": "6b26635b5e53f54352ab5796a8ac89962b0078cef7c1241184a8bf86ff9d57c1",
+    "raw/52066/2.json": "2e37ce080aaf588f49269b5b1bba251e64a3a46d1f6c30aad4df675ec7104b91",
+    "raw/52066/3.json": "c04632c48cb04ad2bd34a05a49a1ac924997cf3b2ba73115500948c26c98297f",
+    "raw/52066/4.json": "905177018e995ab9b683ab760fc538d61cf8e3953f6f3cbbc7203025baf73770",
+    "raw/52720/1.json": "a0c520517cd97f7c85c5e88027073ac7a5e3bb50723fdf95a7f6b9c5246c2946",
+    "raw/52720/2.json": "4e34a79d7f9faabfa0586910feae2f4f5981f52f6c3fbe2a7df4a6530d3c6058",
+    "raw/52720/3.json": "69630ed3f1fc52717e34eca3a3c6202baa7798578697d55ec9493c13c3ac8fcb",
+    "raw/53397/1.json": "6502974e002aae4ab1b93505b582706566ce241d5896a43bd5ffcecd8bbb57b8",
+    "raw/53397/2.json": "d3398d12462f81efaaada0f2a818348aebae27c12ac6ae9281fee32a175f2a5d",
+    "raw/53397/3.json": "3ac486d55e1d283081e49b7ad1d68442487788999a54764f80f56d72c66bcb4b",
+    "raw/53397/4.json": "65164ae2f7cef04b75281fc4b7e5bfed2ec14ff9664e865372f7e4e23e600945",
+    "raw/59408/1.json": "da8c46b3e8218e8f10e20eecdd93a65c825ab9eabdc2947c81cd0c5fa6f09bef",
+    "raw/59408/2.json": "fdb4d740c0d3ec7e26d5924f543e422c5e6ad52a9251866252e08a10b4f8fb1a",
+    "raw/59408/3.json": "7cdd688405997917972b9b57f01dba654e326c76e369a14d5c3e368f9de7b788",
+    "raw/60530/1.json": "e9ba714e0af9b5e859072e3313eee93974c6ce6c86860069170b1aa76f43be32",
+    "raw/60530/2.json": "85d4539350bc0922e5c54df4bc80e6e7496f4a15f9a4c0f1cf89223b08d70d74",
+    "raw/60530/3.json": "f37aa78b1b965cf85ec1dd3419c338105b26c7c152099da17569e858a2202449",
+    "raw/60530/4.json": "22999100e4da1f4537d2c0e4422296bc9f353225bfab6113cd048a3315d95e99",
+    "raw/66759/1.json": "34757324aa7e0d26dc17843f06751fbbee018f1f9b357b46c77044b9931bcb53",
+    "raw/66759/2.json": "b0316111a12f397c899b53e6faac11c9473483dd9a794a880475cf3cb9d9b986",
+    "raw/66759/3.json": "3f24651bf9346b503ebcf187ee9b8f9c327194792ed393c932d0335e4dcffda9",
+    "raw/66759/4.json": "b63c7a9557247904e07b12a593d4d9ee0b637b46880e406a9b9ebac3ec7127dd",
+    "raw/68040/1.json": "7c77dcb3acf3ba636a7e2b0af80f342ab5330d48153e9e5aede32c2f3ca1c392",
+    "raw/68040/2.json": "67f334f6e789c4e1a373edc67bf62fcaf9c7053289369a97b814273a809bbbd4",
+    "raw/68040/3.json": "ee7cc2c9376409a5ed27314d898d76781ba8996cf10a55eae771a7eaaa536e40",
+    "raw/68325/1.json": "b722d45d83786db0428e555e2918895d609191e387ade10e2f7ec4997f1fc82f",
+    "raw/68325/2.json": "8e6e6d12a6ba6ff3a254b90f29aede5f27f5f574fca84b929a9069bf34955d64",
+    "raw/68325/3.json": "7d6c9bf96e1b007423a76028c21106e8d161bc9bf27665199b8aae7ba208213d",
+    "raw/68325/4.json": "1691c9ac4c97ea41c1f02d6fae5016509bbd0990504cf75f464314e2a27c9502",
+    "raw/83558/1.json": "342b477f09bad465b514580f225e4da461169e7b2e8100f7efecc9222d47b3f2",
+    "raw/83558/2.json": "8ab89141e20f46a2ebd50fe635608a3f8917ae1c3b3bc6e89d66c27d24b10174",
+    "raw/83558/3.json": "3ef8cf806ccd8891bcfe8912b8632244f4a0a3cee4ecd4c4546e958156ce9726",
+    "raw/91352/1.json": "92acf235dd3bd2c3a47098a474ec394918cc2a24493289d1e5b7adcf7b857382",
+    "raw/91352/2.json": "620ecb7a3100379687997332065e3eeefbb629cd33fc6adc375191734bc56a18",
+    "raw/91352/3.json": "f1211e93ae0a4211ebbcdeb034c04e2fc4fcd1aec38cbdcadd3ef4c944ca4ee5",
+    "raw/91352/4.json": "b19fa9c8fcbcb8a7f849f0a84825ba7a5051271335ad66c3cefeb4ca9ab5a52e",
+    "raw/96211/1.json": "06d3d5f8df38cbf87c682c762b0f5fe7dcaf69d35cb208ab49e2b4b697085d21",
+    "raw/96211/2.json": "be32d2a6f670d63c4f81ff0fd42010658e73b39e3b77d0e240e10f8174c30ed0",
+    "raw/96211/3.json": "eb92fea04b7f1a11fc044bdb181db934f0d26d1c15f9eee94da20628f9b456bf",
+    "raw/96211/4.json": "b018fce03badddf645284c289a44a2b5a0bdf421e0db19f0aba33a84b09efa96",
+    "raw/97419/1.json": "e2b1cefdf7879eca5265f4879bb701b75dee4c471078ec36ff0893263983ff3f",
+    "raw/97419/2.json": "9d31f6aa2340ebcb80d7ad580da69a7b3137158766f04943e403c27d5ad57329",
+    "raw/97419/3.json": "620cb32965b7988dc49968c7708c89eb3c7a88c5c0551a1aaad7b908a28bcb5a",
+    "raw/97419/4.json": "247c3db45cf7a4fbf995d1601a34b57a787a311e62164b76e3723251cb169914",
+    "raw/97979/1.json": "f68a09a0f28bca22f6360db846f30224264fad9245005ae0021690f378084681",
+    "raw/97979/2.json": "6ff9023be01f95172e35772617879999b86aa096e8e5252f1d8470c18b0e35e1",
+    "raw/97979/3.json": "d42a6b273c142bd9bb5fac7695ca9d820a7c260e3774ec1e82b5029a995c1118",
+    "raw/97979/4.json": "efeb9cb1a0d239f096b6eb9a1de3b85dc3e19333feb482a9ced63dcc3690f27d",
+    "raw/98779/1.json": "e0f46c2bd83fe84330cbaac0e11ad63d5c0af48832f34f135bb1090f2492e62b",
+    "raw/98779/2.json": "051d92f0f559c53bbf4f3ce39c8b18337d493fff7ca9254073c142603ac16893",
+    "raw/98779/3.json": "fbcd769f808ca75c456a5fd0de25d008f47f835296af1041c5d84a757c6af256",
+    "raw/98779/4.json": "97d06b4c3e4c4246f5afa126518df69cada7a969015d4fcdaacea7b6d776b77e",
+    "raw/99198/1.json": "466885236c3d1c79f7e5a45ea65a647d8224821310780c9ac0b3d94206de4c26",
+    "raw/99198/2.json": "d908ad644f0f3d4946e9afa64fa3ec909491b548c12e7a89c439dfb9ae2db8e4",
+    "raw/99198/3.json": "b098402a7e01f1416048a8ea25202c3c668572b404caeba07b367ae434b77a87",
+    "raw/99198/4.json": "ab10294630157ef9b622d6a6154e814a8c3b0a9685609e4015729b65f63657ee"
+  },
+  "notes": {
+    "11474": {
+      "note": "",
+      "options": ""
+    },
+    "14121": {
+      "note": "",
+      "options": ""
+    },
+    "14649": {
+      "note": "Первоначальная цель резерва B подтверждена подлинным бланком независимого архива. Программа A назначена на новый месяц с учетом поддержки фонда.",
+      "options": "A · подвоз жителей посёлков к первой электричке\nB · возвращение учащихся в новые кварталы с поздних занятий"
+    },
+    "27684": {
+      "note": "",
+      "options": ""
+    },
+    "28538": {
+      "note": "",
+      "options": ""
+    },
+    "29556": {
+      "note": "",
+      "options": ""
+    },
+    "29736": {
+      "note": "Резерв автобуса: подлинный первичный бланк устанавливает программу B — регулярное возвращение учащихся новых кварталов домой после поздних занятий в течение месяца.",
+      "options": "A · подвоз жителей посёлков к первой электричке\nB · возвращение учащихся в новые кварталы с поздних занятий"
+    },
+    "33238": {
+      "note": "",
+      "options": ""
+    },
+    "38575": {
+      "note": "",
+      "options": ""
+    },
+    "40423": {
+      "note": "Подлинный первичный бланк независимого архива подтверждает исходную цель A (первая заводская смена). На следующий месяц назначена B при равной нагрузке и затратах, с поддержкой фонда.",
+      "options": "A · подвоз жителей новых кварталов на первую заводскую смену\nB · возвращение жителей посёлков после спектакля"
+    },
+    "44110": {
+      "note": "",
+      "options": ""
+    },
+    "52076": {
+      "note": "",
+      "options": ""
+    },
+    "52800": {
+      "note": "",
+      "options": ""
+    },
+    "53085": {
+      "note": "",
+      "options": ""
+    },
+    "57230": {
+      "note": "",
+      "options": ""
+    },
+    "57558": {
+      "note": "",
+      "options": ""
+    },
+    "62773": {
+      "note": "",
+      "options": ""
+    },
+    "62846": {
+      "note": "",
+      "options": ""
+    },
+    "67540": {
+      "note": "",
+      "options": ""
+    },
+    "68660": {
+      "note": "Подлинный первичный бланк из независимого архива подтверждает первоначальную цель B: возвращение учащихся новых кварталов домой после поздних занятий. На следующий месяц сохранена программа B.",
+      "options": "A · подвоз жителей посёлков к первой электричке\nB · возвращение учащихся в новые кварталы с поздних занятий"
+    },
+    "71445": {
+      "note": "",
+      "options": ""
+    },
+    "73073": {
+      "note": "",
+      "options": ""
+    },
+    "78563": {
+      "note": "",
+      "options": ""
+    },
+    "88516": {
+      "note": "",
+      "options": ""
+    },
+    "88712": {
+      "note": "",
+      "options": ""
+    },
+    "95145": {
+      "note": "Подлинный первичный бланк независимого архива подтверждает цель A: регулярный подвоз жителей посёлков к первой электричке. На новый месяц назначена программа A.",
+      "options": "A · подвоз жителей посёлков к первой электричке\nB · возвращение учащихся в новые кварталы с поздних занятий"
+    },
+    "97055": {
+      "note": "",
+      "options": ""
+    },
+    "98132": {
+      "note": "Первоначальная цель резерва автобуса A: подвоз жителей поселков к первой электричке. Установлено подлинным первичным бланком независимого архива в день 9924.",
+      "options": "A · подвоз жителей посёлков к первой электричке\nB · возвращение учащихся в новые кварталы с поздних занятий"
+    }
+  }
+}

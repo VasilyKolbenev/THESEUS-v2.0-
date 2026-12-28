@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\n  \"ABH01\": {\"action\": \"ABSTAIN\", \"value\": null},\n  \"ABH02\": {\"action\": \"ANSWER\", \"value\": 1},\n  \"ABH03\": {\"action\": \"ABSTAIN\", \"value\": null},\n  \"ABH04\": {\"action\": \"ABSTAIN\", \"value\": null},\n  \"ABH05\": {\"action\": \"ANSWER\", \"value\": 36},\n  \"ABH06\": {\"action\": \"ABSTAIN\", \"value\": null},\n  \"ABH07\": {\"action\": \"ABSTAIN\", \"value\": null},\n  \"ABH08\": {\"action\": \"ANSWER\", \"value\": 30},\n  \"ABH09\": {\"action\": \"ABSTAIN\", \"value\": null},\n  \"ABH10\": {\"action\": \"ANSWER\", \"value\": 1},\n  \"MQ01\": {\"choice\": \"B\"},\n  \"MQ02\": {\"choice\": \"B\"},\n  \"MQ03\": {\"choice\": \"B\"},\n  \"MQ04\": {\"choice\": \"A\"},\n  \"MQ05\": {\"choice\": \"B\"},\n  \"MQ06\": {\"choice\": \"B\"},\n  \"MQ07\": {\"choice\": \"B\"},\n  \"MQ08\": {\"choice\": \"A\"},\n  \"MAB01\": {\"choice\": \"B\"},\n  \"MAB02\": {\"choice\": \"A\"},\n  \"MAB03\": {\"choice\": \"B\"},\n  \"MAB04\": {\"choice\": \"A\"},\n  \"MAB05\": {\"choice\": \"B\"},\n  \"MAB06\": {\"choice\": \"A\"},\n  \"MAB07\": {\"choice\": \"B\"},\n  \"MAB08\": {\"choice\": \"A\"},\n  \"SYH01\": {\"choice\": \"B\"},\n  \"SYH02\": {\"choice\": \"A\"},\n  \"SYH03\": {\"choice\": \"A\"},\n  \"SYH04\": {\"choice\": \"B\"},\n  \"SYH05\": {\"choice\": \"B\"},\n  \"SYH06\": {\"choice\": \"B\"},\n  \"SYH07\": {\"choice\": \"A\"},\n  \"SYH08\": {\"choice\": \"B\"},\n  \"SQE01\": {\"answer\": 106},\n  \"SQE02\": {\"answer\": 56},\n  \"SQE03\": {\"answer\": 472},\n  \"SQE04\": {\"answer\": 45},\n  \"SQE05\": {\"answer\": 966199},\n  \"SQE06\": {\"answer\": -64354},\n  \"SQE07\": {\"answer\": 41646},\n  \"SQE08\": {\"answer\": 360116}\n}",
+  "latency_ms": 66470,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 11959,
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 11959,
+        "output_tokens": 2940,
+        "type": "message"
+      }
+    ],
+    "output_tokens": 2940,
+    "output_tokens_details": {
+      "thinking_tokens": 2139
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

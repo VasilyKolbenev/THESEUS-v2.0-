@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A12_DESALINATION_r3_org1_s1",
+  "prompt_sha256": "0b66b7b56fee772d0304d5d8e064e0fa1f8cdfd4727cfb6c5d9367e36be19d7c",
+  "latency_ms": 4947,
+  "usage": {
+    "input_tokens": 5786,
+    "input_tokens_details": {
+      "cached_tokens": 3351,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 234,
+    "output_tokens_details": {
+      "reasoning_tokens": 38
+    },
+    "total_tokens": 6020,
+    "attribution": {
+      "items": {
+        "msg_09625359b6feacb1016b324946ed9087d29d12c8d3fa5c9db6": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_09625359b6feacb1016b324946ed9087d2a8d9bd4f8196dbdb": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_09625359b6feacb1016b324946ed9487d295aaba912251ea55": {
+          "input_tokens": 716,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 716,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_09625359b6feacb1016b3249485a7087d28af408e2f7afe77b": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 196,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 196
+            }
+          ]
+        },
+        "rs_09625359b6feacb1016b3249476bb087d288c3821313dc23c7": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 38
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [],\n  \"minimal_root_nogoods\": [[\"R1\", \"R2\"]],\n  \"confirmed_roots\": [],\n  \"inferred_root_updates\": {},\n  \"reasoning\": \"R1 and R2 jointly predict 200 × 0.45 = 90 m3/h of permeate, while OBS_1 measures 72 m3/h. Either root can retain its original value if the other changes. Under S1, a feed of 182 m3/h and a recovery fraction of 72/182 yield both the observed 72 m3/h of permeate and the stated 110 m3/h of brine. The observation therefore invalidates the joint assumptions behind D1 without establishing that the discharge value in D1–D3 is false. OBS_2 and OBS_3 constrain none of the capsule claims.\"\n}"
+}

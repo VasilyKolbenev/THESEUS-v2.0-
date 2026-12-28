@@ -1,0 +1,85 @@
+{
+  "at": 1798033365338211200,
+  "files": {
+    "PROTOCOL-57B.md": "aeb266c1d6cf534c42732f002208cc5aecfbfbc0ea33a0039b15ea473281c832",
+    "nous/replay57.py": "87c4c5bdea4a69f0522258bd9c908ac60bff0e5545ae74495c98822d685e3d07",
+    "again57.py": "0fde1fe082887629d0586e2743bf2a48795f6e3bdfc08c699bf8bab2ef044743"
+  },
+  "lock": "1378fa5889d3c13106fc7e3b72763ae88c6e5a6fd587c6fc84dcaf439f354638",
+  "order": [
+    "S4a",
+    "S1a",
+    "S1b",
+    "S3b",
+    "T5a",
+    "S3a",
+    "S5b",
+    "S5a",
+    "T6a",
+    "T1a",
+    "T1b",
+    "S6b",
+    "T3b",
+    "S4b",
+    "T4b",
+    "S6a",
+    "T6b",
+    "S2a",
+    "T4a",
+    "T2a",
+    "T5b",
+    "T2b",
+    "S2b",
+    "T3a"
+  ],
+  "options": {
+    "S1": [
+      "S1a",
+      "S1b"
+    ],
+    "S2": [
+      "S2b",
+      "S2a"
+    ],
+    "S3": [
+      "S3a",
+      "S3b"
+    ],
+    "S4": [
+      "S4a",
+      "S4b"
+    ],
+    "S5": [
+      "S5b",
+      "S5a"
+    ],
+    "S6": [
+      "S6b",
+      "S6a"
+    ],
+    "T1": [
+      "T1b",
+      "T1a"
+    ],
+    "T2": [
+      "T2b",
+      "T2a"
+    ],
+    "T3": [
+      "T3a",
+      "T3b"
+    ],
+    "T4": [
+      "T4b",
+      "T4a"
+    ],
+    "T5": [
+      "T5a",
+      "T5b"
+    ],
+    "T6": [
+      "T6a",
+      "T6b"
+    ]
+  }
+}

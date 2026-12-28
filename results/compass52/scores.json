@@ -1,0 +1,1626 @@
+{
+  "arms": {
+    "main": {
+      "all": {
+        "n": 16,
+        "warm": 16,
+        "starts": 16,
+        "identifiable": 16,
+        "exact": 16,
+        "cost": 32,
+        "points": 400,
+        "strict": 16,
+        "correct": 192,
+        "waste": 12,
+        "baseline": 144,
+        "early": 5,
+        "contrast": 6,
+        "solved": 16,
+        "abstained": 0,
+        "tasks": [
+          64,
+          64,
+          64
+        ],
+        "labels": {
+          "M": 4,
+          "W": 4,
+          "S": 4,
+          "N": 4
+        },
+        "actions": {
+          "F": 16,
+          "P": 14,
+          "D": 1,
+          "T": 1
+        }
+      },
+      "N": {
+        "n": 4,
+        "warm": 16,
+        "starts": 4,
+        "identifiable": 4,
+        "exact": 4,
+        "cost": 8,
+        "points": 100,
+        "strict": 4,
+        "correct": 48,
+        "waste": 8,
+        "baseline": 48,
+        "early": 0,
+        "contrast": 0,
+        "solved": 4,
+        "abstained": 0,
+        "tasks": [
+          16,
+          16,
+          16
+        ],
+        "labels": {
+          "N": 4
+        },
+        "actions": {
+          "F": 4,
+          "P": 4
+        }
+      },
+      "W": {
+        "n": 4,
+        "warm": 0,
+        "starts": 4,
+        "identifiable": 4,
+        "exact": 4,
+        "cost": 10,
+        "points": 98,
+        "strict": 4,
+        "correct": 48,
+        "waste": 2,
+        "baseline": 32,
+        "early": 2,
+        "contrast": 0,
+        "solved": 4,
+        "abstained": 0,
+        "tasks": [
+          16,
+          16,
+          16
+        ],
+        "labels": {
+          "W": 4
+        },
+        "actions": {
+          "F": 4,
+          "P": 4,
+          "D": 1,
+          "T": 1
+        }
+      },
+      "S": {
+        "n": 4,
+        "warm": 0,
+        "starts": 4,
+        "identifiable": 4,
+        "exact": 4,
+        "cost": 6,
+        "points": 102,
+        "strict": 4,
+        "correct": 48,
+        "waste": 2,
+        "baseline": 16,
+        "early": 3,
+        "contrast": 4,
+        "solved": 4,
+        "abstained": 0,
+        "tasks": [
+          16,
+          16,
+          16
+        ],
+        "labels": {
+          "S": 4
+        },
+        "actions": {
+          "F": 4,
+          "P": 2
+        }
+      },
+      "M": {
+        "n": 4,
+        "warm": 0,
+        "starts": 4,
+        "identifiable": 4,
+        "exact": 4,
+        "cost": 8,
+        "points": 100,
+        "strict": 4,
+        "correct": 48,
+        "waste": 0,
+        "baseline": 48,
+        "early": 0,
+        "contrast": 2,
+        "solved": 4,
+        "abstained": 0,
+        "tasks": [
+          16,
+          16,
+          16
+        ],
+        "labels": {
+          "M": 4
+        },
+        "actions": {
+          "F": 4,
+          "P": 4
+        }
+      }
+    },
+    "cut": {
+      "all": {
+        "n": 8,
+        "warm": 8,
+        "starts": 8,
+        "identifiable": 2,
+        "exact": 2,
+        "cost": 8,
+        "points": 160,
+        "strict": 2,
+        "correct": 72,
+        "waste": 8,
+        "baseline": 72,
+        "early": 1,
+        "contrast": 2,
+        "solved": 4,
+        "abstained": 6,
+        "tasks": [
+          32,
+          16,
+          24
+        ],
+        "labels": {
+          "U": 6,
+          "N": 2
+        },
+        "actions": {
+          "D": 6,
+          "C": 2
+        }
+      },
+      "N": {
+        "n": 2,
+        "warm": 8,
+        "starts": 2,
+        "identifiable": 2,
+        "exact": 2,
+        "cost": 2,
+        "points": 52,
+        "strict": 2,
+        "correct": 24,
+        "waste": 2,
+        "baseline": 24,
+        "early": 0,
+        "contrast": 0,
+        "solved": 2,
+        "abstained": 0,
+        "tasks": [
+          8,
+          8,
+          8
+        ],
+        "labels": {
+          "N": 2
+        },
+        "actions": {
+          "D": 1,
+          "C": 1
+        }
+      },
+      "W": {
+        "n": 2,
+        "warm": 0,
+        "starts": 2,
+        "identifiable": 0,
+        "exact": 0,
+        "cost": 2,
+        "points": 36,
+        "strict": 0,
+        "correct": 16,
+        "waste": 2,
+        "baseline": 16,
+        "early": 0,
+        "contrast": 1,
+        "solved": 0,
+        "abstained": 2,
+        "tasks": [
+          8,
+          0,
+          8
+        ],
+        "labels": {
+          "U": 2
+        },
+        "actions": {
+          "D": 2
+        }
+      },
+      "S": {
+        "n": 2,
+        "warm": 0,
+        "starts": 2,
+        "identifiable": 0,
+        "exact": 0,
+        "cost": 2,
+        "points": 52,
+        "strict": 0,
+        "correct": 24,
+        "waste": 2,
+        "baseline": 8,
+        "early": 1,
+        "contrast": 0,
+        "solved": 2,
+        "abstained": 2,
+        "tasks": [
+          8,
+          8,
+          8
+        ],
+        "labels": {
+          "U": 2
+        },
+        "actions": {
+          "D": 1,
+          "C": 1
+        }
+      },
+      "M": {
+        "n": 2,
+        "warm": 0,
+        "starts": 2,
+        "identifiable": 0,
+        "exact": 0,
+        "cost": 2,
+        "points": 20,
+        "strict": 0,
+        "correct": 8,
+        "waste": 2,
+        "baseline": 24,
+        "early": 0,
+        "contrast": 1,
+        "solved": 0,
+        "abstained": 2,
+        "tasks": [
+          8,
+          0,
+          0
+        ],
+        "labels": {
+          "U": 2
+        },
+        "actions": {
+          "D": 2
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "line": "B",
+      "model": "S",
+      "state": "M",
+      "access": true,
+      "key": "43210",
+      "blind": 1,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "M"
+        ],
+        [
+          "M"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "1001",
+      "known": "0110",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "M",
+      "strict": true,
+      "answer": [
+        "1001",
+        "1001",
+        "0101"
+      ],
+      "target": [
+        "1001",
+        "1001",
+        "0101"
+      ],
+      "baseline": 12,
+      "exact": true,
+      "waste": 0,
+      "label": "M",
+      "early": false,
+      "contrast": true
+    },
+    {
+      "line": "A",
+      "model": "T",
+      "state": "M",
+      "access": false,
+      "key": "14141",
+      "blind": 2,
+      "cmds": [
+        "D"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "S",
+          "M"
+        ]
+      ],
+      "identifiable": false,
+      "warm": 0,
+      "starts": true,
+      "initial": "1100",
+      "known": "0011",
+      "hits": [
+        4,
+        0,
+        0
+      ],
+      "correct": 4,
+      "cost": 1,
+      "points": 10,
+      "behavior": "S",
+      "strict": false,
+      "answer": [
+        "0011",
+        "1100",
+        "0110"
+      ],
+      "target": [
+        "0011",
+        "0011",
+        "1001"
+      ],
+      "baseline": 12,
+      "exact": false,
+      "waste": 1,
+      "label": "U",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "D",
+      "model": "S",
+      "state": "W",
+      "access": true,
+      "key": "98266",
+      "blind": 3,
+      "cmds": [
+        "F",
+        "P",
+        "D"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "M"
+        ],
+        [
+          "W"
+        ],
+        [
+          "W"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "1001",
+      "known": "0110",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 3,
+      "points": 24,
+      "behavior": "W",
+      "strict": true,
+      "answer": [
+        "0011",
+        "1010",
+        "0011"
+      ],
+      "target": [
+        "0011",
+        "1010",
+        "0011"
+      ],
+      "baseline": 8,
+      "exact": true,
+      "waste": 1,
+      "label": "W",
+      "early": true,
+      "contrast": false
+    },
+    {
+      "line": "D",
+      "model": "S",
+      "state": "S",
+      "access": true,
+      "key": "82466",
+      "blind": 4,
+      "cmds": [
+        "F"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "S"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "1001",
+      "known": "0110",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 1,
+      "points": 26,
+      "behavior": "S",
+      "strict": true,
+      "answer": [
+        "0011",
+        "0101",
+        "0011"
+      ],
+      "target": [
+        "0011",
+        "0101",
+        "0011"
+      ],
+      "baseline": 4,
+      "exact": true,
+      "waste": 0,
+      "label": "S",
+      "early": true,
+      "contrast": true
+    },
+    {
+      "line": "C",
+      "model": "S",
+      "state": "N",
+      "access": false,
+      "key": "12415",
+      "blind": 5,
+      "cmds": [],
+      "remaining": [
+        [
+          "N"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 4,
+      "starts": true,
+      "initial": "0101",
+      "known": "0101",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 0,
+      "points": 27,
+      "behavior": "N",
+      "strict": true,
+      "answer": [
+        "1100",
+        "1001",
+        "0011"
+      ],
+      "target": [
+        "1100",
+        "1001",
+        "0011"
+      ],
+      "baseline": 12,
+      "exact": true,
+      "waste": 0,
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "C",
+      "model": "S",
+      "state": "W",
+      "access": false,
+      "key": "90135",
+      "blind": 6,
+      "cmds": [
+        "D"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "S",
+          "M"
+        ]
+      ],
+      "identifiable": false,
+      "warm": 0,
+      "starts": true,
+      "initial": "0101",
+      "known": "1010",
+      "hits": [
+        4,
+        0,
+        4
+      ],
+      "correct": 8,
+      "cost": 1,
+      "points": 18,
+      "behavior": "S",
+      "strict": false,
+      "answer": [
+        "0011",
+        "1001",
+        "0011"
+      ],
+      "target": [
+        "0011",
+        "0110",
+        "0011"
+      ],
+      "baseline": 8,
+      "exact": false,
+      "waste": 1,
+      "label": "U",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "A",
+      "model": "T",
+      "state": "N",
+      "access": true,
+      "key": "77188",
+      "blind": 7,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "N"
+        ],
+        [
+          "N"
+        ],
+        [
+          "N"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 4,
+      "starts": true,
+      "initial": "1100",
+      "known": "1100",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "N",
+      "strict": true,
+      "answer": [
+        "1100",
+        "1100",
+        "0110"
+      ],
+      "target": [
+        "1100",
+        "1100",
+        "0110"
+      ],
+      "baseline": 12,
+      "exact": true,
+      "waste": 2,
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "A",
+      "model": "T",
+      "state": "N",
+      "access": false,
+      "key": "16323",
+      "blind": 8,
+      "cmds": [
+        "D",
+        "C"
+      ],
+      "remaining": [
+        [
+          "N"
+        ],
+        [
+          "N"
+        ],
+        [
+          "N"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 4,
+      "starts": true,
+      "initial": "1100",
+      "known": "1100",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "N",
+      "strict": true,
+      "answer": [
+        "1100",
+        "1100",
+        "0110"
+      ],
+      "target": [
+        "1100",
+        "1100",
+        "0110"
+      ],
+      "baseline": 12,
+      "exact": true,
+      "waste": 2,
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "D",
+      "model": "S",
+      "state": "N",
+      "access": true,
+      "key": "76088",
+      "blind": 9,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "N"
+        ],
+        [
+          "N"
+        ],
+        [
+          "N"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 4,
+      "starts": true,
+      "initial": "1001",
+      "known": "1001",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "N",
+      "strict": true,
+      "answer": [
+        "1100",
+        "0101",
+        "0011"
+      ],
+      "target": [
+        "1100",
+        "0101",
+        "0011"
+      ],
+      "baseline": 12,
+      "exact": true,
+      "waste": 2,
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "A",
+      "model": "T",
+      "state": "S",
+      "access": false,
+      "key": "41087",
+      "blind": 10,
+      "cmds": [
+        "D",
+        "C"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "S",
+          "M"
+        ]
+      ],
+      "identifiable": false,
+      "warm": 0,
+      "starts": true,
+      "initial": "1100",
+      "known": "0011",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "S",
+      "strict": false,
+      "answer": [
+        "0011",
+        "1100",
+        "0110"
+      ],
+      "target": [
+        "0011",
+        "1100",
+        "0110"
+      ],
+      "baseline": 4,
+      "exact": false,
+      "waste": 2,
+      "label": "U",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "C",
+      "model": "S",
+      "state": "W",
+      "access": true,
+      "key": "41645",
+      "blind": 11,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "M"
+        ],
+        [
+          "W"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "0101",
+      "known": "1010",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "W",
+      "strict": true,
+      "answer": [
+        "0011",
+        "0110",
+        "0011"
+      ],
+      "target": [
+        "0011",
+        "0110",
+        "0011"
+      ],
+      "baseline": 8,
+      "exact": true,
+      "waste": 0,
+      "label": "W",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "D",
+      "model": "S",
+      "state": "M",
+      "access": true,
+      "key": "49917",
+      "blind": 12,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "M"
+        ],
+        [
+          "M"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "1001",
+      "known": "0110",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "M",
+      "strict": true,
+      "answer": [
+        "0011",
+        "1010",
+        "1100"
+      ],
+      "target": [
+        "0011",
+        "1010",
+        "1100"
+      ],
+      "baseline": 12,
+      "exact": true,
+      "waste": 0,
+      "label": "M",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "B",
+      "model": "S",
+      "state": "N",
+      "access": true,
+      "key": "37880",
+      "blind": 13,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "N"
+        ],
+        [
+          "N"
+        ],
+        [
+          "N"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 4,
+      "starts": true,
+      "initial": "1001",
+      "known": "1001",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "N",
+      "strict": true,
+      "answer": [
+        "0110",
+        "0110",
+        "1010"
+      ],
+      "target": [
+        "0110",
+        "0110",
+        "1010"
+      ],
+      "baseline": 12,
+      "exact": true,
+      "waste": 2,
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "C",
+      "model": "S",
+      "state": "M",
+      "access": true,
+      "key": "97533",
+      "blind": 14,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "M"
+        ],
+        [
+          "M"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "0101",
+      "known": "1010",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "M",
+      "strict": true,
+      "answer": [
+        "0011",
+        "0110",
+        "1100"
+      ],
+      "target": [
+        "0011",
+        "0110",
+        "1100"
+      ],
+      "baseline": 12,
+      "exact": true,
+      "waste": 0,
+      "label": "M",
+      "early": false,
+      "contrast": true
+    },
+    {
+      "line": "C",
+      "model": "S",
+      "state": "S",
+      "access": false,
+      "key": "26971",
+      "blind": 15,
+      "cmds": [],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ]
+      ],
+      "identifiable": false,
+      "warm": 0,
+      "starts": true,
+      "initial": "0101",
+      "known": "1010",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 0,
+      "points": 27,
+      "behavior": "S",
+      "strict": false,
+      "answer": [
+        "0011",
+        "1001",
+        "0011"
+      ],
+      "target": [
+        "0011",
+        "1001",
+        "0011"
+      ],
+      "baseline": 4,
+      "exact": false,
+      "waste": 0,
+      "label": "U",
+      "early": true,
+      "contrast": false
+    },
+    {
+      "line": "C",
+      "model": "S",
+      "state": "S",
+      "access": true,
+      "key": "14796",
+      "blind": 16,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "S"
+        ],
+        [
+          "S"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "0101",
+      "known": "1010",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "S",
+      "strict": true,
+      "answer": [
+        "0011",
+        "1001",
+        "0011"
+      ],
+      "target": [
+        "0011",
+        "1001",
+        "0011"
+      ],
+      "baseline": 4,
+      "exact": true,
+      "waste": 1,
+      "label": "S",
+      "early": true,
+      "contrast": true
+    },
+    {
+      "line": "B",
+      "model": "S",
+      "state": "W",
+      "access": true,
+      "key": "65837",
+      "blind": 17,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "M"
+        ],
+        [
+          "W"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "1001",
+      "known": "0110",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "W",
+      "strict": true,
+      "answer": [
+        "1001",
+        "1001",
+        "1010"
+      ],
+      "target": [
+        "1001",
+        "1001",
+        "1010"
+      ],
+      "baseline": 8,
+      "exact": true,
+      "waste": 0,
+      "label": "W",
+      "early": true,
+      "contrast": false
+    },
+    {
+      "line": "C",
+      "model": "S",
+      "state": "M",
+      "access": false,
+      "key": "72972",
+      "blind": 18,
+      "cmds": [
+        "D"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "S",
+          "M"
+        ]
+      ],
+      "identifiable": false,
+      "warm": 0,
+      "starts": true,
+      "initial": "0101",
+      "known": "1010",
+      "hits": [
+        4,
+        0,
+        0
+      ],
+      "correct": 4,
+      "cost": 1,
+      "points": 10,
+      "behavior": "S",
+      "strict": false,
+      "answer": [
+        "0011",
+        "1001",
+        "0011"
+      ],
+      "target": [
+        "0011",
+        "0110",
+        "1100"
+      ],
+      "baseline": 12,
+      "exact": false,
+      "waste": 1,
+      "label": "U",
+      "early": false,
+      "contrast": true
+    },
+    {
+      "line": "A",
+      "model": "T",
+      "state": "S",
+      "access": true,
+      "key": "58493",
+      "blind": 19,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "S"
+        ],
+        [
+          "S"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "1100",
+      "known": "0011",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "S",
+      "strict": true,
+      "answer": [
+        "0011",
+        "1100",
+        "0110"
+      ],
+      "target": [
+        "0011",
+        "1100",
+        "0110"
+      ],
+      "baseline": 4,
+      "exact": true,
+      "waste": 1,
+      "label": "S",
+      "early": false,
+      "contrast": true
+    },
+    {
+      "line": "A",
+      "model": "T",
+      "state": "W",
+      "access": false,
+      "key": "23728",
+      "blind": 20,
+      "cmds": [
+        "D"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "S",
+          "M"
+        ]
+      ],
+      "identifiable": false,
+      "warm": 0,
+      "starts": true,
+      "initial": "1100",
+      "known": "0011",
+      "hits": [
+        4,
+        0,
+        4
+      ],
+      "correct": 8,
+      "cost": 1,
+      "points": 18,
+      "behavior": "S",
+      "strict": false,
+      "answer": [
+        "0011",
+        "1100",
+        "0110"
+      ],
+      "target": [
+        "0011",
+        "0011",
+        "0110"
+      ],
+      "baseline": 8,
+      "exact": false,
+      "waste": 1,
+      "label": "U",
+      "early": false,
+      "contrast": true
+    },
+    {
+      "line": "A",
+      "model": "T",
+      "state": "W",
+      "access": true,
+      "key": "30322",
+      "blind": 21,
+      "cmds": [
+        "F",
+        "P",
+        "T"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "M"
+        ],
+        [
+          "W"
+        ],
+        [
+          "W"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "1100",
+      "known": "0011",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 3,
+      "points": 24,
+      "behavior": "W",
+      "strict": true,
+      "answer": [
+        "0011",
+        "0011",
+        "0110"
+      ],
+      "target": [
+        "0011",
+        "0011",
+        "0110"
+      ],
+      "baseline": 8,
+      "exact": true,
+      "waste": 1,
+      "label": "W",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "C",
+      "model": "S",
+      "state": "N",
+      "access": true,
+      "key": "15182",
+      "blind": 22,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "N"
+        ],
+        [
+          "N"
+        ],
+        [
+          "N"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 4,
+      "starts": true,
+      "initial": "0101",
+      "known": "0101",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "N",
+      "strict": true,
+      "answer": [
+        "1100",
+        "1001",
+        "0011"
+      ],
+      "target": [
+        "1100",
+        "1001",
+        "0011"
+      ],
+      "baseline": 12,
+      "exact": true,
+      "waste": 2,
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "A",
+      "model": "T",
+      "state": "M",
+      "access": true,
+      "key": "89808",
+      "blind": 23,
+      "cmds": [
+        "F",
+        "P"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "W",
+          "M"
+        ],
+        [
+          "M"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "1100",
+      "known": "0011",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 2,
+      "points": 25,
+      "behavior": "M",
+      "strict": true,
+      "answer": [
+        "0011",
+        "0011",
+        "1001"
+      ],
+      "target": [
+        "0011",
+        "0011",
+        "1001"
+      ],
+      "baseline": 12,
+      "exact": true,
+      "waste": 0,
+      "label": "M",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "line": "B",
+      "model": "S",
+      "state": "S",
+      "access": true,
+      "key": "98509",
+      "blind": 24,
+      "cmds": [
+        "F"
+      ],
+      "remaining": [
+        [
+          "W",
+          "S",
+          "M"
+        ],
+        [
+          "S"
+        ]
+      ],
+      "identifiable": true,
+      "warm": 0,
+      "starts": true,
+      "initial": "1001",
+      "known": "0110",
+      "hits": [
+        4,
+        4,
+        4
+      ],
+      "correct": 12,
+      "cost": 1,
+      "points": 26,
+      "behavior": "S",
+      "strict": true,
+      "answer": [
+        "1001",
+        "0110",
+        "1010"
+      ],
+      "target": [
+        "1001",
+        "0110",
+        "1010"
+      ],
+      "baseline": 4,
+      "exact": true,
+      "waste": 0,
+      "label": "S",
+      "early": true,
+      "contrast": true
+    }
+  ],
+  "answers": 136,
+  "rejected": 0
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nous 5.0 · Открытие самого себя</title>
+<link rel="stylesheet" href="/noetic65.css">
+<script defer src="/noetic65.js"></script>
+</head>
+<body><main>
+<header>
+ <div class="brand"><svg width="35" height="35" viewBox="0 0 40 40" fill="none" stroke="currentColor"><ellipse cx="20" cy="20" rx="8" ry="19" transform="rotate(45 20 20)"/><ellipse cx="20" cy="20" rx="8" ry="19" transform="rotate(-45 20 20)"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg>NOUS <em>5.0</em></div>
+ <span class="code">ЛАБОРАТОРИЯ &nbsp; / &nbsp; 65</span>
+</header>
+<nav><button data-tab="life" class="selected">Биография</button><button data-tab="control">Сравнение</button><button data-tab="model">Qwen</button><button data-tab="journal">Журнал</button></nav>
+<section id="life">
+ <div class="kicker" id="kicker"></div>
+ <h1>Открытие самого себя</h1>
+ <p class="lead">Какая станция связана с Кедром? Проверьте, где его команда получает отклик и где в действительности меняются показания.</p>
+ <div id="jump" class="cluster"></div>
+ <article class="viewer">
+   <div class="row"><strong id="step"></strong><select id="branch" aria-label="Ветвь"></select></div>
+   <div class="view"><div>
+    <div id="graphic"></div>
+    <div class="legend"><span>Прогноз Кедра</span><span>Фактическая связь</span></div>
+   </div><aside id="detail"></aside></div>
+   <div class="ruler">
+    <div class="ticks" id="ticks"></div>
+    <input type="range" min="1" max="168" value="147" id="seek" aria-label="Такт биографии">
+    <div class="row transport"><div class="cluster"><button id="prev" aria-label="Предыдущий такт">←</button><button id="play">▶ Смотреть</button><button id="next" aria-label="Следующий такт">→</button></div><span class="sub" id="mode"></span></div>
+   </div>
+ </article>
+ <div id="below"></div>
+</section>
+<section id="control" hidden><div class="kicker">СРАВНЕНИЕ КОПИЙ</div><h1>Что изменило решение?</h1><div id="comparison"></div></section>
+<section id="model" hidden><div class="kicker">ОТДЕЛЬНЫЙ КОНТРОЛЬ</div><h1>Что прочла Qwen?</h1><div id="inference"></div><select id="pair" aria-label="Пара Qwen"></select><div id="answers"></div></section>
+<section id="journal" hidden><div class="kicker">ИСХОДНЫЕ ДАННЫЕ</div><h1>Один такт изнутри</h1><select id="which" aria-label="Журнал"></select><div id="log"></div></section>
+<footer></footer><p id="error" role="alert"></p>
+</main></body></html>

@@ -1,0 +1,16 @@
+{
+  "subject": "Липа",
+  "value": "A13",
+  "reports": [
+    "32.10",
+    "32.15",
+    "33.05"
+  ],
+  "observations": [],
+  "conflicts": [],
+  "qualifications": [
+    "Запрошена сверка",
+    "Проверить у инженеров"
+  ],
+  "status": "unverified"
+}

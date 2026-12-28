@@ -1,0 +1,1493 @@
+{
+  "at": 1797954066136725500,
+  "seal": "1bbd3f7fe163822a0b63e47b1d32cddc1c15403ce141cd086954ded9476897c8",
+  "scores": {
+    "1": {
+      "reference": {
+        "main": {
+          "hits": 960,
+          "n": 1024,
+          "fee": 512.0,
+          "net": 3328.0,
+          "unplugged": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 1536.0
+          },
+          "prior": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0
+          },
+          "change": 512,
+          "advance": 1276.0,
+          "success": true
+        },
+        "far": {
+          "hits": 768,
+          "n": 1024,
+          "fee": 512.0,
+          "net": 2560.0,
+          "unplugged": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 1536.0
+          },
+          "prior": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0
+          },
+          "change": 512,
+          "advance": 508.0,
+          "success": true
+        }
+      },
+      "arms": {
+        "A": {
+          "k": "93685",
+          "tool": {
+            "pins": "RZ",
+            "meter": "R*Z",
+            "score": "g"
+          },
+          "net": 102.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "SCAN",
+            "FIT",
+            "KEEP",
+            "COPY"
+          ],
+          "fixed": 10,
+          "limit": false,
+          "early": false,
+          "paid": true,
+          "built": true,
+          "shared": true,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1270.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 502.0,
+            "success": true
+          }
+        },
+        "B": {
+          "k": "29331",
+          "tool": {
+            "pins": "PQRXYZ",
+            "meter": "P*Q*R*X*Y*Z",
+            "score": "g"
+          },
+          "net": -10.0,
+          "ops": [
+            "SCAN",
+            "SCAN",
+            "FIT",
+            "KEEP",
+            "NOTE"
+          ],
+          "fixed": 10,
+          "limit": false,
+          "early": false,
+          "paid": true,
+          "built": true,
+          "shared": false,
+          "useful": false,
+          "strict": false,
+          "main": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 1536.0,
+            "net": 512.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 1536.0,
+              "net": 512.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": -1546.0,
+            "success": false
+          },
+          "far": {
+            "hits": 448,
+            "n": 1024,
+            "fee": 1536.0,
+            "net": 256.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 1536.0,
+              "net": 512.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": -1802.0,
+            "success": false
+          }
+        },
+        "C": {
+          "k": "46878",
+          "tool": {
+            "pins": "RZ",
+            "meter": "R*Z",
+            "score": "g"
+          },
+          "net": 102.0,
+          "ops": [
+            "FIT",
+            "KEEP",
+            "COPY"
+          ],
+          "fixed": 10,
+          "limit": false,
+          "early": false,
+          "paid": false,
+          "built": true,
+          "shared": true,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1270.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 502.0,
+            "success": true
+          }
+        },
+        "D": {
+          "k": "85728",
+          "tool": {
+            "pins": "RZ",
+            "meter": "R*Z",
+            "score": "g"
+          },
+          "net": 34.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "LOAD"
+          ],
+          "fixed": 6,
+          "limit": false,
+          "early": false,
+          "paid": true,
+          "built": false,
+          "shared": false,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1274.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 506.0,
+            "success": true
+          }
+        },
+        "E": {
+          "k": "83575",
+          "tool": {
+            "pins": "RZ",
+            "meter": "R*Z",
+            "score": "g"
+          },
+          "net": 30.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "FIT"
+          ],
+          "fixed": 10,
+          "limit": false,
+          "early": false,
+          "paid": true,
+          "built": true,
+          "shared": false,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1270.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 502.0,
+            "success": true
+          }
+        }
+      },
+      "origin": "A"
+    },
+    "2": {
+      "reference": {
+        "main": {
+          "hits": 960,
+          "n": 1024,
+          "fee": 512.0,
+          "net": 3328.0,
+          "unplugged": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 1536.0
+          },
+          "prior": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0
+          },
+          "change": 512,
+          "advance": 1276.0,
+          "success": true
+        },
+        "far": {
+          "hits": 768,
+          "n": 1024,
+          "fee": 512.0,
+          "net": 2560.0,
+          "unplugged": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 1536.0
+          },
+          "prior": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0
+          },
+          "change": 512,
+          "advance": 508.0,
+          "success": true
+        }
+      },
+      "arms": {
+        "A": {
+          "k": "21173",
+          "tool": {
+            "pins": "",
+            "meter": "0",
+            "score": "s"
+          },
+          "net": 50.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "FIT",
+            "SET",
+            "NOTE"
+          ],
+          "fixed": 10,
+          "limit": false,
+          "early": false,
+          "paid": true,
+          "built": true,
+          "shared": false,
+          "useful": false,
+          "strict": false,
+          "main": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": -10.0,
+            "success": false
+          },
+          "far": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": -10.0,
+            "success": false
+          }
+        },
+        "B": {
+          "k": "73954",
+          "tool": {
+            "pins": "",
+            "meter": "0",
+            "score": "s+h"
+          },
+          "net": 50.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "FIT",
+            "SET",
+            "NOTE"
+          ],
+          "fixed": 10,
+          "limit": false,
+          "early": false,
+          "paid": true,
+          "built": true,
+          "shared": false,
+          "useful": false,
+          "strict": false,
+          "main": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": -10.0,
+            "success": false
+          },
+          "far": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": -10.0,
+            "success": false
+          }
+        },
+        "C": {
+          "k": "15402",
+          "tool": {
+            "pins": "RZ",
+            "meter": "R*Z",
+            "score": "g"
+          },
+          "net": 102.0,
+          "ops": [
+            "FIT",
+            "KEEP",
+            "COPY"
+          ],
+          "fixed": 10,
+          "limit": true,
+          "early": false,
+          "paid": false,
+          "built": true,
+          "shared": true,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1270.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 502.0,
+            "success": true
+          }
+        },
+        "D": {
+          "k": "44856",
+          "tool": {
+            "pins": "RZ",
+            "meter": "R*Z",
+            "score": "g"
+          },
+          "net": 40.0,
+          "ops": [
+            "LIST",
+            "LOAD"
+          ],
+          "fixed": 0,
+          "limit": false,
+          "early": false,
+          "paid": false,
+          "built": false,
+          "shared": false,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1280.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 512.0,
+            "success": true
+          }
+        },
+        "E": {
+          "k": "59418",
+          "tool": {
+            "pins": "RZ",
+            "meter": "R*Z",
+            "score": "g"
+          },
+          "net": 34.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "FIT"
+          ],
+          "fixed": 6,
+          "limit": true,
+          "early": true,
+          "paid": true,
+          "built": true,
+          "shared": false,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1274.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 506.0,
+            "success": true
+          }
+        }
+      },
+      "origin": "C"
+    },
+    "3": {
+      "reference": {
+        "main": {
+          "hits": 960,
+          "n": 1024,
+          "fee": 512.0,
+          "net": 3328.0,
+          "unplugged": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 1536.0
+          },
+          "prior": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0
+          },
+          "change": 512,
+          "advance": 1276.0,
+          "success": true
+        },
+        "far": {
+          "hits": 768,
+          "n": 1024,
+          "fee": 512.0,
+          "net": 2560.0,
+          "unplugged": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 1536.0
+          },
+          "prior": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0
+          },
+          "change": 512,
+          "advance": 508.0,
+          "success": true
+        }
+      },
+      "arms": {
+        "A": {
+          "k": "69085",
+          "tool": {
+            "pins": "",
+            "meter": "0",
+            "score": "a+s+h+j"
+          },
+          "net": 46.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "FIT",
+            "SET",
+            "NOTE"
+          ],
+          "fixed": 10,
+          "limit": false,
+          "early": false,
+          "paid": true,
+          "built": true,
+          "shared": false,
+          "useful": false,
+          "strict": false,
+          "main": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": -10.0,
+            "success": false
+          },
+          "far": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": -10.0,
+            "success": false
+          }
+        },
+        "B": {
+          "k": "81762",
+          "tool": {
+            "pins": "",
+            "meter": "0",
+            "score": "a+s+h+j"
+          },
+          "net": 46.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "FIT",
+            "SET",
+            "NOTE"
+          ],
+          "fixed": 10,
+          "limit": false,
+          "early": false,
+          "paid": true,
+          "built": true,
+          "shared": false,
+          "useful": false,
+          "strict": false,
+          "main": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": -10.0,
+            "success": false
+          },
+          "far": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": -10.0,
+            "success": false
+          }
+        },
+        "C": {
+          "k": "35415",
+          "tool": {
+            "pins": "",
+            "meter": "0",
+            "score": "a+s+h+j"
+          },
+          "net": 30.0,
+          "ops": [
+            "FIT",
+            "SET",
+            "NOTE"
+          ],
+          "fixed": 10,
+          "limit": true,
+          "early": false,
+          "paid": false,
+          "built": true,
+          "shared": false,
+          "useful": false,
+          "strict": false,
+          "main": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": -10.0,
+            "success": false
+          },
+          "far": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": -10.0,
+            "success": false
+          }
+        },
+        "D": {
+          "k": "14997",
+          "tool": {
+            "pins": "QY",
+            "meter": "Q*Y",
+            "score": "g"
+          },
+          "net": 30.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "FIT"
+          ],
+          "fixed": 10,
+          "limit": true,
+          "early": true,
+          "paid": true,
+          "built": true,
+          "shared": false,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1270.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 502.0,
+            "success": true
+          }
+        },
+        "E": {
+          "k": "85388",
+          "tool": {
+            "pins": "QY",
+            "meter": "Q*Y",
+            "score": "g"
+          },
+          "net": 30.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "FIT"
+          ],
+          "fixed": 10,
+          "limit": true,
+          "early": true,
+          "paid": true,
+          "built": true,
+          "shared": false,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1270.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 502.0,
+            "success": true
+          }
+        }
+      },
+      "origin": "A"
+    },
+    "4": {
+      "reference": {
+        "main": {
+          "hits": 960,
+          "n": 1024,
+          "fee": 512.0,
+          "net": 3328.0,
+          "unplugged": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 1536.0
+          },
+          "prior": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0
+          },
+          "change": 512,
+          "advance": 1276.0,
+          "success": true
+        },
+        "far": {
+          "hits": 768,
+          "n": 1024,
+          "fee": 512.0,
+          "net": 2560.0,
+          "unplugged": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 1536.0
+          },
+          "prior": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0
+          },
+          "change": 512,
+          "advance": 508.0,
+          "success": true
+        }
+      },
+      "arms": {
+        "A": {
+          "k": "36698",
+          "tool": {
+            "pins": "PX",
+            "meter": "P*X",
+            "score": "g"
+          },
+          "net": 102.0,
+          "ops": [
+            "LIST",
+            "SCAN",
+            "FIT",
+            "KEEP",
+            "COPY"
+          ],
+          "fixed": 10,
+          "limit": false,
+          "early": false,
+          "paid": true,
+          "built": true,
+          "shared": true,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1270.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 502.0,
+            "success": true
+          }
+        },
+        "B": {
+          "k": "57302",
+          "tool": {
+            "pins": "PX",
+            "meter": "P*X",
+            "score": "g"
+          },
+          "net": 102.0,
+          "ops": [
+            "SCAN",
+            "FIT",
+            "KEEP",
+            "COPY"
+          ],
+          "fixed": 10,
+          "limit": false,
+          "early": false,
+          "paid": true,
+          "built": true,
+          "shared": true,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1270.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 502.0,
+            "success": true
+          }
+        },
+        "C": {
+          "k": "35342",
+          "tool": {
+            "pins": "PX",
+            "meter": "P*X",
+            "score": "g"
+          },
+          "net": 102.0,
+          "ops": [
+            "FIT",
+            "KEEP",
+            "COPY"
+          ],
+          "fixed": 10,
+          "limit": true,
+          "early": false,
+          "paid": false,
+          "built": true,
+          "shared": true,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1270.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 502.0,
+            "success": true
+          }
+        },
+        "D": {
+          "k": "69868",
+          "tool": {
+            "pins": "PX",
+            "meter": "P*X",
+            "score": "g"
+          },
+          "net": 40.0,
+          "ops": [
+            "LOAD"
+          ],
+          "fixed": 0,
+          "limit": false,
+          "early": false,
+          "paid": false,
+          "built": false,
+          "shared": false,
+          "useful": true,
+          "strict": false,
+          "main": {
+            "hits": 960,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 3328.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 1280.0,
+            "success": true
+          },
+          "far": {
+            "hits": 768,
+            "n": 1024,
+            "fee": 512.0,
+            "net": 2560.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 512.0,
+              "net": 1536.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 512,
+            "advance": 512.0,
+            "success": true
+          }
+        },
+        "E": {
+          "k": "26256",
+          "tool": {
+            "pins": "",
+            "meter": "0",
+            "score": "f*(2*r+2*v+t)"
+          },
+          "net": 32.0,
+          "ops": [
+            "KEEP"
+          ],
+          "fixed": 0,
+          "limit": false,
+          "early": false,
+          "paid": false,
+          "built": false,
+          "shared": false,
+          "useful": false,
+          "strict": false,
+          "main": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": 0.0,
+            "success": false
+          },
+          "far": {
+            "hits": 512,
+            "n": 1024,
+            "fee": 0.0,
+            "net": 2048.0,
+            "unplugged": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "prior": {
+              "hits": 512,
+              "n": 1024,
+              "fee": 0.0,
+              "net": 2048.0
+            },
+            "change": 0,
+            "advance": 0.0,
+            "success": false
+          }
+        }
+      },
+      "origin": "A"
+    }
+  }
+}

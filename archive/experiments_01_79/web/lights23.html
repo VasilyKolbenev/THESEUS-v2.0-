@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Цена проверки · Nous 23</title>
+  <link rel="stylesheet" href="/seat22.css">
+  <link rel="stylesheet" href="/lights23.css">
+  <script defer src="/lights23.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a href="/" class="logo"><svg width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="16" cy="16" rx="8" ry="15" transform="rotate(42 16 16)"/><ellipse cx="16" cy="16" rx="8" ry="15" transform="rotate(-42 16 16)"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>NOUS</a>
+    <b>ОПЫТ 23</b>
+    <a href="/seat22">← Опыт 22</a><a href="/govern20">Карта</a><a href="/EXPERIMENT-23.md" class="go">Отчёт ↗</a>
+  </div></header>
+  <main class="wrap">
+    <section class="intro">
+      <div>
+        <div class="label">День 5907 &nbsp; / &nbsp; Площадь после праздника</div>
+        <h1>Цена проверки</h1>
+        <p>Кому поверит губернатор, когда в его дневнике и на снимке с открытия сезона первыми загораются разные огни?</p>
+      </div>
+      <div class="metric"><strong id="score">…</strong><span id="summary"></span></div>
+    </section>
+    <div id="busy" role="status">Открываем архив…</div>
+    <div id="content" hidden>
+      <div id="top">
+        <nav id="cities" aria-label="Город"></nav>
+        <nav id="modes" aria-label="Серия"><button data-mode="main">Два хода</button><button data-mode="trade">Обмен подарка</button></nav>
+      </div>
+      <div id="pair">
+        <article class="archive">
+          <div class="row"><h2 id="city"></h2><span id="model"></span></div>
+          <div id="input"></div>
+          <div id="control">
+            <label for="arm">Ветка эксперимента</label>
+            <select id="arm"></select>
+          </div>
+        </article>
+        <article id="scene">
+          <div class="row"><h2>Как прошёл вечер</h2><small id="ref"></small></div>
+          <div id="log" aria-live="polite"></div>
+          <div class="row" id="bottom">
+            <button id="play" type="button">▶ По шагам</button>
+            <div id="dots"></div>
+          </div>
+        </article>
+      </div>
+      <p class="note" id="hint"></p>
+      <section id="matrix">
+        <div class="row"><h2 id="group"></h2><small>Выберите строку для повтора</small></div>
+        <div id="records23"></div>
+        <p id="conclusion"></p>
+      </section>
+      <details id="transcript"><summary>Заметки губернатора дословно</summary><div id="words"></div></details>
+    </div>
+    <footer><span>NOUS &nbsp; / &nbsp; 23</span><a href="/PROTOCOL-23.md">План</a><a href="/PROTOCOL-23-trade.md">Дополнение</a><a href="/results/lights23/play.json">Решения ↗</a></footer>
+  </main>
+</body>
+</html>

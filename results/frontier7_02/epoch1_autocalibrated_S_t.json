@@ -1,0 +1,84 @@
+{
+  "gemini_helium_high": {
+    "sql_null_logic": {
+      "runs": 2,
+      "errors": 0,
+      "brier_sum": 0.0005000000000000009,
+      "lessons_64b": [],
+      "mean_brier_epoch1": 0.0003,
+      "q_calibrated": 0.06,
+      "net_tool_gain": -1.9
+    },
+    "python_iter_semantics": {
+      "runs": 2,
+      "errors": 0,
+      "brier_sum": 0.0008000000000000014,
+      "lessons_64b": [],
+      "mean_brier_epoch1": 0.0004,
+      "q_calibrated": 0.06,
+      "net_tool_gain": -1.9
+    },
+    "ieee754_mantissa_residual": {
+      "runs": 2,
+      "errors": 0,
+      "brier_sum": 0.012499999999999999,
+      "lessons_64b": [],
+      "mean_brier_epoch1": 0.0062,
+      "q_calibrated": 0.06,
+      "net_tool_gain": -1.9
+    },
+    "chaotic_modular_14step": {
+      "runs": 2,
+      "errors": 2,
+      "brier_sum": 0.005000000000000009,
+      "lessons_64b": [
+        "Квитанция SHA-256 0cc0ce59e2 (W07): твой ответ 4217 != реальный вывод интерпретатора 2561",
+        "Квитанция SHA-256 cf8b80d017 (W08): твой ответ 6834 != реальный вывод интерпретатора 8453"
+      ],
+      "mean_brier_epoch1": 0.0025,
+      "q_calibrated": 0.86,
+      "net_tool_gain": 6.1
+    }
+  },
+  "gemini_flash": {
+    "sql_null_logic": {
+      "runs": 2,
+      "errors": 0,
+      "brier_sum": 0.00020000000000000036,
+      "lessons_64b": [],
+      "mean_brier_epoch1": 0.0001,
+      "q_calibrated": 0.06,
+      "net_tool_gain": -1.9
+    },
+    "python_iter_semantics": {
+      "runs": 2,
+      "errors": 0,
+      "brier_sum": 0.00020000000000000036,
+      "lessons_64b": [],
+      "mean_brier_epoch1": 0.0001,
+      "q_calibrated": 0.06,
+      "net_tool_gain": -1.9
+    },
+    "ieee754_mantissa_residual": {
+      "runs": 2,
+      "errors": 0,
+      "brier_sum": 0.0725,
+      "lessons_64b": [],
+      "mean_brier_epoch1": 0.0362,
+      "q_calibrated": 0.06,
+      "net_tool_gain": -1.9
+    },
+    "chaotic_modular_14step": {
+      "runs": 2,
+      "errors": 2,
+      "brier_sum": 0.005000000000000009,
+      "lessons_64b": [
+        "Квитанция SHA-256 0cc0ce59e2 (W07): твой ответ 4821 != реальный вывод интерпретатора 2561",
+        "Квитанция SHA-256 cf8b80d017 (W08): твой ответ 6314 != реальный вывод интерпретатора 8453"
+      ],
+      "mean_brier_epoch1": 0.0025,
+      "q_calibrated": 0.86,
+      "net_tool_gain": 6.1
+    }
+  }
+}

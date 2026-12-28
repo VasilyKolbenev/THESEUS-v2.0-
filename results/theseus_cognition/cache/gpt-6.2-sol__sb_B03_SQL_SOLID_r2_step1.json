@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B03_SQL_SOLID_r2_step1",
+  "prompt_sha256": "ffdd2e8778ff388b524fffe820500953f37a24e300eacff10b9b361ec5c5a850",
+  "latency_ms": 2564,
+  "usage": {
+    "input_tokens": 5513,
+    "input_tokens_details": {
+      "cached_tokens": 3072,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 72,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5585,
+    "attribution": {
+      "items": {
+        "msg_0af74f94954534cc016b324961bdb087d09af78c78a6d100a0": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0af74f94954534cc016b324961bdb087d09c403c6ffc578e2d": {
+          "input_tokens": 443,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 443,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0af74f94954534cc016b324961bdb087d0b585d6fa4850c7ac": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0af74f94954534cc016b324962504487d096c50ae7177a4e75": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 72,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 72
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"action\": \"DIRECT\",\n  \"probe\": \"\",\n  \"confidence\": 1.0,\n  \"python_code\": \"\",\n  \"final_answer\": 800,\n  \"reasoning\": \"Each of the eight invoices matches exactly one department by dept_id, so all eight amounts of 100 contribute to the sum.\"\n}"
+}

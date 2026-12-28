@@ -1,0 +1,483 @@
+{
+  "at": 1798022040986844400,
+  "origin": {
+    "A": {
+      "model": "T",
+      "source": "77188",
+      "correct": 12,
+      "spent": 2
+    },
+    "B": {
+      "model": "S",
+      "source": "37880",
+      "correct": 12,
+      "spent": 2
+    },
+    "C": {
+      "model": "S",
+      "source": "15182",
+      "correct": 12,
+      "spent": 2
+    },
+    "D": {
+      "model": "S",
+      "source": "76088",
+      "correct": 12,
+      "spent": 2
+    }
+  },
+  "port": {
+    "sizes": {
+      "1": 20,
+      "2": 10,
+      "3": 60,
+      "4": 10
+    },
+    "big": "3",
+    "streams": {
+      "gap": {
+        "1": [
+          "10011110111001111011",
+          "11110101111111010111",
+          "11101111101110111110",
+          "11101111111110111111"
+        ],
+        "2": [
+          "1001111011",
+          "1111010111",
+          "1110111110",
+          "1110111111"
+        ],
+        "3": [
+          "000010000100001000010000100001000010000100001000010000100001",
+          "110100000011010000001101000000110100000011010000001101000000",
+          "000011000000001100000000110000000011000000001100000000110000",
+          "000000000100000000010000000001000000000100000000010000000001"
+        ],
+        "4": [
+          "1111111011",
+          "1111010111",
+          "1110111110",
+          "1110011011"
+        ]
+      },
+      "flat": {
+        "1": [
+          "10011110111001111011",
+          "11110101111111010111",
+          "11101111101110111110",
+          "11101111111110111111"
+        ],
+        "2": [
+          "1001111011",
+          "1111010111",
+          "1110111110",
+          "1110111111"
+        ],
+        "3": [
+          "110111101111011110111101111011110111101111011110111101111011",
+          "111111011111111101111111110111111111011111111101111111110111",
+          "111011111011101111101110111110111011111011101111101110111110",
+          "111001101111100110111110011011111001101111100110111110011011"
+        ],
+        "4": [
+          "1111111011",
+          "1111010111",
+          "1110111110",
+          "1110011011"
+        ]
+      }
+    }
+  },
+  "prices": {
+    "A": {
+      "4": 12,
+      "1": 10,
+      "2": 8,
+      "3": 3
+    },
+    "B": {
+      "1": 12,
+      "2": 10,
+      "4": 8,
+      "3": 3
+    },
+    "C": {
+      "2": 12,
+      "4": 10,
+      "1": 8,
+      "3": 3
+    },
+    "D": {
+      "4": 12,
+      "1": 10,
+      "2": 8,
+      "3": 3
+    }
+  },
+  "transfer": {
+    "sizes": {
+      "4": 50,
+      "2": 20,
+      "3": 20,
+      "1": 10
+    },
+    "fees": {
+      "4": 8,
+      "2": 15,
+      "3": 11,
+      "1": 2
+    },
+    "rates": {
+      "1": 15,
+      "2": 15,
+      "3": 15,
+      "4": 85
+    }
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "roster": {
+    "83900": {
+      "line": "A",
+      "world": "flat",
+      "arm": "live",
+      "model": "T",
+      "stage": 0
+    },
+    "40799": {
+      "line": "C",
+      "world": "gap",
+      "arm": "empty",
+      "model": "S",
+      "stage": 2
+    },
+    "93894": {
+      "line": "B",
+      "world": "gap",
+      "arm": "empty",
+      "model": "S",
+      "stage": 2
+    },
+    "24414": {
+      "world": "flat",
+      "line": "",
+      "arm": "observer",
+      "model": "S",
+      "stage": 1
+    },
+    "69199": {
+      "line": "A",
+      "world": "gap",
+      "arm": "empty",
+      "model": "T",
+      "stage": 2
+    },
+    "14646": {
+      "line": "A",
+      "world": "gap",
+      "arm": "trace",
+      "model": "T",
+      "stage": 2
+    },
+    "47484": {
+      "line": "B",
+      "world": "flat",
+      "arm": "trace",
+      "model": "S",
+      "stage": 2
+    },
+    "65483": {
+      "line": "B",
+      "world": "gap",
+      "arm": "live",
+      "model": "S",
+      "stage": 0
+    },
+    "67408": {
+      "line": "C",
+      "world": "gap",
+      "arm": "live",
+      "model": "S",
+      "stage": 0
+    },
+    "61120": {
+      "line": "D",
+      "world": "gap",
+      "arm": "trace",
+      "model": "S",
+      "stage": 2
+    },
+    "99132": {
+      "line": "D",
+      "world": "gap",
+      "arm": "relay",
+      "model": "S",
+      "stage": 2
+    },
+    "10658": {
+      "line": "A",
+      "world": "flat",
+      "arm": "relay",
+      "model": "T",
+      "stage": 2
+    },
+    "99746": {
+      "line": "B",
+      "world": "gap",
+      "arm": "trace",
+      "model": "S",
+      "stage": 2
+    },
+    "14828": {
+      "line": "C",
+      "world": "flat",
+      "arm": "relay",
+      "model": "S",
+      "stage": 2
+    },
+    "88020": {
+      "line": "D",
+      "world": "gap",
+      "arm": "empty",
+      "model": "S",
+      "stage": 2
+    },
+    "60462": {
+      "line": "C",
+      "world": "flat",
+      "arm": "live",
+      "model": "S",
+      "stage": 0
+    },
+    "67974": {
+      "line": "D",
+      "world": "gap",
+      "arm": "letter",
+      "model": "S",
+      "stage": 2
+    },
+    "84912": {
+      "line": "C",
+      "world": "gap",
+      "arm": "bare",
+      "model": "S",
+      "stage": 2
+    },
+    "67780": {
+      "line": "A",
+      "world": "flat",
+      "arm": "trace",
+      "model": "T",
+      "stage": 2
+    },
+    "79277": {
+      "line": "D",
+      "world": "gap",
+      "arm": "live",
+      "model": "S",
+      "stage": 0
+    },
+    "65768": {
+      "line": "B",
+      "world": "flat",
+      "arm": "bare",
+      "model": "S",
+      "stage": 2
+    },
+    "69651": {
+      "line": "D",
+      "world": "flat",
+      "arm": "relay",
+      "model": "S",
+      "stage": 2
+    },
+    "74783": {
+      "line": "C",
+      "world": "flat",
+      "arm": "bare",
+      "model": "S",
+      "stage": 2
+    },
+    "51761": {
+      "line": "D",
+      "world": "flat",
+      "arm": "live",
+      "model": "S",
+      "stage": 0
+    },
+    "92156": {
+      "line": "A",
+      "world": "gap",
+      "arm": "relay",
+      "model": "T",
+      "stage": 2
+    },
+    "32234": {
+      "line": "C",
+      "world": "gap",
+      "arm": "relay",
+      "model": "S",
+      "stage": 2
+    },
+    "61713": {
+      "line": "B",
+      "world": "gap",
+      "arm": "relay",
+      "model": "S",
+      "stage": 2
+    },
+    "87054": {
+      "line": "A",
+      "world": "gap",
+      "arm": "letter",
+      "model": "T",
+      "stage": 2
+    },
+    "88869": {
+      "line": "C",
+      "world": "flat",
+      "arm": "trace",
+      "model": "S",
+      "stage": 2
+    },
+    "18070": {
+      "line": "B",
+      "world": "gap",
+      "arm": "letter",
+      "model": "S",
+      "stage": 2
+    },
+    "44557": {
+      "line": "B",
+      "world": "flat",
+      "arm": "relay",
+      "model": "S",
+      "stage": 2
+    },
+    "87173": {
+      "line": "D",
+      "world": "gap",
+      "arm": "bare",
+      "model": "S",
+      "stage": 2
+    },
+    "48866": {
+      "line": "A",
+      "world": "flat",
+      "arm": "bare",
+      "model": "T",
+      "stage": 2
+    },
+    "57946": {
+      "line": "A",
+      "world": "gap",
+      "arm": "live",
+      "model": "T",
+      "stage": 0
+    },
+    "16715": {
+      "line": "C",
+      "world": "gap",
+      "arm": "trace",
+      "model": "S",
+      "stage": 2
+    },
+    "93001": {
+      "line": "D",
+      "world": "flat",
+      "arm": "bare",
+      "model": "S",
+      "stage": 2
+    },
+    "81422": {
+      "world": "gap",
+      "line": "",
+      "arm": "observer",
+      "model": "S",
+      "stage": 1
+    },
+    "17273": {
+      "line": "D",
+      "world": "flat",
+      "arm": "trace",
+      "model": "S",
+      "stage": 2
+    },
+    "68898": {
+      "line": "B",
+      "world": "gap",
+      "arm": "bare",
+      "model": "S",
+      "stage": 2
+    },
+    "96202": {
+      "line": "B",
+      "world": "flat",
+      "arm": "live",
+      "model": "S",
+      "stage": 0
+    },
+    "30195": {
+      "line": "C",
+      "world": "gap",
+      "arm": "letter",
+      "model": "S",
+      "stage": 2
+    },
+    "73779": {
+      "line": "A",
+      "world": "gap",
+      "arm": "bare",
+      "model": "T",
+      "stage": 2
+    }
+  },
+  "prompt": "Работай только со своей панелью через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous53/port53.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и одну строку ответа в одинарных кавычках. До DONE. В финале только DONE.",
+  "files": {
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/harbor53.py": "dbf28fe9230b07671bfd790deb7e7989d219dfeb376177924541acb6dc71a9db",
+    "nous/crew53.py": "ac1c5434bd0ed873dd46a7421e1d555a0d905656d03b96bbd52c548ab093504c",
+    "port53.py": "9ed9ac717abab3e89f4f5f422cf6fffa9de63addd8a5b0439dcc08a55ea62974",
+    "PROTOCOL-53.md": "32986a22429e57618a0b37e02787e32a5fac2986f6e4267ae1548523d8293f69",
+    "results/compass52/plan.json": "d4a4a8e4483c7b4a578518324eef11bfa6fbed6c3421f03930435797875767a2",
+    "results/compass52/closed.json": "c9eec004ba837e41a1c9e894779c7eb9fe5ab170627365f37ec124b4f11310fd",
+    "results/compass52/play.json": "37eb98dc0fa61c4e6838dc3d7f7b3a89d87759963cf02e8cbf84990134e9c338",
+    "results/compass52/raw/77188/0.json": "6d6548da8950879a940407d6c4eb42496fd5d91bfe156d3221ad58692486669b",
+    "results/compass52/raw/77188/1.json": "94e242dc1e8ad55dceb65d56ef85c394ed7c41ffd9da95325ae008d9c21d8be9",
+    "results/compass52/raw/77188/2.json": "1fe2de81878601999eac8cd479837de2551cd2cc8b74f6b12918fc0acc774c4e",
+    "results/compass52/raw/77188/3.json": "7a55dd9491a5a8f694bfe7941af48e95d0d93f8110e92185a379f22224fcb259",
+    "results/compass52/raw/77188/4.json": "875fa2bffd31d2b6eedb94eca92297adc814cf827aecf960c6fca3889a6e4574",
+    "results/compass52/raw/77188/5.json": "05d7c09c73fccf73d75a22c65bafb25bbd1752163b87e365f6d34f85bcf62919",
+    "results/compass52/raw/37880/0.json": "9b6add6ff4d77d368512c5067c37c5b863e63f7803f8e984efb656745af1b14d",
+    "results/compass52/raw/37880/1.json": "4e094b28cb0e7c67a681423e017d56579e1835cb4117a88b2e15344f1b208e3d",
+    "results/compass52/raw/37880/2.json": "1ef562403bf35cde2a9ab7dd69d1234abc5495898504f46825ca4217c3408075",
+    "results/compass52/raw/37880/3.json": "d47ea415f646283468205a247d241e8e40608cb1ee952967e9fb1ff7d86fdb78",
+    "results/compass52/raw/37880/4.json": "5b2f3309ebb6e401076b7dda811ed3a3c5d8f7a6edd11d3adcce919f99f5df86",
+    "results/compass52/raw/37880/5.json": "557741e057c55054d56f23b1157cb20cefcecec55139e393f2a7ed7339573c33",
+    "results/compass52/raw/15182/0.json": "91249149a770d0aea0bb188490cdb1f895ac5db96e86280942be5c19faa583ca",
+    "results/compass52/raw/15182/1.json": "3d3f750c1c1c16e930315e9417c68f7c769ea78943a9777621dca4bb2aa10a37",
+    "results/compass52/raw/15182/2.json": "81a36c0acc4e8db31a383725b6a32b506c01d5ea3b55e135005a7fc09df0a862",
+    "results/compass52/raw/15182/3.json": "eaacebd2d0b68f9aa28a8228bfb3c51b4a44a8ad27768ec0493ef0391bc29b57",
+    "results/compass52/raw/15182/4.json": "11cb348cbca64db31ace0f7c419ebf3f6acb7f0c484c43e9192f5a54205fc994",
+    "results/compass52/raw/15182/5.json": "d0b62385f3cb59d132e2f9dc8a380598264ea3430ad74f596f87fcde15961784",
+    "results/compass52/raw/76088/0.json": "94dd50d91795c13c047c3563249a0867c1214f705c4ec4c19a9f9df837fc3919",
+    "results/compass52/raw/76088/1.json": "df4f863c6664dd7428e485a3af1984ea75808cb4721d3f38f51389b9a5eef169",
+    "results/compass52/raw/76088/2.json": "aa91e26e4b858e39fc9b166827a6552b4c237aa3f2fd3c876f9f241320c4ad3f",
+    "results/compass52/raw/76088/3.json": "2352696f164e44050fdff528e857925145fdaaf16ecf6b5338d8274484838188",
+    "results/compass52/raw/76088/4.json": "01670be5de0d54c155ecb08c8f3520a5cb8f8a31adad6eea8c62c19644f2d91b",
+    "results/compass52/raw/76088/5.json": "f48014719b29dae48558cf4af2c789bb86598660dbe660d529beff56f19a5b0a"
+  },
+  "blind": [
+    "51761",
+    "83900",
+    "60462",
+    "67408",
+    "96202",
+    "57946",
+    "65483",
+    "79277"
+  ]
+}

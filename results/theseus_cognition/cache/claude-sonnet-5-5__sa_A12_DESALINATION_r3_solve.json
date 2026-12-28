@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A12_DESALINATION_r3_solve",
+  "prompt_sha256": "5a67b752de72173a605f951e610a43874b66fc5eb4ce1cbde0026258c9c40858",
+  "latency_ms": 9410,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 440,
+    "output_tokens": 897,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 440,
+        "output_tokens": 897,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 751
+    }
+  },
+  "content": "{\"python_code\":\"feed = 200\\nrecovery = 0.36\\nanswer = feed * (1 - recovery)\\nanswer\",\"final_answer\":128.0,\"reasoning\":\"Permit formula: brine = feed x (1 - recovery) = 200 x (1 - 0.36) = 200 x 0.64 = 128 m3/h, with sensor-confirmed feed of 200 m3/h from the intake magmeter.\"}"
+}

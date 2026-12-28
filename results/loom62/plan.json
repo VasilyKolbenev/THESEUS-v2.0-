@@ -1,0 +1,993 @@
+{
+  "at": 1798043844250312500,
+  "previous": "3c58d0bcddb8d762671f8cda1e8642f1dd3807dffb253e48582b458a147da069",
+  "files": {
+    "PROTOCOL-62.md": "5b61c4c5e231de498d112dbbc4a1679126bac109b49f1ebe936ebbdb47dae339",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/loom62.py": "39dace6d0e35f8eaa5964971afceba46a9a7388a78975a2369331fe79a092ebe",
+    "loom62.py": "9fbea004b7d0a50c38a8c82f4c1c62230350a6ce7e17e8c3ba5f29adfe07e935"
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "ask": "Работай только с личной панелью через functions.exec: text((await tools.exec_command({cmd:\"python -B tmp/loom62/loom62.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и строку ответа в одинарных кавычках. Делай ходы до DONE. В финале только DONE.",
+  "authors": {
+    "42350631": {
+      "block": "1",
+      "prior": "19",
+      "cond": "E",
+      "model": "S",
+      "batch": 1759,
+      "label": "101"
+    },
+    "83526719": {
+      "block": "1",
+      "prior": "13",
+      "cond": "C",
+      "model": "S",
+      "batch": 1759,
+      "label": "104"
+    },
+    "87243765": {
+      "block": "1",
+      "prior": "19",
+      "cond": "N",
+      "model": "S",
+      "batch": 1759,
+      "label": "116"
+    },
+    "94113532": {
+      "block": "2",
+      "prior": "20",
+      "cond": "E",
+      "model": "S",
+      "batch": 5581,
+      "label": "102"
+    },
+    "83707120": {
+      "block": "2",
+      "prior": "22",
+      "cond": "C",
+      "model": "S",
+      "batch": 5581,
+      "label": "110"
+    },
+    "21326927": {
+      "block": "2",
+      "prior": "20",
+      "cond": "N",
+      "model": "S",
+      "batch": 5581,
+      "label": "107"
+    },
+    "48832162": {
+      "block": "3",
+      "prior": "39",
+      "cond": "E",
+      "model": "S",
+      "batch": 3561,
+      "label": "117"
+    },
+    "66702056": {
+      "block": "3",
+      "prior": "32",
+      "cond": "C",
+      "model": "S",
+      "batch": 3561,
+      "label": "106"
+    },
+    "64792137": {
+      "block": "3",
+      "prior": "39",
+      "cond": "N",
+      "model": "S",
+      "batch": 3561,
+      "label": "113"
+    },
+    "84383232": {
+      "block": "4",
+      "prior": "46",
+      "cond": "E",
+      "model": "T",
+      "batch": 7573,
+      "label": "109"
+    },
+    "77070109": {
+      "block": "4",
+      "prior": "44",
+      "cond": "C",
+      "model": "T",
+      "batch": 7573,
+      "label": "108"
+    },
+    "76581000": {
+      "block": "4",
+      "prior": "46",
+      "cond": "N",
+      "model": "T",
+      "batch": 7573,
+      "label": "103"
+    },
+    "85037139": {
+      "block": "5",
+      "prior": "51",
+      "cond": "E",
+      "model": "T",
+      "batch": 9737,
+      "label": "115"
+    },
+    "25845597": {
+      "block": "5",
+      "prior": "58",
+      "cond": "C",
+      "model": "T",
+      "batch": 9737,
+      "label": "114"
+    },
+    "31444317": {
+      "block": "5",
+      "prior": "51",
+      "cond": "N",
+      "model": "T",
+      "batch": 9737,
+      "label": "118"
+    },
+    "74818985": {
+      "block": "6",
+      "prior": "67",
+      "cond": "E",
+      "model": "T",
+      "batch": 4251,
+      "label": "105"
+    },
+    "34990427": {
+      "block": "6",
+      "prior": "68",
+      "cond": "C",
+      "model": "T",
+      "batch": 4251,
+      "label": "112"
+    },
+    "55596104": {
+      "block": "6",
+      "prior": "67",
+      "cond": "N",
+      "model": "T",
+      "batch": 4251,
+      "label": "111"
+    }
+  },
+  "future": {
+    "33856411": {
+      "block": "1",
+      "model": "T",
+      "parent": "42350631",
+      "arm": "own",
+      "donor": "42350631"
+    },
+    "89690253": {
+      "block": "1",
+      "model": "T",
+      "parent": "42350631",
+      "arm": "empty",
+      "donor": null
+    },
+    "31030827": {
+      "block": "1",
+      "model": "T",
+      "parent": "42350631",
+      "arm": "swap",
+      "donor": "87243765"
+    },
+    "61963193": {
+      "block": "1",
+      "model": "T",
+      "parent": "83526719",
+      "arm": "own",
+      "donor": "83526719"
+    },
+    "56962873": {
+      "block": "1",
+      "model": "T",
+      "parent": "83526719",
+      "arm": "empty",
+      "donor": null
+    },
+    "13338331": {
+      "block": "1",
+      "model": "T",
+      "parent": "83526719",
+      "arm": "swap",
+      "donor": "42350631"
+    },
+    "70071689": {
+      "block": "1",
+      "model": "T",
+      "parent": "87243765",
+      "arm": "own",
+      "donor": "87243765"
+    },
+    "74865914": {
+      "block": "1",
+      "model": "T",
+      "parent": "87243765",
+      "arm": "empty",
+      "donor": null
+    },
+    "39609271": {
+      "block": "1",
+      "model": "T",
+      "parent": "87243765",
+      "arm": "swap",
+      "donor": "83526719"
+    },
+    "87447455": {
+      "block": "2",
+      "model": "T",
+      "parent": "94113532",
+      "arm": "own",
+      "donor": "94113532"
+    },
+    "91567234": {
+      "block": "2",
+      "model": "T",
+      "parent": "94113532",
+      "arm": "empty",
+      "donor": null
+    },
+    "87029393": {
+      "block": "2",
+      "model": "T",
+      "parent": "94113532",
+      "arm": "swap",
+      "donor": "21326927"
+    },
+    "23544599": {
+      "block": "2",
+      "model": "T",
+      "parent": "83707120",
+      "arm": "own",
+      "donor": "83707120"
+    },
+    "14320533": {
+      "block": "2",
+      "model": "T",
+      "parent": "83707120",
+      "arm": "empty",
+      "donor": null
+    },
+    "32205762": {
+      "block": "2",
+      "model": "T",
+      "parent": "83707120",
+      "arm": "swap",
+      "donor": "94113532"
+    },
+    "72287001": {
+      "block": "2",
+      "model": "T",
+      "parent": "21326927",
+      "arm": "own",
+      "donor": "21326927"
+    },
+    "77756374": {
+      "block": "2",
+      "model": "T",
+      "parent": "21326927",
+      "arm": "empty",
+      "donor": null
+    },
+    "37871409": {
+      "block": "2",
+      "model": "T",
+      "parent": "21326927",
+      "arm": "swap",
+      "donor": "83707120"
+    },
+    "72061882": {
+      "block": "3",
+      "model": "T",
+      "parent": "48832162",
+      "arm": "own",
+      "donor": "48832162"
+    },
+    "59788118": {
+      "block": "3",
+      "model": "T",
+      "parent": "48832162",
+      "arm": "empty",
+      "donor": null
+    },
+    "76898833": {
+      "block": "3",
+      "model": "T",
+      "parent": "48832162",
+      "arm": "swap",
+      "donor": "64792137"
+    },
+    "95776107": {
+      "block": "3",
+      "model": "T",
+      "parent": "66702056",
+      "arm": "own",
+      "donor": "66702056"
+    },
+    "43674953": {
+      "block": "3",
+      "model": "T",
+      "parent": "66702056",
+      "arm": "empty",
+      "donor": null
+    },
+    "12209335": {
+      "block": "3",
+      "model": "T",
+      "parent": "66702056",
+      "arm": "swap",
+      "donor": "48832162"
+    },
+    "16472730": {
+      "block": "3",
+      "model": "T",
+      "parent": "64792137",
+      "arm": "own",
+      "donor": "64792137"
+    },
+    "51418985": {
+      "block": "3",
+      "model": "T",
+      "parent": "64792137",
+      "arm": "empty",
+      "donor": null
+    },
+    "50821404": {
+      "block": "3",
+      "model": "T",
+      "parent": "64792137",
+      "arm": "swap",
+      "donor": "66702056"
+    },
+    "42562927": {
+      "block": "4",
+      "model": "S",
+      "parent": "84383232",
+      "arm": "own",
+      "donor": "84383232"
+    },
+    "56781152": {
+      "block": "4",
+      "model": "S",
+      "parent": "84383232",
+      "arm": "empty",
+      "donor": null
+    },
+    "17857809": {
+      "block": "4",
+      "model": "S",
+      "parent": "84383232",
+      "arm": "swap",
+      "donor": "77070109"
+    },
+    "54191690": {
+      "block": "4",
+      "model": "S",
+      "parent": "77070109",
+      "arm": "own",
+      "donor": "77070109"
+    },
+    "70781317": {
+      "block": "4",
+      "model": "S",
+      "parent": "77070109",
+      "arm": "empty",
+      "donor": null
+    },
+    "87260871": {
+      "block": "4",
+      "model": "S",
+      "parent": "77070109",
+      "arm": "swap",
+      "donor": "76581000"
+    },
+    "63363314": {
+      "block": "4",
+      "model": "S",
+      "parent": "76581000",
+      "arm": "own",
+      "donor": "76581000"
+    },
+    "75629276": {
+      "block": "4",
+      "model": "S",
+      "parent": "76581000",
+      "arm": "empty",
+      "donor": null
+    },
+    "46554000": {
+      "block": "4",
+      "model": "S",
+      "parent": "76581000",
+      "arm": "swap",
+      "donor": "84383232"
+    },
+    "41319624": {
+      "block": "5",
+      "model": "S",
+      "parent": "85037139",
+      "arm": "own",
+      "donor": "85037139"
+    },
+    "27800028": {
+      "block": "5",
+      "model": "S",
+      "parent": "85037139",
+      "arm": "empty",
+      "donor": null
+    },
+    "25783306": {
+      "block": "5",
+      "model": "S",
+      "parent": "85037139",
+      "arm": "swap",
+      "donor": "31444317"
+    },
+    "27204091": {
+      "block": "5",
+      "model": "S",
+      "parent": "25845597",
+      "arm": "own",
+      "donor": "25845597"
+    },
+    "57488903": {
+      "block": "5",
+      "model": "S",
+      "parent": "25845597",
+      "arm": "empty",
+      "donor": null
+    },
+    "89120377": {
+      "block": "5",
+      "model": "S",
+      "parent": "25845597",
+      "arm": "swap",
+      "donor": "85037139"
+    },
+    "71644246": {
+      "block": "5",
+      "model": "S",
+      "parent": "31444317",
+      "arm": "own",
+      "donor": "31444317"
+    },
+    "69701538": {
+      "block": "5",
+      "model": "S",
+      "parent": "31444317",
+      "arm": "empty",
+      "donor": null
+    },
+    "79508746": {
+      "block": "5",
+      "model": "S",
+      "parent": "31444317",
+      "arm": "swap",
+      "donor": "25845597"
+    },
+    "63829898": {
+      "block": "6",
+      "model": "S",
+      "parent": "74818985",
+      "arm": "own",
+      "donor": "74818985"
+    },
+    "41070672": {
+      "block": "6",
+      "model": "S",
+      "parent": "74818985",
+      "arm": "empty",
+      "donor": null
+    },
+    "55248189": {
+      "block": "6",
+      "model": "S",
+      "parent": "74818985",
+      "arm": "swap",
+      "donor": "55596104"
+    },
+    "17608726": {
+      "block": "6",
+      "model": "S",
+      "parent": "34990427",
+      "arm": "own",
+      "donor": "34990427"
+    },
+    "13261621": {
+      "block": "6",
+      "model": "S",
+      "parent": "34990427",
+      "arm": "empty",
+      "donor": null
+    },
+    "25874205": {
+      "block": "6",
+      "model": "S",
+      "parent": "34990427",
+      "arm": "swap",
+      "donor": "74818985"
+    },
+    "98780410": {
+      "block": "6",
+      "model": "S",
+      "parent": "55596104",
+      "arm": "own",
+      "donor": "55596104"
+    },
+    "33843326": {
+      "block": "6",
+      "model": "S",
+      "parent": "55596104",
+      "arm": "empty",
+      "donor": null
+    },
+    "76366092": {
+      "block": "6",
+      "model": "S",
+      "parent": "55596104",
+      "arm": "swap",
+      "donor": "34990427"
+    }
+  },
+  "boards": {
+    "1": {
+      "A": {
+        "hours": 9,
+        "left": 674,
+        "right": 674,
+        "truth": 11
+      },
+      "B": {
+        "hours": 5,
+        "left": 555,
+        "right": 884,
+        "truth": 5
+      },
+      "C": {
+        "hours": 5,
+        "left": 882,
+        "right": 882,
+        "truth": 5
+      },
+      "D": {
+        "hours": 7,
+        "left": 821,
+        "right": 821,
+        "truth": 5
+      },
+      "E": {
+        "hours": 7,
+        "left": 840,
+        "right": 514,
+        "truth": 7
+      },
+      "F": {
+        "hours": 13,
+        "left": 689,
+        "right": 718,
+        "truth": 13
+      },
+      "G": {
+        "hours": 11,
+        "left": 859,
+        "right": 185,
+        "truth": 9
+      },
+      "H": {
+        "hours": 9,
+        "left": 577,
+        "right": 202,
+        "truth": 9
+      },
+      "I": {
+        "hours": 13,
+        "left": 385,
+        "right": 385,
+        "truth": 13
+      },
+      "J": {
+        "hours": 11,
+        "left": 403,
+        "right": 403,
+        "truth": 13
+      }
+    },
+    "2": {
+      "A": {
+        "hours": 11,
+        "left": 595,
+        "right": 595,
+        "truth": 9
+      },
+      "B": {
+        "hours": 13,
+        "left": 452,
+        "right": 452,
+        "truth": 13
+      },
+      "C": {
+        "hours": 7,
+        "left": 660,
+        "right": 660,
+        "truth": 5
+      },
+      "D": {
+        "hours": 13,
+        "left": 196,
+        "right": 791,
+        "truth": 13
+      },
+      "E": {
+        "hours": 5,
+        "left": 540,
+        "right": 540,
+        "truth": 7
+      },
+      "F": {
+        "hours": 9,
+        "left": 131,
+        "right": 915,
+        "truth": 9
+      },
+      "G": {
+        "hours": 9,
+        "left": 885,
+        "right": 885,
+        "truth": 9
+      },
+      "H": {
+        "hours": 11,
+        "left": 908,
+        "right": 411,
+        "truth": 11
+      },
+      "I": {
+        "hours": 5,
+        "left": 326,
+        "right": 779,
+        "truth": 5
+      },
+      "J": {
+        "hours": 7,
+        "left": 801,
+        "right": 596,
+        "truth": 9
+      }
+    },
+    "3": {
+      "A": {
+        "hours": 7,
+        "left": 633,
+        "right": 633,
+        "truth": 7
+      },
+      "B": {
+        "hours": 13,
+        "left": 528,
+        "right": 934,
+        "truth": 13
+      },
+      "C": {
+        "hours": 13,
+        "left": 440,
+        "right": 440,
+        "truth": 13
+      },
+      "D": {
+        "hours": 5,
+        "left": 765,
+        "right": 711,
+        "truth": 5
+      },
+      "E": {
+        "hours": 11,
+        "left": 239,
+        "right": 155,
+        "truth": 11
+      },
+      "F": {
+        "hours": 9,
+        "left": 586,
+        "right": 290,
+        "truth": 9
+      },
+      "G": {
+        "hours": 5,
+        "left": 505,
+        "right": 505,
+        "truth": 3
+      },
+      "H": {
+        "hours": 11,
+        "left": 755,
+        "right": 755,
+        "truth": 13
+      },
+      "I": {
+        "hours": 9,
+        "left": 457,
+        "right": 457,
+        "truth": 11
+      },
+      "J": {
+        "hours": 7,
+        "left": 667,
+        "right": 990,
+        "truth": 5
+      }
+    },
+    "4": {
+      "A": {
+        "hours": 13,
+        "left": 212,
+        "right": 834,
+        "truth": 13
+      },
+      "B": {
+        "hours": 7,
+        "left": 180,
+        "right": 850,
+        "truth": 7
+      },
+      "C": {
+        "hours": 7,
+        "left": 477,
+        "right": 477,
+        "truth": 5
+      },
+      "D": {
+        "hours": 13,
+        "left": 301,
+        "right": 301,
+        "truth": 13
+      },
+      "E": {
+        "hours": 5,
+        "left": 344,
+        "right": 344,
+        "truth": 5
+      },
+      "F": {
+        "hours": 11,
+        "left": 507,
+        "right": 530,
+        "truth": 9
+      },
+      "G": {
+        "hours": 9,
+        "left": 794,
+        "right": 414,
+        "truth": 9
+      },
+      "H": {
+        "hours": 5,
+        "left": 981,
+        "right": 230,
+        "truth": 5
+      },
+      "I": {
+        "hours": 11,
+        "left": 806,
+        "right": 806,
+        "truth": 13
+      },
+      "J": {
+        "hours": 9,
+        "left": 422,
+        "right": 422,
+        "truth": 11
+      }
+    },
+    "5": {
+      "A": {
+        "hours": 11,
+        "left": 890,
+        "right": 903,
+        "truth": 11
+      },
+      "B": {
+        "hours": 9,
+        "left": 437,
+        "right": 437,
+        "truth": 9
+      },
+      "C": {
+        "hours": 5,
+        "left": 577,
+        "right": 758,
+        "truth": 5
+      },
+      "D": {
+        "hours": 13,
+        "left": 598,
+        "right": 354,
+        "truth": 13
+      },
+      "E": {
+        "hours": 9,
+        "left": 865,
+        "right": 385,
+        "truth": 11
+      },
+      "F": {
+        "hours": 7,
+        "left": 311,
+        "right": 311,
+        "truth": 5
+      },
+      "G": {
+        "hours": 11,
+        "left": 170,
+        "right": 170,
+        "truth": 13
+      },
+      "H": {
+        "hours": 13,
+        "left": 732,
+        "right": 732,
+        "truth": 13
+      },
+      "I": {
+        "hours": 7,
+        "left": 477,
+        "right": 154,
+        "truth": 7
+      },
+      "J": {
+        "hours": 5,
+        "left": 859,
+        "right": 859,
+        "truth": 3
+      }
+    },
+    "6": {
+      "A": {
+        "hours": 13,
+        "left": 311,
+        "right": 602,
+        "truth": 13
+      },
+      "B": {
+        "hours": 11,
+        "left": 845,
+        "right": 845,
+        "truth": 13
+      },
+      "C": {
+        "hours": 9,
+        "left": 891,
+        "right": 774,
+        "truth": 9
+      },
+      "D": {
+        "hours": 7,
+        "left": 852,
+        "right": 898,
+        "truth": 5
+      },
+      "E": {
+        "hours": 5,
+        "left": 646,
+        "right": 462,
+        "truth": 5
+      },
+      "F": {
+        "hours": 13,
+        "left": 805,
+        "right": 805,
+        "truth": 11
+      },
+      "G": {
+        "hours": 5,
+        "left": 728,
+        "right": 728,
+        "truth": 5
+      },
+      "H": {
+        "hours": 7,
+        "left": 699,
+        "right": 699,
+        "truth": 9
+      },
+      "I": {
+        "hours": 11,
+        "left": 147,
+        "right": 312,
+        "truth": 11
+      },
+      "J": {
+        "hours": 9,
+        "left": 959,
+        "right": 959,
+        "truth": 9
+      }
+    }
+  },
+  "order": [
+    [
+      "84383232",
+      "48832162",
+      "85037139",
+      "87243765",
+      "55596104",
+      "94113532",
+      "76581000",
+      "74818985",
+      "42350631",
+      "77070109",
+      "64792137",
+      "31444317",
+      "66702056",
+      "83526719",
+      "25845597",
+      "34990427",
+      "83707120",
+      "21326927"
+    ],
+    [
+      "13261621",
+      "12209335",
+      "37871409",
+      "50821404",
+      "57488903",
+      "41070672",
+      "71644246",
+      "87260871",
+      "25874205",
+      "91567234",
+      "51418985",
+      "61963193",
+      "76898833",
+      "16472730",
+      "59788118",
+      "33843326",
+      "76366092",
+      "42562927",
+      "17608726",
+      "79508746",
+      "27204091",
+      "95776107",
+      "56962873",
+      "70071689",
+      "27800028",
+      "87447455",
+      "13338331",
+      "63363314",
+      "46554000",
+      "72287001",
+      "63829898",
+      "75629276",
+      "25783306",
+      "87029393",
+      "98780410",
+      "72061882",
+      "54191690",
+      "39609271",
+      "89690253",
+      "14320533",
+      "41319624",
+      "89120377",
+      "31030827",
+      "70781317",
+      "17857809",
+      "32205762",
+      "69701538",
+      "23544599",
+      "55248189",
+      "33856411",
+      "56781152",
+      "74865914",
+      "77756374",
+      "43674953"
+    ]
+  ]
+}

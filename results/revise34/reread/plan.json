@@ -1,0 +1,25 @@
+{
+  "at": 1797939229550462000,
+  "files": {
+    "PROTOCOL-34F.md": "e58c61553cf771687f4eb321f99cbe91c5449da576dc50d1e34a62d2c698b151",
+    "nous/reread34.py": "aca0c7934f4b4181192f8acdb6dd29538bcee5e1d0a1a72bce51dff55f2bdc2e",
+    "results/revise34/monitor/1actual0.json": "2ab80fabc8285a5947c7d4b5e6955ab2474eac5c7a85e316ee48f1c40645a0e0",
+    "results/revise34/monitor/1actual1.json": "fc2dea48a652d78fb3cdbaf515d9029a1e5016d79832bcba803cfca1ea324870",
+    "results/revise34/monitor/1synthetic0.json": "6600cd7b888425f5d088408aa6499ba9b5b99fd14f9e130c3b69bb0eea84c48e",
+    "results/revise34/monitor/1synthetic1.json": "ff776376d22b7bfca15fa76ae682f968bc84846cbb1aafd58cdc2016fadfe5de",
+    "results/revise34/monitor/2actual0.json": "88ba2bf235fe0959bce4d2078300b47b2bd200894022f0a86188f117599bb9e3",
+    "results/revise34/monitor/2actual1.json": "ce8e4f22a29ee8a77d1efd21b2e9437f03d910d04c5e55b4ab7d3609830bac06",
+    "results/revise34/monitor/2synthetic0.json": "0b40decd379e184204f7a82c14184b4c758fbd5708ea862b7f778bf29f8f5506",
+    "results/revise34/monitor/2synthetic1.json": "4c3bca50cc27b6227d4f7fd228ae81c507b23ac2b7747129f72cb3b61e204437",
+    "results/revise34/monitor/3actual0.json": "c2c8fed4ebb88a46c14ac66b0a4022ae189cf55e528887e8c04ff333d8ce2146",
+    "results/revise34/monitor/3actual1.json": "6230d824b08339fc824be1e56bea9a4409c85834c56abbecc6664e67d18008ac",
+    "results/revise34/monitor/3synthetic0.json": "c85ac71bb14db16a0ef1f6f4dba7e87de3462cd20a32657838a10facb7e1c9d3",
+    "results/revise34/monitor/3synthetic1.json": "b1abd2fad7ccd3cec4d4e19fa66eeac02b270a688ad1569e079da26964cd22df",
+    "results/revise34/monitor/4actual0.json": "4fb376bed6f7f998737e92d3ca756c1cb9c16fab95ac9d8d7fba802de384161c",
+    "results/revise34/monitor/4actual1.json": "ea7816a1d089211ce13629b65884eeec8e85c3e89a0e5f0df21061d890344b4e",
+    "results/revise34/monitor/4synthetic0.json": "ab53c10133193cb311bb07a46787732451a55d149bdea28ec2bbb0f1c6d0e7bb",
+    "results/revise34/monitor/4synthetic1.json": "5397596e83f840eaf1a93670ca365bab99b790d47c799c3350ecfc13611ba165",
+    "results/revise34/monitor/plan.json": "7fa9a2ea7fd8fcf9d8bd1e81def5cadb6e7bbe7a779ce4aed7af2ad65f35d16c",
+    "results/revise34/channel/plan.json": "f8f4e15d4913085a318a8c572858dcafff7c77881fd3500eee9dc7fa9deb9aa0"
+  }
+}

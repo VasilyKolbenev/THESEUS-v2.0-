@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 08 · Индивидуальность</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/identity.css">
+<script defer src="/identity.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div>
+<div class="kicker">Эксперимент 08 &nbsp; / &nbsp; Индивидуальность</div>
+<h1>Десять жизней одного Nous</h1>
+<p>У всех один код и одинаковая память на старте. Дадим каждому 256 своих событий, затем всем одну общую историю. Кого ещё можно узнать по решениям?</p></div>
+<div class="identity"><label for="seed">Номер группы</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999" required><button id="open">Открыть</button><button id="random" aria-label="Случайная группа">↻</button></div></div></section>
+<nav><button data-tab="people">Десять Nous</button><button data-tab="swap">Обмен памятью</button><button data-tab="results">Итоги</button><button data-tab="mind">Сознание</button><a id="download" download>Журнал ↓</a></nav>
+<div id="error" role="alert" hidden></div><div class="hint" id="loading" role="status">Рассчитываем 10 историй…</div>
+<div id="ready" hidden>
+<section id="people" hidden>
+<div class="row"><strong>Общих шагов</strong><div class="toggle" id="times"></div><label class="mask"><input type="checkbox" id="hide"> Скрыть станции от распознавателя</label></div>
+<div class="stage">
+<div class="dark"><div class="spread"><h2>Профили решений</h2><span class="code" id="world"></span></div>
+<p class="muted">В каждом столбце 64 ситуации на одной станции. Цвет показывает, как часто Nous выбирал каждое действие.</p>
+<div id="profiles"></div><div class="legend" id="key"></div></div>
+<div class="card"><div class="spread"><h2>Кого узнали?</h2><strong id="rate"></strong></div>
+<p class="caption">Строки — копии сейчас. Столбцы — их старые образцы. Зелёный цвет означает верное совпадение, рыжий — ошибку.</p>
+<div id="matrix"></div><div class="caption" id="ties"></div></div></div>
+<div class="insight"><div id="distance"></div><button id="pair">Поменять память →</button></div>
+<details class="card"><summary>Как устроена проверка</summary><p>На каждой станции иногда нужна защита, а память может подвести. Перед ночью Nous может сэкономить силы, довериться памяти, сделать резервную запись или проверить, нужна ли защита. Решение зависит от цен и опыта на этой станции.</p>
+<p>Распознаватель получает первые образцы после раздельного опыта. Проверяем его на других 512 задачах. Он выбирает самый похожий профиль частот действий по диапазонам цен. Скрытие станций суммирует частоты по всем станциям, сохраняя различия цен. Сами агенты при этом ничего не забывают. Один профиль может быть выбран несколько раз.</p></details>
+</section>
+<section id="swap" hidden>
+<div class="row options"><label>Получатель <select id="owner"></select></label><button id="flip" aria-label="Поменять направление">⇄</button><label>Донор <select id="donor"></select></label>
+<label>Перенести <select id="kind"><option value="self">Опыт сбоев памяти</option><option value="world">Опыт о мире</option><option value="both">Всё состояние</option><option value="archive">Только архив</option><option value="replay">Архив с пересчётом</option><option value="reset">Стереть весь опыт</option></select></label></div>
+<div class="stage">
+<div class="dark"><div class="kicker">Сразу после раздельной жизни</div><h2 id="swapTitle"></h2>
+<p id="explain" class="muted"></p><div id="ribbon"></div><div id="outcomes"></div>
+<p id="common" class="muted"></p><p class="muted">Выберите строку, чтобы посмотреть отдельные решения. Кнопка ⇄ покажет вторую сторону обмена.</p></div>
+<div class="card"><div class="spread"><h2 id="question"></h2><div class="inline"><button id="prev" aria-label="Предыдущий пример">←</button><button id="next" aria-label="Следующий пример">→</button></div></div>
+<p class="caption" id="prices"></p><div id="answers"></div>
+<p id="why"></p><details><summary>Посмотреть расчёт</summary><div id="math"></div></details></div>
+</div>
+<div class="insight"><span id="pairInfo"></span><button id="restore">К примеру №42</button></div>
+</section>
+<section id="results" hidden>
+<div class="stage"><div class="card"><span class="kicker">40 групп · 400 копий · 512 вопросов</span><h2>Что осталось после общей истории?</h2>
+<div id="rates"></div>
+<p>Порог задали до прогона. Нужно набрать <b>больше 30%</b> при нижней границе 95% интервала выше 10%. Без станций результат в начале ровно 30%. Это выше случайного угадывания, но до порога не дотягивает.</p>
+<p>Даже в самом конце полные наборы ответов слегка различаются. По старым образцам узнать копии уже трудно.</p></div>
+<div class="dark"><div class="kicker">Обмен опытом сбоев</div><h2>Чьё решение выбрал получатель?</h2><div id="share"></div>
+<p class="muted" id="disputed"></p><p>При полной пересборке из чужого архива все ответы повторяют донора. Подмена архива без обновления оценок не меняет ни одного ответа. Оба эффекта заложены в устройстве модели.</p></div></div>
+<div class="card extra"><span class="kicker">Дополнительная серия · 40 новых групп</span><h2>Сколько живёт след одного события?</h2>
+<p id="twins"></p><p id="control"></p></div>
+</section>
+<section id="mind" hidden>
+<div class="stage"><div class="dark"><div class="kicker">Граница вывода</div><h2>Если я узнаю тебя, значит ли это, что ты что-то чувствуешь?</h2>
+<p>Наш тест различает последствия разных историй. Переживание этих историй он не измеряет.</p>
+<div class="big">16 чисел</div><p>Две оценки на каждой из восьми станций и общее правило выбора воспроизводят поведение в этом тесте. Можно удалить все записи о событиях, сохранив оценки.</p>
+<p class="muted" id="shadow"></p></div>
+<div class="card"><div class="kicker">Что мы можем утверждать</div><h2>Есть рабочая модель своей надёжности</h2>
+<p>Можно изменить только сведения о собственных сбоях Nous и увидеть, как это меняет решение при том же мире. Но такой же расчёт подошёл бы для внешнего устройства с ненадёжной памятью.</p>
+<h2>Кто продолжил оригинал?</h2><p>Две отдельные копии одного состояния при одинаковой дальнейшей истории остались неразличимы. По действиям невозможно выбрать единственного наследника. Восемь опытов проверяли разные функции в отдельных моделях.</p>
+<p><a href="/CONSCIOUSNESS.md">Что восемь опытов говорят о сознании ↗</a></p></div></div>
+</section></div>
+<footer><span><a href="/PROTOCOL-08.md">План</a> · <a href="/EXPERIMENT-08.md">Отчёт</a> · <a href="/AUDIT-08.md">Дополнительный план</a></span><span>CSV &nbsp; <a href="/results/experiment-08.csv">Группы</a> · <a href="/results/transfers-08.csv">Обмен</a> · <a href="/results/audit-08.csv">Контроль</a></span></footer>
+</main></body></html>

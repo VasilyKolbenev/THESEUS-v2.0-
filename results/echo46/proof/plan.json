@@ -1,0 +1,164 @@
+{
+  "at": 1798008697982351500,
+  "files": {
+    "PROTOCOL-46B.md": "5e85b13c0374eac1def423597086ed2e375fc9b9cd8209b76dbf0bef89db444f",
+    "nous/proof46.py": "d9845653885c2a43b218f70acc8018f48a2f2a7fcc134dcd110aaabc5fb029bf",
+    "checkin46.py": "d988dfe0fcccd26fa36b26dca90ea698f6a82dc43def56805c113cc99a81f24a",
+    "results/echo46/play.json": "1721b856698c604c249e4ffc24e68ca610ec08facafbb77f1fa5cd922519d269",
+    "results/echo46/plan.json": "b3059829e207215bacfaae28e2db2e1377256be16d4411fb4c0ce3471152e8dd"
+  },
+  "model": "gpt-6.1-terra",
+  "rows": {
+    "81680": {
+      "scene": 2,
+      "kind": "late",
+      "method": "proof"
+    },
+    "21732": {
+      "scene": 2,
+      "kind": "early",
+      "method": "proof"
+    },
+    "71795": {
+      "scene": 0,
+      "kind": "late",
+      "method": "direct"
+    },
+    "57460": {
+      "scene": 1,
+      "kind": "double",
+      "method": "proof"
+    },
+    "77751": {
+      "scene": 1,
+      "kind": "late",
+      "method": "direct"
+    },
+    "63302": {
+      "scene": 1,
+      "kind": "different",
+      "method": "proof"
+    },
+    "46445": {
+      "scene": 0,
+      "kind": "early",
+      "method": "direct"
+    },
+    "53371": {
+      "scene": 2,
+      "kind": "different",
+      "method": "direct"
+    },
+    "59971": {
+      "scene": 0,
+      "kind": "double",
+      "method": "proof"
+    },
+    "93520": {
+      "scene": 1,
+      "kind": "early",
+      "method": "proof"
+    },
+    "76703": {
+      "scene": 0,
+      "kind": "both",
+      "method": "proof"
+    },
+    "21901": {
+      "scene": 1,
+      "kind": "both",
+      "method": "direct"
+    },
+    "14962": {
+      "scene": 1,
+      "kind": "different",
+      "method": "direct"
+    },
+    "40739": {
+      "scene": 1,
+      "kind": "double",
+      "method": "direct"
+    },
+    "68256": {
+      "scene": 2,
+      "kind": "both",
+      "method": "direct"
+    },
+    "53950": {
+      "scene": 0,
+      "kind": "different",
+      "method": "direct"
+    },
+    "63907": {
+      "scene": 0,
+      "kind": "both",
+      "method": "direct"
+    },
+    "57179": {
+      "scene": 1,
+      "kind": "early",
+      "method": "direct"
+    },
+    "19678": {
+      "scene": 0,
+      "kind": "double",
+      "method": "direct"
+    },
+    "50304": {
+      "scene": 2,
+      "kind": "double",
+      "method": "proof"
+    },
+    "33894": {
+      "scene": 0,
+      "kind": "late",
+      "method": "proof"
+    },
+    "70003": {
+      "scene": 2,
+      "kind": "late",
+      "method": "direct"
+    },
+    "54498": {
+      "scene": 2,
+      "kind": "double",
+      "method": "direct"
+    },
+    "53316": {
+      "scene": 2,
+      "kind": "early",
+      "method": "direct"
+    },
+    "57279": {
+      "scene": 2,
+      "kind": "different",
+      "method": "proof"
+    },
+    "68948": {
+      "scene": 2,
+      "kind": "both",
+      "method": "proof"
+    },
+    "83205": {
+      "scene": 1,
+      "kind": "both",
+      "method": "proof"
+    },
+    "66566": {
+      "scene": 0,
+      "kind": "early",
+      "method": "proof"
+    },
+    "40261": {
+      "scene": 0,
+      "kind": "different",
+      "method": "proof"
+    },
+    "82590": {
+      "scene": 1,
+      "kind": "late",
+      "method": "proof"
+    }
+  },
+  "prompt": "Работай только с пультом через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous46/checkin46.py KEY\"})).output). До DONE повторяй вызов с пробелом и одной строкой ответа в одинарных кавычках после номера. Только своя панель. В финале только DONE."
+}

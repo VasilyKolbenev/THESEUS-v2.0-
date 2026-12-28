@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOUS 64 · Что я решу не забывать?</title>
+<link rel="stylesheet" href="/sieve64.css">
+<script defer src="/sieve64.js"></script>
+</head>
+<body><main>
+<header><b><svg width="35" height="35" viewBox="0 0 40 40" fill="none" stroke="currentColor"><ellipse cx="20" cy="20" rx="8" ry="19" transform="rotate(45 20 20)"/><ellipse cx="20" cy="20" rx="8" ry="19" transform="rotate(-45 20 20)"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg>NOUS <i>4.0</i></b><small>ЛАБОРАТОРИЯ &nbsp; / &nbsp; 64</small></header>
+<nav><button data-show="game">Выбор памяти</button><button data-show="lives">Биографии</button><button data-show="results">Итоги</button><button data-show="raw">Журнал</button></nav>
+<section id="game">
+<small>ОПЫТ 64 &nbsp; / &nbsp; ПАРОМНАЯ СТАНЦИЯ</small>
+<h1>Что я решу не забывать?</h1>
+<p class="intro">Восемь линий, две ячейки памяти. Сохраните настройки для следующей смены, а затем решите, какие из них стоит переписать. Сравните свой результат с выбором Nous.</p>
+<div id="play"></div></section>
+<section id="lives" hidden><small>ДВА ПЕРЕЗАПУСКА &nbsp; / &nbsp; ТРИ ПОКОЛЕНИЯ</small><h1>Что осталось после нас?</h1><label>История <select id="who"></select></label><div id="past"></div></section>
+<section id="results" hidden><small>12 БИОГРАФИЙ &nbsp; / &nbsp; 60 СЕАНСОВ</small><h1>Ценность и применение</h1><div id="buttons" class="buttons"></div><div id="scores"></div></section>
+<section id="raw" hidden><small>ДАННЫЕ &nbsp; / &nbsp; ПРИНЯТЫЕ ОТВЕТЫ</small><h1>Журнал смен</h1><select id="session" aria-label="Сеанс"></select><div id="entries"></div></section>
+<footer></footer><p id="error" role="alert"></p></main></body></html>

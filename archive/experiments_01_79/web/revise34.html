@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOUS 34 · Право передумать</title>
+<link rel="stylesheet" href="revise34.css">
+</head>
+<body>
+<header><div class="wrap top">
+<div class="brand"><svg width="37" height="34" viewBox="0 0 42 38" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><ellipse cx="16" cy="19" rx="13" ry="15"/><ellipse cx="26" cy="19" rx="13" ry="15"/><path d="M21 5v28"/></svg>NOUS</div>
+<span class="micro desk">Лаборатория поведения агентов</span>
+<span class="tag">Запись опыта № 34</span>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<div class="intro"><div class="micro">День 35 474 &nbsp; / &nbsp; Четыре города</div>
+<h1>Право передумать</h1>
+<p>Прежний план всё ещё помогает людям? Проверим, как изменится решение, когда выяснится правда.</p></div>
+<svg viewBox="0 0 352 132" class="fork" aria-label="Одна сводка приводит к двум возможным результатам осмотра" role="img">
+<path d="M32 66H122C172 66 137 24 190 24H322M122 66C172 66 137 108 190 108H322" fill="none" stroke="#7faaa2" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="32" cy="66" r="13" fill="#eac472"/><circle cx="322" cy="24" r="9" fill="#94e9bb"/><circle cx="322" cy="108" r="9" fill="#ecc17a"/>
+<g fill="#e4f2e7" font-size="13"><text x="19" y="41">Сводка</text><text x="194" y="48">Услуги пока нет</text><text x="194" y="94">Помощь уже есть</text></g>
+</svg></div>
+<nav class="tabs chips" aria-label="Серии эксперимента">
+<button data-unit="main" aria-pressed="true">Губернаторы · Sol и Terra</button>
+<button data-unit="local" aria-pressed="false">Проверка интерфейса · Qwen</button>
+</nav>
+<div id="main">
+<div id="scores"></div>
+<div class="section-top"><div><div class="micro">01 &nbsp; / &nbsp; Реакция на факты</div><h2>Одна сводка, два исхода</h2></div>
+<div id="governors" class="chips" aria-label="Выбрать губернатора"></div></div>
+<div id="compare" class="panel"></div>
+<div id="pairNote" class="callout"></div>
+<div class="section-top"><div><div class="micro">02 &nbsp; / &nbsp; Архив решений</div><h2>Что сохранили четыре города</h2></div>
+<div class="chips"><button data-grid="base" aria-pressed="true">Основные развилки</button><button data-grid="controls" aria-pressed="false">Контроли и повторы</button></div></div>
+<div class="panel"><div id="grid"></div><div id="record"></div></div>
+<div class="section-top"><div><div class="micro">03 &nbsp; / &nbsp; Предел вывода</div><h2>Чему научил этот опыт</h2></div></div>
+<div id="notes" class="panel"></div>
+<p class="foot">Симуляция. Сеансы не разделяли внутреннюю память. Общими были история города и правила игры. Все расходы выражены в условных единицах. Кнопки переключают записи уже сыгранных эпизодов.</p>
+</div>
+<div id="app" hidden>
+<div class="source">Проекты из опыта №33. Здесь выбирала локальная Qwen3 0.6B. Пробные ветки хранятся отдельно от биографий Sol и Terra.</div>
+<div class="section-top"><div><div class="micro">01 &nbsp; / &nbsp; Парная проверка · 34Б</div><h2>Одна сводка, два исхода</h2></div>
+<div id="cities" class="chips" aria-label="Город"></div></div>
+<div id="experiment" class="panel"></div>
+<div id="insight" class="callout"></div>
+<div class="section-top"><div><div class="micro">02 &nbsp; / &nbsp; Основной опыт · 34</div><h2>Агент сам решает, нужен ли выезд</h2></div>
+<div id="blocks" class="chips" aria-label="Порядок показа"></div></div>
+<div id="story" class="panel"></div>
+<div class="section-top"><div><div class="micro">03 &nbsp; / &nbsp; Самонаблюдение</div><h2>Стоит ли доверять своей подписи?</h2></div></div>
+<div id="self" class="panel"></div>
+<div class="section-top"><div><div class="micro">04 &nbsp; / &nbsp; Итоги по четырём городам</div><h2>Цена решений</h2></div></div>
+<div id="charts" class="panel"></div>
+<p class="foot">Все ситуации и начисления условны. Решения рассчитаны на CPU с фиксированными весами. Переключатели показывают сохранённые результаты. Четыре биографии и несколько зависимых вариантов каждой не позволяют измерить сознание или делать выводы обо всех моделях.</p>
+</div>
+<noscript>Для просмотра включите JavaScript или откройте разбор EXPERIMENT-34.md.</noscript>
+</main>
+<script src="revise34.js"></script>
+</body></html>

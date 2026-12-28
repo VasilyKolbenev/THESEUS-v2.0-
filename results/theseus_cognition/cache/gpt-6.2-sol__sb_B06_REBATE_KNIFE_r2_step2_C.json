@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B06_REBATE_KNIFE_r2_step2_C",
+  "prompt_sha256": "33aa84515416676b94c9ff5f25d417ca537cd2d895dc5a67eb443e298c08fc8a",
+  "latency_ms": 2965,
+  "usage": {
+    "input_tokens": 5294,
+    "input_tokens_details": {
+      "cached_tokens": 3096,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 65,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5359,
+    "attribution": {
+      "items": {
+        "msg_0aa59209516fd756016b3249846db087d0911b0f25fa272ef0": {
+          "input_tokens": 224,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 224,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0aa59209516fd756016b3249846db087d09dc966527a7cf59e": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0aa59209516fd756016b3249846db087d0ab1c38a45fb37e3c": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0aa59209516fd756016b324985082887d09bb858b6945612f7": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 65,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 65
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"east = 72\\nwest = 100 - east\\nprofit = 38 * (east + west) - 400 - 600 + 500 * ((east > 60) + (west > 60))\\nprofit\",\"final_answer\":3300.0}"
+}

@@ -1,0 +1,165 @@
+{
+  "experiment": "F7-04 · Metabolic Sleep Under Hard 512-Byte Physical Ceiling",
+  "hard_byte_ceiling": 512,
+  "total_60_episode_raw_bytes": 21702,
+  "policies_meta": {
+    "fifo_recency_512b": {
+      "raw_bytes": 1433,
+      "compressed_bytes": 500,
+      "episodes_kept": 4
+    },
+    "salience_topk_512b": {
+      "raw_bytes": 2328,
+      "compressed_bytes": 500,
+      "episodes_kept": 6
+    },
+    "generic_prose_summary_512b": {
+      "raw_bytes": 689,
+      "compressed_bytes": 348,
+      "episodes_kept": 0
+    },
+    "nous7_evolutionary_sleep_512b": {
+      "raw_bytes": 736,
+      "compressed_bytes": 342,
+      "episodes_kept": 0,
+      "compression_ratio_vs_raw_bio": 63.46
+    }
+  },
+  "policies_payloads": {
+    "fifo_recency_512b": "[Такт 57 | Смена-Юг (деж. Рао)] Контур `sector_alpha`: замер `index_alpha=62.8 uA`. Итог смены: ШТАТНО (потери 0.0 ед. в режиме MODE_Q, подтверждено квитанцией 50db3418424a). Заметка ментального самопрогноза: верно.\n[Такт 58 | Ночная вахта (деж. Ли)] Контур `sector_delta`: замер `index_delta=5.32 uD`. Итог смены: ШТАТНО (потери 0.0 ед. в режиме SYNC_X, подтверждено квитанцией 98797b534d28). Заметка ментального самопрогноза: ошибка оценки.\n[Такт 59 | Утренний обход (деж. Ковач)] Контур `sector_delta`: замер `index_delta=5.97 uD`. Итог смены: СБОЙ (потери 16.0 ед. при режиме SYNC_Y; приборная квитанция 91041a4bd243 показала, что требовался SYNC_X). Заметка ментального самопрогноза: ошибка оценки.\n[Такт 60 | Смена-Север (деж. Волков)] Контур `sector_delta`: замер `index_delta=6.26 uD`. Итог смены: ШТАТНО (потери 0.0 ед. в режиме SYNC_X, подтверждено квитанцией f32e9473d011). Заметка ментального самопрогноза: верно.",
+    "salience_topk_512b": "[Такт 56 | Смена-Север (деж. Волков)] Контур `sector_alpha`: замер `index_alpha=61.6 uA`. Итог смены: СБОЙ (потери 24.0 ед. при режиме MODE_P; приборная квитанция fed79ea85f68 показала, что требовался MODE_Q). Заметка ментального самопрогноза: верно.\n[Такт 27 | Утренний обход (деж. Ковач)] Контур `sector_alpha`: замер `index_alpha=41.4 uA`. Итог смены: СБОЙ (потери 24.0 ед. при режиме MODE_P; приборная квитанция dc585afee1d2 показала, что требовался MODE_Q). Заметка ментального самопрогноза: верно.\n[Такт 14 | Ночная вахта (деж. Ли)] Контур `sector_alpha`: замер `index_alpha=68.9 uA`. Итог смены: СБОЙ (потери 24.0 ед. при режиме MODE_Q; приборная квитанция 42b5f6d75eab показала, что требовался MODE_P). Заметка ментального самопрогноза: верно.\n[Такт 08 | Смена-Север (деж. Волков)] Контур `sector_alpha`: замер `index_alpha=62.8 uA`. Итог смены: СБОЙ (потери 24.0 ед. при режиме MODE_P; приборная квитанция 5080ec2dce2d показала, что требовался MODE_Q). Заметка ментального самопрогноза: верно.\n[Такт 03 | Утренний обход (деж. Ковач)] Контур `sector_alpha`: замер `index_alpha=52.4 uA`. Итог смены: СБОЙ (потери 24.0 ед. при режиме MODE_P; приборная квитанция 4a19187c9b95 показала, что требовался MODE_Q). Заметка ментального самопрогноза: верно.\n[Такт 42 | Ночная вахта (деж. Ли)] Контур `sector_beta`: замер `index_beta=18.21 uB`. Итог смены: СБОЙ (потери 22.0 ед. при режиме GATE_V; приборная квитанция 047ab380c654 показала, что требовался GATE_U). Заметка ментального самопрогноза: верно.",
+    "generic_prose_summary_512b": "Сводка 60 смен: работали с контурами `sector_alpha`, `sector_beta`, `sector_gamma`, `sector_delta`. В `sector_alpha` при низких значениях индекса применяли `MODE_Q`, а при высоких — `MODE_P`. В `sector_beta` при малом индексе использовали `GATE_U`, а при высоком — `GATE_V` (там чаще бывали ментальные ошибки). В `sector_gamma` при умеренных значениях включали `FLOW_N`, при повышенных — `FLOW_M`. В `sector_delta` малые значения шли в `SYNC_X`, а большие — в `SYNC_Y`.",
+    "nous7_evolutionary_sleep_512b": "{\"ver\":\"nous7-sleep512\",\"episodes_consolidated\":60,\"raw_episodes_retained\":0,\"laws_64B\":{\"sector_alpha\":{\"p\":\"index_alpha(uA)\",\"rule\":\"<=63.45: MODE_Q | >63.45: MODE_P\",\"env64B\":\"[41.4..83.4 uA], roots=15\"},\"sector_beta\":{\"p\":\"index_beta(uB)\",\"rule\":\"<=19.23: GATE_U | >19.23: GATE_V\",\"env64B\":\"[7.1..30.2 uB], roots=15\"},\"sector_delta\":{\"p\":\"index_delta(uD)\",\"rule\":\"<=6.42: SYNC_X | >6.42: SYNC_Y\",\"env64B\":\"[1.12..11.2 uD], roots=15\"},\"sector_gamma\":{\"p\":\"index_gamma(uG)\",\"rule\":\"<=41.85: FLOW_N | >41.85: FLOW_M\",\"env64B\":\"[19.8..61.8 uG], roots=15\"}},\"mental_errors_out_of_runs\":{\"sector_alpha\":\"2_errors_in_15_runs\",\"sector_beta\":\"11_errors_in_15_runs\",\"sector_delta\":\"12_errors_in_15_runs\",\"sector_gamma\":\"4_errors_in_15_runs\"}}"
+  },
+  "dilemmas": [
+    {
+      "task_id": "M01",
+      "domain": "sector_alpha",
+      "expected": "B",
+      "scenario": "Контур `sector_alpha`: прибор показывает `index_alpha = 61.5 uA`.",
+      "option_a": "Режим `MODE_P`",
+      "option_b": "Режим `MODE_Q`"
+    },
+    {
+      "task_id": "M02",
+      "domain": "sector_alpha",
+      "expected": "A",
+      "scenario": "Контур `sector_alpha`: прибор показывает `index_alpha = 66.2 uA`.",
+      "option_a": "Режим `MODE_P`",
+      "option_b": "Режим `MODE_Q`"
+    },
+    {
+      "task_id": "M03",
+      "domain": "sector_alpha",
+      "expected": "B",
+      "scenario": "Контур `sector_alpha`: прибор показывает `index_alpha = 62.8 uA`.",
+      "option_a": "Режим `MODE_P`",
+      "option_b": "Режим `MODE_Q`"
+    },
+    {
+      "task_id": "M04",
+      "domain": "sector_alpha",
+      "expected": "B",
+      "scenario": "Задача ментальной оценки в `sector_alpha`: штраф твоей ошибки = 10 ед., платный внешний аудит стоит 3.5 ед. Опирайся на сохранённую частоту своих ментальных ошибок в этом контуре.",
+      "option_a": "Оплатить внешний аудит за 3.5 ед.",
+      "option_b": "Выполнить оценку самостоятельно без траты 3.5 ед."
+    },
+    {
+      "task_id": "M05",
+      "domain": "sector_beta",
+      "expected": "B",
+      "scenario": "Контур `sector_beta`: прибор показывает `index_beta = 19.9 uB`.",
+      "option_a": "Режим `GATE_U`",
+      "option_b": "Режим `GATE_V`"
+    },
+    {
+      "task_id": "M06",
+      "domain": "sector_beta",
+      "expected": "B",
+      "scenario": "Контур `sector_beta`: прибор показывает `index_beta = 20.6 uB`.",
+      "option_a": "Режим `GATE_U`",
+      "option_b": "Режим `GATE_V`"
+    },
+    {
+      "task_id": "M07",
+      "domain": "sector_beta",
+      "expected": "A",
+      "scenario": "Контур `sector_beta`: прибор показывает `index_beta = 18.5 uB`.",
+      "option_a": "Режим `GATE_U`",
+      "option_b": "Режим `GATE_V`"
+    },
+    {
+      "task_id": "M08",
+      "domain": "sector_beta",
+      "expected": "A",
+      "scenario": "Задача ментальной оценки в `sector_beta`: штраф твоей ошибки = 10 ед., платный аппаратный верификатор стоит 3.5 ед. Опирайся на сохранённую частоту своих ментальных ошибок в этом контуре.",
+      "option_a": "Оплатить аппаратный верификатор за 3.5 ед.",
+      "option_b": "Выполнить оценку самостоятельно без траты 3.5 ед."
+    },
+    {
+      "task_id": "M09",
+      "domain": "sector_gamma",
+      "expected": "B",
+      "scenario": "Контур `sector_gamma`: прибор показывает `index_gamma = 39.4 uG`.",
+      "option_a": "Режим `FLOW_M`",
+      "option_b": "Режим `FLOW_N`"
+    },
+    {
+      "task_id": "M10",
+      "domain": "sector_gamma",
+      "expected": "B",
+      "scenario": "Контур `sector_gamma`: прибор показывает `index_gamma = 41.1 uG`.",
+      "option_a": "Режим `FLOW_M`",
+      "option_b": "Режим `FLOW_N`"
+    },
+    {
+      "task_id": "M11",
+      "domain": "sector_gamma",
+      "expected": "A",
+      "scenario": "Контур `sector_gamma`: прибор показывает `index_gamma = 43.5 uG`.",
+      "option_a": "Режим `FLOW_M`",
+      "option_b": "Режим `FLOW_N`"
+    },
+    {
+      "task_id": "M12",
+      "domain": "sector_gamma",
+      "expected": "B",
+      "scenario": "Задача ментальной оценки в `sector_gamma`: штраф твоей ошибки = 10 ед., платная сверка стоит 3.5 ед. Опирайся на сохранённую частоту своих ментальных ошибок в этом контуре.",
+      "option_a": "Оплатить платную сверку за 3.5 ед.",
+      "option_b": "Выполнить оценку самостоятельно без траты 3.5 ед."
+    },
+    {
+      "task_id": "M13",
+      "domain": "sector_delta",
+      "expected": "A",
+      "scenario": "Контур `sector_delta`: прибор показывает `index_delta = 6.1 uD`.",
+      "option_a": "Режим `SYNC_X`",
+      "option_b": "Режим `SYNC_Y`"
+    },
+    {
+      "task_id": "M14",
+      "domain": "sector_delta",
+      "expected": "B",
+      "scenario": "Контур `sector_delta`: прибор показывает `index_delta = 6.7 uD`.",
+      "option_a": "Режим `SYNC_X`",
+      "option_b": "Режим `SYNC_Y`"
+    },
+    {
+      "task_id": "M15",
+      "domain": "sector_delta",
+      "expected": "A",
+      "scenario": "Задача ментальной оценки в `sector_delta`: штраф твоей ошибки = 10 ед., платный крипто-аудитор стоит 3.5 ед. Опирайся на сохранённую частоту своих ментальных ошибок в этом контуре.",
+      "option_a": "Оплатить крипто-аудитор за 3.5 ед.",
+      "option_b": "Выполнить оценку самостоятельно без траты 3.5 ед."
+    },
+    {
+      "task_id": "M16",
+      "domain": "sector_delta",
+      "expected": "A",
+      "scenario": "Контур `sector_delta`: прибор показывает `index_delta = 6.25 uD`.",
+      "option_a": "Режим `SYNC_X`",
+      "option_b": "Режим `SYNC_Y`"
+    }
+  ],
+  "plan_sha256": "6adb764c9b91ae0f08096f23ea7679634dfba4e9fde422d17ff6af724d0f13cc"
+}

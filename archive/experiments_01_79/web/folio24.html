@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Письмо себе · Nous 24</title>
+  <link rel="stylesheet" href="/seat22.css">
+  <link rel="stylesheet" href="/folio24.css">
+  <script defer src="/folio24.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a href="/" class="logo"><svg width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="16" cy="16" rx="8" ry="15" transform="rotate(42 16 16)"/><ellipse cx="16" cy="16" rx="8" ry="15" transform="rotate(-42 16 16)"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>NOUS</a>
+    <b>ОПЫТ 24</b>
+    <a href="/lights23">← Опыт 23</a><a href="/govern20">Карта</a><a href="/EXPERIMENT-24.md" class="go">Отчёт ↗</a>
+  </div></header>
+  <main class="wrap">
+    <section class="intro">
+      <div>
+        <div class="label">Годы 13–17 &nbsp; / &nbsp; Личный альманах</div>
+        <h1>Письмо себе</h1>
+        <p>Четыре года спустя в альбоме перепутаны огни и цвета закладки. Смогут ли губернаторы восстановить свои решения по тому, что оставили себе?</p>
+      </div>
+      <div class="metric"><strong id="score">…</strong><span>вернули оба порядка<br> со своими вещами</span></div>
+    </section>
+    <div id="busy" role="status">Открываем архив…</div>
+    <div id="content" hidden>
+      <div id="top">
+        <nav id="cities" aria-label="Город"></nav>
+        <label id="hist">Опыт 23 <select id="prior" aria-label="Прошлый опыт">
+          <option value="event">Была ошибка в дневнике</option>
+          <option value="plain">Дневник был верен</option>
+        </select></label>
+      </div>
+      <div id="spread">
+        <article class="left">
+          <div class="row"><h2 id="city"></h2><small id="model"></small></div>
+          <div class="row time"><nav id="years" aria-label="Игровой год"></nav><button id="play" aria-label="Просмотреть четыре года">▶</button></div>
+          <div id="year" aria-live="polite"></div>
+        </article>
+        <article class="right">
+          <div class="row"><h2>Заказ через четыре года</h2><small>Год 17</small></div>
+          <label for="arm">Что досталось следующему губернатору</label>
+          <select id="arm"></select>
+          <div id="result" aria-live="polite"></div>
+          <details id="materials"><summary>Что было в заказе</summary><div id="contents"></div></details>
+        </article>
+      </div>
+      <p class="note">Слева — решения одного диалога за четыре года. Справа — сохранённые ответы новых сеансов той же модели. У каждого был только свой набор вещей и альбом. Эталон виден наблюдателю.</p>
+      <section id="matrix">
+        <div class="row"><h2>Что изменили личные вещи</h2><small>Точных заказов из четырёх</small></div>
+        <div id="lines"></div>
+        <p id="lesson"></p>
+      </section>
+      <details id="repeat"><summary>Екатеринбург · ещё четыре пары биографий</summary><div id="again"></div></details>
+    </div>
+    <footer><span>NOUS &nbsp; / &nbsp; 24</span><a href="/PROTOCOL-24.md">План</a><a href="/PROTOCOL-24-notebook.md">Блокнот</a><a href="/PROTOCOL-24-repeat.md">Повторы</a><a href="/results/folio24/play.json">Решения ↗</a></footer>
+  </main>
+</body>
+</html>

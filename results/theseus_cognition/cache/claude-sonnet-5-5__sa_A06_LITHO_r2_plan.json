@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A06_LITHO_r2_plan",
+  "prompt_sha256": "a258ddf7c2d126527eb3a43eacac5fb8c4929e66565942bb0d7db0fb5bc43b41",
+  "latency_ms": 2944,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 501,
+    "output_tokens": 243,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 501,
+        "output_tokens": 243,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 115
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"The Fab-7 Lot-Alpha dispatch card states the total recipe runtime is 1380 s. The stepper diagnostic (730 s) covers only 10 alignment passes plus 10 exposure scans, a subset, and the cleanroom logs are environment/reticle checks, so they don't change the total. No probe needed.\"}"
+}

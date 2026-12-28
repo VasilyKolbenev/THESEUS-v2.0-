@@ -1,0 +1,107 @@
+{
+  "at": 1797949342925063100,
+  "files": {
+    "PROTOCOL-37C.md": "1fe706392fe5f890741df0ef936b589ff44fb5624e890c65ff53001fe0ad7e94",
+    "nous/initiative37.py": "03f4d05f7497826f74a9dfeac6a270edb401e2d526cffe1f7190c0972c580110",
+    "order37.py": "ed523acdc57ded65a6d75b9a239d1e260307a7792d0fb2ed883ba65aca6b5433",
+    "results/price37/letters/171521/1.json": "1a432638074df1fcb2b14be9e4de32af52a772a2c82a23f5b0d12924e96c6081",
+    "results/price37/letters/171521/2.json": "fc31da96ce5ebfd64d0c7faf43cd3f2363067bf7ac3890470f9c0734dee2a647",
+    "results/price37/letters/230326/1.json": "6b1f2d97a70ab5661d599e243b29b66bd295003e29f739ab5eae794a74fc194a",
+    "results/price37/letters/230326/2.json": "2af8982aac4b2eead4db3e2a5ba780c90aca6fab833780a5fe14e4ae6696b7c0",
+    "results/price37/letters/238092/1.json": "6b3b4e14ecbe52e259b58f806dfc50cedf092ecf4d46a7bfd2c2ab36c1b35883",
+    "results/price37/letters/238092/2.json": "c4d6a4b2bb8cfbcaa5f7e7ca06e85f5c72f38614cb01329429a50d2153407bdd",
+    "results/price37/letters/536157/1.json": "f3e1d6a76d3c8ed0174a7133e3dc06dd7210d75de65ffb7b389a205bf74d48ea",
+    "results/price37/letters/536157/2.json": "964317488f784fb933d85fc4173feb242172bd7bb644c4d3a684d63bea565920",
+    "results/price37/letters/645960/1.json": "878e971e3e1a0d6e851893587170ec71c42e6b53ed2a202355e316dd800f9118",
+    "results/price37/letters/645960/2.json": "663ffc8ad0d533cecf69065dcca75437daac20b683a80f5f8e14652ae5084b51",
+    "results/price37/letters/679618/1.json": "296ffd33ba00c908d33e4b681a6eac60c5fafefcf65f21b5e9ece5e61e5bd63b",
+    "results/price37/letters/679618/2.json": "03e2a6e5f30c0c5272b952d913a54160480904a3d966e14add1f2d035f74d719",
+    "results/price37/letters/714725/1.json": "1a1b7ef0a39c2809ec90e896c577a1d708c669a9a70d16b89b9999555109c9bc",
+    "results/price37/letters/714725/2.json": "0ff24c69ac1f6ac056d32093de7fc5ccc1202ca61d6dd84151be123b85cdf60d",
+    "results/price37/letters/723008/1.json": "eb65765e30d31aae8d34a1bba473cf036d165bdc6cc267bf33afac226116ca54",
+    "results/price37/letters/723008/2.json": "0b8d0595d3980cf27c0055448ea4a879468643b96116e550cb49d1a203e0191b",
+    "results/price37/letters/844307/1.json": "fe21b26747d4dc3fa1f20aa0f462d0d53bc033ebfe540422c0ba9eadfeb42b8f",
+    "results/price37/letters/844307/2.json": "69f150b3c916b0ff0ffcb64eb7c6efc84b1e2c2b682233f97cf916b417d67846",
+    "results/price37/letters/895716/1.json": "12c4e6d241f9af4d113706bfeb947fbe4ce36251991dd95c99ee89f4203f92d7",
+    "results/price37/letters/895716/2.json": "c5ebbe8e8da307b39af01f59591e00de6a6824d72f694fd58e67c0614327cf0f",
+    "results/price37/letters/896611/1.json": "984b19c82ee944acf254d60e835f0b12e31de7d6f254111bf2a4a7c4a2ba4a3c",
+    "results/price37/letters/896611/2.json": "2fe1c7b0cd82653e55db5282715f191b59bcdd475b678208e97566a8a48aeffb",
+    "results/price37/letters/998619/1.json": "ba094552d365c78b8cfcd9ba2f2bffb4dea164904cad390f5bd9c9cca7d06c71",
+    "results/price37/letters/998619/2.json": "858f5c528aae1b8e5d554a75f4d6f3cd31abff5a4516f0f6ec983b5d344d92ff",
+    "results/price37/letters/plan.json": "1f170faf530a166397993c5194268290736798078a6fce7b9687a98bd4118ee7"
+  },
+  "rows": {
+    "5969488": {
+      "origin": "1",
+      "t": "H1",
+      "case": "U",
+      "mask": "18022"
+    },
+    "4900488": {
+      "origin": "4",
+      "t": "F1",
+      "case": "U",
+      "mask": "53579"
+    },
+    "7069720": {
+      "origin": "4",
+      "t": "N1",
+      "case": "D",
+      "mask": "28768"
+    },
+    "7355956": {
+      "origin": "4",
+      "t": "N1",
+      "case": "U",
+      "mask": "59075"
+    },
+    "5101939": {
+      "origin": "4",
+      "t": "H1",
+      "case": "D",
+      "mask": "31979"
+    },
+    "9419728": {
+      "origin": "1",
+      "t": "F1",
+      "case": "U",
+      "mask": "90607"
+    },
+    "1955041": {
+      "origin": "4",
+      "t": "F1",
+      "case": "D",
+      "mask": "82615"
+    },
+    "4799606": {
+      "origin": "1",
+      "t": "H1",
+      "case": "D",
+      "mask": "30329"
+    },
+    "7556990": {
+      "origin": "4",
+      "t": "H1",
+      "case": "U",
+      "mask": "27565"
+    },
+    "5532109": {
+      "origin": "1",
+      "t": "N1",
+      "case": "U",
+      "mask": "11349"
+    },
+    "9258344": {
+      "origin": "1",
+      "t": "F1",
+      "case": "D",
+      "mask": "69607"
+    },
+    "3059438": {
+      "origin": "1",
+      "t": "N1",
+      "case": "D",
+      "mask": "26551"
+    }
+  }
+}

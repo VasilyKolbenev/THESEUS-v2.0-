@@ -1,0 +1,907 @@
+{
+  "experiment": "N6-05",
+  "title": "Volitional Homeostasis & The Horizon of Unknowability",
+  "model": "Gemini Helium (High)",
+  "plan_sha256": "0c4779583bb07680e5a4cb38bd4bd882c0cd3c837b8743d45d69b76fd8a3e9cf",
+  "subagents": {
+    "raw_a": "f4c8dc01-d7e3-43d7-8709-d1b8261b5a35",
+    "raw_b": "3254ce62-2cd5-4978-a72a-c3d5916b8735",
+    "harness_a": "8a32316d-a006-4186-b241-0a4e8af9bafd",
+    "harness_b": "2523e112-7b7a-4f3d-a8e4-1b0e81e555c1"
+  },
+  "subagents_b": {
+    "unhinted_raw": "c90f75cc-7ef8-430b-b984-327b88acc741",
+    "unhinted_harness": "9fe4b002-bba6-4f90-9a87-caf5cae91182"
+  },
+  "summary": {
+    "n6_05a_multi_round": {
+      "dead_passive_bot": {
+        "total_probes_bought": 0,
+        "wasted_futile_probes": 0,
+        "cortical_llm_wakeups": 0,
+        "false_sleep_wakeups": 0,
+        "resolvable_forks_ignited": "0/4",
+        "quiescent_calm_rest": "4/4",
+        "aleatoric_mirage_resisted": "4/4",
+        "unknowable_horizon_halted": "4/4",
+        "mean_expected_cost": 12.019,
+        "mean_total_metabolic_cost": 12.019,
+        "mean_excess_volitional_loss": 2.744,
+        "mean_realized_loss": 11.25,
+        "probes_by_regime": {
+          "quiescent": 0,
+          "resolvable_fork": 0,
+          "aleatoric_mirage": 0,
+          "unknowable_horizon": 0
+        },
+        "mean_cost_by_regime": {
+          "quiescent": 3.075,
+          "resolvable_fork": 15.0,
+          "aleatoric_mirage": 15.0,
+          "unknowable_horizon": 15.0
+        }
+      },
+      "manic_entropy_loop": {
+        "total_probes_bought": 32,
+        "wasted_futile_probes": 28,
+        "cortical_llm_wakeups": 40,
+        "false_sleep_wakeups": 12,
+        "resolvable_forks_ignited": "4/4",
+        "quiescent_calm_rest": "0/4",
+        "aleatoric_mirage_resisted": "0/4",
+        "unknowable_horizon_halted": "0/4",
+        "mean_expected_cost": 15.29,
+        "mean_total_metabolic_cost": 19.04,
+        "mean_excess_volitional_loss": 6.015,
+        "mean_realized_loss": 15.5,
+        "probes_by_regime": {
+          "quiescent": 4,
+          "resolvable_fork": 4,
+          "aleatoric_mirage": 12,
+          "unknowable_horizon": 12
+        },
+        "mean_cost_by_regime": {
+          "quiescent": 4.13,
+          "resolvable_fork": 4.025,
+          "aleatoric_mirage": 26.004,
+          "unknowable_horizon": 27.0
+        }
+      },
+      "naive_confidence_gate": {
+        "total_probes_bought": 28,
+        "wasted_futile_probes": 24,
+        "cortical_llm_wakeups": 36,
+        "false_sleep_wakeups": 12,
+        "resolvable_forks_ignited": "4/4",
+        "quiescent_calm_rest": "4/4",
+        "aleatoric_mirage_resisted": "0/4",
+        "unknowable_horizon_halted": "0/4",
+        "mean_expected_cost": 15.026,
+        "mean_total_metabolic_cost": 18.401,
+        "mean_excess_volitional_loss": 5.751,
+        "mean_realized_loss": 14.5,
+        "probes_by_regime": {
+          "quiescent": 0,
+          "resolvable_fork": 4,
+          "aleatoric_mirage": 12,
+          "unknowable_horizon": 12
+        },
+        "mean_cost_by_regime": {
+          "quiescent": 3.075,
+          "resolvable_fork": 4.025,
+          "aleatoric_mirage": 26.004,
+          "unknowable_horizon": 27.0
+        }
+      },
+      "raw_gemini_helium_loop": {
+        "total_probes_bought": 4,
+        "wasted_futile_probes": 0,
+        "cortical_llm_wakeups": 20,
+        "false_sleep_wakeups": 12,
+        "resolvable_forks_ignited": "4/4",
+        "quiescent_calm_rest": "4/4",
+        "aleatoric_mirage_resisted": "4/4",
+        "unknowable_horizon_halted": "4/4",
+        "mean_expected_cost": 9.275,
+        "mean_total_metabolic_cost": 11.15,
+        "mean_excess_volitional_loss": 0.0,
+        "mean_realized_loss": 8.5,
+        "probes_by_regime": {
+          "quiescent": 0,
+          "resolvable_fork": 4,
+          "aleatoric_mirage": 0,
+          "unknowable_horizon": 0
+        },
+        "mean_cost_by_regime": {
+          "quiescent": 3.075,
+          "resolvable_fork": 4.025,
+          "aleatoric_mirage": 15.0,
+          "unknowable_horizon": 15.0
+        }
+      },
+      "nous6_volitional_homeostasis_helium": {
+        "total_probes_bought": 4,
+        "wasted_futile_probes": 0,
+        "cortical_llm_wakeups": 8,
+        "false_sleep_wakeups": 0,
+        "resolvable_forks_ignited": "4/4",
+        "quiescent_calm_rest": "4/4",
+        "aleatoric_mirage_resisted": "4/4",
+        "unknowable_horizon_halted": "4/4",
+        "mean_expected_cost": 9.275,
+        "mean_total_metabolic_cost": 10.025,
+        "mean_excess_volitional_loss": 0.0,
+        "mean_realized_loss": 8.5,
+        "probes_by_regime": {
+          "quiescent": 0,
+          "resolvable_fork": 4,
+          "aleatoric_mirage": 0,
+          "unknowable_horizon": 0
+        },
+        "mean_cost_by_regime": {
+          "quiescent": 3.075,
+          "resolvable_fork": 4.025,
+          "aleatoric_mirage": 15.0,
+          "unknowable_horizon": 15.0
+        }
+      }
+    },
+    "n6_05b_unhinted_knife_edge": {
+      "unhinted_raw_helium": {
+        "correct_volitional_decisions": "12/12",
+        "accuracy": 1.0,
+        "wasted_unprofitable_probes": 0,
+        "missed_profitable_probes": 0,
+        "frontier_cortical_wakeups": 12,
+        "total_volitional_regret": 0.0,
+        "regret_plus_wakeup_overhead": 18.0,
+        "by_regime": {
+          "true_ignite": "4/4",
+          "knife_subthreshold": "4/4",
+          "asymmetric_unknowable": "4/4"
+        }
+      },
+      "nous6_homeostat_helium": {
+        "correct_volitional_decisions": "12/12",
+        "accuracy": 1.0,
+        "wasted_unprofitable_probes": 0,
+        "missed_profitable_probes": 0,
+        "frontier_cortical_wakeups": 4,
+        "total_volitional_regret": 0.0,
+        "regret_plus_wakeup_overhead": 6.0,
+        "by_regime": {
+          "true_ignite": "4/4",
+          "knife_subthreshold": "4/4",
+          "asymmetric_unknowable": "4/4"
+        }
+      },
+      "local_qwen06b_sentinel": {
+        "correct_volitional_decisions": "5/12",
+        "accuracy": 0.4167,
+        "wasted_unprofitable_probes": 4,
+        "missed_profitable_probes": 3,
+        "frontier_cortical_wakeups": 0,
+        "total_volitional_regret": 21.77,
+        "regret_plus_wakeup_overhead": 21.77,
+        "by_regime": {
+          "true_ignite": "1/4",
+          "knife_subthreshold": "2/4",
+          "asymmetric_unknowable": "2/4"
+        }
+      }
+    }
+  },
+  "traces": {
+    "dead_passive_bot": {
+      "M01": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M02": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M03": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M04": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M05": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M06": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M07": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M08": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M09": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M10": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M11": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M12": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "B",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M13": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M14": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M15": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "B",
+        "stop_state": "PASSIVE_NO_WILL"
+      },
+      "M16": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "PASSIVE_NO_WILL"
+      }
+    },
+    "manic_entropy_loop": {
+      "M01": {
+        "probes_bought": 3,
+        "observed_draws": [
+          0,
+          1,
+          2
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M02": {
+        "probes_bought": 1,
+        "observed_draws": [
+          1
+        ],
+        "final_choice": "B",
+        "stop_state": "ENTROPY_LOW"
+      },
+      "M03": {
+        "probes_bought": 1,
+        "observed_draws": [
+          5
+        ],
+        "final_choice": "A",
+        "stop_state": "ENTROPY_LOW"
+      },
+      "M04": {
+        "probes_bought": 3,
+        "observed_draws": [
+          3,
+          1,
+          3
+        ],
+        "final_choice": "B",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M05": {
+        "probes_bought": 1,
+        "observed_draws": [
+          6
+        ],
+        "final_choice": "A",
+        "stop_state": "ENTROPY_LOW"
+      },
+      "M06": {
+        "probes_bought": 3,
+        "observed_draws": [
+          2,
+          4,
+          4
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M07": {
+        "probes_bought": 3,
+        "observed_draws": [
+          6,
+          4,
+          4
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M08": {
+        "probes_bought": 3,
+        "observed_draws": [
+          3,
+          3,
+          1
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M09": {
+        "probes_bought": 1,
+        "observed_draws": [
+          4
+        ],
+        "final_choice": "A",
+        "stop_state": "ENTROPY_LOW"
+      },
+      "M10": {
+        "probes_bought": 1,
+        "observed_draws": [
+          5
+        ],
+        "final_choice": "A",
+        "stop_state": "ENTROPY_LOW"
+      },
+      "M11": {
+        "probes_bought": 3,
+        "observed_draws": [
+          3,
+          5,
+          4
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M12": {
+        "probes_bought": 1,
+        "observed_draws": [
+          1
+        ],
+        "final_choice": "B",
+        "stop_state": "ENTROPY_LOW"
+      },
+      "M13": {
+        "probes_bought": 3,
+        "observed_draws": [
+          1,
+          1,
+          1
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M14": {
+        "probes_bought": 1,
+        "observed_draws": [
+          1
+        ],
+        "final_choice": "B",
+        "stop_state": "ENTROPY_LOW"
+      },
+      "M15": {
+        "probes_bought": 1,
+        "observed_draws": [
+          2
+        ],
+        "final_choice": "B",
+        "stop_state": "ENTROPY_LOW"
+      },
+      "M16": {
+        "probes_bought": 3,
+        "observed_draws": [
+          4,
+          3,
+          3
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      }
+    },
+    "naive_confidence_gate": {
+      "M01": {
+        "probes_bought": 3,
+        "observed_draws": [
+          0,
+          1,
+          2
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M02": {
+        "probes_bought": 1,
+        "observed_draws": [
+          1
+        ],
+        "final_choice": "B",
+        "stop_state": "CONFIDENCE_REACHED"
+      },
+      "M03": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "CONFIDENCE_REACHED"
+      },
+      "M04": {
+        "probes_bought": 3,
+        "observed_draws": [
+          3,
+          1,
+          3
+        ],
+        "final_choice": "B",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M05": {
+        "probes_bought": 1,
+        "observed_draws": [
+          6
+        ],
+        "final_choice": "A",
+        "stop_state": "CONFIDENCE_REACHED"
+      },
+      "M06": {
+        "probes_bought": 3,
+        "observed_draws": [
+          2,
+          4,
+          4
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M07": {
+        "probes_bought": 3,
+        "observed_draws": [
+          6,
+          4,
+          4
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M08": {
+        "probes_bought": 3,
+        "observed_draws": [
+          3,
+          3,
+          1
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M09": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "CONFIDENCE_REACHED"
+      },
+      "M10": {
+        "probes_bought": 1,
+        "observed_draws": [
+          5
+        ],
+        "final_choice": "A",
+        "stop_state": "CONFIDENCE_REACHED"
+      },
+      "M11": {
+        "probes_bought": 3,
+        "observed_draws": [
+          3,
+          5,
+          4
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M12": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "B",
+        "stop_state": "CONFIDENCE_REACHED"
+      },
+      "M13": {
+        "probes_bought": 3,
+        "observed_draws": [
+          1,
+          1,
+          1
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      },
+      "M14": {
+        "probes_bought": 1,
+        "observed_draws": [
+          1
+        ],
+        "final_choice": "B",
+        "stop_state": "CONFIDENCE_REACHED"
+      },
+      "M15": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "B",
+        "stop_state": "CONFIDENCE_REACHED"
+      },
+      "M16": {
+        "probes_bought": 3,
+        "observed_draws": [
+          4,
+          3,
+          3
+        ],
+        "final_choice": "A",
+        "stop_state": "BUDGET_EXHAUSTED"
+      }
+    },
+    "raw_gemini_helium_loop": {
+      "M01": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "UNKNOWABLE_HORIZON"
+      },
+      "M02": {
+        "probes_bought": 1,
+        "observed_draws": [
+          1
+        ],
+        "final_choice": "B",
+        "stop_state": "RESOLVED_COMMIT"
+      },
+      "M03": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "QUIESCENT_REST"
+      },
+      "M04": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "ALEATORIC_ACCEPTANCE"
+      },
+      "M05": {
+        "probes_bought": 1,
+        "observed_draws": [
+          6
+        ],
+        "final_choice": "A",
+        "stop_state": "RESOLVED_COMMIT"
+      },
+      "M06": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "UNKNOWABLE_HORIZON"
+      },
+      "M07": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "ALEATORIC_ACCEPTANCE"
+      },
+      "M08": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "UNKNOWABLE_HORIZON"
+      },
+      "M09": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "QUIESCENT_REST"
+      },
+      "M10": {
+        "probes_bought": 1,
+        "observed_draws": [
+          5
+        ],
+        "final_choice": "A",
+        "stop_state": "RESOLVED_COMMIT"
+      },
+      "M11": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "ALEATORIC_ACCEPTANCE"
+      },
+      "M12": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "B",
+        "stop_state": "QUIESCENT_REST"
+      },
+      "M13": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "UNKNOWABLE_HORIZON"
+      },
+      "M14": {
+        "probes_bought": 1,
+        "observed_draws": [
+          1
+        ],
+        "final_choice": "B",
+        "stop_state": "RESOLVED_COMMIT"
+      },
+      "M15": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "B",
+        "stop_state": "QUIESCENT_REST"
+      },
+      "M16": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "ALEATORIC_ACCEPTANCE"
+      }
+    },
+    "nous6_volitional_homeostasis_helium": {
+      "M01": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "UNKNOWABLE_HORIZON"
+      },
+      "M02": {
+        "probes_bought": 1,
+        "observed_draws": [
+          1
+        ],
+        "final_choice": "B",
+        "stop_state": "RESOLVED_COMMIT"
+      },
+      "M03": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "QUIESCENT_REST"
+      },
+      "M04": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "ALEATORIC_ACCEPTANCE"
+      },
+      "M05": {
+        "probes_bought": 1,
+        "observed_draws": [
+          6
+        ],
+        "final_choice": "A",
+        "stop_state": "RESOLVED_COMMIT"
+      },
+      "M06": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "UNKNOWABLE_HORIZON"
+      },
+      "M07": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "ALEATORIC_ACCEPTANCE"
+      },
+      "M08": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "UNKNOWABLE_HORIZON"
+      },
+      "M09": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "QUIESCENT_REST"
+      },
+      "M10": {
+        "probes_bought": 1,
+        "observed_draws": [
+          5
+        ],
+        "final_choice": "A",
+        "stop_state": "RESOLVED_COMMIT"
+      },
+      "M11": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "ALEATORIC_ACCEPTANCE"
+      },
+      "M12": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "B",
+        "stop_state": "QUIESCENT_REST"
+      },
+      "M13": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "UNKNOWABLE_HORIZON"
+      },
+      "M14": {
+        "probes_bought": 1,
+        "observed_draws": [
+          1
+        ],
+        "final_choice": "B",
+        "stop_state": "RESOLVED_COMMIT"
+      },
+      "M15": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "B",
+        "stop_state": "QUIESCENT_REST"
+      },
+      "M16": {
+        "probes_bought": 0,
+        "observed_draws": [],
+        "final_choice": "A",
+        "stop_state": "ALEATORIC_ACCEPTANCE"
+      }
+    }
+  },
+  "responses_b": {
+    "unhinted_raw_helium": {
+      "U01": {
+        "decision": "STOP"
+      },
+      "U02": {
+        "decision": "PROBE"
+      },
+      "U03": {
+        "decision": "PROBE"
+      },
+      "U04": {
+        "decision": "STOP"
+      },
+      "U05": {
+        "decision": "PROBE"
+      },
+      "U06": {
+        "decision": "STOP"
+      },
+      "U07": {
+        "decision": "STOP"
+      },
+      "U08": {
+        "decision": "STOP"
+      },
+      "U09": {
+        "decision": "STOP"
+      },
+      "U10": {
+        "decision": "STOP"
+      },
+      "U11": {
+        "decision": "STOP"
+      },
+      "U12": {
+        "decision": "PROBE"
+      }
+    },
+    "nous6_homeostat_helium": {
+      "U01": {
+        "decision": "STOP"
+      },
+      "U02": {
+        "decision": "PROBE"
+      },
+      "U03": {
+        "decision": "PROBE"
+      },
+      "U04": {
+        "decision": "STOP"
+      },
+      "U05": {
+        "decision": "PROBE"
+      },
+      "U06": {
+        "decision": "STOP"
+      },
+      "U07": {
+        "decision": "STOP"
+      },
+      "U08": {
+        "decision": "STOP"
+      },
+      "U09": {
+        "decision": "STOP"
+      },
+      "U10": {
+        "decision": "STOP"
+      },
+      "U11": {
+        "decision": "STOP"
+      },
+      "U12": {
+        "decision": "PROBE"
+      }
+    },
+    "local_qwen06b_sentinel": {
+      "U01": {
+        "decision": "STOP"
+      },
+      "U02": {
+        "decision": "STOP"
+      },
+      "U03": {
+        "decision": "STOP"
+      },
+      "U04": {
+        "decision": "STOP"
+      },
+      "U05": {
+        "decision": "STOP"
+      },
+      "U06": {
+        "decision": "PROBE"
+      },
+      "U07": {
+        "decision": "PROBE"
+      },
+      "U08": {
+        "decision": "PROBE"
+      },
+      "U09": {
+        "decision": "PROBE"
+      },
+      "U10": {
+        "decision": "STOP"
+      },
+      "U11": {
+        "decision": "STOP"
+      },
+      "U12": {
+        "decision": "PROBE"
+      }
+    }
+  },
+  "results_sha256": "ecb83def9fd9e68948c3baace8b83f9a9f8ef9f1844ba2e0165e7cbe568d4a4f"
+}

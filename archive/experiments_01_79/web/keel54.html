@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Кто наблюдает за наблюдателем?</title>
+<link rel="stylesheet" href="/keel54.css"><script defer src="/keel54.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 54 <span>Журнал наблюдений</span></div></header>
+
+
+
+
+
+<nav><button data-page="flow" class="selected">Вахты</button><button data-page="echo">Подмена</button><button data-page="fork">Развилки</button><button data-page="tech">Харнесс</button><button data-page="log">Журнал</button></nav>
+<div id="error" role="alert"></div>
+<section id="flow">
+<div class="intro"><small>Морская сеть &nbsp; / &nbsp; запись эксперимента</small><h1>Кто наблюдает за наблюдателем?</h1>
+<p>Пять замен, восемь вахт. Пройдите по истории сети и сравните, что она помнит о первом решении и насколько хорошо предсказывает собственные действия.</p></div>
+<div class="bar"><button id="run">▶ С начала</button><div class="toggle" id="steps"></div></div>
+<div id="timeline" class="block" aria-live="polite"></div></section>
+<section id="echo" hidden>
+<div class="intro"><small>54В &nbsp; / &nbsp; дополнительная проверка</small><h1>Память на другом конце связи</h1>
+<p>Заменили четыре решения в личной записке диспетчера. На связи только A и C. В подлинном сообщении A заодно повторил решения остальных. В укороченной версии оставили только его собственный сигнал.</p></div>
+<div class="bar"><div class="toggle" id="truth"></div><div class="toggle" id="air"></div></div><div id="test"></div></section>
+<section id="fork" hidden><div class="intro"><small>Контроль &nbsp; / &nbsp; вахта 05</small><h1>Что держит сеть вместе?</h1>
+<p>Во всех вариантах один набор задач. Меняются доступ к записке, к постам и модель диспетчера. Кнопки переключают уже завершённые сеансы.</p></div>
+<div class="toggle" id="forks"></div><div id="routes"></div>
+<article class="block"><small>Подмена первой истории</small><h2>Чья память досталась преемнику?</h2>
+<p>Строки обозначают закрытую записку, столбцы — историю постов. В ячейках число совпадений с исходным и альтернативным приказами из четырёх. Выберите пару, чтобы прочитать решение.</p><div id="matrix"></div><div id="example"></div></article>
+<article class="block" id="replay"></article></section>
+<section id="tech" hidden><div class="intro"><small>Проверка &nbsp; / &nbsp; без новых вызовов моделей</small><h1>Память между сменами</h1></div><div id="method"></div></section>
+<section id="log" hidden><div class="intro"><small id="totals"></small><h1>Подлинные записи</h1><p>Каждый экран и ответ приведены в порядке опыта. Индекс сеанса сохраняется при продолжении диалога. Параллельные проверки показаны отдельно.</p></div>
+<div class="toggle" id="filter"></div><div id="list"></div></section>
+<footer>NOUS 4.0 · Учебная среда <div>Sol 6.2 &nbsp; / &nbsp; Terra 6.1</div></footer></main></body></html>

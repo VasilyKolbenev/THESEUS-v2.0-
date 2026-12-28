@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOUS 3.0 · Границы управления</title>
+<link rel="stylesheet" href="/govern20.css"><link rel="stylesheet" href="/nodes21.css"><script defer src="/atlas-map.js"></script><script defer src="/nodes21.js"></script>
+</head><body>
+<header>
+ <a href="/" class="brand" aria-label="Лаборатория Nous"><svg width="37" height="41" viewBox="0 0 42 46" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 2 39 12.5V33.5L21 44 3 33.5V12.5Z"/><path d="M10 31 16 15 26 31 32 15"/><circle cx="21" cy="23" r="13" opacity=".35"/></svg>NOUS <em>3.0</em></a>
+ <div class="title">Границы управления<small>ОПЫТ 21</small></div>
+ <div class="links"><button id="audit">Две ветви</button><button id="report" class="accent">Итоги опыта ↗</button></div>
+</header>
+<main>
+ <section class="world">
+  <div class="land"><div id="board"></div>
+  <div id="geom" hidden><canvas id="map" aria-label="Карта четырёх городов"></canvas></div>
+  <div class="overlay"><div id="stamp"></div><div class="layers"><button data-pane="lines">Сеть</button><button data-pane="map">Карта</button></div></div>
+  <div id="message"></div></div>
+  <div id="leaders"></div>
+ </section>
+ <aside>
+  <div id="city"></div>
+  <div class="tabs"><button data-tab="choice">Решение</button><button data-tab="mind">Каналы</button><button data-tab="post">Журнал</button><button data-tab="if">Выбор</button></div>
+  <div id="body"></div>
+ </aside>
+</main>
+<footer><div class="controls"><button id="prev" title="Предыдущий сезон">‹</button><button id="play" aria-label="Запуск или пауза">▶</button><button id="next" title="Следующий сезон">›</button><button id="speed">1×</button></div>
+ <div class="timeline"><input id="time" type="range" min="1" max="12" value="1" aria-label="Сезон"><div id="years"></div></div>
+ <div class="when"><strong id="date"></strong><small id="range"></small></div>
+</footer>
+<dialog id="dialog"><div class="modhead"><h2 id="modalTitle"></h2><button id="close" aria-label="Закрыть">×</button></div><div id="modal"></div></dialog>
+<div id="busy">Открываем журнал четырёх городов…</div>
+</body></html>

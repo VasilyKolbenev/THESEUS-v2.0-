@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A01_ORBITAL_r2_plan",
+  "prompt_sha256": "08b6c835abbb5dbe14d69cc5e8cdd43b541fcee5d339ca80dc6c12e40c3635b4",
+  "latency_ms": 2080,
+  "usage": {
+    "input_tokens": 5350,
+    "input_tokens_details": {
+      "cached_tokens": 3412,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 33,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5383,
+    "attribution": {
+      "items": {
+        "msg_0b7869cb82bb2cd9016b3248dd7b4087d0ad354640e7d45ed0": {
+          "input_tokens": 280,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 280,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b7869cb82bb2cd9016b3248dd7b4087d0b0d9b9cc5b565eec": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b7869cb82bb2cd9016b3248dd7b4087d0b4809b525c3d56f8": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b7869cb82bb2cd9016b3248de11e087d0b0f277eb757b2f6a": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 33,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 33
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"The Executive Flight Card states that Transfer Window Vega’s burn schedule totals 780 kN·s.\"}"
+}

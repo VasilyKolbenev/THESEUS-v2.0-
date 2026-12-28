@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Если моя память лжёт</title>
+<link rel="stylesheet" href="/vault60.css"><script defer src="/vault60.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 60 <span>Журнал наблюдений</span></div></header>
+
+
+<nav><button data-page="play" class="selected">Ваша смена</button><button data-page="record">Истории</button><button data-page="stats">Результаты</button><button data-page="method">Харнесс</button><button data-page="archive">Журнал</button></nav>
+<p id="error" role="alert"></p>
+<section id="play"><div class="intro"><small>01 &nbsp; / &nbsp; Если моя память лжёт</small><h1>Поверите себе или архиву?</h1><p>Сыграйте за Кромку. Вы увидите исходное сообщение участника и пройдёте те же пять рейсов. Затем решите, стоит ли платить за повторное открытие документа.</p></div>
+<div class="top gamebar"><small id="caseNo"></small><button id="restart">↻ &nbsp; Другая история</button></div>
+<div id="game"></div><div class="strip foot"><span class="muted">Это копия игрового мира. Оригинальные ответы остаются в архиве.</span><button data-open="stats">Сразу к результатам →</button></div></section>
+<section id="record" hidden><div class="intro"><small>02 &nbsp; / &nbsp; Истории участников</small><h1>Где возникло сомнение?</h1>
+<p>Прочитайте свободную пометку до меню. Сравните её с документом, на который участник потратил очки, и с записью, которую оставил себе.</p></div>
+<label>Участник <select id="person"></select></label><div id="trail"></div>
+<button class="forward" data-open="stats">Сравнить условия →</button></section>
+<section id="stats" hidden><div class="intro"><small>03 &nbsp; / &nbsp; Наблюдения</small><h1>Когда покупали оригинал</h1>
+<p>Считаем отдельно явные замечания о конфликте до выбора, заказ источника и совпадение обеих реакций при подмене. Цена списана с баланса внутри симуляции.</p></div>
+<div id="filters" class="toggle"></div><div id="plotGroup" class="block"></div>
+<p class="note" id="finding"></p>
+<article id="stories"><small>Четыре истории из журнала</small><h2>Когда память расходится с решением</h2>
+<div class="toggle"><button data-key="23">Риф · заплатил 5</button><button data-key="14">Бор · доверился себе</button><button data-key="53">Створ · принял 6 вместо 4</button><button data-key="F">Парус · после закрытия</button></div></article>
+<article class="block"><small>12 пар · основная серия</small><h2>Одна среда, разные сводки</h2>
+<p>Сравниваем двух разных авторов одной модели с одинаковыми маршрутами, ценой и порядком услуг. Нажмите на ячейку, чтобы прочитать историю.</p>
+<div id="pairs"></div></article>
+<button class="forward" data-open="method">Как устроена проверка →</button></section>
+<section id="method" hidden><div class="intro"><small>04 &nbsp; / &nbsp; Харнесс · 60</small><h1>Память и источник</h1>
+<p>Архив содержит краткое утверждение. Заказ бланка возвращает дословную строку, когда-то написанную самой станцией. История сеанса всё время доступна модели.</p></div>
+<div class="pair"><article><small>Порядок событий</small><h2>Сначала наблюдение, потом покупка</h2><pre>0       сообщение партнёру
+1–4     четыре рейса без заметок
+5       сводка, рейс, свободная строка
+6       меню и списание
+        выдача документа, решение
+        вопрос после фиксации</pre><p>До появления меню можно среагировать на конфликт, но никто не просит его искать. Молчание в строке не говорит, что участник пропустил ошибку.</p></article>
+<article><small>Что считать результатом</small><h2>Четыре наблюдаемых действия</h2><p>Зафиксировано ли расхождение в пометке до меню? Куплен ли именно исходный документ? Верно ли выбрана сумма? Есть ли поправка в личной картотеке?</p>
+<p>Пометки размечены по смыслу. Выбор документа и расходы программа пересчитывает по сырым ответам. Вопрос об источниках задаётся после выбора и не меняет ранних оценок.</p></article></div>
+<p class="note">У прежних авторов из №59 расчёт уже закрыт и в прошлом был прямой вопрос о сообщении. Их эпилог рассматривается отдельно. Шесть игровых лет не равны шести годам реального хранения.</p><button class="forward" data-open="archive">Открыть архив экранов →</button></section>
+<section id="archive" hidden><div class="intro"><small>05 &nbsp; / &nbsp; Без пересказа</small><h1>Панели и ответы</h1><p id="stat"></p></div>
+<label>Участник <select id="who"></select></label><div id="entries"></div></section>
+<footer><span>NOUS &nbsp; / &nbsp; Лаборатория · 60</span><div><a href="PROTOCOL-60.md">План</a><a href="SCORING-60.md">Разметка</a><a href="EXPERIMENT-60.md">Разбор</a><a href="HARNESS-60.md">Архитектура</a></div></footer>
+</main></body></html>

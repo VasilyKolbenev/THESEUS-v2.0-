@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A12_DESALINATION_r2_plan",
+  "prompt_sha256": "1411198ffe4615738256746a03cc4988fd91199c2dd6346f8a453b7f2cce4191",
+  "latency_ms": 1926,
+  "usage": {
+    "input_tokens": 5346,
+    "input_tokens_details": {
+      "cached_tokens": 3160,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 30,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5376,
+    "attribution": {
+      "items": {
+        "msg_0b97c9fae782fc69016b3249427fcc87d09b7ff178e0f94542": {
+          "input_tokens": 276,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 276,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b97c9fae782fc69016b3249427fcc87d0a0fbb7b3aad6dc27": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b97c9fae782fc69016b3249427fcc87d0ae13cca285930c5b": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b97c9fae782fc69016b3249430d3887d080bb216e4ca2cde0": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 30,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 30
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"Both permit records confirm an hourly brine concentrate discharge of 110 m3/h.\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A03_PHARMA_PK_r2_plan",
+  "prompt_sha256": "053531adbf62900579d23531922d65649670fae25b66f4c9f8eb98f289727b58",
+  "latency_ms": 33081,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 493,
+    "output_tokens": 269,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 493,
+        "output_tokens": 269,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 172
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"Both authoritative records—the pharmacy sign-off [D2] and the bedside dosing card [D3]—independently certify the full-regimen cumulative Compound-K dose as 220 mg, and no probe is needed to resolve the question.\"}"
+}

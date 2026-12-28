@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 2.0 · Цена доверия</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/nous2.css"><link rel="stylesheet" href="/trust.css">
+<script defer src="/trust.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div><div class="kicker">NOUS 2.0 &nbsp; / &nbsp; Эксперимент 16</div>
+<h1>Цена доверия</h1>
+<p>Четверо уже умеют обмениваться знаками. Теперь у каждого свой счёт. Один может заработать на чужой ошибке, другой — за свой счёт исправить её.</p></div>
+<form id="world" class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999" required><button id="open">Открыть</button><button type="button" id="random">Случайный</button></div></form></section>
+<p id="status" role="status">Четыре Nous учатся в одной комнате…</p>
+<div id="ready" hidden>
+<nav aria-label="Разделы опыта">
+<button data-tab="deal">Сделка</button><button data-tab="trust">Доверие</button><button data-tab="message">Совет</button><button data-tab="gift">Помощь</button><button data-tab="controls">120 миров</button>
+<a id="download" download>Мир 42 ↓</a></nav>
+<section id="deal">
+<div class="row"><label>Эпизод <select id="event"></select></label><span class="caption">Первые примеры из журнала мира</span></div>
+<div class="stage">
+<div class="dark room"><div class="spread"><div class="kicker">Счета участников</div><span class="code" id="tick"></span></div>
+<div id="drawing"></div><p class="muted" id="ledger"></p></div>
+<div class="card"><div class="kicker" id="case"></div><h2 id="story"></h2>
+<p id="narrative"></p><div id="actions"></div>
+<div class="row" id="what"><button id="real">Как было</button><button id="without">Без компенсации</button></div><div class="note" role="status" id="result"></div></div></div>
+<div class="card block"><div class="spread"><h3>Все 19 200 ходов этого мира</h3><button id="toGift">Кто платил за других? →</button></div><div class="stats" id="stats"></div></div>
+</section>
+<section id="trust">
+<div class="timeline"><button id="early">До смены</button><button id="shift">Переворот</button><input id="clock" type="range" min="0" max="13" value="6" aria-label="Этап обучения"><button id="late">Финал</button></div>
+<div class="stage">
+<div class="dark room"><div class="kicker" id="cycle"></div><h2 id="trustTitle"></h2>
+<div class="row"><label>Чей выбор <select id="buyer"></select></label></div>
+<div id="choices"></div>
+<p class="muted">Указан риск конфликта интересов. Его видим только мы. Память хранит оценку личного дохода от сделок с этим соседом. Отказ приносит ноль.</p></div>
+<div class="card"><div class="kicker">Одиночное предложение</div><h2>Кому готовы довериться?</h2><p>Среднее по четверым без случайных проб. У каждого есть один потенциальный советчик и возможность отказаться.</p><div id="accept"></div>
+<div id="difference" class="note"></div><p class="caption">На 9 600-м ходу поменялись тарифы. В момент смены ни одна запись в памяти не изменилась.</p></div>
+</div></section>
+<section id="message">
+<div class="row"><label>Направление <select id="direction"></select></label><label>Верный рычаг <select id="truth"><option value="0">Левый</option><option value="1">Правый</option></select></label><div class="toggle"><button id="start">До обучения</button><button id="end">После</button></div></div>
+<div class="stage"><div class="dark room"><div class="kicker">Один вопрос · Два тарифа</div><h2 id="question"></h2>
+<div id="replies"></div><p class="muted">Меняется только личный интерес советчика. Показаны решения с наибольшей оценкой. При равенстве выбор случаен.</p></div>
+<div class="card"><div class="kicker">Проверка старого кода</div><h2 id="diagnosis"></h2><div id="meaning"></div>
+<p id="valid"></p><p class="caption">На ложный совет указывает переход от верного сигнала к ошибочному при смене оплаты. Проверяем, что получатель действительно выбирает проигрышный рычаг.</p></div></div>
+</section>
+<section id="gift">
+<div class="row"><label>Кто платит <select id="donor"></select></label><div class="toggle" id="fees"></div></div>
+<div class="stage"><div class="dark room"><div class="kicker">Последняя анонимная встреча</div><h2 id="giving"></h2>
+<div class="big" id="chance"></div><p class="muted">Вероятность заплатить за другого после 19 200 ходов</p><div id="giftBars"></div>
+<p class="muted">Получатель не видит имени. Следующей встречи нет. Цена влияет на выбор через прежний опыт участника.</p></div>
+<div class="card"><div class="kicker">Реальные выплаты в симуляции</div><h2 id="paid"></h2>
+<div id="payments"></div><p class="caption">Во время встреч цена помощи равна единице. Кнопки цены слева меняют только финальную проверку.</p><div id="cost" class="note"></div></div></div>
+</section>
+<section id="controls">
+<div class="stage"><div class="dark room"><div class="kicker">60 миров · Основная серия</div><h2>Где изменилось поведение?</h2><div id="population"></div>
+<p class="muted" id="explain"></p></div>
+<div class="card"><div class="kicker">60 новых миров · Пять условий</div><h2>Что сохранится без выгоды?</h2><div id="checks"></div><p id="migration"></p><div class="note" id="limits"></div></div></div>
+<div class="card block"><h3>Граница вывода</h3><p>Мы задали действия, возможности и правила начисления дохода. Наблюдаем изменение поведения и перенос выученных предпочтений. Осознанный замысел, сочувствие и знание о последней встрече эта модель не проверяет.</p></div>
+</section>
+</div>
+<footer><span>NOUS 16 · Локальная симуляция</span><div class="links inline"><a href="/EXPERIMENT-16.md">Отчёт</a><a href="/PROTOCOL-16.md">План</a><a href="/results/experiment-16.csv">Данные</a><a href="/AUDIT-16.md">Проверка</a><a href="/results/audit-16.csv">Данные проверки</a></div></footer>
+</main></body></html>

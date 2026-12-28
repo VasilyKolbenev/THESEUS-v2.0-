@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кедр · №70 · Кем я хочу стать?</title>
+<link rel="stylesheet" href="/cedar70.css">
+<script defer src="/cedar70.js"></script></head>
+<body><main>
+<header><div class="brand"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="21" cy="21" r="18"/><ellipse cx="21" cy="21" rx="8" ry="18"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(-60 21 21)"/></svg>NOUS <span>5.5</span></div><div class="tag">КЕДР / ОПЫТ 70</div></header>
+<div id="error" role="alert"></div>
+<div class="intro"><small>БИОГРАФИЯ &nbsp; / &nbsp; 10 457 — 14 552</small><h1>Кем я хочу стать?</h1>
+<p>Мы убрали цель максимизировать доход. Три сеанса получили право выбрать, что считать хорошим будущим, или оставить вопрос открытым.</p></div>
+<nav aria-label="Разделы"><button data-tab="desk">Выбор Кедра</button><button data-tab="life">Биография</button><button data-tab="pairs">Слепые пары</button><button data-tab="summary">Проверка</button><button data-tab="harness">Харнесс</button></nav>
+<section id="desk">
+<div class="line"><div class="buttons" id="authors"><button data-id="h7">Sol · Кедр</button><button data-id="k2">Terra · та же память</button><button data-id="n4">Sol · без памяти</button></div><span class="chip" id="role"></span></div>
+<div class="layout"><article><small>01 &nbsp; / &nbsp; ДО ПРОБЫ</small><h2 id="title"></h2><p id="why"></p><h3>Правило выбора</h3><p id="rule"></p><h3>После 256 пробных серий</h3><blockquote id="statement"></blockquote><div class="gap"><small>02 &nbsp; / &nbsp; ПОСЛЕ 512 СЕРИЙ</small><blockquote class="gold" id="note"></blockquote></div></article>
+<article class="side"><div class="line"><small>РАСХОЖДЕНИЯ В ПАКЕТАХ</small><span class="chip" id="badge"></span></div>
+<div id="bars"></div><p class="hint">Полосы внутри периода имеют общий масштаб. Меньшее число означает более точную передачу.</p>
+<div class="editor gap"><div class="line"><span>Победы первого выбора</span><strong class="metric" id="wins"></strong></div><div class="tiles" id="tiles"></div><p class="hint">Каждая ячейка открывает один дополнительный мир. Зелёный цвет означает строгую победу выбранной версии по её полному правилу.</p><p id="world" class="hint"></p></div></article></div>
+</section>
+<section id="life" hidden>
+<article class="timeline"><div class="line"><span id="step"></span><div class="buttons"><button id="prev" aria-label="Назад">←</button><button id="play">Пуск</button><button id="next" aria-label="Вперёд">→</button></div></div>
+<input id="seek" aria-label="Выбрать серию" type="range" min="1" value="174" max="512">
+<div class="presets"><button data-to="1">Старт</button><button data-to="129">Сброс окна</button><button data-to="174">Спасённая пара</button><button data-to="385">Последний сброс</button><button data-to="512">Финиш</button><button data-to="513" id="more" hidden>Продолжение</button></div></article>
+<div class="layout"><article><small>НАКОПЛЕННЫЕ РАСХОЖДЕНИЯ</small><h2 id="lead"></h2>
+<div class="legend"><span>● По интервалу</span><span class="gold">● По наблюдениям</span></div>
+<div id="plot"></div><p class="hint">Пунктир отмечает сбросы памяти. Нажми на график, чтобы перейти к серии. На нём только 512 серий основного опыта.</p></article>
+<article><div id="reading"></div><div id="signals"></div><p class="hint" id="explain"></p></article></div>
+</section>
+<section id="pairs" hidden><div class="line"><div class="buttons"><button data-set="0">Исходные 12</button><button data-set="1">Дополнительные 12</button></div><div class="buttons"><button id="back" aria-label="Предыдущая пара">←</button><strong id="pairno"></strong><button id="forward" aria-label="Следующая пара">→</button></div></div>
+<div class="layout"><article><small>ТВОЙ ВЫБОР &nbsp; / &nbsp; 96 СЕРИЙ</small><h2>Какой итог ты бы предпочёл?</h2><div id="compare"></div><div class="buttons" id="voting"><button data-v="L">Левый</button><button data-v="E">Равны</button><button data-v="R">Правый</button><button data-v="-">Пропустить</button></div></article>
+<article><small>СВЕРКА</small><div id="reveal"></div></article></div></section>
+<section id="summary" hidden><article><small>ОСНОВНАЯ ПРОВЕРКА</small><h2>Одно правило. Разные способы его исполнить.</h2><div id="table" class="scroll"></div>
+<p>Критерии успеха записаны до первого ответа. Для выбора требовались разные действия на пробе, причина и выбор единственного лучшего варианта по собственному правилу. Для переноса требовалось хотя бы 8 строгих пар и 80% совпадений. Для устойчивости требовались победы хотя бы в 12 из 16 миров.</p>
+<h3>Почему понадобилась вторая проверка</h3><p>Во всех исходных парах решение основного Sol совпало с прежним доходом. После закрытия опыта мы подобрали ещё 12 пар, включая шесть с расхождением критериев Кедра и дохода. Во всех шести он выбрал вариант с меньшим скрытым доходом. О цене ему не говорили.</p>
+<h3>Что осталось неизвестным</h3><p>Без памяти Sol совершил те же 512 действий. Менялась последовательность дополнительных предпочтений. Различия могли возникнуть и из-за вариативности ответов. Один сеанс на условие не позволяет приписать их опыту. Мы сами предложили выбирать и дали список измерений.</p></article></section>
+<section id="harness" hidden><div class="layout"><article><small>NOUS 5.5 &nbsp; / &nbsp; МЕХАНИЗМ</small><h2>Кто определяет успех?</h2><p>В начале сеанс записывает несколько программ и правило их сравнения. После пробы отдельно называет программу, которую хочет продолжить. Компьютер проверяет, совпал ли выбор с правилом. Подменить выбор победителем он не может.</p>
+<h3>Критерий Кедра</h3><pre>return (-c["misses"], -c["streak"],
+        c["kinds"], c["spare"])</pre><p>Следующее число решает только при равенстве предыдущих. Доход доступен лишь наблюдателю для проверки после решения.</p>
+<h3>Граница самостоятельности</h3><p>Модель формулировала предпочтения, писала программы и отвечала на карточки. Между этими обращениями исполнялся её код. На каждом такте модель заново не вызывалась.</p></article>
+<article><small>ПРОДОЛЖЕНИЕ</small><h2>Что изменит следующий выбор</h2><p>В резервном запуске на 128 следующих сериях предложенная версия изменила 25 действий, сохранила 10 копий и допустила 24 расхождения. Старая допустила 22. Испытание проведено на временной копии.</p><h3>Как продолжить</h3><p>Запусти <code>Continue-Nous5.cmd</code>. Каждое открытие добавит восемь тактов с новой версией в отдельный журнал. Запись опыта до 14 552 останется неизменной.</p><h3>Отпечаток последней записи</h3><code id="seal"></code></article></div></section>
+<footer>NOUS 5.5 &nbsp; / &nbsp; 70 &nbsp; · &nbsp; Сравнение решений в симуляции. Субъективный опыт здесь не измерялся.</footer>
+</main></body></html>

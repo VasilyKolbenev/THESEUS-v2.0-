@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"EXT_GSM_01\":68,\"EXT_GSM_02\":18,\"EXT_GSM_03\":14,\"EXT_GSM_04\":75,\"EXT_GSM_05\":217,\"EXT_GSM_06\":40,\"EXT_GSM_07\":27,\"EXT_GSM_08\":165,\"EXT_GSM_09\":49,\"EXT_GSM_10\":42,\"EXT_GSM_11\":3472,\"EXT_GSM_12\":11,\"EXT_GSM_13\":612,\"EXT_GSM_14\":11,\"EXT_GSM_15\":85000}",
+  "latency_ms": 37467,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 3547,
+    "output_tokens": 2163,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 3547,
+        "output_tokens": 2163,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1963
+    }
+  }
+}

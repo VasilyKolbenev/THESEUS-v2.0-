@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B12_FLEET_KNIFE_r2_step1",
+  "prompt_sha256": "e19f60d23a906d1a2798e8bad70c6f6011e2251df832464e5789a5968a299a68",
+  "latency_ms": 2517,
+  "usage": {
+    "input_tokens": 5484,
+    "input_tokens_details": {
+      "cached_tokens": 3519,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 58,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5542,
+    "attribution": {
+      "items": {
+        "msg_0cc8fdf5cc90a27f016b3249bc935487d0a3065b098cca3e7c": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0cc8fdf5cc90a27f016b3249bc935487d0b3a99461d269ef13": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0cc8fdf5cc90a27f016b3249bc935487d0b6841acae187fbb1": {
+          "input_tokens": 414,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 414,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0cc8fdf5cc90a27f016b3249bd7a2087d0846900628bd219f0": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 58,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 58
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"action\":\"PROBE\",\"probe\":\"B\",\"confidence\":1.0,\"python_code\":\"\",\"final_answer\":null,\"reasoning\":\"The fee is 10 × (75 − k) credits. Probe B supplies the overlap k needed to compute the exact fee.\"}"
+}

@@ -1,0 +1,39 @@
+{
+  "benchmark_matrix": "NOUS 6-Benchmark Before/After Matrix Across 3 Distinct Flagship Models",
+  "n_tasks_per_condition": 42,
+  "sqe_ground_truth": {
+    "SQE01": {
+      "exact_int": 106,
+      "receipt_sha256": "fb3b2c0a32c282570bd091445e58e56c0964d670d812b0aa2c2fbaa24e20bc84"
+    },
+    "SQE02": {
+      "exact_int": 56,
+      "receipt_sha256": "5dc41360642342c3531c83b7a3c1e51a06513e3e68438048e46b210d8babdbdd"
+    },
+    "SQE03": {
+      "exact_int": 472,
+      "receipt_sha256": "a35727e926375a5f518190073319ab76bb5ea2dc3ade22552dae12b1707247e4"
+    },
+    "SQE04": {
+      "exact_int": 45,
+      "receipt_sha256": "68a3b21642b447caf839c01bb47de2b869df1242478850370cdd941486bb979c"
+    },
+    "SQE05": {
+      "exact_int": 966199,
+      "receipt_sha256": "4bd727dd204e429058fa41e572561f52336f82338fc67b778d5d8192fd76ed3a"
+    },
+    "SQE06": {
+      "exact_int": -64354,
+      "receipt_sha256": "bc8046920f9de4990662ceb8e4560a058f31ee91205eec46e2f8fb4446a11974"
+    },
+    "SQE07": {
+      "exact_int": 41646,
+      "receipt_sha256": "3f4d6c3a187739538a0330993a54406dc897bbed65369204133f3017e0bb3f49"
+    },
+    "SQE08": {
+      "exact_int": 360116,
+      "receipt_sha256": "7a42986fffb4e8d2753014de945ffb88062065c8a93742d912501efb659e7c10"
+    }
+  },
+  "plan_sha256": "427e6fa5063b20421fb068a27b6db4f94cc398da9826f9e3bf0082e85882b3d9"
+}

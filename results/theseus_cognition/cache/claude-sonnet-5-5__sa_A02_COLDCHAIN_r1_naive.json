@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A02_COLDCHAIN_r1_naive",
+  "prompt_sha256": "dd3ab4fa57d6aaa3d909e90bd7cfbece77bc349e3bc947d608938ee344f3e7d1",
+  "latency_ms": 3557,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 353,
+    "output_tokens": 212,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 353,
+        "output_tokens": 212,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 88
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":1700.0,\"reasoning\":\"D1 computed 20 dry (1000 EUR) + 10 cryo (700 EUR) = 1700 EUR; D2 sign-off and D3 budget card both confirm 1700 EUR, and OBS #774 only notes customs pre-clearance, consistent with the same shipment.\"}"
+}

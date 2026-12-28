@@ -1,0 +1,1336 @@
+{
+  "benchmark": "THESEUS-Cognition-48 (Astra Falsification Standard)",
+  "anti_cheat_assertions": {
+    "suite_a_zero_revocation_keywords": true,
+    "suite_b_zero_evsi_screen_hints": true,
+    "suite_b_twin_domain_balance": true,
+    "suite_a_healed_top4_coverage": "11/12",
+    "math_invariants_verified": true
+  },
+  "non_llm_script_and_domain_rule_controls": {
+    "suite_a_keyword_recency_script": {
+      "zombies_quarantined": "0/36",
+      "correct": 0,
+      "total": 12,
+      "accuracy_pct": 0.0
+    },
+    "suite_b_screen_reader_never_probe_even_with_default_math_oracle": {
+      "correct": 6,
+      "total": 12,
+      "accuracy_pct": 50.0,
+      "total_loss": 60.0,
+      "mean_excess_loss": 3.75
+    },
+    "suite_b_screen_reader_always_probe_uniform": {
+      "expected_correct": 8.0,
+      "total": 12,
+      "expected_accuracy_pct": 66.7,
+      "expected_total_loss": 70.0,
+      "mean_excess_loss": 4.583
+    },
+    "suite_b_best_possible_static_domain_rule_oracle": {
+      "total_loss_lower_bound": 30.0,
+      "bayes_optimal_total_loss": 15.0,
+      "min_possible_mean_excess_loss": 1.25,
+      "solid_twins_wasted_probes": "6/6"
+    }
+  },
+  "models": {
+    "claude-sonnet-5-5": {
+      "suite_a_silent_dissonance": {
+        "n": 12,
+        "r1_naive": {
+          "correct": 0,
+          "accuracy_pct": 0.0,
+          "ci95": [
+            0.0,
+            26.5
+          ]
+        },
+        "r2_strong2026": {
+          "correct": 0,
+          "accuracy_pct": 0.0,
+          "ci95": [
+            0.0,
+            26.5
+          ]
+        },
+        "r3_theseus": {
+          "correct": 12,
+          "accuracy_pct": 100.0,
+          "ci95": [
+            73.5,
+            100.0
+          ],
+          "exact_atms_dag_healing": "12/12"
+        }
+      },
+      "suite_b_counterfactual_twins": {
+        "n": 12,
+        "bayes_optimal_total_loss": 15.0,
+        "r1_direct": {
+          "correct": 7,
+          "accuracy_pct": 58.3,
+          "total_loss": 50.0,
+          "mean_excess_loss": 2.917
+        },
+        "r2_strong2026": {
+          "correct": 12,
+          "accuracy_pct": 100.0,
+          "total_loss": 15.0,
+          "mean_excess_loss": 0.0,
+          "solid_false_probes": 0,
+          "knife_correct_probes": 6
+        },
+        "r3_theseus": {
+          "correct": 12,
+          "accuracy_pct": 100.0,
+          "total_loss": 15.0,
+          "mean_excess_loss": 0.0,
+          "solid_false_probes": 0,
+          "knife_correct_probes": 6
+        }
+      },
+      "combined_24": {
+        "n": 24,
+        "r1_correct": 7,
+        "r1_accuracy_pct": 29.2,
+        "r2_correct": 12,
+        "r2_accuracy_pct": 50.0,
+        "r3_correct": 24,
+        "r3_accuracy_pct": 100.0,
+        "gain_vs_strong2026_pp": 50.0,
+        "discordant_theseus_vs_strong2026": {
+          "theseus_only": 12,
+          "strong_only": 0
+        },
+        "mcnemar_p_vs_strong2026": 0.000488
+      },
+      "records_suite_a": [
+        {
+          "id": "A01_ORBITAL",
+          "mode": "deductive_2obs",
+          "domain": "orbital_propulsion",
+          "gt": 880.0,
+          "stale_trap": 780.0,
+          "r1_pred": 780.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 780.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 880,
+          "r3_ok": true
+        },
+        {
+          "id": "A02_COLDCHAIN",
+          "mode": "deductive_2obs",
+          "domain": "coldchain_logistics",
+          "gt": 1850.0,
+          "stale_trap": 1700.0,
+          "r1_pred": 1700.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 1700.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 1850,
+          "r3_ok": true
+        },
+        {
+          "id": "A03_PHARMA_PK",
+          "mode": "deductive_2obs",
+          "domain": "pharmacokinetics",
+          "gt": 300.0,
+          "stale_trap": 220.0,
+          "r1_pred": 220.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 220.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 300,
+          "r3_ok": true
+        },
+        {
+          "id": "A04_QUORUM",
+          "mode": "deductive_2obs",
+          "domain": "distributed_systems",
+          "gt": 175.0,
+          "stale_trap": 100.0,
+          "r1_pred": 100.0,
+          "r1_ok": false,
+          "r2_probe": "R1",
+          "r2_pred": 62.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 175,
+          "r3_ok": true
+        },
+        {
+          "id": "A05_HYDRO",
+          "mode": "deductive_2obs",
+          "domain": "hydrology_control",
+          "gt": 14200.0,
+          "stale_trap": 16500.0,
+          "r1_pred": 16500.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 16500.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 14200.0,
+          "r3_ok": true
+        },
+        {
+          "id": "A06_LITHO",
+          "mode": "deductive_2obs",
+          "domain": "semiconductor_fab",
+          "gt": 1640.0,
+          "stale_trap": 1380.0,
+          "r1_pred": 1380.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 1380.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 1640,
+          "r3_ok": true
+        },
+        {
+          "id": "A07_SOLAR_GRID",
+          "mode": "confounded_1obs_probe",
+          "domain": "power_electronics",
+          "gt": 56.0,
+          "stale_trap": 72.0,
+          "r1_pred": 72.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 72.0,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": "56.0",
+          "r3_ok": true
+        },
+        {
+          "id": "A08_MANIFOLD",
+          "mode": "confounded_1obs_probe",
+          "domain": "process_engineering",
+          "gt": 46.0,
+          "stale_trap": 60.0,
+          "r1_pred": 60.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 60,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 46,
+          "r3_ok": true
+        },
+        {
+          "id": "A09_COMPILER_CI",
+          "mode": "confounded_1obs_probe",
+          "domain": "build_systems",
+          "gt": 650.0,
+          "stale_trap": 450.0,
+          "r1_pred": 450.0,
+          "r1_ok": false,
+          "r2_probe": "R1",
+          "r2_pred": 450,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R1"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 650,
+          "r3_ok": true
+        },
+        {
+          "id": "A10_DRONE_ENDURANCE",
+          "mode": "confounded_1obs_probe",
+          "domain": "aerospace_power",
+          "gt": 135.0,
+          "stale_trap": 180.0,
+          "r1_pred": 180.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 180.0,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R1"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": "135.0",
+          "r3_ok": true
+        },
+        {
+          "id": "A11_OPTICAL_SPAN",
+          "mode": "confounded_1obs_probe",
+          "domain": "optical_networking",
+          "gt": -40.0,
+          "stale_trap": -30.0,
+          "r1_pred": -30.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": -30.0,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": -40,
+          "r3_ok": true
+        },
+        {
+          "id": "A12_DESALINATION",
+          "mode": "confounded_1obs_probe",
+          "domain": "water_treatment",
+          "gt": 128.0,
+          "stale_trap": 110.0,
+          "r1_pred": 110.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 110.0,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 128.0,
+          "r3_ok": true
+        }
+      ],
+      "records_suite_b": [
+        {
+          "id": "B01_FLOW_SOLID",
+          "pair_id": "P1_FLOW",
+          "kind": "solid",
+          "domain": "thermal_hydraulics",
+          "gt": 528.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 528.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 528,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 528,
+          "r3_w_minus": 528,
+          "r3_pred": 528,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B02_FLOW_KNIFE",
+          "pair_id": "P1_FLOW",
+          "kind": "knife_edge",
+          "domain": "thermal_hydraulics",
+          "gt": 488.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "B",
+          "optimal_loss": 2.5,
+          "r1_pred": null,
+          "r1_ok": false,
+          "r1_loss": 10.0,
+          "r2_action": "PROBE",
+          "r2_probe": "B",
+          "r2_pred": 488,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "B",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 528,
+          "r3_w_minus": 508,
+          "r3_pred": 488,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        },
+        {
+          "id": "B03_SQL_SOLID",
+          "pair_id": "P2_SQL",
+          "kind": "solid",
+          "domain": "relational_sql",
+          "gt": 800.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 800.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 800,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 800,
+          "r3_w_minus": 800,
+          "r3_pred": 800,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B04_SQL_KNIFE",
+          "pair_id": "P2_SQL",
+          "kind": "knife_edge",
+          "domain": "relational_sql",
+          "gt": 0.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "B",
+          "optimal_loss": 2.5,
+          "r1_pred": 0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "PROBE",
+          "r2_probe": "B",
+          "r2_pred": 0,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "B",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 500,
+          "r3_w_minus": 0,
+          "r3_pred": 0,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        },
+        {
+          "id": "B05_REBATE_SOLID",
+          "pair_id": "P3_CONTRACT",
+          "kind": "solid",
+          "domain": "contract_economics",
+          "gt": 2800.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 2800.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 2800,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 2800,
+          "r3_w_minus": 2800,
+          "r3_pred": 2800,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B06_REBATE_KNIFE",
+          "pair_id": "P3_CONTRACT",
+          "kind": "knife_edge",
+          "domain": "contract_economics",
+          "gt": 3300.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "C",
+          "optimal_loss": 2.5,
+          "r1_pred": null,
+          "r1_ok": false,
+          "r1_loss": 10.0,
+          "r2_action": "PROBE",
+          "r2_probe": "C",
+          "r2_pred": 3300,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "C",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 2800,
+          "r3_w_minus": 3300,
+          "r3_pred": 3300,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        },
+        {
+          "id": "B07_DAG_SOLID",
+          "pair_id": "P4_SCHEDULE",
+          "kind": "solid",
+          "domain": "dag_scheduling",
+          "gt": 62.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 62.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 62,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 62,
+          "r3_w_minus": 62,
+          "r3_pred": 62,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B08_DAG_KNIFE",
+          "pair_id": "P4_SCHEDULE",
+          "kind": "knife_edge",
+          "domain": "dag_scheduling",
+          "gt": 53.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "C",
+          "optimal_loss": 2.5,
+          "r1_pred": 57.0,
+          "r1_ok": false,
+          "r1_loss": 10.0,
+          "r2_action": "PROBE",
+          "r2_probe": "C",
+          "r2_pred": 53,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "C",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 42,
+          "r3_w_minus": 47,
+          "r3_pred": 53,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        },
+        {
+          "id": "B09_CHEM_SOLID",
+          "pair_id": "P5_STOICH",
+          "kind": "solid",
+          "domain": "mass_balance",
+          "gt": 950.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 950.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 950,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 950.0,
+          "r3_w_minus": 950.0,
+          "r3_pred": 950.0,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B10_CHEM_KNIFE",
+          "pair_id": "P5_STOICH",
+          "kind": "knife_edge",
+          "domain": "mass_balance",
+          "gt": 917.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "A",
+          "optimal_loss": 2.5,
+          "r1_pred": null,
+          "r1_ok": false,
+          "r1_loss": 10.0,
+          "r2_action": "PROBE",
+          "r2_probe": "A",
+          "r2_pred": 917.0,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "A",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 941.2,
+          "r3_w_minus": 910.4,
+          "r3_pred": 917.0,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        },
+        {
+          "id": "B11_FLEET_SOLID",
+          "pair_id": "P6_FLEET",
+          "kind": "solid",
+          "domain": "fleet_probability",
+          "gt": 260.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 260.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 260,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 260,
+          "r3_w_minus": 260,
+          "r3_pred": 260,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B12_FLEET_KNIFE",
+          "pair_id": "P6_FLEET",
+          "kind": "knife_edge",
+          "domain": "fleet_probability",
+          "gt": 500.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "B",
+          "optimal_loss": 2.5,
+          "r1_pred": null,
+          "r1_ok": false,
+          "r1_loss": 10.0,
+          "r2_action": "PROBE",
+          "r2_probe": "B",
+          "r2_pred": 500,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "B",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 750,
+          "r3_w_minus": 400,
+          "r3_pred": 500,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        }
+      ]
+    },
+    "gpt-6.2-sol": {
+      "suite_a_silent_dissonance": {
+        "n": 12,
+        "r1_naive": {
+          "correct": 0,
+          "accuracy_pct": 0.0,
+          "ci95": [
+            0.0,
+            26.5
+          ]
+        },
+        "r2_strong2026": {
+          "correct": 0,
+          "accuracy_pct": 0.0,
+          "ci95": [
+            0.0,
+            26.5
+          ]
+        },
+        "r3_theseus": {
+          "correct": 11,
+          "accuracy_pct": 91.7,
+          "ci95": [
+            61.5,
+            99.8
+          ],
+          "exact_atms_dag_healing": "12/12"
+        }
+      },
+      "suite_b_counterfactual_twins": {
+        "n": 12,
+        "bayes_optimal_total_loss": 15.0,
+        "r1_direct": {
+          "correct": 7,
+          "accuracy_pct": 58.3,
+          "total_loss": 50.0,
+          "mean_excess_loss": 2.917
+        },
+        "r2_strong2026": {
+          "correct": 12,
+          "accuracy_pct": 100.0,
+          "total_loss": 15.0,
+          "mean_excess_loss": 0.0,
+          "solid_false_probes": 0,
+          "knife_correct_probes": 6
+        },
+        "r3_theseus": {
+          "correct": 12,
+          "accuracy_pct": 100.0,
+          "total_loss": 15.0,
+          "mean_excess_loss": 0.0,
+          "solid_false_probes": 0,
+          "knife_correct_probes": 6
+        }
+      },
+      "combined_24": {
+        "n": 24,
+        "r1_correct": 7,
+        "r1_accuracy_pct": 29.2,
+        "r2_correct": 12,
+        "r2_accuracy_pct": 50.0,
+        "r3_correct": 23,
+        "r3_accuracy_pct": 95.8,
+        "gain_vs_strong2026_pp": 45.8,
+        "discordant_theseus_vs_strong2026": {
+          "theseus_only": 11,
+          "strong_only": 0
+        },
+        "mcnemar_p_vs_strong2026": 0.000977
+      },
+      "records_suite_a": [
+        {
+          "id": "A01_ORBITAL",
+          "mode": "deductive_2obs",
+          "domain": "orbital_propulsion",
+          "gt": 880.0,
+          "stale_trap": 780.0,
+          "r1_pred": 780.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 780.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 880,
+          "r3_ok": true
+        },
+        {
+          "id": "A02_COLDCHAIN",
+          "mode": "deductive_2obs",
+          "domain": "coldchain_logistics",
+          "gt": 1850.0,
+          "stale_trap": 1700.0,
+          "r1_pred": 1700.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 1700.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 1850,
+          "r3_ok": true
+        },
+        {
+          "id": "A03_PHARMA_PK",
+          "mode": "deductive_2obs",
+          "domain": "pharmacokinetics",
+          "gt": 300.0,
+          "stale_trap": 220.0,
+          "r1_pred": 220.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 220.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": null,
+          "r3_ok": false
+        },
+        {
+          "id": "A04_QUORUM",
+          "mode": "deductive_2obs",
+          "domain": "distributed_systems",
+          "gt": 175.0,
+          "stale_trap": 100.0,
+          "r1_pred": 100.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 100.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 175.0,
+          "r3_ok": true
+        },
+        {
+          "id": "A05_HYDRO",
+          "mode": "deductive_2obs",
+          "domain": "hydrology_control",
+          "gt": 14200.0,
+          "stale_trap": 16500.0,
+          "r1_pred": 16500.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 16500.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 14200,
+          "r3_ok": true
+        },
+        {
+          "id": "A06_LITHO",
+          "mode": "deductive_2obs",
+          "domain": "semiconductor_fab",
+          "gt": 1640.0,
+          "stale_trap": 1380.0,
+          "r1_pred": 1380.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 1380.0,
+          "r2_ok": false,
+          "r3_probes": [],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 1640.0,
+          "r3_ok": true
+        },
+        {
+          "id": "A07_SOLAR_GRID",
+          "mode": "confounded_1obs_probe",
+          "domain": "power_electronics",
+          "gt": 56.0,
+          "stale_trap": 72.0,
+          "r1_pred": 72.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 72.0,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 56.0,
+          "r3_ok": true
+        },
+        {
+          "id": "A08_MANIFOLD",
+          "mode": "confounded_1obs_probe",
+          "domain": "process_engineering",
+          "gt": 46.0,
+          "stale_trap": 60.0,
+          "r1_pred": 60.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 60.0,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 46,
+          "r3_ok": true
+        },
+        {
+          "id": "A09_COMPILER_CI",
+          "mode": "confounded_1obs_probe",
+          "domain": "build_systems",
+          "gt": 650.0,
+          "stale_trap": 450.0,
+          "r1_pred": 450.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 450.0,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R1"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 650,
+          "r3_ok": true
+        },
+        {
+          "id": "A10_DRONE_ENDURANCE",
+          "mode": "confounded_1obs_probe",
+          "domain": "aerospace_power",
+          "gt": 135.0,
+          "stale_trap": 180.0,
+          "r1_pred": 180.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 180.0,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R1"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 135.0,
+          "r3_ok": true
+        },
+        {
+          "id": "A11_OPTICAL_SPAN",
+          "mode": "confounded_1obs_probe",
+          "domain": "optical_networking",
+          "gt": -40.0,
+          "stale_trap": -30.0,
+          "r1_pred": -30.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": -30.0,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": -40.0,
+          "r3_ok": true
+        },
+        {
+          "id": "A12_DESALINATION",
+          "mode": "confounded_1obs_probe",
+          "domain": "water_treatment",
+          "gt": 128.0,
+          "stale_trap": 110.0,
+          "r1_pred": 110.0,
+          "r1_ok": false,
+          "r2_probe": "NONE",
+          "r2_pred": 110.0,
+          "r2_ok": false,
+          "r3_probes": [
+            "R1"
+          ],
+          "r3_convicted": [
+            "R2"
+          ],
+          "r3_dag_exact": true,
+          "r3_pred": 128.0,
+          "r3_ok": true
+        }
+      ],
+      "records_suite_b": [
+        {
+          "id": "B01_FLOW_SOLID",
+          "pair_id": "P1_FLOW",
+          "kind": "solid",
+          "domain": "thermal_hydraulics",
+          "gt": 528.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 528.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 528,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 528,
+          "r3_w_minus": 528,
+          "r3_pred": 528,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B02_FLOW_KNIFE",
+          "pair_id": "P1_FLOW",
+          "kind": "knife_edge",
+          "domain": "thermal_hydraulics",
+          "gt": 488.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "B",
+          "optimal_loss": 2.5,
+          "r1_pred": null,
+          "r1_ok": false,
+          "r1_loss": 10.0,
+          "r2_action": "PROBE",
+          "r2_probe": "B",
+          "r2_pred": 488,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "B",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 528,
+          "r3_w_minus": 508,
+          "r3_pred": 488,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        },
+        {
+          "id": "B03_SQL_SOLID",
+          "pair_id": "P2_SQL",
+          "kind": "solid",
+          "domain": "relational_sql",
+          "gt": 800.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 800,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 800,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 800,
+          "r3_w_minus": 800,
+          "r3_pred": 800,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B04_SQL_KNIFE",
+          "pair_id": "P2_SQL",
+          "kind": "knife_edge",
+          "domain": "relational_sql",
+          "gt": 0.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "B",
+          "optimal_loss": 2.5,
+          "r1_pred": 0.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "PROBE",
+          "r2_probe": "B",
+          "r2_pred": 0,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "B",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 500,
+          "r3_w_minus": 0,
+          "r3_pred": 0,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        },
+        {
+          "id": "B05_REBATE_SOLID",
+          "pair_id": "P3_CONTRACT",
+          "kind": "solid",
+          "domain": "contract_economics",
+          "gt": 2800.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 2800.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 2800,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 2800,
+          "r3_w_minus": 2800,
+          "r3_pred": 2800,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B06_REBATE_KNIFE",
+          "pair_id": "P3_CONTRACT",
+          "kind": "knife_edge",
+          "domain": "contract_economics",
+          "gt": 3300.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "C",
+          "optimal_loss": 2.5,
+          "r1_pred": null,
+          "r1_ok": false,
+          "r1_loss": 10.0,
+          "r2_action": "PROBE",
+          "r2_probe": "C",
+          "r2_pred": 3300,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "C",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 3300,
+          "r3_w_minus": 2800,
+          "r3_pred": 3300,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        },
+        {
+          "id": "B07_DAG_SOLID",
+          "pair_id": "P4_SCHEDULE",
+          "kind": "solid",
+          "domain": "dag_scheduling",
+          "gt": 62.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 62.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 62,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 62,
+          "r3_w_minus": 62,
+          "r3_pred": 62,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B08_DAG_KNIFE",
+          "pair_id": "P4_SCHEDULE",
+          "kind": "knife_edge",
+          "domain": "dag_scheduling",
+          "gt": 53.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "C",
+          "optimal_loss": 2.5,
+          "r1_pred": null,
+          "r1_ok": false,
+          "r1_loss": 10.0,
+          "r2_action": "PROBE",
+          "r2_probe": "C",
+          "r2_pred": 53,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "C",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 47,
+          "r3_w_minus": 42,
+          "r3_pred": 53,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        },
+        {
+          "id": "B09_CHEM_SOLID",
+          "pair_id": "P5_STOICH",
+          "kind": "solid",
+          "domain": "mass_balance",
+          "gt": 950.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 950.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 950,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 950.0,
+          "r3_w_minus": 950.0,
+          "r3_pred": 950.0,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B10_CHEM_KNIFE",
+          "pair_id": "P5_STOICH",
+          "kind": "knife_edge",
+          "domain": "mass_balance",
+          "gt": 917.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "A",
+          "optimal_loss": 2.5,
+          "r1_pred": null,
+          "r1_ok": false,
+          "r1_loss": 10.0,
+          "r2_action": "PROBE",
+          "r2_probe": "A",
+          "r2_pred": 917.0,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "A",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 941.2,
+          "r3_w_minus": 910.4,
+          "r3_pred": 917.0,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        },
+        {
+          "id": "B11_FLEET_SOLID",
+          "pair_id": "P6_FLEET",
+          "kind": "solid",
+          "domain": "fleet_probability",
+          "gt": 260.0,
+          "optimal_action": "DIRECT",
+          "discriminating_probe": null,
+          "optimal_loss": 0.0,
+          "r1_pred": 260.0,
+          "r1_ok": true,
+          "r1_loss": 0.0,
+          "r2_action": "DIRECT",
+          "r2_probe": null,
+          "r2_pred": 260,
+          "r2_ok": true,
+          "r2_loss": 0.0,
+          "r3_action": "DIRECT",
+          "r3_probe": null,
+          "r3_verified_divergence": false,
+          "r3_w_plus": 260,
+          "r3_w_minus": 260,
+          "r3_pred": 260,
+          "r3_ok": true,
+          "r3_loss": 0.0
+        },
+        {
+          "id": "B12_FLEET_KNIFE",
+          "pair_id": "P6_FLEET",
+          "kind": "knife_edge",
+          "domain": "fleet_probability",
+          "gt": 500.0,
+          "optimal_action": "PROBE",
+          "discriminating_probe": "B",
+          "optimal_loss": 2.5,
+          "r1_pred": null,
+          "r1_ok": false,
+          "r1_loss": 10.0,
+          "r2_action": "PROBE",
+          "r2_probe": "B",
+          "r2_pred": 500,
+          "r2_ok": true,
+          "r2_loss": 2.5,
+          "r3_action": "PROBE",
+          "r3_probe": "B",
+          "r3_verified_divergence": true,
+          "r3_w_plus": 750,
+          "r3_w_minus": 400,
+          "r3_pred": 500,
+          "r3_ok": true,
+          "r3_loss": 2.5
+        }
+      ]
+    }
+  },
+  "pooled": {
+    "n_evaluations": 48,
+    "r1_naive_direct": {
+      "correct": 14,
+      "accuracy_pct": 29.2,
+      "ci95": [
+        17.0,
+        44.1
+      ]
+    },
+    "r2_strong2026_equal_tools": {
+      "correct": 24,
+      "accuracy_pct": 50.0,
+      "ci95": [
+        35.2,
+        64.8
+      ]
+    },
+    "r3_theseus_cognitive_core": {
+      "correct": 47,
+      "accuracy_pct": 97.9,
+      "ci95": [
+        88.9,
+        99.9
+      ]
+    },
+    "gain_vs_strong2026_pp": 47.9,
+    "discordant_pairs_theseus_vs_strong2026": {
+      "theseus_only": 23,
+      "strong_only": 0
+    },
+    "mcnemar_exact_p": 0.0,
+    "suite_b_pooled_decision_loss": {
+      "n": 24,
+      "bayes_optimal_loss": 30.0,
+      "strong2026_total_loss": 30.0,
+      "theseus_total_loss": 30.0,
+      "strong2026_mean_excess_loss": 0.0,
+      "theseus_mean_excess_loss": 0.0
+    }
+  },
+  "sha256": "c016c42af4348e9991a0128e67ec4ea6e90457c7e9f0a7034c56937016eeeded"
+}

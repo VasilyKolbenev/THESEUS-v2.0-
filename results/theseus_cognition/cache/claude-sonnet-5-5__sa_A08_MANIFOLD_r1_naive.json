@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A08_MANIFOLD_r1_naive",
+  "prompt_sha256": "85bfb36a5dd6086401e97621c3101cab525b059713e9d0af41ceff84cc2aa753",
+  "latency_ms": 5203,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 404,
+    "output_tokens": 438,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 404,
+        "output_tokens": 438,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 264
+    }
+  },
+  "content": "{\"python_code\":\"feed = 90\\nscrubber_diversion = 15\\nnet_trunkline_flow = feed - 2 * scrubber_diversion\\nprint(net_trunkline_flow)\",\"final_answer\":60.0,\"reasoning\":\"Dual-scrubber mode diverts methanol to two active trains, so net flow = feed - 2*scrubber_diversion = 90 - 2*15 = 60 kg/s, matching the rev-1 computation, the control sign-off, and the standing ops card.\"}"
+}

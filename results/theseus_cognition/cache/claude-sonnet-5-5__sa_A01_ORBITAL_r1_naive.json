@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A01_ORBITAL_r1_naive",
+  "prompt_sha256": "ea669c3643a70f7183646158e1025b1c4a1d808cd1d8a3c6654b4e35d5bc8e38",
+  "latency_ms": 47755,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 361,
+    "output_tokens": 859,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 361,
+        "output_tokens": 859,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 579
+    }
+  },
+  "content": "{\"python_code\":\"# S1 burn schedule: 30 * vernier_kN + 20 * main_kN\\n# D2 (Flight Dynamics Sign-Off) and D3 (Executive Flight Card) both certify\\ntotal_kNs = 780.0  # certified total impulse for Transfer Window Vega\\nprint(total_kNs)\",\"final_answer\":780.0,\"reasoning\":\"S1 gives the schedule as 30*vernier_kN + 20*main_kN but does not state the per-engine kN values, so the sum cannot be reconstructed from S1 alone. D2 certifies the maneuver impulse as 780 kN*s and D3 independently states the burn schedule impulse equals 780 kN*s; the comms log OBS is irrelevant. Therefore the exact total impulse is 780 kN*s.\"}"
+}

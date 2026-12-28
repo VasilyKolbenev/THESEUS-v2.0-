@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 2.0 · Общество</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/nous2.css"><link rel="stylesheet" href="/society.css">
+<script defer src="/society.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div><div class="kicker">NOUS 2.0 &nbsp; / &nbsp; Эксперимент 15</div>
+<h1>Как четверо нашли общий язык</h1>
+<p>Один выбирает дверь, другой видит коды замков. Чтобы открыть нужную дверь, надо угадать чужой выбор и передать его код одним знаком. Что поймёт сосед?</p></div>
+<form id="world" class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999" required><button id="open">Открыть</button><button type="button" id="random">Случайный</button></div></form></section>
+<p id="status" role="status">Четыре Nous учатся в одной комнате…</p>
+<div id="ready" hidden>
+<nav aria-label="Разделы опыта">
+<button data-tab="room">Общий мир</button><button data-tab="view">За ширмой</button><button data-tab="signs">Общий код</button><button data-tab="controls">120 миров</button>
+<a id="download" download>Мир 42 ↓</a></nav>
+<section id="room">
+<div class="timeline"><button id="back" aria-label="Предыдущий такт">←</button><strong id="tick"></strong><button id="next" aria-label="Следующий такт">→</button><input id="clock" type="range" min="0" max="11" value="0" aria-label="Такт проверки"><select id="schedule" aria-label="Выбор направлений"><option value="0">Знакомые направления</option><option value="1">Новые направления</option></select></div>
+<div class="stage"><div class="dark room"><div class="spread"><div class="kicker">Два одновременных хода</div><span class="code" id="score"></span></div>
+<div id="drawing"></div>
+<div class="legend"><span>● &nbsp;Отправитель</span><span>◉ &nbsp;Получатель</span><span>○ / △ &nbsp;Знаки</span></div>
+<p class="muted">Участники подают знак слева направо. Имена под номерами обозначают их прошлую жизнь. Сами Nous этих подписей не видят.</p></div>
+<div class="card"><div class="spread"><span class="kicker">Вмешательство</span><div class="toggle"><button id="first">Пара 1</button><button id="second">Пара 2</button></div></div>
+<h2 id="story"></h2>
+<p id="reason"></p>
+<div id="gates"></div>
+<div class="row switches"><button id="keep">Как было</button><button id="flip">Сменить знак</button><button id="zero">Всегда ○</button></div>
+<div id="decision" role="status"></div><p class="caption" id="comparison"></p></div></div>
+<div class="card block spread"><div><h3 id="conclusion"></h3><p class="caption">Воспроизведены первые 12 тактов каждой проверки. Сводка учитывает все 1 200.</p></div><div class="inline"><button id="demo">Мир 42</button><button id="contrast">Мир 80010</button></div></div>
+</section>
+<section id="view">
+<div class="row"><label>Кто наблюдает <select id="who"></select></label><label>За кем <select id="target"></select></label><div class="toggle"><button id="closed">За ширмой</button><button id="visible">На виду</button></div></div>
+<div class="stage"><div class="dark room"><div class="kicker">Четыре позиции &nbsp; / &nbsp; Один выбор</div><h2 id="viewTitle"></h2><p class="muted" id="cue"></p>
+<div id="boards"></div><p class="muted">Рамка показывает выбранную позицию на обеих раскладках. Сравни, что находилось в ней до и после перестановки.</p></div>
+<div class="card"><div class="kicker">Прогноз до ответа</div><h2 id="estimate"></h2>
+<div id="perspectives"></div><p id="replay"></p><div id="tracks"></div></div></div>
+</section>
+<section id="signs">
+<div class="stage"><div class="dark room"><div class="kicker">Обучение &nbsp; / &nbsp; 4 800 тактов</div><h2 id="epoch"></h2>
+<div id="curve"></div><input id="age" type="range" min="0" max="47" value="47" aria-label="Блок обучения"><p class="muted">Каждый столбец показывает долю открытых замков за 100 тактов с пробными действиями. Ниже показан выбор без случайных проб на конец блока.</p><div id="lexicon"></div></div>
+<div class="card"><div class="kicker">Проверка после обучения</div><h2>Понимают ли все один знак?</h2>
+<div id="matrix"></div><p class="caption">Отправители в строках, получатели в столбцах. Пунктиром отмечены четыре направления, которых не было в обучении.</p>
+<div id="transfer"></div><p id="shared"></p></div></div>
+</section>
+<section id="controls">
+<div class="stage"><div class="dark room"><div class="kicker">Серия 1 &nbsp; / &nbsp; 60 миров</div><h2 id="overall"></h2><div id="population"></div><p class="muted">Каждому миру дан одинаковый вес. Перемешивание сохраняет число знаков каждого вида в каждой паре.</p></div>
+<div class="card"><div class="kicker">Серия 2 &nbsp; / &nbsp; 60 других миров</div><h2>Запись, партнёр или автомат?</h2>
+<div id="checks"></div><p id="limits"></p><p id="contacts"></p></div></div>
+<div class="card block"><h3>Граница вывода</h3><p>Две кнопки, две роли, датчик видимости, способ учиться и награда за общий успех заданы. Значения знаков и прогноз чужого выбора выучены. Тест не устанавливает наличие переживаний или готовность помогать без выгоды.</p></div>
+</section>
+</div>
+<footer><span>NOUS 15 · Локальная симуляция</span><div class="links inline"><a href="/EXPERIMENT-15.md">Отчёт</a><a href="/PROTOCOL-15.md">План</a><a href="/results/experiment-15.csv">Данные</a><a href="/AUDIT-15.md">Проверка</a><a href="/results/audit-15.csv">Данные проверки</a></div></footer>
+</main></body></html>

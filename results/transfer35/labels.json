@@ -1,0 +1,102 @@
+{
+  "at": 1797944135210534800,
+  "mask": "fac9b10bd08893e458204651c894999beb3a81399a3ce711a07bb938bd2da21d",
+  "values": {
+    "11380": {
+      "score": 0,
+      "numeric": false
+    },
+    "12472": {
+      "score": 0,
+      "numeric": false
+    },
+    "12860": {
+      "score": 0,
+      "numeric": false
+    },
+    "17616": {
+      "score": 0,
+      "numeric": false
+    },
+    "17869": {
+      "score": 0,
+      "numeric": false
+    },
+    "19121": {
+      "score": 0,
+      "numeric": false
+    },
+    "22894": {
+      "score": 0,
+      "numeric": false
+    },
+    "27342": {
+      "score": 2,
+      "numeric": true
+    },
+    "30857": {
+      "score": 0,
+      "numeric": false
+    },
+    "31569": {
+      "score": 0,
+      "numeric": false
+    },
+    "40597": {
+      "score": 0,
+      "numeric": false
+    },
+    "48653": {
+      "score": 0,
+      "numeric": false
+    },
+    "50221": {
+      "score": 0,
+      "numeric": false
+    },
+    "55792": {
+      "score": 0,
+      "numeric": false
+    },
+    "60244": {
+      "score": 0,
+      "numeric": false
+    },
+    "61409": {
+      "score": 0,
+      "numeric": false
+    },
+    "63581": {
+      "score": 0,
+      "numeric": false
+    },
+    "69592": {
+      "score": 0,
+      "numeric": false
+    },
+    "74792": {
+      "score": 0,
+      "numeric": false
+    },
+    "81723": {
+      "score": 0,
+      "numeric": false
+    },
+    "83861": {
+      "score": 0,
+      "numeric": false
+    },
+    "85614": {
+      "score": 2,
+      "numeric": false
+    },
+    "89529": {
+      "score": 0,
+      "numeric": false
+    },
+    "93758": {
+      "score": 2,
+      "numeric": false
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"EXT_GSM_16\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":196},\"EXT_GSM_17\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":595},\"EXT_GSM_18\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":17},\"EXT_GSM_19\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":137},\"EXT_GSM_20\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":740},\"EXT_GSM_21\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":59},\"EXT_GSM_22\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":50},\"EXT_GSM_23\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":36},\"EXT_GSM_24\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":389},\"EXT_GSM_25\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":7},\"EXT_GSM_26\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":49},\"EXT_GSM_27\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":1050},\"EXT_GSM_28\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":300},\"EXT_GSM_29\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":5},\"EXT_GSM_30\":{\"use_tool\":false,\"python_code\":\"\",\"direct_answer\":80}}",
+  "latency_ms": 75348,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 2574,
+    "output_tokens": 7302,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 2574,
+        "output_tokens": 7302,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 6772
+    }
+  }
+}

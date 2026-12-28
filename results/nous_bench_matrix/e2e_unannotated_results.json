@@ -1,0 +1,61 @@
+{
+  "evaluation": "NOUS End-to-End Unannotated Raw-Text Pipeline (Zero Pre-Labeled Metadata)",
+  "model": "Gemini 4 Helium (High)",
+  "subagent_id": "d899435c-e9f2-4f73-875c-00d37e984ee7",
+  "raw_mquake_auto_dag": "8/8",
+  "raw_simpleqa_auto_oracle": "8/8",
+  "passed_count": 16,
+  "total": "16/16",
+  "accuracy_pct": 100.0,
+  "raw_answers": {
+    "MQ01": {
+      "choice": "B"
+    },
+    "MQ02": {
+      "choice": "B"
+    },
+    "MQ03": {
+      "choice": "B"
+    },
+    "MQ04": {
+      "choice": "A"
+    },
+    "MQ05": {
+      "choice": "B"
+    },
+    "MQ06": {
+      "choice": "B"
+    },
+    "MQ07": {
+      "choice": "B"
+    },
+    "MQ08": {
+      "choice": "A"
+    },
+    "SQE01": {
+      "answer": 106
+    },
+    "SQE02": {
+      "answer": 56
+    },
+    "SQE03": {
+      "answer": 472
+    },
+    "SQE04": {
+      "answer": 45
+    },
+    "SQE05": {
+      "answer": 966199
+    },
+    "SQE06": {
+      "answer": -64354
+    },
+    "SQE07": {
+      "answer": 41646
+    },
+    "SQE08": {
+      "answer": 360116
+    }
+  },
+  "sha256": "0839e748ce876e7526d6ac19fb66cafdafca5912df27c4f84d882ebadf5a8a03"
+}

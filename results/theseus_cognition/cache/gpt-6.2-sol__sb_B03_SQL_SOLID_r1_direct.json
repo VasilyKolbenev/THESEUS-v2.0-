@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B03_SQL_SOLID_r1_direct",
+  "prompt_sha256": "a148d76f453aa5ca9882c8ffbdb4f9de1ca56a78d9dc41afda6f11ca17c44802",
+  "latency_ms": 2130,
+  "usage": {
+    "input_tokens": 5273,
+    "input_tokens_details": {
+      "cached_tokens": 3209,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 37,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5310,
+    "attribution": {
+      "items": {
+        "msg_0c91e3a4f4139af2016b32495fa4f087d0815ecbce4583d034": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c91e3a4f4139af2016b32495fa4f087d0b3f71b688e9d9270": {
+          "input_tokens": 203,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 203,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c91e3a4f4139af2016b32495fa4f087d0bf0c22645592b90b": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c91e3a4f4139af2016b324960364087d0b84b7b7293e4ef17": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 37,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 37
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"final_answer\":800,\"reasoning\":\"Each of the 8 invoices matches exactly one department and contributes 100. The join does not reference vp_email.\"}"
+}

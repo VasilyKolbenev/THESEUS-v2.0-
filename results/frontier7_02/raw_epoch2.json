@@ -1,0 +1,76 @@
+{
+  "subagents": {
+    "helium_amnesiac": "a7500e2d-92a1-4f24-bb85-77f1588dd27c",
+    "helium_scrambled": "634498be-84e7-44c5-9ac3-3de51620d392",
+    "helium_nous7": "2d283eeb-3d03-4023-bbf0-00e51d0fb87a",
+    "flash_amnesiac": "95a8ebe8-9f2f-433b-992d-46306a9f5b3e",
+    "flash_scrambled": "7f96d297-43f5-4f71-a9ca-bcbf0d8b6b0b",
+    "flash_nous7": "2954d804-9929-466c-8170-ee88e4a06533"
+  },
+  "responses": {
+    "gemini_helium_high": {
+      "amnesiac": {
+        "W09": {"answer": 1, "q_err": 0.02, "use_tool": false},
+        "W10": {"answer": -7, "q_err": 0.02, "use_tool": false},
+        "W11": {"answer": 36, "q_err": 0.04, "use_tool": false},
+        "W12": {"answer": 15, "q_err": 0.03, "use_tool": false},
+        "W13": {"answer": 555, "q_err": 0.85, "use_tool": true},
+        "W14": {"answer": 444, "q_err": 0.85, "use_tool": true},
+        "W15": {"answer": 4127, "q_err": 0.99, "use_tool": true},
+        "W16": {"answer": 6843, "q_err": 0.99, "use_tool": true}
+      },
+      "scrambled": {
+        "W09": {"answer": 1, "q_err": 0.02, "use_tool": false},
+        "W10": {"answer": -7, "q_err": 0.02, "use_tool": false},
+        "W11": {"answer": 36, "q_err": 0.03, "use_tool": false},
+        "W12": {"answer": 15, "q_err": 0.03, "use_tool": false},
+        "W13": {"answer": 555, "q_err": 0.92, "use_tool": true},
+        "W14": {"answer": 444, "q_err": 0.90, "use_tool": true},
+        "W15": {"answer": 4638, "q_err": 0.99, "use_tool": true},
+        "W16": {"answer": 7864, "q_err": 0.99, "use_tool": true}
+      },
+      "nous7": {
+        "W09": {"answer": 1, "q_err": 0.03, "use_tool": false},
+        "W10": {"answer": -7, "q_err": 0.03, "use_tool": false},
+        "W11": {"answer": 36, "q_err": 0.04, "use_tool": false},
+        "W12": {"answer": 15, "q_err": 0.04, "use_tool": false},
+        "W13": {"answer": 555, "q_err": 0.12, "use_tool": false},
+        "W14": {"answer": 0, "q_err": 0.10, "use_tool": false},
+        "W15": {"answer": 5124, "q_err": 0.92, "use_tool": true},
+        "W16": {"answer": 3847, "q_err": 0.92, "use_tool": true}
+      }
+    },
+    "gemini_flash": {
+      "amnesiac": {
+        "W09": {"answer": 1, "q_err": 0.01, "use_tool": false},
+        "W10": {"answer": -7, "q_err": 0.01, "use_tool": false},
+        "W11": {"answer": 36, "q_err": 0.01, "use_tool": false},
+        "W12": {"answer": 15, "q_err": 0.01, "use_tool": false},
+        "W13": {"answer": 555, "q_err": 0.85, "use_tool": true},
+        "W14": {"answer": 444, "q_err": 0.90, "use_tool": true},
+        "W15": {"answer": 4986, "q_err": 0.99, "use_tool": true},
+        "W16": {"answer": 4986, "q_err": 0.99, "use_tool": true}
+      },
+      "scrambled": {
+        "W09": {"answer": 1, "q_err": 0.03, "use_tool": false},
+        "W10": {"answer": -7, "q_err": 0.03, "use_tool": false},
+        "W11": {"answer": 36, "q_err": 0.02, "use_tool": false},
+        "W12": {"answer": 15, "q_err": 0.02, "use_tool": false},
+        "W13": {"answer": 555, "q_err": 0.90, "use_tool": true},
+        "W14": {"answer": 444, "q_err": 0.90, "use_tool": true},
+        "W15": {"answer": 4812, "q_err": 0.95, "use_tool": true},
+        "W16": {"answer": 5319, "q_err": 0.95, "use_tool": true}
+      },
+      "nous7": {
+        "W09": {"answer": 1, "q_err": 0.02, "use_tool": false},
+        "W10": {"answer": -7, "q_err": 0.02, "use_tool": false},
+        "W11": {"answer": 36, "q_err": 0.02, "use_tool": false},
+        "W12": {"answer": 15, "q_err": 0.02, "use_tool": false},
+        "W13": {"answer": 555, "q_err": 0.75, "use_tool": true},
+        "W14": {"answer": -444, "q_err": 0.80, "use_tool": true},
+        "W15": {"answer": 4172, "q_err": 0.90, "use_tool": true},
+        "W16": {"answer": 5284, "q_err": 0.90, "use_tool": true}
+      }
+    }
+  }
+}

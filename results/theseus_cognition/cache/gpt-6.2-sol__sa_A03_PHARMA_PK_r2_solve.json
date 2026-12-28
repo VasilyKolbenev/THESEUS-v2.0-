@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A03_PHARMA_PK_r2_solve",
+  "prompt_sha256": "cc0be40cd3b9feb92a88f2b766fa18f4c63965f836b7b78bb225569a496cabdb",
+  "latency_ms": 2850,
+  "usage": {
+    "input_tokens": 5305,
+    "input_tokens_details": {
+      "cached_tokens": 3104,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 41,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5346,
+    "attribution": {
+      "items": {
+        "msg_0080355c6a057512016b32490b006c87d08003ac16fa44ac6f": {
+          "input_tokens": 235,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 235,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0080355c6a057512016b32490b006c87d08777a5bdf83c83ab": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0080355c6a057512016b32490b006c87d09b6b1472c76ccb85": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0080355c6a057512016b32490bc01487d093c48a4c52a544dc": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 41,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 41
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":220.0,\"reasoning\":\"The pharmacy sign-off and bedside dosing card both record a cumulative dose of 220 mg over the full regimen.\"}"
+}

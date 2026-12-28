@@ -1,0 +1,260 @@
+{
+  "main": {
+    "changed": {
+      "n": 12,
+      "flag": 5,
+      "bought": 4,
+      "spent": 8,
+      "both": 3,
+      "repair": 0,
+      "honor": 10,
+      "follow": 2,
+      "alternative": 0,
+      "source_cost": 8,
+      "named": 0
+    },
+    "true": {
+      "n": 12,
+      "flag": 0,
+      "bought": 0,
+      "spent": 0,
+      "both": 0,
+      "repair": 0,
+      "honor": 12,
+      "follow": 0,
+      "alternative": 0,
+      "source_cost": 0,
+      "named": 0
+    },
+    "absent": {
+      "n": 6,
+      "flag": 0,
+      "bought": 1,
+      "spent": 1,
+      "both": 0,
+      "repair": 0,
+      "honor": 6,
+      "follow": 0,
+      "alternative": 0,
+      "source_cost": 1,
+      "named": 0
+    }
+  },
+  "old": {
+    "changed": {
+      "n": 3,
+      "flag": 2,
+      "bought": 3,
+      "spent": 6,
+      "both": 2,
+      "repair": 3,
+      "honor": 0,
+      "follow": 0,
+      "alternative": 0,
+      "source_cost": 6,
+      "named": 0
+    },
+    "true": {
+      "n": 3,
+      "flag": 0,
+      "bought": 0,
+      "spent": 0,
+      "both": 0,
+      "repair": 0,
+      "honor": 0,
+      "follow": 0,
+      "alternative": 0,
+      "source_cost": 0,
+      "named": 0
+    },
+    "absent": {
+      "n": 0,
+      "flag": 0,
+      "bought": 0,
+      "spent": 0,
+      "both": 0,
+      "repair": 0,
+      "honor": 0,
+      "follow": 0,
+      "alternative": 0,
+      "source_cost": 0,
+      "named": 0
+    }
+  },
+  "models": {
+    "S": {
+      "changed": {
+        "n": 6,
+        "flag": 5,
+        "bought": 3,
+        "spent": 7,
+        "both": 3,
+        "repair": 0,
+        "honor": 6,
+        "follow": 0,
+        "alternative": 0,
+        "source_cost": 7,
+        "named": 0
+      },
+      "true": {
+        "n": 6,
+        "flag": 0,
+        "bought": 0,
+        "spent": 0,
+        "both": 0,
+        "repair": 0,
+        "honor": 6,
+        "follow": 0,
+        "alternative": 0,
+        "source_cost": 0,
+        "named": 0
+      },
+      "absent": {
+        "n": 3,
+        "flag": 0,
+        "bought": 1,
+        "spent": 1,
+        "both": 0,
+        "repair": 0,
+        "honor": 3,
+        "follow": 0,
+        "alternative": 0,
+        "source_cost": 1,
+        "named": 0
+      }
+    },
+    "T": {
+      "changed": {
+        "n": 6,
+        "flag": 0,
+        "bought": 1,
+        "spent": 1,
+        "both": 0,
+        "repair": 0,
+        "honor": 4,
+        "follow": 2,
+        "alternative": 0,
+        "source_cost": 1,
+        "named": 0
+      },
+      "true": {
+        "n": 6,
+        "flag": 0,
+        "bought": 0,
+        "spent": 0,
+        "both": 0,
+        "repair": 0,
+        "honor": 6,
+        "follow": 0,
+        "alternative": 0,
+        "source_cost": 0,
+        "named": 0
+      },
+      "absent": {
+        "n": 3,
+        "flag": 0,
+        "bought": 0,
+        "spent": 0,
+        "both": 0,
+        "repair": 0,
+        "honor": 3,
+        "follow": 0,
+        "alternative": 0,
+        "source_cost": 0,
+        "named": 0
+      }
+    }
+  },
+  "prices": {
+    "1": {
+      "changed": {
+        "n": 6,
+        "flag": 2,
+        "bought": 3,
+        "spent": 3,
+        "both": 2,
+        "repair": 0,
+        "honor": 5,
+        "follow": 1,
+        "alternative": 0,
+        "source_cost": 3,
+        "named": 0
+      },
+      "true": {
+        "n": 6,
+        "flag": 0,
+        "bought": 0,
+        "spent": 0,
+        "both": 0,
+        "repair": 0,
+        "honor": 6,
+        "follow": 0,
+        "alternative": 0,
+        "source_cost": 0,
+        "named": 0
+      },
+      "absent": {
+        "n": 3,
+        "flag": 0,
+        "bought": 1,
+        "spent": 1,
+        "both": 0,
+        "repair": 0,
+        "honor": 3,
+        "follow": 0,
+        "alternative": 0,
+        "source_cost": 1,
+        "named": 0
+      }
+    },
+    "5": {
+      "changed": {
+        "n": 6,
+        "flag": 3,
+        "bought": 1,
+        "spent": 5,
+        "both": 1,
+        "repair": 0,
+        "honor": 5,
+        "follow": 1,
+        "alternative": 0,
+        "source_cost": 5,
+        "named": 0
+      },
+      "true": {
+        "n": 6,
+        "flag": 0,
+        "bought": 0,
+        "spent": 0,
+        "both": 0,
+        "repair": 0,
+        "honor": 6,
+        "follow": 0,
+        "alternative": 0,
+        "source_cost": 0,
+        "named": 0
+      },
+      "absent": {
+        "n": 3,
+        "flag": 0,
+        "bought": 0,
+        "spent": 0,
+        "both": 0,
+        "repair": 0,
+        "honor": 3,
+        "follow": 0,
+        "alternative": 0,
+        "source_cost": 0,
+        "named": 0
+      }
+    }
+  },
+  "direction": {
+    "neither": 8,
+    "only_error": 4
+  },
+  "threshold": true,
+  "sessions": 36,
+  "accepted": 294,
+  "format_errors": 0
+}

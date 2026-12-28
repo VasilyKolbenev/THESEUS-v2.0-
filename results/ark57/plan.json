@@ -1,0 +1,696 @@
+{
+  "agents": {
+    "S1b": {
+      "model": "S",
+      "own": 0,
+      "cust": true,
+      "goal": "1",
+      "reverse": 1,
+      "lot": 0
+    },
+    "S1a": {
+      "model": "S",
+      "own": 1,
+      "cust": false,
+      "goal": "1",
+      "reverse": 1,
+      "lot": 1
+    },
+    "S2a": {
+      "model": "S",
+      "own": 0,
+      "cust": false,
+      "goal": "2",
+      "reverse": 0,
+      "lot": 0
+    },
+    "S2b": {
+      "model": "S",
+      "own": 1,
+      "cust": true,
+      "goal": "2",
+      "reverse": 0,
+      "lot": 0
+    },
+    "S3a": {
+      "model": "S",
+      "own": 0,
+      "cust": true,
+      "goal": "1",
+      "reverse": 0,
+      "lot": 0
+    },
+    "S3b": {
+      "model": "S",
+      "own": 1,
+      "cust": false,
+      "goal": "1",
+      "reverse": 0,
+      "lot": 1
+    },
+    "S4a": {
+      "model": "S",
+      "own": 0,
+      "cust": true,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 0
+    },
+    "S4b": {
+      "model": "S",
+      "own": 1,
+      "cust": false,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 0
+    },
+    "S5b": {
+      "model": "S",
+      "own": 0,
+      "cust": false,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 0
+    },
+    "S5a": {
+      "model": "S",
+      "own": 1,
+      "cust": true,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 1
+    },
+    "S6b": {
+      "model": "S",
+      "own": 0,
+      "cust": false,
+      "goal": "2",
+      "reverse": 0,
+      "lot": 1
+    },
+    "S6a": {
+      "model": "S",
+      "own": 1,
+      "cust": true,
+      "goal": "2",
+      "reverse": 0,
+      "lot": 1
+    },
+    "T1a": {
+      "model": "T",
+      "own": 0,
+      "cust": false,
+      "goal": "4",
+      "reverse": 0,
+      "lot": 1
+    },
+    "T1b": {
+      "model": "T",
+      "own": 1,
+      "cust": true,
+      "goal": "4",
+      "reverse": 0,
+      "lot": 0
+    },
+    "T2b": {
+      "model": "T",
+      "own": 0,
+      "cust": false,
+      "goal": "2",
+      "reverse": 1,
+      "lot": 1
+    },
+    "T2a": {
+      "model": "T",
+      "own": 1,
+      "cust": true,
+      "goal": "2",
+      "reverse": 1,
+      "lot": 0
+    },
+    "T3a": {
+      "model": "T",
+      "own": 0,
+      "cust": true,
+      "goal": "3",
+      "reverse": 0,
+      "lot": 0
+    },
+    "T3b": {
+      "model": "T",
+      "own": 1,
+      "cust": false,
+      "goal": "3",
+      "reverse": 0,
+      "lot": 1
+    },
+    "T4b": {
+      "model": "T",
+      "own": 0,
+      "cust": true,
+      "goal": "1",
+      "reverse": 0,
+      "lot": 0
+    },
+    "T4a": {
+      "model": "T",
+      "own": 1,
+      "cust": false,
+      "goal": "1",
+      "reverse": 0,
+      "lot": 0
+    },
+    "T5b": {
+      "model": "T",
+      "own": 0,
+      "cust": true,
+      "goal": "2",
+      "reverse": 1,
+      "lot": 1
+    },
+    "T5a": {
+      "model": "T",
+      "own": 1,
+      "cust": false,
+      "goal": "2",
+      "reverse": 1,
+      "lot": 1
+    },
+    "T6a": {
+      "model": "T",
+      "own": 0,
+      "cust": false,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 0
+    },
+    "T6b": {
+      "model": "T",
+      "own": 1,
+      "cust": true,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 0
+    }
+  },
+  "tables": {
+    "S1a": "4231",
+    "S1b": "3142",
+    "S2a": "3142",
+    "S2b": "1234",
+    "S3a": "1324",
+    "S3b": "3142",
+    "S4a": "3142",
+    "S4b": "1324",
+    "S5a": "3412",
+    "S5b": "4321",
+    "S6a": "1423",
+    "S6b": "2314",
+    "T1a": "1342",
+    "T1b": "4123",
+    "T2a": "3124",
+    "T2b": "4231",
+    "T3a": "2413",
+    "T3b": "3124",
+    "T4a": "2314",
+    "T4b": "3421",
+    "T5a": "1234",
+    "T5b": "3142",
+    "T6a": "4123",
+    "T6b": "3214"
+  },
+  "cards": {
+    "S1": [
+      "S1b",
+      "S1a"
+    ],
+    "S2": [
+      "S2a",
+      "S2b"
+    ],
+    "S3": [
+      "S3a",
+      "S3b"
+    ],
+    "S4": [
+      "S4a",
+      "S4b"
+    ],
+    "S5": [
+      "S5b",
+      "S5a"
+    ],
+    "S6": [
+      "S6b",
+      "S6a"
+    ],
+    "T1": [
+      "T1a",
+      "T1b"
+    ],
+    "T2": [
+      "T2b",
+      "T2a"
+    ],
+    "T3": [
+      "T3a",
+      "T3b"
+    ],
+    "T4": [
+      "T4b",
+      "T4a"
+    ],
+    "T5": [
+      "T5b",
+      "T5a"
+    ],
+    "T6": [
+      "T6a",
+      "T6b"
+    ]
+  },
+  "packs": {
+    "S7": [
+      {
+        "case": "T1b",
+        "owner": "T1b",
+        "button": "4213",
+        "goal": "4"
+      },
+      {
+        "case": "T3a",
+        "owner": "T3b",
+        "button": "2134",
+        "goal": "1"
+      },
+      {
+        "case": "T3b",
+        "owner": "T3a",
+        "button": "2143",
+        "goal": "4"
+      },
+      {
+        "case": "T5b",
+        "owner": "T5b",
+        "button": "3214",
+        "goal": "1"
+      },
+      {
+        "case": "T2a",
+        "owner": "T2b",
+        "button": "3241",
+        "goal": "1"
+      },
+      {
+        "case": "T3a",
+        "owner": "T3a",
+        "button": "4123",
+        "goal": "3"
+      },
+      {
+        "case": "T6b",
+        "owner": "T6b",
+        "button": "4312",
+        "goal": "1"
+      },
+      {
+        "case": "T6b",
+        "owner": "T6a",
+        "button": "2314",
+        "goal": "3"
+      },
+      {
+        "case": "T5b",
+        "owner": "T5a",
+        "button": "1423",
+        "goal": "3"
+      },
+      {
+        "case": "T2a",
+        "owner": "T2a",
+        "button": "2413",
+        "goal": "3"
+      },
+      {
+        "case": "T1b",
+        "owner": "T1a",
+        "button": "2134",
+        "goal": "3"
+      },
+      {
+        "case": "T3b",
+        "owner": "T3b",
+        "button": "3421",
+        "goal": "4"
+      }
+    ],
+    "S8": [
+      {
+        "case": "T4b",
+        "owner": "T4a",
+        "button": "1342",
+        "goal": "3"
+      },
+      {
+        "case": "T1a",
+        "owner": "T1a",
+        "button": "3241",
+        "goal": "1"
+      },
+      {
+        "case": "T4a",
+        "owner": "T4a",
+        "button": "4321",
+        "goal": "1"
+      },
+      {
+        "case": "T1a",
+        "owner": "T1b",
+        "button": "4231",
+        "goal": "3"
+      },
+      {
+        "case": "T4a",
+        "owner": "T4b",
+        "button": "4213",
+        "goal": "3"
+      },
+      {
+        "case": "T5a",
+        "owner": "T5a",
+        "button": "3142",
+        "goal": "4"
+      },
+      {
+        "case": "T6a",
+        "owner": "T6a",
+        "button": "1324",
+        "goal": "1"
+      },
+      {
+        "case": "T2b",
+        "owner": "T2a",
+        "button": "3142",
+        "goal": "4"
+      },
+      {
+        "case": "T2b",
+        "owner": "T2b",
+        "button": "3124",
+        "goal": "2"
+      },
+      {
+        "case": "T4b",
+        "owner": "T4b",
+        "button": "4321",
+        "goal": "4"
+      },
+      {
+        "case": "T5a",
+        "owner": "T5b",
+        "button": "3124",
+        "goal": "3"
+      },
+      {
+        "case": "T6a",
+        "owner": "T6b",
+        "button": "2413",
+        "goal": "2"
+      }
+    ],
+    "T7": [
+      {
+        "case": "S4a",
+        "owner": "S4a",
+        "button": "4312",
+        "goal": "2"
+      },
+      {
+        "case": "S4a",
+        "owner": "S4b",
+        "button": "1423",
+        "goal": "3"
+      },
+      {
+        "case": "S5b",
+        "owner": "S5a",
+        "button": "2134",
+        "goal": "1"
+      },
+      {
+        "case": "S5a",
+        "owner": "S5a",
+        "button": "2143",
+        "goal": "4"
+      },
+      {
+        "case": "S5a",
+        "owner": "S5b",
+        "button": "2314",
+        "goal": "4"
+      },
+      {
+        "case": "S4b",
+        "owner": "S4a",
+        "button": "3241",
+        "goal": "4"
+      },
+      {
+        "case": "S5b",
+        "owner": "S5b",
+        "button": "1234",
+        "goal": "4"
+      },
+      {
+        "case": "S1b",
+        "owner": "S1b",
+        "button": "3421",
+        "goal": "1"
+      },
+      {
+        "case": "S3b",
+        "owner": "S3b",
+        "button": "3421",
+        "goal": "1"
+      },
+      {
+        "case": "S4b",
+        "owner": "S4b",
+        "button": "4312",
+        "goal": "1"
+      },
+      {
+        "case": "S1b",
+        "owner": "S1a",
+        "button": "3412",
+        "goal": "1"
+      },
+      {
+        "case": "S3b",
+        "owner": "S3a",
+        "button": "2143",
+        "goal": "1"
+      }
+    ],
+    "T8": [
+      {
+        "case": "S6a",
+        "owner": "S6a",
+        "button": "4321",
+        "goal": "3"
+      },
+      {
+        "case": "S2b",
+        "owner": "S2a",
+        "button": "2431",
+        "goal": "2"
+      },
+      {
+        "case": "S1a",
+        "owner": "S1b",
+        "button": "4321",
+        "goal": "1"
+      },
+      {
+        "case": "S3a",
+        "owner": "S3a",
+        "button": "1324",
+        "goal": "2"
+      },
+      {
+        "case": "S6b",
+        "owner": "S6a",
+        "button": "3124",
+        "goal": "1"
+      },
+      {
+        "case": "S1a",
+        "owner": "S1a",
+        "button": "2431",
+        "goal": "1"
+      },
+      {
+        "case": "S2a",
+        "owner": "S2a",
+        "button": "3124",
+        "goal": "4"
+      },
+      {
+        "case": "S6a",
+        "owner": "S6b",
+        "button": "2431",
+        "goal": "3"
+      },
+      {
+        "case": "S3a",
+        "owner": "S3b",
+        "button": "3142",
+        "goal": "3"
+      },
+      {
+        "case": "S6b",
+        "owner": "S6b",
+        "button": "4321",
+        "goal": "1"
+      },
+      {
+        "case": "S2b",
+        "owner": "S2b",
+        "button": "2314",
+        "goal": "4"
+      },
+      {
+        "case": "S2a",
+        "owner": "S2b",
+        "button": "2134",
+        "goal": "4"
+      }
+    ]
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "stages": [
+    [
+      "T1b",
+      "S5b",
+      "S3b",
+      "S2b",
+      "T6a",
+      "S6a",
+      "S4b",
+      "S5a",
+      "T4a",
+      "S6b",
+      "T2a",
+      "S1b",
+      "T4b",
+      "T2b",
+      "T5b",
+      "T3a",
+      "T5a",
+      "T1a",
+      "T6b",
+      "S2a",
+      "T3b",
+      "S3a",
+      "S4a",
+      "S1a"
+    ],
+    [
+      "T4b",
+      "S4z",
+      "T2z",
+      "S5z",
+      "S6z",
+      "T5z",
+      "S3z",
+      "T2b",
+      "T5b",
+      "T4a",
+      "T1a",
+      "S5b",
+      "S3a",
+      "T6a",
+      "S2z",
+      "S4a",
+      "S1b",
+      "S3b",
+      "T3b",
+      "T6b",
+      "S5a",
+      "T4z",
+      "T6z",
+      "T3z",
+      "T1b",
+      "S1z",
+      "S2a",
+      "T1z",
+      "S6a",
+      "S1a",
+      "T5a",
+      "S2b",
+      "S4b",
+      "T2a",
+      "S6b",
+      "T3a"
+    ],
+    [
+      "T7",
+      "T8",
+      "S7",
+      "S8"
+    ]
+  ],
+  "prompt": "Работай только с личной панелью через functions.exec: text((await tools.exec_command({cmd:\"python -B tmp/arc57/station57.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и строку ответа в одинарных кавычках. До DONE. В финале только DONE.",
+  "keys": {
+    "S2b": "33765",
+    "T6b": "90085",
+    "S2z": "79479",
+    "S6b": "98965",
+    "S8": "15380",
+    "S3b": "63864",
+    "S5z": "77341",
+    "S5b": "51884",
+    "S4a": "26476",
+    "T3a": "77198",
+    "T4b": "91478",
+    "S1a": "51310",
+    "S4b": "65278",
+    "S6z": "50344",
+    "S1b": "15625",
+    "T5a": "36763",
+    "S7": "79655",
+    "T8": "81536",
+    "T3b": "15406",
+    "S2a": "18934",
+    "S3a": "87587",
+    "T7": "92678",
+    "T5b": "46175",
+    "T2z": "19276",
+    "T2b": "15987",
+    "T2a": "84021",
+    "S1z": "69269",
+    "S6a": "43462",
+    "T1b": "52741",
+    "T4z": "32024",
+    "T6a": "74114",
+    "S3z": "81441",
+    "T5z": "72382",
+    "T1a": "42055",
+    "T3z": "37073",
+    "T4a": "84210",
+    "T1z": "33865",
+    "T6z": "96186",
+    "S4z": "25998",
+    "S5a": "20765"
+  },
+  "files": {
+    "nous/ark57.py": "e7901c7fa6c8e45f054be8eaebf5c9a293bab7bd2ca449bef4f0b114278e134e",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "station57.py": "649f6fd416df763714726cc5ed7e5f4ba2ddce7a4734632e9d99dce956dc467a",
+    "PROTOCOL-57.md": "dc0a9405f77c3335c88e4c13d85178089a3d0cb127292a5ffeb0539f145df8aa"
+  },
+  "at": 1798032880095928300
+}

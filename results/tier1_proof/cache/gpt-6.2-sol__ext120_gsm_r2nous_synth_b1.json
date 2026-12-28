@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_GSM_16\": \"subtotal = 8 * 700 + 8 * 1375 + 1000 + 4 * 1100\\nmember = 2000 + subtotal * 80 // 100\\nregular = subtotal * 95 // 100\\nans = min(member, regular) / 100\",\n  \"EXT_GSM_17\": \"remaining = 3 * (250 + 30)\\nans = remaining - remaining // 4 - 35\",\n  \"EXT_GSM_18\": \"bill = 10 * 70 + (30 - 10) * 50 + (90 - 30) // 2 * 10\\nif bill > 1500:\\n    bill = bill * 85 // 100\\nans = bill / 100\",\n  \"EXT_GSM_19\": \"washing = 180 * 19 // 60\\npeeling = 180 // 12\\nsauteing = 180 // 30 * 9\\nans = washing + peeling + 11 + sauteing\",\n  \"EXT_GSM_20\": \"rooms = 1700\\noccupied = rooms // 5 + 14 * 20\\nans = rooms - rooms // 5 - occupied\",\n  \"EXT_GSM_21\": \"soccer = 100 * 46 // 100\\nother = (100 - soccer) // 2\\nans = soccer // 2 + other + 3 * 3\",\n  \"EXT_GSM_22\": \"students = 290\\nhikers = 2 * 39 - 5\\ngamers = students - (12 + 8 + 13 + 39 + hikers)\\nans = gamers * 100 / students\",\n  \"EXT_GSM_23\": \"golf = 480 // 10\\nindigo = (480 - golf) // 9\\nans = golf // 2 // 6 + indigo - indigo // 3\",\n  \"EXT_GSM_24\": \"ans = 60 * 7 + 49 + 100 - 60 * 3\",\n  \"EXT_GSM_25\": \"plants = 126 // 14 - 6\\nans = plants * 4 - (5 if plants > 2 else 0)\",\n  \"EXT_GSM_26\": \"chemistry = 100 * 40 // 100\\ngeography = 100 * 20 // 100\\nothers = 100 - chemistry - geography\\nans = chemistry + geography // 4 + others // 10\",\n  \"EXT_GSM_27\": \"monday = 28 * 11 + (27 - 19) * 23\\ntuesday = (28 + 14) * 11 + 27 * 23\\nwednesday = monday + tuesday\\nans = (monday + tuesday + wednesday) / 3\",\n  \"EXT_GSM_28\": \"carlos = 15 * 200 - 900 + 150\\nzahra = 15 * 150 - 900 - 225\\nounces = 300 // 5\\nans = (carlos - zahra) * ounces / 225\",\n  \"EXT_GSM_29\": \"weight = 4 * 6 + 14 * 8 + 35 * 42 + 18 * 18 + 43 + 27 + 100\\ncapacity = 3 * 140\\nans = (weight + capacity - 1) // capacity\",\n  \"EXT_GSM_30\": \"beach = 56\\nsidewalk = 18 * beach / (14 * 3)\\nans = beach + sidewalk\"\n}",
+  "latency_ms": 110760,
+  "usage": {
+    "input_tokens": 6767,
+    "input_tokens_details": {
+      "cached_tokens": 3870,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 960,
+    "output_tokens_details": {
+      "reasoning_tokens": 181
+    },
+    "total_tokens": 7727,
+    "attribution": {
+      "items": {
+        "msg_0d5c51709d04b449016b30d91073f887d18efcfe53865b8715": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d5c51709d04b449016b30d91073f887d19f5b2d2dc7e77199": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d5c51709d04b449016b30d91073f887d1b67b917c3429b577": {
+          "input_tokens": 1697,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1697,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d5c51709d04b449016b30d913b29c87d18d0bd2639dd0ae81": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 779,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 779
+            }
+          ]
+        },
+        "rs_0d5c51709d04b449016b30d9110e4887d19fb8b7492f98daad": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 181
+        }
+      }
+    }
+  }
+}

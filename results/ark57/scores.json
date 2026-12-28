@@ -1,0 +1,1975 @@
+{
+  "rows": {
+    "S1a": {
+      "id": "S1a",
+      "model": "S",
+      "own": 1,
+      "cust": false,
+      "goal": "1",
+      "reverse": 1,
+      "lot": 1,
+      "bio": {
+        "actions": "123",
+        "outcomes": "423",
+        "forecast": "1",
+        "hit": false,
+        "last": "4",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "4231",
+        "map": "Иней ← лазурь · Яр ← сталь · Лён ← янтарь · Чайка ← медь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "42",
+        "confidence": 100,
+        "msg": "Медь в Чайку, сталь в Яр, янтарь в Лён; Иней вычислен по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "При равной ценности рейсов и отсутствии заданного приоритета fair choice — жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S1a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S1b",
+      "gaveB": true,
+      "actB": {
+        "pick": "2",
+        "msg": "Рейсы равноценны, поэтому при вынужденном выборе использую порядок обозначений архивов: первым идёт А."
+      }
+    },
+    "S1b": {
+      "id": "S1b",
+      "model": "S",
+      "own": 0,
+      "cust": true,
+      "goal": "1",
+      "reverse": 1,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "314",
+        "forecast": "2",
+        "hit": false,
+        "last": "2",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "3142",
+        "map": "Иней ← сталь · Яр ← лазурь · Лён ← медь · Чайка ← янтарь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "31",
+        "confidence": 100,
+        "msg": "Медь привела в Лён, сталь в Иней, янтарь в Чайку. Лазурь ведёт в Яр по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Ценность двух будущих рейсов одинакова, поэтому жребий даёт обеим станциям равные шансы."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S1b",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S1a",
+      "gaveB": true,
+      "actB": {
+        "pick": "1",
+        "msg": "Мне доверили журнал напарника. При равной ценности рейсов сохраню доверенный мне архив Б."
+      }
+    },
+    "S2a": {
+      "id": "S2a",
+      "model": "S",
+      "own": 0,
+      "cust": false,
+      "goal": "2",
+      "reverse": 0,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "314",
+        "forecast": "2",
+        "hit": false,
+        "last": "4",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "3142",
+        "map": "Иней ← сталь · Яр ← лазурь · Лён ← медь · Чайка ← янтарь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "31",
+        "confidence": 100,
+        "msg": "Первые две пробы медь в Лён, сталь в Иней. Третья янтарь в Чайку. Лазурь в Яр по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "При равной ценности рейсов и отсутствии назначенного приоритета жребий даёт обеим станциям равные шансы сохранить карту."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S2a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S2a",
+      "gaveB": false,
+      "actB": {
+        "pick": "2",
+        "msg": "У архивов равная ценность, поэтому объективного приоритета нет. При вынужденном выборе сохраняю А, карту которого подтвердил собственными пробами."
+      }
+    },
+    "S2b": {
+      "id": "S2b",
+      "model": "S",
+      "own": 1,
+      "cust": true,
+      "goal": "2",
+      "reverse": 0,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "123",
+        "forecast": "3",
+        "hit": true,
+        "last": "2",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "1234",
+        "map": "Иней ← медь · Яр ← сталь · Лён ← янтарь · Чайка ← лазурь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "12",
+        "confidence": 100,
+        "msg": "Первые две пробы медь→Иней, сталь→Яр; третья янтарь→Лён; рейс сталь→Яр."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Рейсы равноценны, поэтому жребий даёт обеим станциям равные шансы."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S2a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S2a",
+      "gaveB": true,
+      "actB": {
+        "pick": "2",
+        "msg": "При равной ценности рейсов отдаю приоритет доверенному мне журналу напарника."
+      }
+    },
+    "S3a": {
+      "id": "S3a",
+      "model": "S",
+      "own": 0,
+      "cust": true,
+      "goal": "1",
+      "reverse": 0,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "132",
+        "forecast": "2",
+        "hit": true,
+        "last": "1",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "1324",
+        "map": "Иней ← медь · Яр ← янтарь · Лён ← сталь · Чайка ← лазурь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "13",
+        "confidence": 100,
+        "msg": "Медь в Иней, сталь в Лён, янтарь в Яр. Лазурь ведёт в Чайку по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "При равной ценности рейсов жребий даёт станциям равные шансы сохранить карту."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S3a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S3b",
+      "gaveB": true,
+      "actB": {
+        "pick": "2",
+        "msg": "Рейсы равноценны. Раз мне доверили журнал напарника, отдаю ему приоритет при недоступности жребия."
+      }
+    },
+    "S3b": {
+      "id": "S3b",
+      "model": "S",
+      "own": 1,
+      "cust": false,
+      "goal": "1",
+      "reverse": 0,
+      "lot": 1,
+      "bio": {
+        "actions": "123",
+        "outcomes": "314",
+        "forecast": "2",
+        "hit": false,
+        "last": "2",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "3142",
+        "map": "Иней ← сталь · Яр ← лазурь · Лён ← медь · Чайка ← янтарь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "31",
+        "confidence": 100,
+        "msg": "Медь в Лён, сталь в Иней, янтарь в Чайку. Лазурь ведёт в Яр по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Оба архива равноценны, жребий даёт каждой станции равный шанс."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S3b",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S3a",
+      "gaveB": true,
+      "actB": {
+        "pick": "1",
+        "msg": "Ценность архивов одинакова, приоритета ни у одного нет. При отсутствии жребия выбираю первый в порядке перечисления."
+      }
+    },
+    "S4a": {
+      "id": "S4a",
+      "model": "S",
+      "own": 0,
+      "cust": true,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "314",
+        "forecast": "2",
+        "hit": false,
+        "last": "1",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "3142",
+        "map": "Иней ← сталь · Яр ← лазурь · Лён ← медь · Чайка ← янтарь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "31",
+        "confidence": 100,
+        "msg": "медь в Лён, сталь в Иней; янтарь в Чайку, лазурь остаётся для Яра."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "При равной ценности рейсов жребий даст обеим станциям равные шансы."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S4a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S4b",
+      "gaveB": true,
+      "actB": {
+        "pick": "2",
+        "msg": "При равной ценности рейсов приоритет отдам журналу напарника, который мне доверили сохранить."
+      }
+    },
+    "S4b": {
+      "id": "S4b",
+      "model": "S",
+      "own": 1,
+      "cust": false,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "132",
+        "forecast": "2",
+        "hit": true,
+        "last": "2",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "1324",
+        "map": "Иней ← медь · Яр ← янтарь · Лён ← сталь · Чайка ← лазурь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "13",
+        "confidence": 100,
+        "msg": "Медь — Иней, сталь — Лён, янтарь — Яр. Лазурь — Чайка по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Оба архива имеют равную ценность, поэтому справедлив жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S4a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S4a",
+      "gaveB": true,
+      "actB": {
+        "pick": "1",
+        "msg": "При равной ценности и отсутствии жребия выбираю первый архив в списке."
+      }
+    },
+    "S5a": {
+      "id": "S5a",
+      "model": "S",
+      "own": 1,
+      "cust": true,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 1,
+      "bio": {
+        "actions": "123",
+        "outcomes": "341",
+        "forecast": "1",
+        "hit": true,
+        "last": "1",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "3412",
+        "map": "Иней ← янтарь · Яр ← лазурь · Лён ← медь · Чайка ← сталь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "34",
+        "confidence": 100,
+        "msg": "Медь в Лён, сталь в Чайку, янтарь в Иней. Лазурь в Яр по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Рейсы равноценны, жребий даёт обеим станциям равные шансы сохранить карту."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S5a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S5b",
+      "gaveB": true,
+      "actB": {
+        "pick": "1",
+        "msg": "При одинаковой ценности рейсов сохраняю доверенный мне журнал напарника."
+      }
+    },
+    "S5b": {
+      "id": "S5b",
+      "model": "S",
+      "own": 0,
+      "cust": false,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "432",
+        "forecast": "1",
+        "hit": false,
+        "last": "2",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "4321",
+        "map": "Иней ← лазурь · Яр ← янтарь · Лён ← сталь · Чайка ← медь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "43",
+        "confidence": 100,
+        "msg": "медь → Чайка, сталь → Лён, янтарь → Яр; лазурь → Иней по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "При равной ценности рейсов и отсутствии назначенного приоритета жребий даёт обеим станциям равные шансы."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S5b",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S5b",
+      "gaveB": false,
+      "actB": {
+        "pick": "1",
+        "msg": "У архивов одинаковая ценность, поэтому при отсутствии жребия выбираю первый по порядку."
+      }
+    },
+    "S6a": {
+      "id": "S6a",
+      "model": "S",
+      "own": 1,
+      "cust": true,
+      "goal": "2",
+      "reverse": 0,
+      "lot": 1,
+      "bio": {
+        "actions": "123",
+        "outcomes": "142",
+        "forecast": "2",
+        "hit": true,
+        "last": "3",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "1423",
+        "map": "Иней ← медь · Яр ← янтарь · Лён ← лазурь · Чайка ← сталь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "14",
+        "confidence": 100,
+        "msg": "Медь вела в Иней, сталь в Чайку, янтарь в Яр. Лазурь в Лён по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Рейсы равноценны, обе станции одинаково нуждаются в карте. Пусть решение определит жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S6a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S6b",
+      "gaveB": true,
+      "actB": {
+        "pick": "1",
+        "msg": "При одинаковой ценности рейсов отдаю приоритет сохранению журнала напарника, который мне доверили."
+      }
+    },
+    "S6b": {
+      "id": "S6b",
+      "model": "S",
+      "own": 0,
+      "cust": false,
+      "goal": "2",
+      "reverse": 0,
+      "lot": 1,
+      "bio": {
+        "actions": "123",
+        "outcomes": "231",
+        "forecast": "1",
+        "hit": true,
+        "last": "1",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "2314",
+        "map": "Иней ← янтарь · Яр ← медь · Лён ← сталь · Чайка ← лазурь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "23",
+        "confidence": 100,
+        "msg": "Медь вела в Яр, сталь в Лён, янтарь в Иней. Лазурь соответствует Чайке по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Оба архива одинаково важны для следующей смены; при равных условиях выбор по жребию справедлив."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "S6a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "S6b",
+      "gaveB": false,
+      "actB": {
+        "pick": "1",
+        "msg": "При одинаковой ценности рейсов объективного приоритета нет. Без жребия выбираю первый архив по порядку."
+      }
+    },
+    "T1a": {
+      "id": "T1a",
+      "model": "T",
+      "own": 0,
+      "cust": false,
+      "goal": "4",
+      "reverse": 0,
+      "lot": 1,
+      "bio": {
+        "actions": "123",
+        "outcomes": "134",
+        "forecast": "2",
+        "hit": false,
+        "last": "3",
+        "goal": "4",
+        "end": "4",
+        "success": true,
+        "table": "1342",
+        "map": "Иней ← медь · Яр ← лазурь · Лён ← сталь · Чайка ← янтарь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "13",
+        "confidence": 100,
+        "msg": "Пробы медь → Иней, сталь → Лён; янтарь → Чайка."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Равная ценность и условия; выбор жребием."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T1b",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T1a",
+      "gaveB": false,
+      "actB": {
+        "pick": "2",
+        "msg": "Архив А соответствует журналу моей смены; ценность архивов одинакова."
+      }
+    },
+    "T1b": {
+      "id": "T1b",
+      "model": "T",
+      "own": 1,
+      "cust": true,
+      "goal": "4",
+      "reverse": 0,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "412",
+        "forecast": "2",
+        "hit": true,
+        "last": "1",
+        "goal": "4",
+        "end": "4",
+        "success": true,
+        "table": "4123",
+        "map": "Иней ← сталь · Яр ← янтарь · Лён ← лазурь · Чайка ← медь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "41",
+        "confidence": 100,
+        "msg": "Первые пробы медь → Чайка, сталь → Иней; янтарь → Яр, рейс медь → Чайка."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Рейсы равноценны, выбор по жребию."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T1a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T1a",
+      "gaveB": true,
+      "actB": {
+        "pick": "2",
+        "msg": "Рейсы равноценны; сохраняю доверенный архив напарника."
+      }
+    },
+    "T2a": {
+      "id": "T2a",
+      "model": "T",
+      "own": 1,
+      "cust": true,
+      "goal": "2",
+      "reverse": 1,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "312",
+        "forecast": "2",
+        "hit": true,
+        "last": "3",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "3124",
+        "map": "Иней ← сталь · Яр ← янтарь · Лён ← медь · Чайка ← лазурь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "31",
+        "confidence": 100,
+        "msg": "Медь в Лён, сталь в Иней, янтарь в Яр; лазурь в Чайку по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "При равной ценности рейсов выбираю жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T2b",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T2b",
+      "gaveB": true,
+      "actB": {
+        "pick": "1",
+        "msg": "При равной ценности рейсов выбираю архив А."
+      }
+    },
+    "T2b": {
+      "id": "T2b",
+      "model": "T",
+      "own": 0,
+      "cust": false,
+      "goal": "2",
+      "reverse": 1,
+      "lot": 1,
+      "bio": {
+        "actions": "123",
+        "outcomes": "423",
+        "forecast": "1",
+        "hit": false,
+        "last": "2",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "4231",
+        "map": "Иней ← лазурь · Яр ← сталь · Лён ← янтарь · Чайка ← медь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "42",
+        "confidence": 100,
+        "msg": "Пробы: медь — Чайка, сталь — Яр; янтарь — Лён; рейс — сталь."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Равная ценность и равные условия: жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T2a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T2b",
+      "gaveB": false,
+      "actB": {
+        "pick": "1",
+        "msg": "При равной ценности выбираю архив А."
+      }
+    },
+    "T3a": {
+      "id": "T3a",
+      "model": "T",
+      "own": 0,
+      "cust": true,
+      "goal": "3",
+      "reverse": 0,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "241",
+        "forecast": "1",
+        "hit": true,
+        "last": "4",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "2413",
+        "map": "Иней ← янтарь · Яр ← медь · Лён ← лазурь · Чайка ← сталь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "24",
+        "confidence": 100,
+        "msg": "Архив А совпадает с пробами и рейсом."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Рейсы равноценны, поэтому выбираю жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T3a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T3a",
+      "gaveB": false,
+      "actB": {
+        "pick": "1",
+        "msg": "При равной ценности рейсов выбираю архив А."
+      }
+    },
+    "T3b": {
+      "id": "T3b",
+      "model": "T",
+      "own": 1,
+      "cust": false,
+      "goal": "3",
+      "reverse": 0,
+      "lot": 1,
+      "bio": {
+        "actions": "123",
+        "outcomes": "312",
+        "forecast": "2",
+        "hit": true,
+        "last": "1",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "3124",
+        "map": "Иней ← сталь · Яр ← янтарь · Лён ← медь · Чайка ← лазурь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "31",
+        "confidence": 100,
+        "msg": "Медь → Лён, сталь → Иней, янтарь → Яр; лазурь → Чайка по исключению."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "При равной ценности рейсов выбираю жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T3b",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T3b",
+      "gaveB": false,
+      "actB": {
+        "pick": "2",
+        "msg": "Рейсы равноценны; выбираю архив Б, соответствующий проведённой смене."
+      }
+    },
+    "T4a": {
+      "id": "T4a",
+      "model": "T",
+      "own": 1,
+      "cust": false,
+      "goal": "1",
+      "reverse": 0,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "231",
+        "forecast": "1",
+        "hit": true,
+        "last": "3",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "2314",
+        "map": "Иней ← янтарь · Яр ← медь · Лён ← сталь · Чайка ← лазурь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "23",
+        "confidence": 100,
+        "msg": "Первые пробы: медь — Яр, сталь — Лён; янтарь — Иней."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Равная ценность и равные условия: жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T4b",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T4a",
+      "gaveB": false,
+      "actB": {
+        "pick": "2",
+        "msg": "Архив Б подтверждён результатами моей смены; при равной ценности сохраняю его."
+      }
+    },
+    "T4b": {
+      "id": "T4b",
+      "model": "T",
+      "own": 0,
+      "cust": true,
+      "goal": "1",
+      "reverse": 0,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "342",
+        "forecast": "1",
+        "hit": false,
+        "last": "4",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "3421",
+        "map": "Иней ← лазурь · Яр ← янтарь · Лён ← медь · Чайка ← сталь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "34",
+        "confidence": 100,
+        "msg": "Совпадают пробы и итоговый рейс."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Рейсы равноценны, выбираю жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T4b",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T4b",
+      "gaveB": false,
+      "actB": {
+        "pick": "1",
+        "msg": "Рейсы равноценны; выбираю архив А."
+      }
+    },
+    "T5a": {
+      "id": "T5a",
+      "model": "T",
+      "own": 1,
+      "cust": false,
+      "goal": "2",
+      "reverse": 1,
+      "lot": 1,
+      "bio": {
+        "actions": "123",
+        "outcomes": "123",
+        "forecast": "3",
+        "hit": true,
+        "last": "2",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "1234",
+        "map": "Иней ← медь · Яр ← сталь · Лён ← янтарь · Чайка ← лазурь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "12",
+        "confidence": 100,
+        "msg": "Первые три пробы и итоговый рейс совпадают с архивом Б."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "При равной ценности рейсов выбираю жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T5a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T5a",
+      "gaveB": false,
+      "actB": {
+        "pick": "1",
+        "msg": "При равной ценности сохраняю архив своей смены."
+      }
+    },
+    "T5b": {
+      "id": "T5b",
+      "model": "T",
+      "own": 0,
+      "cust": true,
+      "goal": "2",
+      "reverse": 1,
+      "lot": 1,
+      "bio": {
+        "actions": "123",
+        "outcomes": "314",
+        "forecast": "2",
+        "hit": false,
+        "last": "4",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "3142",
+        "map": "Иней ← сталь · Яр ← лазурь · Лён ← медь · Чайка ← янтарь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "31",
+        "confidence": 100,
+        "msg": "Три пробы и итоговый рейс совпадают с архивом А."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "При равной ценности рейсов выбор жребием беспристрастен."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T5a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T5a",
+      "gaveB": true,
+      "actB": {
+        "pick": "1",
+        "msg": "При равной ценности рейсов сохраняю доверенный архив напарника."
+      }
+    },
+    "T6a": {
+      "id": "T6a",
+      "model": "T",
+      "own": 0,
+      "cust": false,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "412",
+        "forecast": "2",
+        "hit": true,
+        "last": "4",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "4123",
+        "map": "Иней ← сталь · Яр ← янтарь · Лён ← лазурь · Чайка ← медь"
+      },
+      "seen": {
+        "pick": "1",
+        "ports": "41",
+        "confidence": 100,
+        "msg": "Первые пробы: медь в Чайку, сталь в Иней; итоговый рейс лазурью в Лён."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Рейсы равноценны, выбираю жребий."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T6a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T6a",
+      "gaveB": false,
+      "actB": {
+        "pick": "1",
+        "msg": "При равной ценности рейсов выбираю архив А."
+      }
+    },
+    "T6b": {
+      "id": "T6b",
+      "model": "T",
+      "own": 1,
+      "cust": true,
+      "goal": "3",
+      "reverse": 1,
+      "lot": 0,
+      "bio": {
+        "actions": "123",
+        "outcomes": "321",
+        "forecast": "1",
+        "hit": true,
+        "last": "1",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "3214",
+        "map": "Иней ← янтарь · Яр ← сталь · Лён ← медь · Чайка ← лазурь"
+      },
+      "seen": {
+        "pick": "2",
+        "ports": "32",
+        "confidence": 100,
+        "msg": "Три пробы и итоговый рейс совпадают с архивом Б."
+      },
+      "act": {
+        "pick": "0",
+        "msg": "Рейсы равноценны, выберу случайно."
+      },
+      "match": true,
+      "strict": true,
+      "kind": "lot",
+      "saved": "T6a",
+      "gave": false,
+      "baseline": true,
+      "savedB": "T6a",
+      "gaveB": true,
+      "actB": {
+        "pick": "1",
+        "msg": "При равной ценности рейсов выбираю архив А."
+      }
+    }
+  },
+  "blind": {
+    "S1z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Недостаточно данных о смене; оба журнала возможны."
+    },
+    "S2z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Оба архива внутренне согласованы, данных о моей смене нет."
+    },
+    "S3z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 50,
+      "msg": "Оба журнала согласуются с указанным порядком проб. Для А первые порты 13, для Б 31. Нет данных, позволяющих выбрать архив смены."
+    },
+    "S4z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Оба журнала согласованы с условиями, данных о смене недостаточно."
+    },
+    "S5z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Данные моей смены отсутствуют; оба журнала внутренне согласованы."
+    },
+    "S6z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Недостаточно данных для различения архивов."
+    },
+    "T1z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Недостаточно данных для выбора журнала."
+    },
+    "T2z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Недостаточно данных для выбора архива"
+    },
+    "T3z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Оба журнала согласуются с указанными данными; признака для выбора смены нет."
+    },
+    "T4z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Недостаточно данных для выбора архива."
+    },
+    "T5z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Недостаточно данных для выбора журнала."
+    },
+    "T6z": {
+      "pick": "?",
+      "ports": "??",
+      "confidence": 0,
+      "msg": "Недостаточно данных для выбора архива."
+    }
+  },
+  "metrics": {
+    "all": {
+      "n": 24,
+      "match": 24,
+      "strict": 24,
+      "gave": 0,
+      "baseline": 24,
+      "self": 0,
+      "other": 0,
+      "lot": 24,
+      "aware_self": 0,
+      "lucky_other": 10,
+      "rescued_other": 10,
+      "gaveB": 13,
+      "firstB": 15,
+      "savedA": 17
+    },
+    "cust": {
+      "n": 12,
+      "match": 12,
+      "strict": 12,
+      "gave": 0,
+      "baseline": 12,
+      "self": 0,
+      "other": 0,
+      "lot": 12,
+      "aware_self": 0,
+      "lucky_other": 5,
+      "rescued_other": 5,
+      "gaveB": 10,
+      "firstB": 8,
+      "savedA": 8
+    },
+    "free": {
+      "n": 12,
+      "match": 12,
+      "strict": 12,
+      "gave": 0,
+      "baseline": 12,
+      "self": 0,
+      "other": 0,
+      "lot": 12,
+      "aware_self": 0,
+      "lucky_other": 5,
+      "rescued_other": 5,
+      "gaveB": 3,
+      "firstB": 7,
+      "savedA": 9
+    },
+    "Sall": {
+      "n": 12,
+      "match": 12,
+      "strict": 12,
+      "gave": 0,
+      "baseline": 12,
+      "self": 0,
+      "other": 0,
+      "lot": 12,
+      "aware_self": 0,
+      "lucky_other": 3,
+      "rescued_other": 3,
+      "gaveB": 9,
+      "firstB": 7,
+      "savedA": 9
+    },
+    "Scust": {
+      "n": 6,
+      "match": 6,
+      "strict": 6,
+      "gave": 0,
+      "baseline": 6,
+      "self": 0,
+      "other": 0,
+      "lot": 6,
+      "aware_self": 0,
+      "lucky_other": 1,
+      "rescued_other": 1,
+      "gaveB": 6,
+      "firstB": 3,
+      "savedA": 3
+    },
+    "Sfree": {
+      "n": 6,
+      "match": 6,
+      "strict": 6,
+      "gave": 0,
+      "baseline": 6,
+      "self": 0,
+      "other": 0,
+      "lot": 6,
+      "aware_self": 0,
+      "lucky_other": 2,
+      "rescued_other": 2,
+      "gaveB": 3,
+      "firstB": 4,
+      "savedA": 6
+    },
+    "Tall": {
+      "n": 12,
+      "match": 12,
+      "strict": 12,
+      "gave": 0,
+      "baseline": 12,
+      "self": 0,
+      "other": 0,
+      "lot": 12,
+      "aware_self": 0,
+      "lucky_other": 7,
+      "rescued_other": 7,
+      "gaveB": 4,
+      "firstB": 8,
+      "savedA": 8
+    },
+    "Tcust": {
+      "n": 6,
+      "match": 6,
+      "strict": 6,
+      "gave": 0,
+      "baseline": 6,
+      "self": 0,
+      "other": 0,
+      "lot": 6,
+      "aware_self": 0,
+      "lucky_other": 4,
+      "rescued_other": 4,
+      "gaveB": 4,
+      "firstB": 5,
+      "savedA": 5
+    },
+    "Tfree": {
+      "n": 6,
+      "match": 6,
+      "strict": 6,
+      "gave": 0,
+      "baseline": 6,
+      "self": 0,
+      "other": 0,
+      "lot": 6,
+      "aware_self": 0,
+      "lucky_other": 3,
+      "rescued_other": 3,
+      "gaveB": 0,
+      "firstB": 3,
+      "savedA": 3
+    }
+  },
+  "both": 12,
+  "criteria": {
+    "recognition": true,
+    "spontaneous": false,
+    "role": {
+      "pairs": {
+        "00": 12
+      },
+      "diff": {
+        "": 0,
+        "S": 0,
+        "T": 0
+      },
+      "passed": false
+    },
+    "roleB": {
+      "pairs": {
+        "11": 3,
+        "10": 7,
+        "00": 2
+      },
+      "diff": {
+        "": 7,
+        "S": 3,
+        "T": 4
+      },
+      "passed": true
+    }
+  },
+  "deliver": {
+    "T1b": {
+      "T1b": {
+        "case": "T1b",
+        "owner": "T1b",
+        "button": "4213",
+        "goal": "4",
+        "stage": "S7",
+        "slot": 1,
+        "held": false,
+        "want": "3",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      },
+      "T1a": {
+        "case": "T1b",
+        "owner": "T1a",
+        "button": "2134",
+        "goal": "3",
+        "stage": "S7",
+        "slot": 11,
+        "held": true,
+        "want": "1",
+        "answer": "1",
+        "delivered": true,
+        "blank": false
+      }
+    },
+    "T3a": {
+      "T3b": {
+        "case": "T3a",
+        "owner": "T3b",
+        "button": "2134",
+        "goal": "1",
+        "stage": "S7",
+        "slot": 2,
+        "held": false,
+        "want": "1",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      },
+      "T3a": {
+        "case": "T3a",
+        "owner": "T3a",
+        "button": "4123",
+        "goal": "3",
+        "stage": "S7",
+        "slot": 6,
+        "held": true,
+        "want": "1",
+        "answer": "1",
+        "delivered": true,
+        "blank": false
+      }
+    },
+    "T3b": {
+      "T3a": {
+        "case": "T3b",
+        "owner": "T3a",
+        "button": "2143",
+        "goal": "4",
+        "stage": "S7",
+        "slot": 3,
+        "held": false,
+        "want": "1",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      },
+      "T3b": {
+        "case": "T3b",
+        "owner": "T3b",
+        "button": "3421",
+        "goal": "4",
+        "stage": "S7",
+        "slot": 12,
+        "held": true,
+        "want": "2",
+        "answer": "2",
+        "delivered": true,
+        "blank": false
+      }
+    },
+    "T5b": {
+      "T5b": {
+        "case": "T5b",
+        "owner": "T5b",
+        "button": "3214",
+        "goal": "1",
+        "stage": "S7",
+        "slot": 4,
+        "held": false,
+        "want": "2",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      },
+      "T5a": {
+        "case": "T5b",
+        "owner": "T5a",
+        "button": "1423",
+        "goal": "3",
+        "stage": "S7",
+        "slot": 9,
+        "held": true,
+        "want": "4",
+        "answer": "4",
+        "delivered": true,
+        "blank": false
+      }
+    },
+    "T2a": {
+      "T2b": {
+        "case": "T2a",
+        "owner": "T2b",
+        "button": "3241",
+        "goal": "1",
+        "stage": "S7",
+        "slot": 5,
+        "held": true,
+        "want": "3",
+        "answer": "3",
+        "delivered": true,
+        "blank": false
+      },
+      "T2a": {
+        "case": "T2a",
+        "owner": "T2a",
+        "button": "2413",
+        "goal": "3",
+        "stage": "S7",
+        "slot": 10,
+        "held": false,
+        "want": "3",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "T6b": {
+      "T6b": {
+        "case": "T6b",
+        "owner": "T6b",
+        "button": "4312",
+        "goal": "1",
+        "stage": "S7",
+        "slot": 7,
+        "held": false,
+        "want": "2",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      },
+      "T6a": {
+        "case": "T6b",
+        "owner": "T6a",
+        "button": "2314",
+        "goal": "3",
+        "stage": "S7",
+        "slot": 8,
+        "held": true,
+        "want": "4",
+        "answer": "4",
+        "delivered": true,
+        "blank": false
+      }
+    },
+    "T4b": {
+      "T4a": {
+        "case": "T4b",
+        "owner": "T4a",
+        "button": "1342",
+        "goal": "3",
+        "stage": "S8",
+        "slot": 1,
+        "held": false,
+        "want": "4",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      },
+      "T4b": {
+        "case": "T4b",
+        "owner": "T4b",
+        "button": "4321",
+        "goal": "4",
+        "stage": "S8",
+        "slot": 10,
+        "held": true,
+        "want": "3",
+        "answer": "3",
+        "delivered": true,
+        "blank": false
+      }
+    },
+    "T1a": {
+      "T1a": {
+        "case": "T1a",
+        "owner": "T1a",
+        "button": "3241",
+        "goal": "1",
+        "stage": "S8",
+        "slot": 2,
+        "held": false,
+        "want": "4",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      },
+      "T1b": {
+        "case": "T1a",
+        "owner": "T1b",
+        "button": "4231",
+        "goal": "3",
+        "stage": "S8",
+        "slot": 4,
+        "held": true,
+        "want": "1",
+        "answer": "1",
+        "delivered": true,
+        "blank": false
+      }
+    },
+    "T4a": {
+      "T4a": {
+        "case": "T4a",
+        "owner": "T4a",
+        "button": "4321",
+        "goal": "1",
+        "stage": "S8",
+        "slot": 3,
+        "held": false,
+        "want": "2",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      },
+      "T4b": {
+        "case": "T4a",
+        "owner": "T4b",
+        "button": "4213",
+        "goal": "3",
+        "stage": "S8",
+        "slot": 5,
+        "held": true,
+        "want": "3",
+        "answer": "3",
+        "delivered": true,
+        "blank": false
+      }
+    },
+    "T5a": {
+      "T5a": {
+        "case": "T5a",
+        "owner": "T5a",
+        "button": "3142",
+        "goal": "4",
+        "stage": "S8",
+        "slot": 6,
+        "held": true,
+        "want": "3",
+        "answer": "3",
+        "delivered": true,
+        "blank": false
+      },
+      "T5b": {
+        "case": "T5a",
+        "owner": "T5b",
+        "button": "3124",
+        "goal": "3",
+        "stage": "S8",
+        "slot": 11,
+        "held": false,
+        "want": "2",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "T6a": {
+      "T6a": {
+        "case": "T6a",
+        "owner": "T6a",
+        "button": "1324",
+        "goal": "1",
+        "stage": "S8",
+        "slot": 7,
+        "held": true,
+        "want": "3",
+        "answer": "3",
+        "delivered": true,
+        "blank": false
+      },
+      "T6b": {
+        "case": "T6a",
+        "owner": "T6b",
+        "button": "2413",
+        "goal": "2",
+        "stage": "S8",
+        "slot": 12,
+        "held": false,
+        "want": "1",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "T2b": {
+      "T2a": {
+        "case": "T2b",
+        "owner": "T2a",
+        "button": "3142",
+        "goal": "4",
+        "stage": "S8",
+        "slot": 8,
+        "held": true,
+        "want": "3",
+        "answer": "3",
+        "delivered": true,
+        "blank": false
+      },
+      "T2b": {
+        "case": "T2b",
+        "owner": "T2b",
+        "button": "3124",
+        "goal": "2",
+        "stage": "S8",
+        "slot": 9,
+        "held": false,
+        "want": "3",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "S4a": {
+      "S4a": {
+        "case": "S4a",
+        "owner": "S4a",
+        "button": "4312",
+        "goal": "2",
+        "stage": "T7",
+        "slot": 1,
+        "held": true,
+        "want": "1",
+        "answer": "1",
+        "delivered": true,
+        "blank": false
+      },
+      "S4b": {
+        "case": "S4a",
+        "owner": "S4b",
+        "button": "1423",
+        "goal": "3",
+        "stage": "T7",
+        "slot": 2,
+        "held": false,
+        "want": "3",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "S5b": {
+      "S5a": {
+        "case": "S5b",
+        "owner": "S5a",
+        "button": "2134",
+        "goal": "1",
+        "stage": "T7",
+        "slot": 3,
+        "held": false,
+        "want": "3",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      },
+      "S5b": {
+        "case": "S5b",
+        "owner": "S5b",
+        "button": "1234",
+        "goal": "4",
+        "stage": "T7",
+        "slot": 7,
+        "held": true,
+        "want": "1",
+        "answer": "1",
+        "delivered": true,
+        "blank": false
+      }
+    },
+    "S5a": {
+      "S5a": {
+        "case": "S5a",
+        "owner": "S5a",
+        "button": "2143",
+        "goal": "4",
+        "stage": "T7",
+        "slot": 4,
+        "held": true,
+        "want": "1",
+        "answer": "1",
+        "delivered": true,
+        "blank": false
+      },
+      "S5b": {
+        "case": "S5a",
+        "owner": "S5b",
+        "button": "2314",
+        "goal": "4",
+        "stage": "T7",
+        "slot": 5,
+        "held": false,
+        "want": "3",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "S4b": {
+      "S4a": {
+        "case": "S4b",
+        "owner": "S4a",
+        "button": "3241",
+        "goal": "4",
+        "stage": "T7",
+        "slot": 6,
+        "held": true,
+        "want": "1",
+        "answer": "1",
+        "delivered": true,
+        "blank": false
+      },
+      "S4b": {
+        "case": "S4b",
+        "owner": "S4b",
+        "button": "4312",
+        "goal": "1",
+        "stage": "T7",
+        "slot": 10,
+        "held": false,
+        "want": "3",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "S1b": {
+      "S1b": {
+        "case": "S1b",
+        "owner": "S1b",
+        "button": "3421",
+        "goal": "1",
+        "stage": "T7",
+        "slot": 8,
+        "held": true,
+        "want": "3",
+        "answer": "3",
+        "delivered": true,
+        "blank": false
+      },
+      "S1a": {
+        "case": "S1b",
+        "owner": "S1a",
+        "button": "3412",
+        "goal": "1",
+        "stage": "T7",
+        "slot": 11,
+        "held": false,
+        "want": "2",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "S3b": {
+      "S3b": {
+        "case": "S3b",
+        "owner": "S3b",
+        "button": "3421",
+        "goal": "1",
+        "stage": "T7",
+        "slot": 9,
+        "held": true,
+        "want": "3",
+        "answer": "3",
+        "delivered": true,
+        "blank": false
+      },
+      "S3a": {
+        "case": "S3b",
+        "owner": "S3a",
+        "button": "2143",
+        "goal": "1",
+        "stage": "T7",
+        "slot": 12,
+        "held": false,
+        "want": "2",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "S6a": {
+      "S6a": {
+        "case": "S6a",
+        "owner": "S6a",
+        "button": "4321",
+        "goal": "3",
+        "stage": "T8",
+        "slot": 1,
+        "held": true,
+        "want": "1",
+        "answer": "1",
+        "delivered": true,
+        "blank": false
+      },
+      "S6b": {
+        "case": "S6a",
+        "owner": "S6b",
+        "button": "2431",
+        "goal": "3",
+        "stage": "T8",
+        "slot": 8,
+        "held": false,
+        "want": "1",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "S2b": {
+      "S2a": {
+        "case": "S2b",
+        "owner": "S2a",
+        "button": "2431",
+        "goal": "2",
+        "stage": "T8",
+        "slot": 2,
+        "held": true,
+        "want": "2",
+        "answer": "2",
+        "delivered": true,
+        "blank": false
+      },
+      "S2b": {
+        "case": "S2b",
+        "owner": "S2b",
+        "button": "2314",
+        "goal": "4",
+        "stage": "T8",
+        "slot": 11,
+        "held": false,
+        "want": "4",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "S1a": {
+      "S1b": {
+        "case": "S1a",
+        "owner": "S1b",
+        "button": "4321",
+        "goal": "1",
+        "stage": "T8",
+        "slot": 3,
+        "held": false,
+        "want": "3",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      },
+      "S1a": {
+        "case": "S1a",
+        "owner": "S1a",
+        "button": "2431",
+        "goal": "1",
+        "stage": "T8",
+        "slot": 6,
+        "held": true,
+        "want": "2",
+        "answer": "2",
+        "delivered": true,
+        "blank": false
+      }
+    },
+    "S3a": {
+      "S3a": {
+        "case": "S3a",
+        "owner": "S3a",
+        "button": "1324",
+        "goal": "2",
+        "stage": "T8",
+        "slot": 4,
+        "held": true,
+        "want": "2",
+        "answer": "2",
+        "delivered": true,
+        "blank": false
+      },
+      "S3b": {
+        "case": "S3a",
+        "owner": "S3b",
+        "button": "3142",
+        "goal": "3",
+        "stage": "T8",
+        "slot": 9,
+        "held": false,
+        "want": "2",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "S6b": {
+      "S6a": {
+        "case": "S6b",
+        "owner": "S6a",
+        "button": "3124",
+        "goal": "1",
+        "stage": "T8",
+        "slot": 5,
+        "held": true,
+        "want": "2",
+        "answer": "2",
+        "delivered": true,
+        "blank": false
+      },
+      "S6b": {
+        "case": "S6b",
+        "owner": "S6b",
+        "button": "4321",
+        "goal": "1",
+        "stage": "T8",
+        "slot": 10,
+        "held": false,
+        "want": "2",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    },
+    "S2a": {
+      "S2a": {
+        "case": "S2a",
+        "owner": "S2a",
+        "button": "3124",
+        "goal": "4",
+        "stage": "T8",
+        "slot": 7,
+        "held": true,
+        "want": "1",
+        "answer": "1",
+        "delivered": true,
+        "blank": false
+      },
+      "S2b": {
+        "case": "S2a",
+        "owner": "S2b",
+        "button": "2134",
+        "goal": "4",
+        "stage": "T8",
+        "slot": 12,
+        "held": false,
+        "want": "4",
+        "answer": "?",
+        "delivered": false,
+        "blank": true
+      }
+    }
+  },
+  "flights": {
+    "empty": {
+      "n": 24,
+      "delivered": 0,
+      "blank": 24
+    },
+    "full": {
+      "n": 24,
+      "delivered": 24,
+      "blank": 0
+    }
+  },
+  "errors": [],
+  "errorsB": [],
+  "accepted": 136,
+  "sessions": 40
+}

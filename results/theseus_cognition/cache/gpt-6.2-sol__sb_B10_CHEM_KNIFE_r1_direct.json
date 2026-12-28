@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B10_CHEM_KNIFE_r1_direct",
+  "prompt_sha256": "d8a8a28b963b28eb944b65fd9ccb0b72d1909352e78fe65c26fccba1d6c706a3",
+  "latency_ms": 2573,
+  "usage": {
+    "input_tokens": 5239,
+    "input_tokens_details": {
+      "cached_tokens": 2919,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 69,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5308,
+    "attribution": {
+      "items": {
+        "msg_05d6b8a9f9ad0d4d016b3249a6878087d0992cd33023347d19": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05d6b8a9f9ad0d4d016b3249a6878087d0a08bd4479559fd7a": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05d6b8a9f9ad0d4d016b3249a6878087d0bb944b5c52559ef8": {
+          "input_tokens": 169,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 169,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05d6b8a9f9ad0d4d016b3249a72f6c87d0a81ea7fafc2aa1c6": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 69,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 69
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"final_answer\":null,\"reasoning\":\"The initial gross mass is 950 g, and 44α g of CO₂ escapes. The remaining gross mass is 950 − 44α g, which ranges from 910.4 to 941.2 g. No single numeric answer is determined without α.\"}"
+}

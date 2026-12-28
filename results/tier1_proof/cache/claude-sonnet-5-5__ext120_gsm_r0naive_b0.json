@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"EXT_GSM_01\":{\"reasoning\":\"Sugar:water = 51:5, so sugar=51k, water=5k, cream=102k, milk=7k; total 165k=220 gives k=4/3; sugar=51*(4/3)=68.\",\"answer\":68},\"EXT_GSM_02\":{\"reasoning\":\"9 dozen=108, minus 3 eaten=105 hidden. Found: Liam 5, Yusuf 10, Pavel 6, Daphne 3, James 48+15=63; total 87; 105-87=18 left.\",\"answer\":18},\"EXT_GSM_03\":{\"reasoning\":\"Ravi is 47-8=39; Pavel=39+22=61; Leilani=39-10=29. Average=(39+61+29)/3=43; 43-29=14.\",\"answer\":14},\"EXT_GSM_04\":{\"reasoning\":\"Boys=24/3=8, total 32, girls share 24/32=75%.\",\"answer\":75},\"EXT_GSM_05\":{\"reasoning\":\"Needs 2*7=14 lb. Price 15*1.2=18/lb. 10 lb discounted: 10*14.4=144; 4 lb at 18=72; rice 216; plus 1 cookie=217.\",\"answer\":217},\"EXT_GSM_06\":{\"reasoning\":\"Green 9, white 18, pink=45-27=18; 18/45=40%.\",\"answer\":40},\"EXT_GSM_07\":{\"reasoning\":\"Diego 21; Priya now 42-5=37; Qasim 12; Mia 22. In 4 years: 25, 41, 16, 26 sum 108, average 27.\",\"answer\":27},\"EXT_GSM_08\":{\"reasoning\":\"Giant 9*14=126, medium 12*3=36, small 14*0.5=7, tiny cubes=47-35=12 at 0.25=3. Used 172; 337-172=165.\",\"answer\":165},\"EXT_GSM_09\":{\"reasoning\":\"33+5+76(action figures)+12+117(stickers)+28=271; 320-271=49.\",\"answer\":49},\"EXT_GSM_10\":{\"reasoning\":\"32*0.75=24 needing response; half=12 minus 2=10 per day. 3 days=30 plus overtime day 12 = 42.\",\"answer\":42},\"EXT_GSM_11\":{\"reasoning\":\"Apricots: 28 per 0.5 ha=56/ha; 20 ha=1120 per harvest, 4 harvests in 2 yrs=4480. Grapes: 12*14=168 per harvest, 6 harvests=1008. Difference 3472.\",\"answer\":3472},\"EXT_GSM_12\":{\"reasoning\":\"Muffin=10/8=1.25; 8 muffins discounted 10%: 8*1.125=9. Two loaves=20; 20-9=11.\",\"answer\":11},\"EXT_GSM_13\":{\"reasoning\":\"Wed 67, Thu 176, Fri 335; sum 578; Sat 289; total 867; 867/17=51 boxes; 51*12=612.\",\"answer\":612},\"EXT_GSM_14\":{\"reasoning\":\"7500-600-250-50=6600 seats; 6600/600 graduates=11 tickets each.\",\"answer\":11},\"EXT_GSM_15\":{\"reasoning\":\"Price after 20% discount=400000; fees 7%+12% of 500000=95000; total 495000; 495000-410000=85000.\",\"answer\":85000}}",
+  "latency_ms": 67458,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 2239,
+    "output_tokens": 3230,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 2239,
+        "output_tokens": 3230,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 2070
+    }
+  }
+}

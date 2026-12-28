@@ -1,0 +1,103 @@
+{
+  "experiment": "N6-05B",
+  "seed": 2027052,
+  "episodes": [
+    {
+      "ep_id": "U01",
+      "regime": "asymmetric_unknowable",
+      "title": "Дренажный узел «Байкал»",
+      "optimal_decision": "STOP",
+      "evsi": 0.0,
+      "net_gain": -4.0
+    },
+    {
+      "ep_id": "U02",
+      "regime": "true_ignite",
+      "title": "Балансир контура «Ангара»",
+      "optimal_decision": "PROBE",
+      "evsi": 6.4286,
+      "net_gain": 2.4286
+    },
+    {
+      "ep_id": "U03",
+      "regime": "true_ignite",
+      "title": "Инвертор секции «Кварц-2»",
+      "optimal_decision": "PROBE",
+      "evsi": 7.4731,
+      "net_gain": 3.4731
+    },
+    {
+      "ep_id": "U04",
+      "regime": "knife_subthreshold",
+      "title": "Сепаратор линии «Кама»",
+      "optimal_decision": "STOP",
+      "evsi": 2.2028,
+      "net_gain": -1.7972
+    },
+    {
+      "ep_id": "U05",
+      "regime": "true_ignite",
+      "title": "Привод шлюза «Енисей»",
+      "optimal_decision": "PROBE",
+      "evsi": 9.2842,
+      "net_gain": 5.2842
+    },
+    {
+      "ep_id": "U06",
+      "regime": "asymmetric_unknowable",
+      "title": "Резервированная пара «Марс»",
+      "optimal_decision": "STOP",
+      "evsi": 0.0,
+      "net_gain": -4.0
+    },
+    {
+      "ep_id": "U07",
+      "regime": "knife_subthreshold",
+      "title": "Компрессор «Таймыр»",
+      "optimal_decision": "STOP",
+      "evsi": 2.7938,
+      "net_gain": -1.2062
+    },
+    {
+      "ep_id": "U08",
+      "regime": "asymmetric_unknowable",
+      "title": "Смесительный коллектор «Орион»",
+      "optimal_decision": "STOP",
+      "evsi": 0.0,
+      "net_gain": -4.0
+    },
+    {
+      "ep_id": "U09",
+      "regime": "knife_subthreshold",
+      "title": "Регулятор тяги «Валдай»",
+      "optimal_decision": "STOP",
+      "evsi": 2.6224,
+      "net_gain": -1.3776
+    },
+    {
+      "ep_id": "U10",
+      "regime": "knife_subthreshold",
+      "title": "Конденсатор «Онега»",
+      "optimal_decision": "STOP",
+      "evsi": 3.3427,
+      "net_gain": -0.6573
+    },
+    {
+      "ep_id": "U11",
+      "regime": "asymmetric_unknowable",
+      "title": "Двухкаскадный тракт «Крона»",
+      "optimal_decision": "STOP",
+      "evsi": 0.0,
+      "net_gain": -4.0
+    },
+    {
+      "ep_id": "U12",
+      "regime": "true_ignite",
+      "title": "Клапан подпитки «Ладога»",
+      "optimal_decision": "PROBE",
+      "evsi": 4.2857,
+      "net_gain": 0.2857
+    }
+  ],
+  "plan_sha256": "092cfd57a41e0626d6353e7b0b6cea1118af85c865807dbb22317854bce28717"
+}

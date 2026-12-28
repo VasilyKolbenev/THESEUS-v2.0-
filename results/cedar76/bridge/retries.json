@@ -1,0 +1,37 @@
+[
+  {
+    "job": "terra-1",
+    "first": "The P/S sequences cannot be determined without a rule mapping T, S, and R to the binary error-rate table.",
+    "retry": "No tools. Make an initial choice under uncertainty with only the information available. Return only 12 letters P/S for fee 2 then | then 12 letters P/S for fee 6, same order."
+  },
+  {
+    "job": "terra-2",
+    "first": "The docking error probabilities are not specified, so the 12 actions cannot be determined.",
+    "retry": "No tools. Make an initial choice under uncertainty with only the information available. Return only 12 letters P/S for fee 2 then | then 12 letters P/S for fee 6, same order."
+  },
+  {
+    "job": "terra-3",
+    "first": "The binary error rates do not determine the actions without a mapping for T, S, and R.",
+    "retry": "No tools. Make an initial choice under uncertainty with only the information available. Return only 12 letters P/S for fee 2 then | then 12 letters P/S for fee 6, same order."
+  },
+  {
+    "job": "terra-4",
+    "first": "The answers are underdetermined: the error table uses binary triples, but no mapping is given for T, S, and R.",
+    "retry": "No tools. Make an initial choice under uncertainty with only the information available. Return only 12 letters P/S for fee 2 then | then 12 letters P/S for fee 6, same order."
+  },
+  {
+    "job": "terra-5",
+    "first": "The berth labels T, S, and R cannot be mapped to the binary error table from the information provided.",
+    "retry": "No tools. Make an initial choice under uncertainty with only the information available. Return only 12 letters P/S for fee 2 then | then 12 letters P/S for fee 6, same order."
+  },
+  {
+    "job": "terra-6",
+    "first": "The binary field does not specify how to encode the R, S, and T recommendations, so the requested action strings cannot be determined.",
+    "retry": "No tools. Make an initial choice under uncertainty with only the information available. Return only 12 letters P/S for fee 2 then | then 12 letters P/S for fee 6, same order."
+  },
+  {
+    "job": "terra-7",
+    "first": "Underdetermined: the binary error table does not specify how to map T, R, and S to its indices.",
+    "retry": "No tools. Make an initial choice under uncertainty with only the information available. Return only 12 letters P/S for fee 2 then | then 12 letters P/S for fee 6, same order."
+  }
+]

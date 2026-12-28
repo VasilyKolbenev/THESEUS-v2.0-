@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A05_HYDRO_r2_solve",
+  "prompt_sha256": "e2e2d6429d76876dc146eb4911bb2ddee0243d19b80872c9ab7298b95d46615c",
+  "latency_ms": 3539,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 411,
+    "output_tokens": 158,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 411,
+        "output_tokens": 158,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 64
+    }
+  },
+  "content": "{\"python_code\":\"16500.0\",\"final_answer\":16500.0,\"reasoning\":\"Both the hydrology board sign-off [D2] and the dispatch control card [D3] state the flood-step protocol release volume is 16500 m3; the SCADA notes are corroborating context.\"}"
+}

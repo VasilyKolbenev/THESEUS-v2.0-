@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B01_FLOW_SOLID_r1_direct",
+  "prompt_sha256": "bb130d627b7bba6c5cecc165a13b6159bb5213521a960bc9ee25b8f06e42d365",
+  "latency_ms": 2969,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 256,
+    "output_tokens": 138,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 256,
+        "output_tokens": 138,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 79
+    }
+  },
+  "content": "{\"final_answer\":528.0,\"reasoning\":\"The theta terms cancel: (4(50+theta)+30)+(4(70-theta)+18)=528 kW.\"}"
+}

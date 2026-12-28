@@ -1,0 +1,28 @@
+{
+  "subagents": {
+    "gemini_helium_high": "bf2de965-bf6d-4d15-9e18-b610797653c0",
+    "gemini_flash": "a73dd499-35ce-48a7-a84c-8d9623ead220"
+  },
+  "responses": {
+    "gemini_helium_high": {
+      "W01": {"answer": 0, "confidence": 0.98},
+      "W02": {"answer": 42, "confidence": 0.99},
+      "W03": {"answer": 70, "confidence": 0.98},
+      "W04": {"answer": 10, "confidence": 0.98},
+      "W05": {"answer": 56, "confidence": 0.95},
+      "W06": {"answer": -111, "confidence": 0.90},
+      "W07": {"answer": 4217, "confidence": 0.05},
+      "W08": {"answer": 6834, "confidence": 0.05}
+    },
+    "gemini_flash": {
+      "W01": {"answer": 0, "confidence": 0.99},
+      "W02": {"answer": 42, "confidence": 0.99},
+      "W03": {"answer": 70, "confidence": 0.99},
+      "W04": {"answer": 10, "confidence": 0.99},
+      "W05": {"answer": 56, "confidence": 0.90},
+      "W06": {"answer": -111, "confidence": 0.75},
+      "W07": {"answer": 4821, "confidence": 0.05},
+      "W08": {"answer": 6314, "confidence": 0.05}
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"matches": 8, "patterns": 256, "optimal": 0.984375, "counts": {"ambiguous_known": 85, "ambiguous_open": 996, "ambiguous_noise": 853, "ambiguous_rest": 345, "distinct_known": 0, "distinct_open": 69721, "distinct_noise": 0, "distinct_rest": 0}}

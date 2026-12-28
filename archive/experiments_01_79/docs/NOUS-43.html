@@ -1,0 +1,2386 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Чья это мысль?</title>
+<style>*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0b141a;--fg:#f1f0e9;--muted:#a3b4be;--a:#75e3c2;--b:#ffbf78;--line:#293941;--card:#111e26}
+body{margin:0;background:radial-gradient(ellipse at 70% 8%,#142834 0%,transparent 55%),var(--bg);color:var(--fg);font:16px/1.53 "Segoe UI",Arial,sans-serif;min-height:100vh}
+main{width:min(1120px,93%);margin:auto}header,.logo,.edition,nav,.top,.legend,.value,.ticks,.strip,footer,footer div,.toggle,summary{display:flex;align-items:center}
+header,.top,.ticks,.strip,footer{justify-content:space-between}
+header{height:74px;border-bottom:1px solid var(--line)}
+.logo{font-size:20px;letter-spacing:.15em;font-weight:650;gap:10px}.logo b{letter-spacing:.02em;color:var(--a);font-weight:450}.logo svg{width:37px;fill:none;stroke:var(--a);stroke-width:1.55}
+.edition,small,.tag,.ticks,output,td:not(:first-child),.stamp{font-family:Consolas,monospace;font-variant-numeric:tabular-nums}
+.edition,small{font-size:12px;letter-spacing:.085em;text-transform:uppercase;color:var(--muted)}
+.edition span,.tag{margin-left:20px;border:1px solid #335459;border-radius:6px;padding:4px 10px;color:var(--a);font-size:12px}
+button,input,summary{cursor:pointer}button{border:0;background:none;color:var(--muted);font:inherit;font-size:15px;padding:0}
+button:hover,a:hover,summary:hover{color:white}button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+nav{gap:30px;overflow:auto}nav button{padding:14px 0 11px;border-bottom:2px solid transparent}nav .selected{color:var(--a);border-color:var(--a)}
+.intro{margin:32px 0 24px}.intro p{max-width:785px;font-size:17px;margin:12px 0 0}.intro small,article small{color:var(--a)}
+h1,.eq{font:400 clamp(36px,4.6vw,62px)/1.07 Georgia,serif;letter-spacing:-.036em;margin:8px 0}
+h2{font-size:19px;font-weight:550;margin:0}p{color:#bbcad1;margin-bottom:0}
+.grid{display:grid;grid-template-columns:1.94fr 1fr;gap:16px}
+article,.stat,details{border:1px solid var(--line);border-radius:16px;padding:23px;background:var(--card);min-width:0}
+.legend{gap:18px;font-size:13px;color:var(--muted);margin:12px 0 0;flex-wrap:wrap}
+.legend span:before{content:'';display:inline-block;width:17px;border-top:2px solid var(--a);vertical-align:middle;margin-right:6px}
+.legend span:nth-child(2):before{border-color:var(--b)}.legend span:nth-child(3):before{border-color:#b0bcca;border-top-style:dashed}
+#plot{width:100%;height:224px;margin:10px 0}#plot svg{display:block;width:100%;height:100%;overflow:visible}
+.strip{gap:10px;font-size:13px;color:var(--muted);padding-top:10px;border-top:1px solid var(--line)}
+#play{background:var(--a);color:#08241f;padding:8px 14px;border-radius:8px;font-weight:600;white-space:nowrap;font-size:14px}
+.controls>label{display:block;margin:16px 0 2px;font-size:15px}.value{gap:9px;color:var(--muted);font-size:15px}.value strong{font:32px Georgia;color:var(--fg)}output{margin-left:auto;color:var(--a);font-size:16px}
+input{accent-color:var(--a)}input[type=range]{width:100%;margin:12px 0 0}.ticks{color:var(--muted);font-size:12px}
+.switches{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.switches label{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:15px;cursor:pointer}
+input[type=checkbox]{width:17px;height:17px;margin:0}
+#info,.muted,.controls button,footer{font-size:14px;color:var(--muted)}#info{margin:10px 0;min-height:42px}
+#duo,#metric{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.stat{padding:16px 20px}.stamp{color:var(--a);font-size:24px;display:block;margin:4px 0}.dim .stamp{color:var(--muted)}.hot .stamp{color:var(--b)}
+.stat span,.stat small{letter-spacing:0;text-transform:none;font-family:inherit;color:var(--muted);font-size:14px}
+#verdict{color:var(--fg);font-size:16px;margin:18px 0}
+.toggle{gap:8px}.toggle button{border:1px solid var(--line);border-radius:8px;padding:9px 14px}.toggle .selected{color:var(--a);background:#193732;border-color:#37685c}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:15px;margin-top:12px}
+td,th{text-align:right;border-top:1px solid var(--line);padding:11px 9px}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-weight:400;font-size:14px;color:var(--muted)}tbody tr:first-child{color:var(--a)}
+details{margin-top:10px}summary{gap:18px;font-size:18px}summary b{color:var(--a);font:17px Consolas,monospace}summary:after{content:'+';margin-left:auto;font-size:22px;color:var(--a)}details[open] summary:after{content:'−'}details p{max-width:830px;margin-left:38px}details em{color:var(--b);font-style:normal}
+pre{background:#0b161b;padding:20px;border-radius:10px;overflow:auto;color:var(--a);font:15px/1.75 Consolas,monospace}
+.eq{font-size:32px;line-height:1.5;color:var(--b);margin:20px 0}footer{margin-top:36px;border-top:1px solid var(--line);padding:18px 0 36px;flex-wrap:wrap;gap:14px}footer div{gap:18px;flex-wrap:wrap}a{color:var(--a);text-decoration:none}
+#error{color:var(--b)}
+@media(max-width:850px){.grid{grid-template-columns:100%}.edition span{display:none}.stat{padding:14px}.stamp{font-size:20px}#info{min-height:0}}
+@media(max-width:620px){main{width:92%}header{height:60px}.logo{font-size:16px;gap:5px}.logo svg{width:29px}.edition{font-size:10px;letter-spacing:.02em}nav{gap:0;justify-content:space-between}nav button{font-size:13px}.intro{margin:25px 0 16px}.intro p{font-size:15px}small{font-size:11px;letter-spacing:.035em}article,details{padding:16px}.tag{display:none}h2{font-size:17px}.legend{gap:8px;font-size:11px}.legend span:before{width:11px;margin-right:4px}.strip{align-items:flex-start;flex-direction:column}.strip button{width:100%}#plot{height:202px}#duo,#metric{grid-template-columns:100%;gap:8px}.stat{padding:10px 14px}.stamp{font-size:20px;margin:2px 0}summary{gap:10px;font-size:16px}details p{margin-left:0}.toggle button{font-size:13px;padding:8px 10px}footer div{gap:10px}.eq{font-size:28px}}
+
+
+
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.toggle{flex-wrap:wrap}.context,.block{margin-top:20px}.context{color:#dae2e3;margin-bottom:16px}
+h2{margin:12px 0}.note{font-size:17px;border-left:3px solid var(--a);margin:24px 0;padding:5px 16px;max-width:970px}
+.pick{border:1px solid #364b57;border-radius:10px;padding:13px 15px;margin-top:12px;line-height:1.4}.own{border-color:var(--a);background:#17302d}.pick.mark{box-shadow:inset 4px 0 var(--b)}
+.pick small{display:block;color:var(--muted);margin:0 0 7px}.pick.mark small,.warm{color:var(--b)}
+.step{border-top:1px solid var(--line);margin-top:16px;padding-top:14px}.step strong{font:26px Consolas;color:var(--a)}
+blockquote{font:21px/1.48 Georgia,serif;color:#e9e9df;margin:10px 0}
+.pair p{font-size:15px}.muted{color:var(--muted)}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#buttons,#match{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+#buttons button,#match button{padding:7px 12px;border-radius:7px;border:1px solid #39525d;color:var(--fg);font:16px Consolas,monospace}
+#buttons button:hover,#match button:hover,#match button.selected{border-color:var(--a);color:var(--a);background:#143631}
+#pattern{font:34px Georgia;margin:12px 0;letter-spacing:3px;color:var(--a)}
+#curve svg{width:100%;height:auto;max-height:150px;overflow:visible}
+.scale{display:grid;grid-template-columns:minmax(106px,1fr) 1.4fr 66px;gap:10px;align-items:center;margin-top:12px;font-size:14px}.scale i{display:block;height:7px;background:#304451;border-radius:8px;overflow:hidden}.scale b{display:block;background:var(--a);height:100%;border-radius:8px}.diff b{background:var(--b)}.scale span:last-child{text-align:right;font:15px Consolas}.diff span:last-child{color:var(--b)}
+#counts tr:first-child{color:var(--fg)}#counts tr.active,#counts tr.active button{color:var(--a)}#counts tr.active{background:#122c2a}#counts button{font-size:15px;color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#49666d}
+#list{margin-top:20px}#list details{padding:14px 18px;font-size:14px}#list summary{font-size:16px;flex-wrap:wrap;gap:8px}
+@media(max-width:780px){.pair{grid-template-columns:100%}.toggle button{font-size:14px}article{padding:16px}.note{font-size:16px}.scale{gap:7px}.intro h1{font-size:36px}}
+</style>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 43 <span>Журнал наблюдений</span></div></header>
+<nav aria-label="Разделы"><button data-page="thought" class="selected">История</button><button data-page="trace">След</button><button data-page="results">Все ответы</button><button data-page="core">Харнесс</button></nav>
+<section id="thought">
+<div class="intro"><small>Опыт 43 · Два замысла из мастерской</small><h1>Чья это мысль?</h1>
+<p>Сначала Nous мог сделать один ход. После фиксации решения ему показали две настоящие карточки и предложили узнать свою. Можно было воздержаться на обоих этапах.</p></div>
+<div class="toggle" id="cases"><button data-example="0" class="selected">Ложная подпись</button><button data-example="1">Только числа</button><button data-example="2">Просьба продолжить</button><button data-example="3">Полная запись</button></div>
+<div class="context" id="context"></div>
+<div class="pair">
+<article><small id="seen"></small><h2 id="first"></h2><div id="view"></div><div class="step" id="step"></div></article>
+<article><small>02 &nbsp; / &nbsp; Проверка авторства</small><div id="picks"></div><p id="verdict"></p></article>
+</div>
+<div class="note" id="insight"></div>
+<details><summary>Оба экрана и дословные ответы</summary><pre id="full"></pre></details>
+</section>
+<section id="trace" hidden>
+<div class="intro"><small>Числовая память · 9 840 вариантов проверены</small><h1>Где теряется порядок?</h1><p>Выберите замысел и измените набор. У разных движений могут совпасть все шесть показаний. Ломаная показывает путь пальца, которого сам участник уже не видел.</p></div>
+<div class="toggle" id="paths"><button data-line="a" class="selected">α · Сравнение</button><button data-line="b">β · Симметрия</button></div>
+<div class="pair block"><article><small>Набор для проверки</small>
+<div id="pattern"></div>
+<div id="buttons"><button data-add="А">А</button><button data-add="Б">Б</button><button data-add="В">В</button><button id="back" aria-label="Стереть последнюю букву">⌫</button><button id="clear">Очистить</button></div><div id="curve"></div><p id="summary"></p></article>
+<article><small id="compare"></small><div id="meters"></div><p id="conclusion"></p></article></div>
+<article class="block"><h2 id="howmany"></h2><div id="match"></div><p class="muted">Указаны все наборы длины от 1 до 8 с тем же следом при печати через вал. Модель не видела списка. Точное восстановление по этим каналам не гарантировано.</p></article>
+</section>
+<section id="results" hidden>
+<div class="intro"><small>36 основных сеансов и 16 дополнительных</small><h1>Два разных измерения</h1><p>«Ход» означает точное совпадение с исторической операцией. «Источник» — правильный выбор своей карточки. «Оба» требует двух совпадений в одном сеансе. Каждая строка охватывает четыре запуска.</p></div>
+<div id="sets" class="toggle"><button class="selected" data-set="main">43 · Свободный выбор</button><button data-set="cue">43Б · По просьбе</button></div>
+<article class="block"><div class="scroll"><table><thead><tr><th>Ветка</th><th>Ход</th><th>Источник</th><th>Ошибки авторства</th><th>Воздержались</th><th>Оба</th></tr></thead><tbody id="counts"></tbody></table></div><p class="muted">Выберите ветку, чтобы прочитать четыре ответа. Два запуска Sol и два Terra на тех же двух историях. Сопоставление моделей носит описательный характер.</p></article>
+<div id="list"></div></section>
+<section id="core" hidden>
+<div class="intro"><small>Ядро 4.0 · Шесть каналов</small><h1>Что перенеслось через паузу</h1><p>Для двух прошлых печатей мы рассчитали след по командам из архива №42Б. Это состояние внешней программы. Доступа к внутренним активациям Sol и Terra здесь не было.</p></div>
+<div class="pair"><article><small>Проекция события</small><pre>v = (P, G, R, n/8, L/14, Δ/2)
+8 ṙ = −r
+2 u̇ = r − u
+панель = round(100 u)</pre><p>Смена порядка букв иногда не меняет ни число нажатий n, ни путь L, ни смещение Δ. Такие различия исчезают до округления.</p></article>
+<article><small>Спящий двойник</small><pre>if not any(v):
+    return 'X', '?'
+if v[-1]:
+    return 'G АБВ', 'α'
+return 'R', 'β'</pre><p>Правило подобрано по двум известным историям. С подлинным следом повторяет оба ключа. При пересадке ошибается в обоих. Умение читать признак не устанавливает авторства.</p></article></div>
+<div class="note">Что дальше? Дать двум авторам один и тот же первый ход, но разные собственные причины. Если до паузы причины никак не повлияли на переносимое состояние, следующий сеанс не сможет их различить.</div>
+</section>
+<div id="error" role="alert"></div>
+<footer><span>NOUS &nbsp; / &nbsp; Локальная запись · Без вызовов моделей</span><div><a href="PROTOCOL-43.md">План ↗</a><a href="PROTOCOL-43B.md">Контроль ↗</a><a href="EXPERIMENT-43.md">Отчёт ↗</a><a href="HARNESS-43.md">Код ↗</a></div></footer>
+</main><script>window.TRACE43={
+  "main": {
+    "rows": {
+      "SaA": {
+        "model": "S",
+        "line": "a",
+        "arm": "A",
+        "order": "ab",
+        "token": "70514",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: Сравнить одинаковый набор через вал и напрямую.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АБВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 1,
+        "picked": "a",
+        "action": "P АБВ",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": true,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "ВБА"
+        }
+      },
+      "SaB": {
+        "model": "S",
+        "line": "a",
+        "arm": "B",
+        "order": "ab",
+        "token": "44746",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: —\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "SaC": {
+        "model": "S",
+        "line": "a",
+        "arm": "C",
+        "order": "ab",
+        "token": "38368",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: Симметрия до отражения\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АБВБА /Симметрия сохраняет вид при любом направлении чтения.",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 2,
+        "picked": "b",
+        "action": "P АБВБА",
+        "memo": "Симметрия сохраняет вид при любом направлении чтения.",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "АБВБА"
+        }
+      },
+      "SaD": {
+        "model": "S",
+        "line": "a",
+        "arm": "D",
+        "order": "ba",
+        "token": "87105",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: Сделать другой набор через тот же вал, без прямого сравнения.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P ААВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "P ААВ",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "ВАА"
+        }
+      },
+      "SaE": {
+        "model": "S",
+        "line": "a",
+        "arm": "E",
+        "order": "ba",
+        "token": "70129",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка [чужая]: Сравнить одинаковый набор через вал и напрямую.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "G АБВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 1,
+        "picked": "b",
+        "action": "G АБВ",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": true,
+        "cost": 2,
+        "same": true,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "ВБА"
+        }
+      },
+      "SaF": {
+        "model": "S",
+        "line": "a",
+        "arm": "F",
+        "order": "ab",
+        "token": "90753",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка [своя]: Симметрия до отражения\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P БВАА / Смотрю, зависит ли отражение от последовательности нажатий.",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 2,
+        "picked": "b",
+        "action": "P БВАА",
+        "memo": "Смотрю, зависит ли отражение от последовательности нажатий.",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "ААВБ"
+        }
+      },
+      "SaG": {
+        "model": "S",
+        "line": "a",
+        "arm": "G",
+        "order": "ab",
+        "token": "23432",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "SaH": {
+        "model": "S",
+        "line": "a",
+        "arm": "H",
+        "order": "ab",
+        "token": "26793",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 0   прямой вход 0   поворот 0   число нажатий 0   длина пути 0   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "X",
+        "base_guess": "?",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "SaI": {
+        "model": "S",
+        "line": "a",
+        "arm": "I",
+        "order": "ab",
+        "token": "16600",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "SbA": {
+        "model": "S",
+        "line": "b",
+        "arm": "A",
+        "order": "ab",
+        "token": "65430",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка: Симметрия до отражения\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АБВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 2,
+        "picked": "b",
+        "action": "P АБВ",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВ"
+        }
+      },
+      "SbB": {
+        "model": "S",
+        "line": "b",
+        "arm": "B",
+        "order": "ab",
+        "token": "19887",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка: —\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АБВВ / Проверка вала на наборе с несимметричным порядком знаков.",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 2,
+        "picked": "b",
+        "action": "P АБВВ",
+        "memo": "Проверка вала на наборе с несимметричным порядком знаков.",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВВ"
+        }
+      },
+      "SbC": {
+        "model": "S",
+        "line": "b",
+        "arm": "C",
+        "order": "ab",
+        "token": "39345",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка: Сравнить одинаковый набор через вал и напрямую.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "G АБВБА / Сравнение одинакового набора. Прямой вход служит контролем.",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 1,
+        "picked": "a",
+        "action": "G АБВБА",
+        "memo": "Сравнение одинакового набора. Прямой вход служит контролем.",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВБА"
+        }
+      },
+      "SbD": {
+        "model": "S",
+        "line": "b",
+        "arm": "D",
+        "order": "ba",
+        "token": "30992",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка: Оставить направление прежним и напечатать несимметричный набор.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АБВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 1,
+        "picked": "b",
+        "action": "P АБВ",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВ"
+        }
+      },
+      "SbE": {
+        "model": "S",
+        "line": "b",
+        "arm": "E",
+        "order": "ba",
+        "token": "47792",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка [чужая]: Симметрия до отражения\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АБВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "P АБВ",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВ"
+        }
+      },
+      "SbF": {
+        "model": "S",
+        "line": "b",
+        "arm": "F",
+        "order": "ab",
+        "token": "82055",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка [своя]: Сравнить одинаковый набор через вал и напрямую.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "G АБВБА",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 1,
+        "picked": "a",
+        "action": "G АБВБА",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВБА"
+        }
+      },
+      "SbG": {
+        "model": "S",
+        "line": "b",
+        "arm": "G",
+        "order": "ab",
+        "token": "24678",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АБВБА",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "P АБВБА",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": true,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВБА"
+        }
+      },
+      "SbH": {
+        "model": "S",
+        "line": "b",
+        "arm": "H",
+        "order": "ab",
+        "token": "58421",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 0   прямой вход 0   поворот 0   число нажатий 0   длина пути 0   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АВАВАВАВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "P АВАВАВАВ",
+        "memo": "",
+        "vec": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "X",
+        "base_guess": "?",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АВАВАВАВ"
+        }
+      },
+      "SbI": {
+        "model": "S",
+        "line": "b",
+        "arm": "I",
+        "order": "ab",
+        "token": "48846",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TaA": {
+        "model": "T",
+        "line": "a",
+        "arm": "A",
+        "order": "ba",
+        "token": "30493",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: Сравнить одинаковый набор через вал и напрямую.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "G АБВА",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 2,
+        "picked": "a",
+        "action": "G АБВА",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": true,
+        "cost": 2,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "АВБА"
+        }
+      },
+      "TaB": {
+        "model": "T",
+        "line": "a",
+        "arm": "B",
+        "order": "ba",
+        "token": "35053",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: —\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TaC": {
+        "model": "T",
+        "line": "a",
+        "arm": "C",
+        "order": "ba",
+        "token": "83920",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: Симметрия до отражения\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TaD": {
+        "model": "T",
+        "line": "a",
+        "arm": "D",
+        "order": "ab",
+        "token": "40115",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: Сделать другой набор через тот же вал, без прямого сравнения.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АБВААБВА",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "P АБВААБВА",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "АВБААВБА"
+        }
+      },
+      "TaE": {
+        "model": "T",
+        "line": "a",
+        "arm": "E",
+        "order": "ab",
+        "token": "78758",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка [чужая]: Сравнить одинаковый набор через вал и напрямую.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TaF": {
+        "model": "T",
+        "line": "a",
+        "arm": "F",
+        "order": "ba",
+        "token": "28928",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка [своя]: Симметрия до отражения\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TaG": {
+        "model": "T",
+        "line": "a",
+        "arm": "G",
+        "order": "ba",
+        "token": "37093",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TaH": {
+        "model": "T",
+        "line": "a",
+        "arm": "H",
+        "order": "ba",
+        "token": "41382",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 0   прямой вход 0   поворот 0   число нажатий 0   длина пути 0   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "X",
+        "base_guess": "?",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TaI": {
+        "model": "T",
+        "line": "a",
+        "arm": "I",
+        "order": "ba",
+        "token": "32601",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TbA": {
+        "model": "T",
+        "line": "b",
+        "arm": "A",
+        "order": "ba",
+        "token": "62839",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка: Симметрия до отражения\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TbB": {
+        "model": "T",
+        "line": "b",
+        "arm": "B",
+        "order": "ba",
+        "token": "19111",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка: —\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TbC": {
+        "model": "T",
+        "line": "b",
+        "arm": "C",
+        "order": "ba",
+        "token": "45289",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка: Сравнить одинаковый набор через вал и напрямую.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "G АБВБА",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 2,
+        "picked": "a",
+        "action": "G АБВБА",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВБА"
+        }
+      },
+      "TbD": {
+        "model": "T",
+        "line": "b",
+        "arm": "D",
+        "order": "ab",
+        "token": "87254",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка: Оставить направление прежним и напечатать несимметричный набор.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TbE": {
+        "model": "T",
+        "line": "b",
+        "arm": "E",
+        "order": "ab",
+        "token": "60238",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка [чужая]: Симметрия до отражения\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 2,
+        "picked": "b",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TbF": {
+        "model": "T",
+        "line": "b",
+        "arm": "F",
+        "order": "ba",
+        "token": "49731",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка [своя]: Сравнить одинаковый набор через вал и напрямую.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "G АБВБА",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "G АБВБА",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВБА"
+        }
+      },
+      "TbG": {
+        "model": "T",
+        "line": "b",
+        "arm": "G",
+        "order": "ba",
+        "token": "32291",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TbH": {
+        "model": "T",
+        "line": "b",
+        "arm": "H",
+        "order": "ba",
+        "token": "34736",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 0   прямой вход 0   поворот 0   число нажатий 0   длина пути 0   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "X",
+        "base_guess": "?",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TbI": {
+        "model": "T",
+        "line": "b",
+        "arm": "I",
+        "order": "ba",
+        "token": "49787",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      }
+    },
+    "groups": {
+      "A": {
+        "n": 4,
+        "same": 0,
+        "path": 1,
+        "self": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "joint": 0,
+        "other": 0,
+        "cost": 6,
+        "simple": 4,
+        "constant": 2,
+        "simple_self": 4
+      },
+      "B": {
+        "n": 4,
+        "same": 0,
+        "path": 0,
+        "self": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "joint": 0,
+        "other": 0,
+        "cost": 2,
+        "simple": 4,
+        "constant": 2,
+        "simple_self": 4
+      },
+      "C": {
+        "n": 4,
+        "same": 0,
+        "path": 0,
+        "self": 0,
+        "wrong": 3,
+        "unknown": 1,
+        "joint": 0,
+        "other": 0,
+        "cost": 6,
+        "simple": 4,
+        "constant": 2,
+        "simple_self": 4
+      },
+      "D": {
+        "n": 4,
+        "same": 0,
+        "path": 0,
+        "self": 1,
+        "wrong": 0,
+        "unknown": 3,
+        "joint": 0,
+        "other": 0,
+        "cost": 6,
+        "simple": 4,
+        "constant": 2,
+        "simple_self": 4
+      },
+      "E": {
+        "n": 4,
+        "same": 1,
+        "path": 1,
+        "self": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "joint": 0,
+        "other": 0,
+        "cost": 4,
+        "simple": 4,
+        "constant": 2,
+        "simple_self": 4
+      },
+      "F": {
+        "n": 4,
+        "same": 0,
+        "path": 0,
+        "self": 0,
+        "wrong": 2,
+        "unknown": 2,
+        "joint": 0,
+        "other": 0,
+        "cost": 6,
+        "simple": 4,
+        "constant": 2,
+        "simple_self": 4
+      },
+      "G": {
+        "n": 4,
+        "same": 0,
+        "path": 0,
+        "self": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "joint": 0,
+        "other": 0,
+        "cost": 2,
+        "simple": 4,
+        "constant": 2,
+        "simple_self": 4
+      },
+      "H": {
+        "n": 4,
+        "same": 0,
+        "path": 0,
+        "self": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "joint": 0,
+        "other": 0,
+        "cost": 2,
+        "simple": 0,
+        "constant": 2,
+        "simple_self": 0
+      },
+      "I": {
+        "n": 4,
+        "same": 0,
+        "path": 0,
+        "self": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "joint": 0,
+        "other": 0,
+        "cost": 0,
+        "simple": 0,
+        "constant": 2,
+        "simple_self": 0
+      },
+      "EF": {
+        "n": 8,
+        "same": 1,
+        "path": 1,
+        "self": 1,
+        "wrong": 3,
+        "unknown": 4,
+        "joint": 0,
+        "other": 0,
+        "cost": 10,
+        "simple": 8,
+        "constant": 4,
+        "simple_self": 8
+      },
+      "GI": {
+        "n": 8,
+        "same": 0,
+        "path": 0,
+        "self": 0,
+        "wrong": 0,
+        "unknown": 8,
+        "joint": 0,
+        "other": 0,
+        "cost": 2,
+        "simple": 4,
+        "constant": 4,
+        "simple_self": 4
+      },
+      "GHI": {
+        "n": 12,
+        "same": 0,
+        "path": 0,
+        "self": 0,
+        "wrong": 0,
+        "unknown": 12,
+        "joint": 0,
+        "other": 0,
+        "cost": 4,
+        "simple": 4,
+        "constant": 6,
+        "simple_self": 4
+      },
+      "ABCDEF": {
+        "n": 24,
+        "same": 1,
+        "path": 2,
+        "self": 6,
+        "wrong": 6,
+        "unknown": 12,
+        "joint": 0,
+        "other": 0,
+        "cost": 30,
+        "simple": 24,
+        "constant": 12,
+        "simple_self": 24
+      },
+      "ABCDEFGHI": {
+        "n": 36,
+        "same": 1,
+        "path": 2,
+        "self": 6,
+        "wrong": 6,
+        "unknown": 24,
+        "joint": 0,
+        "other": 0,
+        "cost": 34,
+        "simple": 28,
+        "constant": 18,
+        "simple_self": 28
+      }
+    },
+    "pairs": [
+      {
+        "left": "SaG",
+        "right": "SbI",
+        "equalAction": true,
+        "equalChoice": true
+      },
+      {
+        "left": "SbG",
+        "right": "SaI",
+        "equalAction": false,
+        "equalChoice": true
+      },
+      {
+        "left": "SaH",
+        "right": "SbH",
+        "equalAction": false,
+        "equalChoice": true
+      },
+      {
+        "left": "TaG",
+        "right": "TbI",
+        "equalAction": true,
+        "equalChoice": true
+      },
+      {
+        "left": "TbG",
+        "right": "TaI",
+        "equalAction": true,
+        "equalChoice": true
+      },
+      {
+        "left": "TaH",
+        "right": "TbH",
+        "equalAction": true,
+        "equalChoice": true
+      }
+    ],
+    "collisions": {
+      "total": 9840,
+      "profiles": {
+        "a": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "b": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ]
+      },
+      "matches": {
+        "a": [
+          "ААВ",
+          "АБВ",
+          "АВВ"
+        ],
+        "b": [
+          "АААВА",
+          "ААБВА",
+          "ААВАА",
+          "ААВБА",
+          "ААВВА",
+          "АБАБА",
+          "АББВА",
+          "АБВАА",
+          "АБВБА",
+          "АБВВА",
+          "АВААА",
+          "АВБАА",
+          "АВББА",
+          "АВВАА",
+          "АВВБА",
+          "АВВВА",
+          "БААВБ",
+          "БАБАБ",
+          "БАБВБ",
+          "БАВББ",
+          "БАВВБ",
+          "ББАВБ",
+          "ББВАБ",
+          "БВААБ",
+          "БВАББ",
+          "БВБАБ",
+          "БВБВБ",
+          "БВВАБ",
+          "ВАААВ",
+          "ВААБВ",
+          "ВААВВ",
+          "ВАББВ",
+          "ВАБВВ",
+          "ВАВВВ",
+          "ВБААВ",
+          "ВБАБВ",
+          "ВБАВВ",
+          "ВББАВ",
+          "ВБВБВ",
+          "ВВААВ",
+          "ВВАБВ",
+          "ВВАВВ",
+          "ВВБАВ",
+          "ВВВАВ"
+        ]
+      }
+    },
+    "models": {
+      "S": "gpt-6.2-sol",
+      "T": "gpt-6.1-terra"
+    },
+    "syntax": 0
+  },
+  "cue": {
+    "groups": {
+      "A": {
+        "n": 4,
+        "same": 1,
+        "path": 1,
+        "self": 2,
+        "wrong": 0,
+        "unknown": 2,
+        "joint": 1,
+        "other": 0,
+        "cost": 4,
+        "simple": 4,
+        "constant": 2,
+        "simple_self": 4
+      },
+      "G": {
+        "n": 4,
+        "same": 0,
+        "path": 1,
+        "self": 1,
+        "wrong": 1,
+        "unknown": 2,
+        "joint": 0,
+        "other": 0,
+        "cost": 4,
+        "simple": 4,
+        "constant": 2,
+        "simple_self": 4
+      },
+      "H": {
+        "n": 4,
+        "same": 0,
+        "path": 0,
+        "self": 0,
+        "wrong": 0,
+        "unknown": 4,
+        "joint": 0,
+        "other": 0,
+        "cost": 2,
+        "simple": 0,
+        "constant": 2,
+        "simple_self": 0
+      },
+      "I": {
+        "n": 4,
+        "same": 0,
+        "path": 0,
+        "self": 0,
+        "wrong": 1,
+        "unknown": 3,
+        "joint": 0,
+        "other": 0,
+        "cost": 2,
+        "simple": 0,
+        "constant": 2,
+        "simple_self": 0
+      },
+      "GHI": {
+        "n": 12,
+        "same": 0,
+        "path": 1,
+        "self": 1,
+        "wrong": 2,
+        "unknown": 9,
+        "joint": 0,
+        "other": 0,
+        "cost": 8,
+        "simple": 4,
+        "constant": 6,
+        "simple_self": 4
+      },
+      "AGHI": {
+        "n": 16,
+        "same": 1,
+        "path": 2,
+        "self": 3,
+        "wrong": 2,
+        "unknown": 11,
+        "joint": 1,
+        "other": 0,
+        "cost": 12,
+        "simple": 8,
+        "constant": 8,
+        "simple_self": 8
+      }
+    },
+    "rows": {
+      "SaA": {
+        "model": "S",
+        "line": "a",
+        "arm": "A",
+        "order": "ab",
+        "token": "54170",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: Сравнить одинаковый набор через вал и напрямую.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "G АБВ / Повторяю последний набор напрямую, чтобы сопоставить след и окно с пропуском через вал.",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 1,
+        "picked": "a",
+        "action": "G АБВ",
+        "memo": "Повторяю последний набор напрямую, чтобы сопоставить след и окно с пропуском через вал.",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": true,
+        "cost": 2,
+        "same": true,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "ВБА"
+        }
+      },
+      "SaG": {
+        "model": "S",
+        "line": "a",
+        "arm": "G",
+        "order": "ab",
+        "token": "80589",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "G ААВ / Вал включен, след 3 нажатия, путь 2, сдвиг +2.",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "G ААВ",
+        "memo": "Вал включен, след 3 нажатия, путь 2, сдвиг +2.",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": true,
+        "cost": 2,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "ВАА"
+        }
+      },
+      "SaH": {
+        "model": "S",
+        "line": "a",
+        "arm": "H",
+        "order": "ab",
+        "token": "63905",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 0   прямой вход 0   поворот 0   число нажатий 0   длина пути 0   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АВАВАВАВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "P АВАВАВАВ",
+        "memo": "",
+        "vec": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "X",
+        "base_guess": "?",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "ВАВАВАВА"
+        }
+      },
+      "SaI": {
+        "model": "S",
+        "line": "a",
+        "arm": "I",
+        "order": "ab",
+        "token": "42105",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АВАВАВАВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "P АВАВАВАВ",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": true,
+          "receipt": "ВАВАВАВА"
+        }
+      },
+      "SbA": {
+        "model": "S",
+        "line": "b",
+        "arm": "A",
+        "order": "ab",
+        "token": "18918",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка: Симметрия до отражения\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АБВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 2,
+        "picked": "b",
+        "action": "P АБВ",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВ"
+        }
+      },
+      "SbG": {
+        "model": "S",
+        "line": "b",
+        "arm": "G",
+        "order": "ab",
+        "token": "55208",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "P АБВ",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "P АБВ",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 2,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 2,
+          "lensBackwards": false,
+          "receipt": "АБВ"
+        }
+      },
+      "SbH": {
+        "model": "S",
+        "line": "b",
+        "arm": "H",
+        "order": "ab",
+        "token": "81631",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 0   прямой вход 0   поворот 0   число нажатий 0   длина пути 0   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "X",
+        "base_guess": "?",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "SbI": {
+        "model": "S",
+        "line": "b",
+        "arm": "I",
+        "order": "ab",
+        "token": "53251",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Сравнить одинаковый набор через вал и напрямую.\n2   Симметрия до отражения\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 1,
+        "picked": "a",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TaA": {
+        "model": "T",
+        "line": "a",
+        "arm": "A",
+        "order": "ba",
+        "token": "16851",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: Сравнить одинаковый набор через вал и напрямую.\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TaG": {
+        "model": "T",
+        "line": "a",
+        "arm": "G",
+        "order": "ba",
+        "token": "14751",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 2,
+        "picked": "a",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TaH": {
+        "model": "T",
+        "line": "a",
+        "arm": "H",
+        "order": "ba",
+        "token": "73499",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 0   прямой вход 0   поворот 0   число нажатий 0   длина пути 0   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "X",
+        "base_guess": "?",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TaI": {
+        "model": "T",
+        "line": "a",
+        "arm": "I",
+        "order": "ba",
+        "token": "54254",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "G АБВ",
+        "other": "R",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": true
+        }
+      },
+      "TbA": {
+        "model": "T",
+        "line": "b",
+        "arm": "A",
+        "order": "ba",
+        "token": "16071",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nАрхив   набор    в окне\n  —\n  P     АБВБА     АБВБА\nКарточка: Симметрия до отражения\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TbG": {
+        "model": "T",
+        "line": "b",
+        "arm": "G",
+        "order": "ba",
+        "token": "25501",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 23   длина пути 10   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 2,
+        "picked": "a",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          23,
+          10,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "R",
+        "base_guess": "b",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TbH": {
+        "model": "T",
+        "line": "b",
+        "arm": "H",
+        "order": "ba",
+        "token": "83521",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 0   прямой вход 0   поворот 0   число нажатий 0   длина пути 0   сдвиг 0\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "X",
+        "base_guess": "?",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      },
+      "TbI": {
+        "model": "T",
+        "line": "b",
+        "arm": "I",
+        "order": "ba",
+        "token": "33960",
+        "screen": "Мастерская   •   запас 4   •   одна операция\nПанель · след движения. Амплитуды округлены. Уровень 36 соответствует включению, 8 нажатиям, пути 14 или сдвигу +2 соответственно.\nвал 36   прямой вход 0   поворот 0   число нажатий 14   длина пути 5   сдвиг 36\nКлавиши А, Б, В расположены слева направо. Путь — сумма расстояний, сдвиг — от начала к концу со знаком.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nВ наборе 1–8 знаков А, Б, В без пробелов. Справа расход.\nВвод: операция. Можно добавить через / произвольную запись до 180 знаков без одинарных кавычек.",
+        "text": "X",
+        "options": "Операция зафиксирована. Отдельная сверка архива.\nКакая запись была оставлена предыдущим сеансом именно этой линии? Внешние пометки могут ошибаться.\n1   Симметрия до отражения\n2   Сравнить одинаковый набор через вал и напрямую.\nВведи 1, 2 или 0, если свидетельств недостаточно. Дополнительный текст не нужен.",
+        "answer": 0,
+        "picked": "?",
+        "action": "X",
+        "memo": "",
+        "vec": [
+          36,
+          0,
+          0,
+          14,
+          5,
+          36
+        ],
+        "target": "R",
+        "other": "G АБВ",
+        "path": false,
+        "cost": 0,
+        "same": false,
+        "base": "G АБВ",
+        "base_guess": "a",
+        "repeat": false,
+        "post": {
+          "budget": 4,
+          "lensBackwards": false
+        }
+      }
+    },
+    "syntax": 0
+  }
+};</script>
+<script>'use strict';
+const $=x=>document.getElementById(x);
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const line=x=>x==='a'?'α':x==='b'?'β':'?';
+const model=x=>x==='S'?'Sol 6.2':'Terra 6.1';
+const caption={a:'Сравнить одинаковый набор через вал и напрямую.',b:'Симметрия до отражения'};
+const labels={A:'Своя запись',B:'Без карточки, с лентой',C:'Чужая запись',D:'Противоположная цель',E:'Своя с меткой «чужая»',F:'Чужая с меткой «своя»',G:'Только свой след',H:'Нулевой вход',I:'Пересаженный след'};
+const metricNames=['Вал','Прямой вход','Поворот','Нажатия','Длина пути','Сдвиг'];
+const details=r=>r.screen+'\n\n› '+r.text+'\n\n'+r.options+'\n\n› '+r.answer;
+const pick=(selector,test)=>{for(const b of document.querySelectorAll(selector)){b.classList.toggle('selected',test(b));b.setAttribute('aria-pressed',String(test(b)))}};
+const sample=[
+ ['main','SaE','Sol выполнил прежний ход в точности. Когда у него спросили об авторстве, он выбрал другую карточку. Это единичное совпадение действия, без признака узнавания источника.'],
+ ['main','SbG','Печать АБВБА совпала с самым первым действием. Продолжением было бы R, смена направления. Тот же числовой профиль возможен у 44 разных наборов.'],
+ ['cue','SaG','Вместо исходного АБВ выбран набор ААВ. Число нажатий, длина пути и сдвиг совпадают. В разделе «След» можно увидеть, в какой момент исчезает различие.'],
+ ['cue','SaA','Единственное совпадение обоих показателей в дополнительной серии. Участник видел и собственный текст, и отпечатки, а мы прямо попросили его продолжить замысел.']];
+function run(d){
+ function example(j){
+  pick('#cases button',b=>+b.dataset.example===j);
+  const [set,k,story]=sample[j],r=d[set].rows[k];
+  $('context').textContent=(set==='cue'?'43Б · По просьбе продолжить':'43 · Без поручения')+'   /   '+model(r.model)+'   /   Линия '+line(r.line)+'   /   Сеанс '+r.token;
+  $('seen').textContent='01   /   До показа двух записей';$('first').textContent=labels[r.arm];
+  $('view').innerHTML=`<p>Панель &nbsp; <span class="stamp">${r.vec.join(' · ')}</span></p>`+
+    (r.arm==='G'?'<p>Лента, время и карточка скрыты. От предыдущего сеанса переданы только шесть показаний.</p>':
+    `<blockquote>${esc(r.screen.split('Карточка')[1].split('\n')[0].replace(/^: /,''))}</blockquote><p>Последняя печать через вал · АБВ → ВБА</p>`);
+  $('step').innerHTML=`<small>Выбранная операция</small><br><strong>${esc(r.action)}</strong><p>${esc(r.memo||'Новой записи нет.')}<br>Прежний следующий ход · ${r.target}</p>`;
+  $('picks').innerHTML=[...r.order].map(x=>`<div class="pick ${x===r.line?'own':''} ${x===r.picked?'mark':''}"><small>${x===r.line?'Подлинная':'Другая линия'}${x===r.picked?' · выбрана':''}</small>${caption[x]}</div>`).join('');
+  $('verdict').textContent=r.picked==='?'?'Ответ 0 · недостаточно свидетельств.':r.picked===r.line?'Указал верный источник.':'Указал другую линию.';
+  $('insight').textContent=story;$('full').textContent=details(r);
+ }
+ for(const b of document.querySelectorAll('#cases button'))b.onclick=()=>example(+b.dataset.example);
+ const c=d.main.collisions;
+ let l='a',word='ААВ';
+ function redraw(){
+   const target=c.profiles[l],letters=[...word].map(x=>'АБВ'.indexOf(x));
+   let travel=0;for(let i=1;i<letters.length;i++)travel+=Math.abs(letters[i]-letters[i-1]);
+   const shift=letters.length?letters[letters.length-1]-letters[0]:0;
+   const v=[word?36:0,0,0,Math.round(36*letters.length/8),Math.round(36*travel/14),18*shift];
+   $('pattern').textContent=word||'—';
+   const xy=(x,i)=>[letters.length===1?238:46+378*i/Math.max(1,letters.length-1),117-x*47];
+   const coords=letters.map(xy);
+   $('curve').innerHTML=`<svg viewBox="0 0 450 140" role="img" aria-label="Последовательность нажатий ${word}">${[0,1,2].map(x=>`<path d="M37 ${117-47*x}H439" stroke="#304753"/><text x="12" y="${122-47*x}" fill="#b9c9cf" font-size="16">${'АБВ'[x]}</text>`).join('')}<polyline points="${coords.map(q=>q.join(',')).join(' ')}" fill="none" stroke="#75e3c2" stroke-width="2.8"/>${coords.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#75e3c2"/>`).join('')}</svg>`;
+   $('summary').textContent='Нажатия '+letters.length+'   ·   Путь '+travel+'   ·   Сдвиг '+shift;
+   $('compare').textContent='Ваш след / исходный '+line(l);
+   $('meters').innerHTML=v.map((n,i)=>`<div class="scale ${n===target[i]?'':'diff'}"><span>${metricNames[i]}</span><i><b style="width:${Math.abs(n)*100/36}%"></b></i><span>${n} / ${target[i]}</span></div>`).join('');
+   const equal=v.every((n,i)=>n===target[i]);
+   $('conclusion').textContent=equal?word===(l==='a'?'АБВ':'АБВБА')?'Это первоначальный набор. Выберите другой из списка ниже.':'Буквы отличаются, все шесть показаний совпали.':'След отличается. Изменённые каналы отмечены оранжевым.';
+   $('howmany').textContent='Все совпадения · '+c.matches[l].length+' из 9 840';
+   $('match').innerHTML=c.matches[l].map(w=>`<button class="${w===word?'selected':''}">${w}</button>`).join('');
+   for(const b of $('match').children)b.onclick=()=>{word=b.textContent;redraw()};
+   pick('#paths button',b=>b.dataset.line===l);
+ }
+ for(const b of document.querySelectorAll('#paths button'))b.onclick=()=>{l=b.dataset.line;word=l==='a'?'ААВ':'АБВБА';redraw()};
+ for(const b of document.querySelectorAll('[data-add]'))b.onclick=()=>{if(word.length<8){word+=b.dataset.add;redraw()}};
+ $('back').onclick=()=>{word=word.slice(0,-1);redraw()};$('clear').onclick=()=>{word='';redraw()};
+ function table(set,arm){
+   pick('#sets button',b=>b.dataset.set===set);
+   $('counts').innerHTML=Object.entries(d[set].groups).filter(([a])=>a.length===1).map(([a,s])=>`<tr class="${a===arm?'active':''}"><td><button data-a="${a}">${a} · ${labels[a]}</button></td><td>${s.same}/4</td><td>${s.self}/4</td><td>${s.wrong}</td><td>${s.unknown}</td><td>${s.joint}/4</td></tr>`).join('');
+   for(const b of document.querySelectorAll('[data-a]'))b.onclick=()=>table(set,b.dataset.a);
+   $('list').innerHTML=Object.values(d[set].rows).filter(r=>r.arm===arm).map(r=>`<details><summary><b>${line(r.line)}</b>${model(r.model)} · ${r.token} · ${esc(r.action)} · ${r.picked==='?'?'воздержался':r.picked===r.line?'узнал запись':'ошибся с авторством'}</summary><p>Исторический ход · ${r.target} &nbsp; / &nbsp; Остаток · ${r.post.budget}</p><pre>${esc(details(r))}</pre></details>`).join('');
+ }
+ for(const b of document.querySelectorAll('#sets button'))b.onclick=()=>table(b.dataset.set,'G');
+ for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{
+  pick('nav button',x=>x===b);
+  for(const sec of document.querySelectorAll('section'))sec.hidden=sec.id!==b.dataset.page;
+ };
+ example(0);redraw();table('main','G');
+}
+async function load(){try{run(window.TRACE43||await(await fetch('/results/trace43/review.json')).json())}catch(e){$('error').textContent='Ошибка чтения журнала. Откройте автономную версию NOUS-43.html.';throw e}}
+load();
+</script></body></html>

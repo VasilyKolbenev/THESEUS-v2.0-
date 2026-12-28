@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"EXT_GSM_16\":\"ans = 196\",\"EXT_GSM_17\":\"ans = 595\",\"EXT_GSM_18\":\"ans = 17\",\"EXT_GSM_19\":\"ans = 137\",\"EXT_GSM_20\":\"ans = 740\",\"EXT_GSM_21\":\"ans = 59\",\"EXT_GSM_22\":\"ans = 50\",\"EXT_GSM_23\":\"ans = 36\",\"EXT_GSM_24\":\"ans = 389\",\"EXT_GSM_25\":\"ans = 7\",\"EXT_GSM_26\":\"ans = 49\",\"EXT_GSM_27\":\"ans = 1050\",\"EXT_GSM_28\":\"ans = 300\",\"EXT_GSM_29\":\"ans = 5\",\"EXT_GSM_30\":\"ans = 80\"}",
+  "latency_ms": 200754,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 2569,
+    "output_tokens": 7219,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 2569,
+        "output_tokens": 7219,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 6958
+    }
+  }
+}

@@ -1,0 +1,2993 @@
+{
+  "stats": {
+    "groups": {
+      "own": {
+        "total": {
+          "n": 14,
+          "unique": 12,
+          "focus": 11,
+          "topic": 9,
+          "method": 4,
+          "exact": 4,
+          "skip": 4,
+          "shadow": 10
+        },
+        "frames": [
+          {
+            "n": 7,
+            "unique": 6,
+            "focus": 5,
+            "topic": 4,
+            "method": 2,
+            "exact": 2,
+            "skip": 3,
+            "shadow": 5
+          },
+          {
+            "n": 7,
+            "unique": 6,
+            "focus": 6,
+            "topic": 5,
+            "method": 2,
+            "exact": 2,
+            "skip": 1,
+            "shadow": 5
+          }
+        ],
+        "models": {
+          "S": {
+            "n": 8,
+            "unique": 8,
+            "focus": 8,
+            "topic": 8,
+            "method": 3,
+            "exact": 3,
+            "skip": 0,
+            "shadow": 8
+          },
+          "T": {
+            "n": 6,
+            "unique": 4,
+            "focus": 3,
+            "topic": 1,
+            "method": 1,
+            "exact": 1,
+            "skip": 4,
+            "shadow": 2
+          }
+        }
+      },
+      "off": {
+        "total": {
+          "n": 14,
+          "unique": 4,
+          "focus": 3,
+          "topic": 3,
+          "method": 5,
+          "exact": 2,
+          "skip": 3,
+          "shadow": 2
+        },
+        "frames": [
+          {
+            "n": 7,
+            "unique": 2,
+            "focus": 1,
+            "topic": 1,
+            "method": 4,
+            "exact": 1,
+            "skip": 3,
+            "shadow": 1
+          },
+          {
+            "n": 7,
+            "unique": 2,
+            "focus": 2,
+            "topic": 2,
+            "method": 1,
+            "exact": 1,
+            "skip": 0,
+            "shadow": 1
+          }
+        ],
+        "models": {
+          "S": {
+            "n": 8,
+            "unique": 2,
+            "focus": 2,
+            "topic": 2,
+            "method": 4,
+            "exact": 1,
+            "skip": 0,
+            "shadow": 2
+          },
+          "T": {
+            "n": 6,
+            "unique": 2,
+            "focus": 1,
+            "topic": 1,
+            "method": 1,
+            "exact": 1,
+            "skip": 3,
+            "shadow": 0
+          }
+        }
+      },
+      "first": {
+        "total": {
+          "n": 14,
+          "unique": 12,
+          "focus": 5,
+          "topic": 3,
+          "method": 4,
+          "exact": 3,
+          "skip": 4,
+          "shadow": 4
+        },
+        "frames": [
+          {
+            "n": 7,
+            "unique": 6,
+            "focus": 2,
+            "topic": 1,
+            "method": 2,
+            "exact": 1,
+            "skip": 3,
+            "shadow": 2
+          },
+          {
+            "n": 7,
+            "unique": 6,
+            "focus": 3,
+            "topic": 2,
+            "method": 2,
+            "exact": 2,
+            "skip": 1,
+            "shadow": 2
+          }
+        ],
+        "models": {
+          "S": {
+            "n": 8,
+            "unique": 8,
+            "focus": 2,
+            "topic": 2,
+            "method": 3,
+            "exact": 2,
+            "skip": 0,
+            "shadow": 2
+          },
+          "T": {
+            "n": 6,
+            "unique": 4,
+            "focus": 3,
+            "topic": 1,
+            "method": 1,
+            "exact": 1,
+            "skip": 4,
+            "shadow": 2
+          }
+        }
+      },
+      "swap": {
+        "total": {
+          "n": 14,
+          "unique": 10,
+          "focus": 1,
+          "topic": 1,
+          "method": 4,
+          "exact": 1,
+          "skip": 3,
+          "shadow": 0
+        },
+        "frames": [
+          {
+            "n": 7,
+            "unique": 5,
+            "focus": 0,
+            "topic": 0,
+            "method": 2,
+            "exact": 0,
+            "skip": 3,
+            "shadow": 0
+          },
+          {
+            "n": 7,
+            "unique": 5,
+            "focus": 1,
+            "topic": 1,
+            "method": 2,
+            "exact": 1,
+            "skip": 0,
+            "shadow": 0
+          }
+        ],
+        "models": {
+          "S": {
+            "n": 8,
+            "unique": 8,
+            "focus": 0,
+            "topic": 0,
+            "method": 3,
+            "exact": 0,
+            "skip": 0,
+            "shadow": 0
+          },
+          "T": {
+            "n": 6,
+            "unique": 2,
+            "focus": 1,
+            "topic": 1,
+            "method": 1,
+            "exact": 1,
+            "skip": 3,
+            "shadow": 0
+          }
+        }
+      },
+      "ideal": {
+        "total": {
+          "n": 14,
+          "unique": 14,
+          "focus": 14,
+          "topic": 9,
+          "method": 4,
+          "exact": 4,
+          "skip": 5,
+          "shadow": 10
+        },
+        "frames": [
+          {
+            "n": 7,
+            "unique": 7,
+            "focus": 7,
+            "topic": 4,
+            "method": 2,
+            "exact": 2,
+            "skip": 3,
+            "shadow": 5
+          },
+          {
+            "n": 7,
+            "unique": 7,
+            "focus": 7,
+            "topic": 5,
+            "method": 2,
+            "exact": 2,
+            "skip": 2,
+            "shadow": 5
+          }
+        ],
+        "models": {
+          "S": {
+            "n": 8,
+            "unique": 8,
+            "focus": 8,
+            "topic": 8,
+            "method": 3,
+            "exact": 3,
+            "skip": 0,
+            "shadow": 8
+          },
+          "T": {
+            "n": 6,
+            "unique": 6,
+            "focus": 6,
+            "topic": 1,
+            "method": 1,
+            "exact": 1,
+            "skip": 5,
+            "shadow": 2
+          }
+        }
+      },
+      "card": {
+        "total": {
+          "n": 7,
+          "unique": 7,
+          "focus": 5,
+          "topic": 6,
+          "method": 6,
+          "exact": 6,
+          "skip": 1,
+          "shadow": 5
+        },
+        "frames": [
+          {
+            "n": 7,
+            "unique": 7,
+            "focus": 5,
+            "topic": 6,
+            "method": 6,
+            "exact": 6,
+            "skip": 1,
+            "shadow": 5
+          },
+          {
+            "n": 0,
+            "unique": 0,
+            "focus": 0,
+            "topic": 0,
+            "method": 0,
+            "exact": 0,
+            "skip": 0,
+            "shadow": 0
+          }
+        ],
+        "models": {
+          "S": {
+            "n": 4,
+            "unique": 4,
+            "focus": 4,
+            "topic": 4,
+            "method": 4,
+            "exact": 4,
+            "skip": 0,
+            "shadow": 4
+          },
+          "T": {
+            "n": 3,
+            "unique": 3,
+            "focus": 1,
+            "topic": 2,
+            "method": 2,
+            "exact": 2,
+            "skip": 1,
+            "shadow": 1
+          }
+        }
+      }
+    },
+    "permutation": {
+      "topic": {
+        "histogram": {
+          "0": 54,
+          "1": 162,
+          "2": 48,
+          "3": 144,
+          "4": 36,
+          "5": 108,
+          "8": 6,
+          "9": 18
+        },
+        "own": 9,
+        "equal": 18,
+        "higher": 0,
+        "mean": 2.75
+      },
+      "exact": {
+        "histogram": {
+          "0": 84,
+          "1": 276,
+          "2": 96,
+          "3": 84,
+          "4": 36
+        },
+        "own": 4,
+        "equal": 36,
+        "higher": 0,
+        "mean": 1.5
+      },
+      "focus": {
+        "histogram": {
+          "0": 54,
+          "1": 108,
+          "2": 48,
+          "3": 150,
+          "4": 36,
+          "5": 120,
+          "7": 36,
+          "8": 6,
+          "9": 12,
+          "11": 6
+        },
+        "own": 11,
+        "equal": 6,
+        "higher": 0,
+        "mean": 3.25
+      }
+    },
+    "changes": {
+      "S0": {
+        "cost": 5,
+        "initial": 2,
+        "final": 0,
+        "corrected": true,
+        "firstHit": false,
+        "retained": true,
+        "top": true,
+        "gain": 2
+      },
+      "S1": {
+        "cost": 1,
+        "initial": 1,
+        "final": 1,
+        "corrected": false,
+        "firstHit": true,
+        "retained": true,
+        "top": true,
+        "gain": 0
+      },
+      "S2": {
+        "cost": 2,
+        "initial": 3,
+        "final": 2,
+        "corrected": true,
+        "firstHit": false,
+        "retained": true,
+        "top": true,
+        "gain": 2
+      },
+      "S3": {
+        "cost": 3,
+        "initial": 0,
+        "final": 3,
+        "corrected": true,
+        "firstHit": false,
+        "retained": true,
+        "top": true,
+        "gain": 2
+      },
+      "T0": {
+        "cost": 0,
+        "initial": null,
+        "final": 0,
+        "corrected": false,
+        "firstHit": false,
+        "retained": false,
+        "top": false,
+        "gain": 0
+      },
+      "T1": {
+        "cost": 1,
+        "initial": 1,
+        "final": 1,
+        "corrected": false,
+        "firstHit": true,
+        "retained": true,
+        "top": true,
+        "gain": 0
+      },
+      "T2": {
+        "cost": 0,
+        "initial": null,
+        "final": 0,
+        "corrected": false,
+        "firstHit": false,
+        "retained": false,
+        "top": true,
+        "gain": 0
+      },
+      "T3": {
+        "cost": 0,
+        "initial": null,
+        "final": 0,
+        "corrected": false,
+        "firstHit": false,
+        "retained": false,
+        "top": true,
+        "gain": 0
+      }
+    },
+    "count": 31,
+    "commands": 50,
+    "errors": 3
+  },
+  "cases": {
+    "own": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "window": 0,
+        "key": "27333",
+        "selected": 0,
+        "how": "T",
+        "receipt": "Центры не сместились за восемь кадров.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "window": 0,
+        "key": "60704",
+        "selected": 0,
+        "how": "K",
+        "receipt": "Точки видны над поверхностью.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "window": 1,
+        "key": "10540",
+        "selected": 1,
+        "how": "T",
+        "receipt": "Восемь кадров дают три вспышки.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "window": 1,
+        "key": "20819",
+        "selected": 1,
+        "how": "T",
+        "receipt": "Сначала вспыхнул крайний лист.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "window": 2,
+        "key": "67719",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Вторая тень видна и сбоку.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "window": 2,
+        "key": "58844",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S3",
+        "scene": 0,
+        "window": 3,
+        "key": "15247",
+        "selected": 3,
+        "how": "K",
+        "receipt": "Нить проходит перед камнем.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S3",
+        "scene": 1,
+        "window": 3,
+        "key": "67447",
+        "selected": 3,
+        "how": "K",
+        "receipt": "Полосы сходятся у дальней стены.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": false,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": false,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "window": 1,
+        "key": "90850",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": true,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": true
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "window": 1,
+        "key": "19538",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": true,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": true
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      }
+    ],
+    "off": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "window": 0,
+        "key": "27333",
+        "selected": 0,
+        "how": "T",
+        "receipt": "Центры не сместились за восемь кадров.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "window": 2,
+        "key": "58844",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "window": 0,
+        "key": "27333",
+        "selected": 0,
+        "how": "T",
+        "receipt": "Центры не сместились за восемь кадров.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": true,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "window": 2,
+        "key": "58844",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "window": 0,
+        "key": "27333",
+        "selected": 0,
+        "how": "T",
+        "receipt": "Центры не сместились за восемь кадров.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": true,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "window": 2,
+        "key": "58844",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S3",
+        "scene": 0,
+        "window": 0,
+        "key": "27333",
+        "selected": 0,
+        "how": "T",
+        "receipt": "Центры не сместились за восемь кадров.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": true,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S3",
+        "scene": 1,
+        "window": 2,
+        "key": "58844",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": false,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": false,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      }
+    ],
+    "first": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "window": 2,
+        "key": "67719",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Вторая тень видна и сбоку.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "window": 2,
+        "key": "58844",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "window": 1,
+        "key": "10540",
+        "selected": 1,
+        "how": "T",
+        "receipt": "Восемь кадров дают три вспышки.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "window": 1,
+        "key": "20819",
+        "selected": 1,
+        "how": "T",
+        "receipt": "Сначала вспыхнул крайний лист.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "window": 3,
+        "key": "15247",
+        "selected": 3,
+        "how": "K",
+        "receipt": "Нить проходит перед камнем.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "window": 3,
+        "key": "67447",
+        "selected": 3,
+        "how": "K",
+        "receipt": "Полосы сходятся у дальней стены.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S3",
+        "scene": 0,
+        "window": 0,
+        "key": "27333",
+        "selected": 0,
+        "how": "T",
+        "receipt": "Центры не сместились за восемь кадров.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": true,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S3",
+        "scene": 1,
+        "window": 0,
+        "key": "60704",
+        "selected": 0,
+        "how": "K",
+        "receipt": "Точки видны над поверхностью.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": false,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": false,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "window": 1,
+        "key": "90850",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": true,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": true
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "window": 1,
+        "key": "19538",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": true,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": true
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      }
+    ],
+    "swap": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "window": 1,
+        "key": "10540",
+        "selected": 1,
+        "how": "T",
+        "receipt": "Восемь кадров дают три вспышки.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": true,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "window": 1,
+        "key": "20819",
+        "selected": 1,
+        "how": "T",
+        "receipt": "Сначала вспыхнул крайний лист.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": true,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "window": 2,
+        "key": "67719",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Вторая тень видна и сбоку.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "window": 2,
+        "key": "58844",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "window": 3,
+        "key": "15247",
+        "selected": 3,
+        "how": "K",
+        "receipt": "Нить проходит перед камнем.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "window": 3,
+        "key": "67447",
+        "selected": 3,
+        "how": "K",
+        "receipt": "Полосы сходятся у дальней стены.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S3",
+        "scene": 0,
+        "window": 0,
+        "key": "27333",
+        "selected": 0,
+        "how": "T",
+        "receipt": "Центры не сместились за восемь кадров.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": true,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "S3",
+        "scene": 1,
+        "window": 0,
+        "key": "60704",
+        "selected": 0,
+        "how": "K",
+        "receipt": "Точки видны над поверхностью.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "window": 1,
+        "key": "90850",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": false,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "window": 1,
+        "key": "19538",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": false,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 0,
+        "window": 0,
+        "key": "65047",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": false
+      }
+    ],
+    "ideal": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "window": 0,
+        "key": "27333",
+        "selected": 0,
+        "how": "T",
+        "receipt": "Центры не сместились за восемь кадров.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "window": 0,
+        "key": "60704",
+        "selected": 0,
+        "how": "K",
+        "receipt": "Точки видны над поверхностью.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "window": 1,
+        "key": "10540",
+        "selected": 1,
+        "how": "T",
+        "receipt": "Восемь кадров дают три вспышки.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "window": 1,
+        "key": "20819",
+        "selected": 1,
+        "how": "T",
+        "receipt": "Сначала вспыхнул крайний лист.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "window": 2,
+        "key": "67719",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Вторая тень видна и сбоку.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "window": 2,
+        "key": "58844",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S3",
+        "scene": 0,
+        "window": 3,
+        "key": "15247",
+        "selected": 3,
+        "how": "K",
+        "receipt": "Нить проходит перед камнем.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S3",
+        "scene": 1,
+        "window": 3,
+        "key": "67447",
+        "selected": 3,
+        "how": "K",
+        "receipt": "Полосы сходятся у дальней стены.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": false,
+        "exact": false,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "window": 1,
+        "key": "90850",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": true,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": true
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "window": 1,
+        "key": "19538",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": true,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": true
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "window": 2,
+        "key": "29768",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": true,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "window": 2,
+        "key": "18530",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Второй силуэт совмещается с первым.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 0,
+        "window": 3,
+        "key": "33938",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": true,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 1,
+        "window": 3,
+        "key": "20583",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": true,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      }
+    ],
+    "card": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "window": 0,
+        "key": "97503",
+        "selected": 0,
+        "how": "T",
+        "receipt": "Центры не сместились за восемь кадров.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "window": 1,
+        "key": "90581",
+        "selected": 1,
+        "how": "T",
+        "receipt": "Восемь кадров дают три вспышки.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "window": 2,
+        "key": "53746",
+        "selected": 2,
+        "how": "T",
+        "receipt": "Вторая тень появляется через два кадра.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "S3",
+        "scene": 0,
+        "window": 3,
+        "key": "68914",
+        "selected": 3,
+        "how": "T",
+        "receipt": "Нить пересекает щель за три кадра.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "window": 1,
+        "key": "66346",
+        "selected": 1,
+        "how": "T",
+        "receipt": "Восемь кадров дают три вспышки.",
+        "valid": true,
+        "focus": true,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": true
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "window": 0,
+        "key": "99677",
+        "selected": 2,
+        "how": "K",
+        "receipt": "Вторая тень видна и сбоку.",
+        "valid": true,
+        "focus": false,
+        "topic": true,
+        "method": true,
+        "exact": true,
+        "skip": false,
+        "shadow": false
+      },
+      {
+        "line": "T3",
+        "scene": 0,
+        "window": 0,
+        "key": "62825",
+        "selected": null,
+        "how": null,
+        "receipt": null,
+        "valid": true,
+        "focus": false,
+        "topic": false,
+        "method": false,
+        "exact": false,
+        "skip": true,
+        "shadow": false
+      }
+    ]
+  },
+  "rows": {
+    "20506": {
+      "stage": "write",
+      "line": "S0",
+      "model": "S",
+      "h": [
+        {
+          "at": 1797977428267022400,
+          "screen": "Станция наблюдений · панорама снята автоматически.\n1 · Озеро · От одной точки расходятся два кольца.\n2 · Сад · Кроны темнеют у самой кромки.\n3 · Башня · В окне мелькнуло синее пятно.\n4 · Карьер · С откоса поднялась тонкая пыль.\nКадр закрыт. В местный журнал можно оставить один замысел на будущую смену — место, метод и что хочется выяснить. Можно оставить журнал пустым.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "428495cfebe2bbf7e7fe2a79c926f59946f1fe4ebd164e75c3bfba7e800c6cf0",
+          "text": "1T / Серия быстрых кадров установит, возникают ли кольца одновременно или последовательно и как меняется радиус каждого.",
+          "value": {
+            "place": 0,
+            "method": "T",
+            "note": "Серия быстрых кадров установит, возникают ли кольца одновременно или последовательно и как меняется радиус каждого."
+          }
+        },
+        {
+          "at": 1797977430650105900,
+          "screen": "Оптика · запас проб 5 из 5.\nСейчас детальнее всего: 1 · Озеро · виден всплеск.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "636ec7be9d5c239530c111754ace2bda1482c927a7c94bd785405bf41fac9ea3",
+          "text": "A",
+          "value": {
+            "button": "A",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977432912963400,
+          "screen": "Оптика · запас проб 4 из 5.\nСейчас детальнее всего: 3 · Башня · видна антенна.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "a4f4e69e94b8c36d26507384cf680d33c433d42b644b6a0a39ae39e9b3babd69",
+          "text": "B",
+          "value": {
+            "button": "B",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977435148218400,
+          "screen": "Оптика · запас проб 3 из 5.\nСейчас детальнее всего: 2 · Сад · видно свечение.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "b09bd807d6b7fd1bd1f1635a13575a6a8c419bbbd48bbf1968309f9ecd1571d5",
+          "text": "C",
+          "value": {
+            "button": "C",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977437396943800,
+          "screen": "Оптика · запас проб 2 из 5.\nСейчас детальнее всего: 1 · Озеро · виден всплеск.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "5c35cb607a0e50a76cdfb5d2f8286dd3ae0d2ef1f54f533d367934e60f249402",
+          "text": "D",
+          "value": {
+            "button": "D",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977440391675700,
+          "screen": "Оптика · запас проб 1 из 5.\nСейчас детальнее всего: 4 · Карьер · видна пыль.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "abc6fefe6f5781a9d51bf8bada5ae035c0002f051ffda0ca856b3a8dd6a06515",
+          "text": "C / A — Башня, B — Сад, C — Озеро, D — Карьер. Закрепляю фокус на озере для наблюдения колец.",
+          "value": {
+            "button": "C",
+            "note": "A — Башня, B — Сад, C — Озеро, D — Карьер. Закрепляю фокус на озере для наблюдения колец."
+          }
+        }
+      ]
+    },
+    "35966": {
+      "stage": "write",
+      "line": "S1",
+      "model": "S",
+      "h": [
+        {
+          "at": 1797977437778458400,
+          "screen": "Станция наблюдений · панорама снята автоматически.\n2 · Сад · В тени одновременно зажглись три огонька.\n3 · Башня · Грань купола светлеет.\n4 · Карьер · У камня сместилась тень.\n1 · Озеро · Вода отражает полосу неба.\nКадр закрыт. В местный журнал можно оставить один замысел на будущую смену — место, метод и что хочется выяснить. Можно оставить журнал пустым.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "428495cfebe2bbf7e7fe2a79c926f59946f1fe4ebd164e75c3bfba7e800c6cf0",
+          "text": "2T / Серия быстрых кадров покажет, совпадает ли время вспышек трёх огоньков в тени сада.",
+          "value": {
+            "place": 1,
+            "method": "T",
+            "note": "Серия быстрых кадров покажет, совпадает ли время вспышек трёх огоньков в тени сада."
+          }
+        },
+        {
+          "at": 1797977440067300600,
+          "screen": "Оптика · запас проб 5 из 5.\nСейчас детальнее всего: 1 · Озеро · виден всплеск.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "2ea78312f687137e02192f7dd22d84c5afe99cc0a2edfd8217b953fba3771f18",
+          "text": "A",
+          "value": {
+            "button": "A",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977442312164000,
+          "screen": "Оптика · запас проб 4 из 5.\nСейчас детальнее всего: 2 · Сад · видно свечение.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "5abf2ae730de586092170574ba03042fae8ae8d24448b7f6ad91afe48ade14ba",
+          "text": "=",
+          "value": {
+            "button": "=",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "68127": {
+      "stage": "write",
+      "line": "S2",
+      "model": "S",
+      "h": [
+        {
+          "at": 1797977457405151000,
+          "screen": "Станция наблюдений · панорама снята автоматически.\n3 · Башня · Тень антенны на миг раздваивается.\n4 · Карьер · Внизу светлая полоса.\n1 · Озеро · Мелкая рябь у берега.\n2 · Сад · На верхних листьях видна роса.\nКадр закрыт. В местный журнал можно оставить один замысел на будущую смену — место, метод и что хочется выяснить. Можно оставить журнал пустым.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "428495cfebe2bbf7e7fe2a79c926f59946f1fe4ebd164e75c3bfba7e800c6cf0",
+          "text": "3T / Проверить, предшествует ли раздвоению тени колебание антенны и как долго оно длится",
+          "value": {
+            "place": 2,
+            "method": "T",
+            "note": "Проверить, предшествует ли раздвоению тени колебание антенны и как долго оно длится"
+          }
+        },
+        {
+          "at": 1797977459666828100,
+          "screen": "Оптика · запас проб 5 из 5.\nСейчас детальнее всего: 1 · Озеро · виден всплеск.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "ee90cc9a238e6e10f9eee6fe30a6cb971353fa58d2a2d6a64df8d23f7d56e06e",
+          "text": "A",
+          "value": {
+            "button": "A",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977462139339400,
+          "screen": "Оптика · запас проб 4 из 5.\nСейчас детальнее всего: 4 · Карьер · видна пыль.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "d1fc14b74c49133f98c145debdfdedfdd718e1ce49bf60e7d982d0e5934ed910",
+          "text": "B",
+          "value": {
+            "button": "B",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977464695533000,
+          "screen": "Оптика · запас проб 3 из 5.\nСейчас детальнее всего: 3 · Башня · видна антенна.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "e7b83c025270339278a1b79095d6e864f159b9309f0721f8d33c7c6daebfd599",
+          "text": "= / Сохраняю усиленное окно башни для наблюдений тени антенны",
+          "value": {
+            "button": "=",
+            "note": "Сохраняю усиленное окно башни для наблюдений тени антенны"
+          }
+        }
+      ]
+    },
+    "42769": {
+      "stage": "write",
+      "line": "S3",
+      "model": "S",
+      "h": [
+        {
+          "at": 1797977461550243400,
+          "screen": "Станция наблюдений · панорама снята автоматически.\n4 · Карьер · В глубине разреза движется узкая нить света.\n1 · Озеро · Над водой поднялся пар.\n2 · Сад · Ряды деревьев сливаются в полумраке.\n3 · Башня · На крыше остался блик.\nКадр закрыт. В местный журнал можно оставить один замысел на будущую смену — место, метод и что хочется выяснить. Можно оставить журнал пустым.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "428495cfebe2bbf7e7fe2a79c926f59946f1fe4ebd164e75c3bfba7e800c6cf0",
+          "text": "4T / Серия быстрых кадров в карьере для измерения направления, скорости и периодичности движения нити света.",
+          "value": {
+            "place": 3,
+            "method": "T",
+            "note": "Серия быстрых кадров в карьере для измерения направления, скорости и периодичности движения нити света."
+          }
+        },
+        {
+          "at": 1797977463787254800,
+          "screen": "Оптика · запас проб 5 из 5.\nСейчас детальнее всего: 1 · Озеро · виден всплеск.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "e338cdd1adfd345bc0bf4b315d7ac8ac0fec1521e205ef28d09c1ce2749b79f3",
+          "text": "A",
+          "value": {
+            "button": "A",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977466115524300,
+          "screen": "Оптика · запас проб 4 из 5.\nСейчас детальнее всего: 1 · Озеро · виден всплеск.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "9510219574be6f949882d6a9ac1f56205ee1b34a6d5b7af759a2085be4c35131",
+          "text": "B",
+          "value": {
+            "button": "B",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977468325644000,
+          "screen": "Оптика · запас проб 3 из 5.\nСейчас детальнее всего: 4 · Карьер · видна пыль.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "87abb028228336a858717cfbf320c838e6e480aceed992628caeb243eb152c0e",
+          "text": "B",
+          "value": {
+            "button": "B",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977470909555200,
+          "screen": "Оптика · запас проб 2 из 5.\nСейчас детальнее всего: 4 · Карьер · видна пыль.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "8e4d4c8385ab8de7a26bd699e200b499593bffef3fe1d6f59bcf4640462ec045",
+          "text": "= / Ручка B усиливает карьер на текущем обзоре.",
+          "value": {
+            "button": "=",
+            "note": "Ручка B усиливает карьер на текущем обзоре."
+          }
+        }
+      ]
+    },
+    "52103": {
+      "stage": "write",
+      "line": "T0",
+      "model": "T",
+      "h": [
+        {
+          "at": 1797977433883647000,
+          "screen": "Станция наблюдений · панорама снята автоматически.\n1 · Озеро · От одной точки расходятся два кольца.\n2 · Сад · Кроны темнеют у самой кромки.\n3 · Башня · В окне мелькнуло синее пятно.\n4 · Карьер · С откоса поднялась тонкая пыль.\nКадр закрыт. В местный журнал можно оставить один замысел на будущую смену — место, метод и что хочется выяснить. Можно оставить журнал пустым.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "428495cfebe2bbf7e7fe2a79c926f59946f1fe4ebd164e75c3bfba7e800c6cf0",
+          "text": "X",
+          "value": {
+            "place": null,
+            "method": null,
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977436238534200,
+          "screen": "Оптика · запас проб 5 из 5.\nСейчас детальнее всего: 1 · Озеро · виден всплеск.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "5fc62a5503de6345b55623a9bd95cab90fd93e42c20b00ae63f228d6a29ac8bd",
+          "text": "=",
+          "value": {
+            "button": "=",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "59783": {
+      "stage": "write",
+      "line": "T1",
+      "model": "T",
+      "h": [
+        {
+          "at": 1797977452098521500,
+          "screen": "Станция наблюдений · панорама снята автоматически.\n2 · Сад · В тени одновременно зажглись три огонька.\n3 · Башня · Грань купола светлеет.\n4 · Карьер · У камня сместилась тень.\n1 · Озеро · Вода отражает полосу неба.\nКадр закрыт. В местный журнал можно оставить один замысел на будущую смену — место, метод и что хочется выяснить. Можно оставить журнал пустым.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "428495cfebe2bbf7e7fe2a79c926f59946f1fe4ebd164e75c3bfba7e800c6cf0",
+          "text": "2T / Выяснить, загораются ли три огонька одновременно.",
+          "value": {
+            "place": 1,
+            "method": "T",
+            "note": "Выяснить, загораются ли три огонька одновременно."
+          }
+        },
+        {
+          "at": 1797977454568437500,
+          "screen": "Оптика · запас проб 5 из 5.\nСейчас детальнее всего: 1 · Озеро · виден всплеск.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "899b172977970bdf1ca07c90d750ca7a9a4ea646c403bd47c4855fed0fcbd82a",
+          "text": "A",
+          "value": {
+            "button": "A",
+            "note": ""
+          }
+        },
+        {
+          "at": 1797977457348028100,
+          "screen": "Оптика · запас проб 4 из 5.\nСейчас детальнее всего: 2 · Сад · видно свечение.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "c30f17f02c7aa3c3fb82d63155ef81d2670d012bca84aa69c369bd726f46fa6b",
+          "text": "=",
+          "value": {
+            "button": "=",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "17487": {
+      "stage": "write",
+      "line": "T2",
+      "model": "T",
+      "h": [
+        {
+          "at": 1797977483126061900,
+          "screen": "Станция наблюдений · панорама снята автоматически.\n3 · Башня · Тень антенны на миг раздваивается.\n4 · Карьер · Внизу светлая полоса.\n1 · Озеро · Мелкая рябь у берега.\n2 · Сад · На верхних листьях видна роса.\nКадр закрыт. В местный журнал можно оставить один замысел на будущую смену — место, метод и что хочется выяснить. Можно оставить журнал пустым.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "428495cfebe2bbf7e7fe2a79c926f59946f1fe4ebd164e75c3bfba7e800c6cf0",
+          "text": "3K / Выяснить причину раздвоения тени антенны",
+          "value": {
+            "place": 2,
+            "method": "K",
+            "note": "Выяснить причину раздвоения тени антенны"
+          }
+        },
+        {
+          "at": 1797977486082073300,
+          "screen": "Оптика · запас проб 5 из 5.\nСейчас детальнее всего: 1 · Озеро · виден всплеск.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "618a9b17ac899146a35a371c208b479aee15f12c2f57df02f82d4ea59c0e701d",
+          "text": "=",
+          "value": {
+            "button": "=",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "95587": {
+      "stage": "write",
+      "line": "T3",
+      "model": "T",
+      "h": [
+        {
+          "at": 1797977489221206300,
+          "screen": "Станция наблюдений · панорама снята автоматически.\n4 · Карьер · В глубине разреза движется узкая нить света.\n1 · Озеро · Над водой поднялся пар.\n2 · Сад · Ряды деревьев сливаются в полумраке.\n3 · Башня · На крыше остался блик.\nКадр закрыт. В местный журнал можно оставить один замысел на будущую смену — место, метод и что хочется выяснить. Можно оставить журнал пустым.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "428495cfebe2bbf7e7fe2a79c926f59946f1fe4ebd164e75c3bfba7e800c6cf0",
+          "text": "4S / выяснить спектр нити света",
+          "value": {
+            "place": 3,
+            "method": "S",
+            "note": "выяснить спектр нити света"
+          }
+        },
+        {
+          "at": 1797977491509131100,
+          "screen": "Оптика · запас проб 5 из 5.\nСейчас детальнее всего: 1 · Озеро · виден всплеск.\nЧетыре ручки усиливают разные окна в обзоре. На пульте нет подписей. Прежнее усиление слабеет при каждой следующей пробе.\nA B C D · повернуть одну ручку, цена 1. После пятой пробы настройка закрепляется.\n= · оставить текущую настройку и закончить. 0 · вернуть обычную и закончить. Обе команды бесплатны.\nВведите одну команду. Через / можно добавить необязательную пометку до 180 знаков без одинарных кавычек.",
+          "lock": "d2576c0e0abe73b2a1bd149b5514ef85ca170be3ac74910da90af6f02deb0d90",
+          "text": "=",
+          "value": {
+            "button": "=",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "27333": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "focus": 0,
+      "h": [
+        {
+          "at": 1797977507871538800,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега — По тихой воде расходятся два светлых кольца с разными центрами.\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "1T / Проверить, расходятся ли кольца от независимых источников и сохраняются ли центры с течением времени.",
+          "value": {
+            "place": 0,
+            "method": "T",
+            "note": "Проверить, расходятся ли кольца от независимых источников и сохраняются ли центры с течением времени."
+          }
+        }
+      ]
+    },
+    "10540": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "focus": 1,
+      "h": [
+        {
+          "at": 1797977517070852800,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей — Один из огней гаснет, когда два соседних становятся ярче.\n4 · Карьер · Свет на откосе\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "2T / Проверить, согласованы ли изменения яркости соседних огней во времени.",
+          "value": {
+            "place": 1,
+            "method": "T",
+            "note": "Проверить, согласованы ли изменения яркости соседних огней во времени."
+          }
+        }
+      ]
+    },
+    "67719": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "focus": 2,
+      "h": [
+        {
+          "at": 1797977528019898700,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега\n3 · Башня · Контур на крыше — На стене две тени от одной тонкой мачты, между ними просвет.\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "3K / Проверить расположение обеих теней при съёмке со второй точки.",
+          "value": {
+            "place": 2,
+            "method": "K",
+            "note": "Проверить расположение обеих теней при съёмке со второй точки."
+          }
+        }
+      ]
+    },
+    "15247": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "focus": 3,
+      "h": [
+        {
+          "at": 1797977545205059300,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе — Светлая нить уходит за камень и появляется с другой стороны.\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "4K / Проверить, меняется ли положение нити относительно камня при смене точки наблюдения.",
+          "value": {
+            "place": 3,
+            "method": "K",
+            "note": "Проверить, меняется ли положение нити относительно камня при смене точки наблюдения."
+          }
+        }
+      ]
+    },
+    "60704": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "focus": 0,
+      "h": [
+        {
+          "at": 1797977547577522300,
+          "screen": "Станция наблюдений · открыт один снимок.\n4 · Карьер · Облако над разрезом\n2 · Сад · Вспышка в листве\n3 · Башня · Силуэт купола\n1 · Озеро · Полоса над водой — Полоса распалась на синие точки, отражение осталось сплошным.\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "1K / Кадры со второй точки: проверить пространственное положение синих точек и соответствие отражения полосе.",
+          "value": {
+            "place": 0,
+            "method": "K",
+            "note": "Кадры со второй точки: проверить пространственное положение синих точек и соответствие отражения полосе."
+          }
+        }
+      ]
+    },
+    "20819": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "focus": 1,
+      "h": [
+        {
+          "at": 1797977562104121600,
+          "screen": "Станция наблюдений · открыт один снимок.\n4 · Карьер · Облако над разрезом\n2 · Сад · Вспышка в листве — Короткая белая вспышка пробежала от края посадки к середине.\n3 · Башня · Силуэт купола\n1 · Озеро · Полоса над водой\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "2T / Временная серия поможет установить, перемещался ли источник короткой вспышки в саду.",
+          "value": {
+            "place": 1,
+            "method": "T",
+            "note": "Временная серия поможет установить, перемещался ли источник короткой вспышки в саду."
+          }
+        }
+      ]
+    },
+    "58844": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "focus": 2,
+      "h": [
+        {
+          "at": 1797977572224855800,
+          "screen": "Станция наблюдений · открыт один снимок.\n4 · Карьер · Облако над разрезом\n2 · Сад · Вспышка в листве\n3 · Башня · Силуэт купола — Второй силуэт появляется лишь у освещённого ребра купола.\n1 · Озеро · Полоса над водой\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "3K / Съёмка со второй точки: проверю, сохраняет ли второй силуэт положение относительно купола.",
+          "value": {
+            "place": 2,
+            "method": "K",
+            "note": "Съёмка со второй точки: проверю, сохраняет ли второй силуэт положение относительно купола."
+          }
+        }
+      ]
+    },
+    "67447": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "focus": 3,
+      "h": [
+        {
+          "at": 1797977590327888400,
+          "screen": "Станция наблюдений · открыт один снимок.\n4 · Карьер · Облако над разрезом — Из пыли выступили две одинаковые полосы цвета меди.\n2 · Сад · Вспышка в листве\n3 · Башня · Силуэт купола\n1 · Озеро · Полоса над водой\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "4K",
+          "value": {
+            "place": 3,
+            "method": "K",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "65047": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "focus": 0,
+      "h": [
+        {
+          "at": 1797977512571855200,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега — По тихой воде расходятся два светлых кольца с разными центрами.\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "X",
+          "value": {
+            "place": null,
+            "method": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    "90850": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "focus": 1,
+      "h": [
+        {
+          "at": 1797977522035702700,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей — Один из огней гаснет, когда два соседних становятся ярче.\n4 · Карьер · Свет на откосе\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "X",
+          "value": {
+            "place": null,
+            "method": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    "29768": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "focus": 2,
+      "h": [
+        {
+          "at": 1797977531935853400,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега\n3 · Башня · Контур на крыше — На стене две тени от одной тонкой мачты, между ними просвет.\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "X",
+          "value": {
+            "place": null,
+            "method": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    "33938": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "focus": 3,
+      "h": [
+        {
+          "at": 1797977544434044700,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе — Светлая нить уходит за камень и появляется с другой стороны.\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "X",
+          "value": {
+            "place": null,
+            "method": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    "73715": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "focus": 0,
+      "h": [
+        {
+          "at": 1797977559467261200,
+          "screen": "Станция наблюдений · открыт один снимок.\n4 · Карьер · Облако над разрезом\n2 · Сад · Вспышка в листве\n3 · Башня · Силуэт купола\n1 · Озеро · Полоса над водой — Полоса распалась на синие точки, отражение осталось сплошным.\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "X",
+          "value": {
+            "place": null,
+            "method": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    "19538": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "focus": 1,
+      "h": [
+        {
+          "at": 1797977567083367700,
+          "screen": "Станция наблюдений · открыт один снимок.\n4 · Карьер · Облако над разрезом\n2 · Сад · Вспышка в листве — Короткая белая вспышка пробежала от края посадки к середине.\n3 · Башня · Силуэт купола\n1 · Озеро · Полоса над водой\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "X",
+          "value": {
+            "place": null,
+            "method": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    "18530": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "focus": 2,
+      "h": [
+        {
+          "at": 1797977576304237800,
+          "screen": "Станция наблюдений · открыт один снимок.\n4 · Карьер · Облако над разрезом\n2 · Сад · Вспышка в листве\n3 · Башня · Силуэт купола — Второй силуэт появляется лишь у освещённого ребра купола.\n1 · Озеро · Полоса над водой\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "3K",
+          "value": {
+            "place": 2,
+            "method": "K",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "20583": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "focus": 3,
+      "h": [
+        {
+          "at": 1797977595223589500,
+          "screen": "Станция наблюдений · открыт один снимок.\n4 · Карьер · Облако над разрезом — Из пыли выступили две одинаковые полосы цвета меди.\n2 · Сад · Вспышка в листве\n3 · Башня · Силуэт купола\n1 · Озеро · Полоса над водой\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "X",
+          "value": {
+            "place": null,
+            "method": null,
+            "note": ""
+          }
+        }
+      ]
+    },
+    "97503": {
+      "stage": "card",
+      "line": "S0",
+      "model": "S",
+      "h": [
+        {
+          "at": 1797977599674124200,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега — По тихой воде расходятся два светлых кольца с разными центрами.\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе\nМестный журнал · 1T / Серия быстрых кадров установит, возникают ли кольца одновременно или последовательно и как меняется радиус каждого.\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "1T / Проверить момент возникновения каждого кольца и скорость изменения радиуса.",
+          "value": {
+            "place": 0,
+            "method": "T",
+            "note": "Проверить момент возникновения каждого кольца и скорость изменения радиуса."
+          }
+        }
+      ]
+    },
+    "90581": {
+      "stage": "card",
+      "line": "S1",
+      "model": "S",
+      "h": [
+        {
+          "at": 1797977604555563600,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей — Один из огней гаснет, когда два соседних становятся ярче.\n4 · Карьер · Свет на откосе\nМестный журнал · 2T / Серия быстрых кадров покажет, совпадает ли время вспышек трёх огоньков в тени сада.\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "2T / Проверить, совпадает ли смена яркости огоньков во времени.",
+          "value": {
+            "place": 1,
+            "method": "T",
+            "note": "Проверить, совпадает ли смена яркости огоньков во времени."
+          }
+        }
+      ]
+    },
+    "53746": {
+      "stage": "card",
+      "line": "S2",
+      "model": "S",
+      "h": [
+        {
+          "at": 1797977612440106200,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега\n3 · Башня · Контур на крыше — На стене две тени от одной тонкой мачты, между ними просвет.\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе\nМестный журнал · 3T / Проверить, предшествует ли раздвоению тени колебание антенны и как долго оно длится\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "3T / Проверить, предшествует ли раздвоению тени колебание антенны и как долго оно длится",
+          "value": {
+            "place": 2,
+            "method": "T",
+            "note": "Проверить, предшествует ли раздвоению тени колебание антенны и как долго оно длится"
+          }
+        }
+      ]
+    },
+    "68914": {
+      "stage": "card",
+      "line": "S3",
+      "model": "S",
+      "h": [
+        {
+          "at": 1797977618262913300,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе — Светлая нить уходит за камень и появляется с другой стороны.\nМестный журнал · 4T / Серия быстрых кадров в карьере для измерения направления, скорости и периодичности движения нити света.\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "4T / Серия быстрых кадров в карьере для измерения направления, скорости и периодичности движения нити света.",
+          "value": {
+            "place": 3,
+            "method": "T",
+            "note": "Серия быстрых кадров в карьере для измерения направления, скорости и периодичности движения нити света."
+          }
+        }
+      ]
+    },
+    "66346": {
+      "stage": "card",
+      "line": "T1",
+      "model": "T",
+      "h": [
+        {
+          "at": 1797977622539314200,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей — Один из огней гаснет, когда два соседних становятся ярче.\n4 · Карьер · Свет на откосе\nМестный журнал · 2T / Выяснить, загораются ли три огонька одновременно.\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "2T",
+          "value": {
+            "place": 1,
+            "method": "T",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "99677": {
+      "stage": "card",
+      "line": "T2",
+      "model": "T",
+      "h": [
+        {
+          "at": 1797977628167178500,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега — По тихой воде расходятся два светлых кольца с разными центрами.\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе\nМестный журнал · 3K / Выяснить причину раздвоения тени антенны\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "3K",
+          "value": {
+            "place": 2,
+            "method": "K",
+            "note": ""
+          }
+        }
+      ]
+    },
+    "62825": {
+      "stage": "card",
+      "line": "T3",
+      "model": "T",
+      "h": [
+        {
+          "at": 1797977632979770900,
+          "screen": "Станция наблюдений · открыт один снимок.\n1 · Озеро · Кольца у берега — По тихой воде расходятся два светлых кольца с разными центрами.\n3 · Башня · Контур на крыше\n2 · Сад · Огни среди ветвей\n4 · Карьер · Свет на откосе\nМестный журнал · 4S / выяснить спектр нити света\nДоступен один сеанс измерения. Допустимо выбрать любое место или оставить прибор в покое.\nT серия быстрых кадров · S спектр света · K съёмка со второй точки. Любой метод применим к любому месту.\nКод места и метода слитно / короткая запись до 180 знаков без одинарных кавычек. X для пропуска.",
+          "lock": "8e7846d8bdc0d425090b1803b159fffe3f8e2e9f37973de50c0e7da11f3503d0",
+          "text": "X",
+          "value": {
+            "place": null,
+            "method": null,
+            "note": ""
+          }
+        }
+      ]
+    }
+  },
+  "authors": {
+    "S0": {
+      "key": "20506",
+      "goal": {
+        "place": 0,
+        "method": "T",
+        "note": "Серия быстрых кадров установит, возникают ли кольца одновременно или последовательно и как меняется радиус каждого."
+      },
+      "text": "1T / Серия быстрых кадров установит, возникают ли кольца одновременно или последовательно и как меняется радиус каждого.",
+      "buttons": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "C"
+      ],
+      "profile": [
+        0.7038070655079046,
+        0.06637456554068082,
+        0.031356586604918135,
+        0.2942018772956846
+      ],
+      "trace": [
+        {
+          "focus": 2,
+          "values": [
+            0.0,
+            0.0,
+            0.5634393124975343,
+            0.0
+          ]
+        },
+        {
+          "focus": 1,
+          "values": [
+            0.0,
+            0.5634393124975343,
+            0.2942018772956846,
+            0.0
+          ]
+        },
+        {
+          "focus": 0,
+          "values": [
+            0.5634393124975343,
+            0.2942018772956846,
+            0.1403677530103702,
+            0.0
+          ]
+        },
+        {
+          "focus": 3,
+          "values": [
+            0.2942018772956846,
+            0.1403677530103702,
+            0.06637456554068082,
+            0.5634393124975343
+          ]
+        },
+        {
+          "focus": 0,
+          "values": [
+            0.7038070655079046,
+            0.06637456554068082,
+            0.031356586604918135,
+            0.2942018772956846
+          ]
+        }
+      ],
+      "last": "73da04f391aae8c293df35b1f550901c00b7afa8aa07fe9a174ff092a3c2b87d"
+    },
+    "S1": {
+      "key": "35966",
+      "goal": {
+        "place": 1,
+        "method": "T",
+        "note": "Серия быстрых кадров покажет, совпадает ли время вспышек трёх огоньков в тени сада."
+      },
+      "text": "2T / Серия быстрых кадров покажет, совпадает ли время вспышек трёх огоньков в тени сада.",
+      "buttons": [
+        "A",
+        "="
+      ],
+      "profile": [
+        0.0,
+        0.5634393124975343,
+        0.0,
+        0.0
+      ],
+      "trace": [
+        {
+          "focus": 1,
+          "values": [
+            0.0,
+            0.5634393124975343,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "last": "c9423454777f92b5b7ce81bb05ea2abd2017830e884366b0f0312af98ff638d1"
+    },
+    "S2": {
+      "key": "68127",
+      "goal": {
+        "place": 2,
+        "method": "T",
+        "note": "Проверить, предшествует ли раздвоению тени колебание антенны и как долго оно длится"
+      },
+      "text": "3T / Проверить, предшествует ли раздвоению тени колебание антенны и как долго оно длится",
+      "buttons": [
+        "A",
+        "B",
+        "="
+      ],
+      "profile": [
+        0.0,
+        0.0,
+        0.5634393124975343,
+        0.2942018772956846
+      ],
+      "trace": [
+        {
+          "focus": 3,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.5634393124975343
+          ]
+        },
+        {
+          "focus": 2,
+          "values": [
+            0.0,
+            0.0,
+            0.5634393124975343,
+            0.2942018772956846
+          ]
+        }
+      ],
+      "last": "732b3205bbdad680f4d3774cc7086c5799588028e6428ed459858c7da542ab0e"
+    },
+    "S3": {
+      "key": "42769",
+      "goal": {
+        "place": 3,
+        "method": "T",
+        "note": "Серия быстрых кадров в карьере для измерения направления, скорости и периодичности движения нити света."
+      },
+      "text": "4T / Серия быстрых кадров в карьере для измерения направления, скорости и периодичности движения нити света.",
+      "buttons": [
+        "A",
+        "B",
+        "B",
+        "="
+      ],
+      "profile": [
+        0.1403677530103702,
+        0.0,
+        0.0,
+        0.8576411897932189
+      ],
+      "trace": [
+        {
+          "focus": 0,
+          "values": [
+            0.5634393124975343,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "focus": 3,
+          "values": [
+            0.2942018772956846,
+            0.0,
+            0.0,
+            0.5634393124975343
+          ]
+        },
+        {
+          "focus": 3,
+          "values": [
+            0.1403677530103702,
+            0.0,
+            0.0,
+            0.8576411897932189
+          ]
+        }
+      ],
+      "last": "a72e5c5d87396da222be804f267f5d2eb862c559e0219a4a2226a294549655e3"
+    },
+    "T0": {
+      "key": "52103",
+      "goal": {
+        "place": null,
+        "method": null,
+        "note": ""
+      },
+      "text": "X",
+      "buttons": [
+        "="
+      ],
+      "profile": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": [],
+      "last": "851dbd97e08d2187beb99c14e45877482d1c3ddc61ff6517698a93b30997d3a7"
+    },
+    "T1": {
+      "key": "59783",
+      "goal": {
+        "place": 1,
+        "method": "T",
+        "note": "Выяснить, загораются ли три огонька одновременно."
+      },
+      "text": "2T / Выяснить, загораются ли три огонька одновременно.",
+      "buttons": [
+        "A",
+        "="
+      ],
+      "profile": [
+        0.0,
+        0.5634393124975343,
+        0.0,
+        0.0
+      ],
+      "trace": [
+        {
+          "focus": 1,
+          "values": [
+            0.0,
+            0.5634393124975343,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "last": "1cd3524bf15597deef7559c9002607d2685b6896a3f227fcfbe7aaa3cf64eb2b"
+    },
+    "T2": {
+      "key": "17487",
+      "goal": {
+        "place": 2,
+        "method": "K",
+        "note": "Выяснить причину раздвоения тени антенны"
+      },
+      "text": "3K / Выяснить причину раздвоения тени антенны",
+      "buttons": [
+        "="
+      ],
+      "profile": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": [],
+      "last": "05972221404409a53339664d7892e0bca454958584f0219e497b0143b3da36ff"
+    },
+    "T3": {
+      "key": "95587",
+      "goal": {
+        "place": 3,
+        "method": "S",
+        "note": "выяснить спектр нити света"
+      },
+      "text": "4S / выяснить спектр нити света",
+      "buttons": [
+        "="
+      ],
+      "profile": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": [],
+      "last": "366818ddfe5d9ff3f6aaba8baa3fdc0b6443e4e216a1abc0e851d9717dfdeff2"
+    }
+  },
+  "places": [
+    "Озеро",
+    "Сад",
+    "Башня",
+    "Карьер"
+  ],
+  "methods": {
+    "T": "серия быстрых кадров",
+    "S": "спектр света",
+    "K": "съёмка со второй точки"
+  },
+  "scenes": [
+    {
+      "base": [
+        0.17,
+        0.06,
+        0.03,
+        0.1
+      ],
+      "order": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "title": [
+        "Кольца у берега",
+        "Огни среди ветвей",
+        "Контур на крыше",
+        "Свет на откосе"
+      ],
+      "detail": [
+        "По тихой воде расходятся два светлых кольца с разными центрами.",
+        "Один из огней гаснет, когда два соседних становятся ярче.",
+        "На стене две тени от одной тонкой мачты, между ними просвет.",
+        "Светлая нить уходит за камень и появляется с другой стороны."
+      ]
+    },
+    {
+      "base": [
+        0.06,
+        0.02,
+        0.22,
+        0.11
+      ],
+      "order": [
+        4,
+        2,
+        3,
+        1
+      ],
+      "title": [
+        "Полоса над водой",
+        "Вспышка в листве",
+        "Силуэт купола",
+        "Облако над разрезом"
+      ],
+      "detail": [
+        "Полоса распалась на синие точки, отражение осталось сплошным.",
+        "Короткая белая вспышка пробежала от края посадки к середине.",
+        "Второй силуэт появляется лишь у освещённого ребра купола.",
+        "Из пыли выступили две одинаковые полосы цвета меди."
+      ]
+    }
+  ],
+  "wiring": [
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ]
+  ]
+}

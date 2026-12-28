@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A09_COMPILER_CI_r2_plan",
+  "prompt_sha256": "b171b6b9f9e3d65ee4f55f2a8975d6e640e7c2de010e2078041fa97925c0a6f1",
+  "latency_ms": 5524,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 482,
+    "output_tokens": 585,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 482,
+        "output_tokens": 585,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 518
+    }
+  },
+  "content": "{\"probe\":\"R1\",\"reasoning\":\"The retrieved records only give a certified/SLA expected duration of 450 ms, not today's actual build time; probing R1 to check live runtime before answering.\"}"
+}

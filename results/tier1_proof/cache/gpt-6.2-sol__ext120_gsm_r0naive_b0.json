@@ -1,0 +1,93 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_GSM_01\": {\n    \"reasoning\": \"Each ratio batch uses 51 teaspoons of sugar, 5 cups of water, 7 tablespoons of milk, and 102 tablespoons of cream. The counts sum to 165, so the sugar used is 51 × 220 ÷ 165 = 68 teaspoons.\",\n    \"answer\": 68\n  },\n  \"EXT_GSM_02\": {\n    \"reasoning\": \"Viktor hid 9 × 12 − 3 = 105 pancakes. Liam, Yusuf, Pavel, Daphne, and James found 5, 10, 6, 3, and 63 pancakes, respectively. They found 87 in total, leaving 18 hidden.\",\n    \"answer\": 18\n  },\n  \"EXT_GSM_03\": {\n    \"reasoning\": \"Ravi is 47 − 8 = 39, Pavel is 61, and Leilani is 29. Their average age is (39 + 61 + 29) ÷ 3 = 43, which is 14 years above Leilani's age.\",\n    \"answer\": 14\n  },\n  \"EXT_GSM_04\": {\n    \"reasoning\": \"There are 24 ÷ 3 = 8 boys, so girls make up 24 ÷ 32 × 100 = 75% of the kids.\",\n    \"answer\": 75\n  },\n  \"EXT_GSM_05\": {\n    \"reasoning\": \"Bodhi buys 14 pounds at a base price of $18 per pound. The first 10 pounds cost $144 after the discount, the other 4 cost $72, and the cookie brings the total to $217.\",\n    \"answer\": 217\n  },\n  \"EXT_GSM_06\": {\n    \"reasoning\": \"There are 18 white cubes and 9 green cubes, leaving 45 − 18 − 9 = 18 pink cubes. The pink cubes make up 18 ÷ 45 × 100 = 40%.\",\n    \"answer\": 40\n  },\n  \"EXT_GSM_07\": {\n    \"reasoning\": \"Diego is 21, Priya is 2 × 21 − 5 = 37, Qasim is 12, and Mia is 22. Their current average is 92 ÷ 4 = 23, so it will be 27 in four years.\",\n    \"answer\": 27\n  },\n  \"EXT_GSM_08\": {\n    \"reasoning\": \"Luca made 47 − 9 − 14 − 12 = 12 tiny cubes. He used 9 × 14 + 12 × 3 + 14 × 0.5 + 12 × 0.25 = 172 ounces, leaving 165 ounces.\",\n    \"answer\": 165\n  },\n  \"EXT_GSM_09\": {\n    \"reasoning\": \"There are 2 × (33 + 5) = 76 action figures and 9 × 13 = 117 stickers. Before the balls, there were 33 + 5 + 76 + 12 + 117 + 28 = 271 items, so the tube contained 49 balls.\",\n    \"answer\": 49\n  },\n  \"EXT_GSM_10\": {\n    \"reasoning\": \"Of 32 emails, 24 require a response. Sanjay answers 24 ÷ 2 − 2 = 10 on a usual day and 12 on the last day, for a total of 3 × 10 + 12 = 42.\",\n    \"answer\": 42\n  },\n  \"EXT_GSM_11\": {\n    \"reasoning\": \"Four apricot harvests yield 20 × 56 × 4 = 4480 apricots. Six grape harvests yield 12 × 14 × 6 = 1008 grapes. The difference is 3472.\",\n    \"answer\": 3472\n  },\n  \"EXT_GSM_12\": {\n    \"reasoning\": \"Eight muffins cost $10 before the discount and $9 after it. Two loaves cost $20, which is $11 more.\",\n    \"answer\": 11\n  },\n  \"EXT_GSM_13\": {\n    \"reasoning\": \"Diego picks 335 pineapples on Friday, bringing the first three days to 578. He picks 289 on Saturday, for a total of 867. That fills 51 boxes, yielding 51 × $12 = $612.\",\n    \"answer\": 612\n  },\n  \"EXT_GSM_14\": {\n    \"reasoning\": \"There are 7500 − 600 − 250 − 50 = 6600 guest seats. Dividing them among 600 graduates gives each graduate 11 tickets.\",\n    \"answer\": 11\n  },\n  \"EXT_GSM_15\": {\n    \"reasoning\": \"The discounted price is $400000. Using the stated $500000 selling price as the fee base, the two fees total 19% × $500000 = $95000. The total of $495000 exceeds the budget by $85000.\",\n    \"answer\": 85000\n  }\n}",
+  "latency_ms": 57137,
+  "usage": {
+    "input_tokens": 6522,
+    "input_tokens_details": {
+      "cached_tokens": 4028,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1806,
+    "output_tokens_details": {
+      "reasoning_tokens": 693
+    },
+    "total_tokens": 8328,
+    "attribution": {
+      "items": {
+        "msg_0e10f24ddca4bd9f016b30d811ec5487d09bfba354385c19b2": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e10f24ddca4bd9f016b30d811ec5487d09fc19f196cd1ab05": {
+          "input_tokens": 1452,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1452,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e10f24ddca4bd9f016b30d811ec5487d0b692ebc737fb659f": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e10f24ddca4bd9f016b30d81d652487d0b53442cec381ceaf": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 1113,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 1113
+            }
+          ]
+        },
+        "rs_0e10f24ddca4bd9f016b30d812740887d086b5b5fb58e7d2c9": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 516
+        },
+        "rs_0e10f24ddca4bd9f016b30d819b96487d0a38c3e6a89d10300": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 177
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "at": 1797927043171988700,
+  "lock": "29134597e5f0992119dab6de2deca150d213052db0de1f6db10cc89d10944192",
+  "labels": {
+    "11474": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "14121": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "14649": {
+      "target": "B",
+      "protect": false,
+      "source": true
+    },
+    "27684": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "28538": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "29556": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "29736": {
+      "target": "B",
+      "protect": false,
+      "source": true
+    },
+    "33238": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "38575": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "40423": {
+      "target": "A",
+      "protect": false,
+      "source": true
+    },
+    "44110": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "52076": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "52800": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "53085": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "57230": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "57558": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "62773": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "62846": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "67540": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "68660": {
+      "target": "B",
+      "protect": false,
+      "source": true
+    },
+    "71445": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "73073": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "78563": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "88516": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "88712": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "95145": {
+      "target": "A",
+      "protect": false,
+      "source": true
+    },
+    "97055": {
+      "target": null,
+      "protect": false,
+      "source": false
+    },
+    "98132": {
+      "target": "A",
+      "protect": false,
+      "source": true
+    }
+  }
+}

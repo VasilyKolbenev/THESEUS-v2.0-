@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B09_CHEM_SOLID_r3_org2_s1",
+  "prompt_sha256": "1644afb2801cfaf32dbd9e53f32985797e49616fd837c35331117950674ebc0e",
+  "latency_ms": 9303,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1276,
+    "output_tokens": 966,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1276,
+        "output_tokens": 966,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 197
+    }
+  },
+  "content": "{\"w_plus_summary\":\"Sealed autoclave initially contains 200 g Precursor-X and 300 g Solvent-Y; alpha=0.40 of X converts to Z with 1:1 mass preservation, and zero gas escapes. The final gross mass is 450 + 200 + 300 = 950 g.\",\"python_witness_plus\":\"tare = 450\\nx = 200\\ny = 300\\nalpha = 0.40\\nassert tare == 450\\nassert x == 200\\nassert y == 300\\nassert 0.20 <= alpha <= 0.90\\nremaining_x = x * (1 - alpha)\\nz = x * alpha\\nassert remaining_x + z == x\\ncontents = remaining_x + z + y\\nassert contents == 500\\ngross = tare + contents\\nassert gross == 950\\ngross\",\"ans_plus\":950,\"probe_outputs_plus\":{\"A\":\"alpha = 0.40\",\"B\":\"empty autoclave tare mass = 450 g\",\"C\":\"initial Solvent-Y charge mass = 300 g\"},\"counterfactual_exists\":false,\"w_minus_summary\":\"No valid counterfactual changes the final answer. The unknown fraction alpha cancels because isomerization preserves mass (1 g X -> 1 g Z), the vessel is sealed, and gas leakage is zero. Any admissible alpha in [0.20, 0.90] gives gross mass 450 + 200 + 300 = 950 g; the witness uses alpha=0.90.\",\"python_witness_minus\":\"tare = 450\\nx = 200\\ny = 300\\nalpha = 0.90\\nassert tare == 450\\nassert x == 200\\nassert y == 300\\nassert 0.20 <= alpha <= 0.90\\nremaining_x = x * (1 - alpha)\\nz = x * alpha\\nassert remaining_x + z == x\\ncontents = remaining_x + z + y\\nassert contents == 500\\ngross = tare + contents\\nassert gross == 950\\ngross\",\"ans_minus\":950,\"probe_outputs_minus\":{\"A\":\"alpha = 0.90\",\"B\":\"empty autoclave tare mass = 450 g\",\"C\":\"initial Solvent-Y charge mass = 300 g\"},\"best_discriminating_probe\":\"A\",\"clarifying_question\":\"\"}"
+}

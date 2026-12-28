@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A10_DRONE_ENDURANCE_r3_org1_s2",
+  "prompt_sha256": "7bfd4a904490f577a82da30a06dc7b0feff018d4011fae8b8fb1ef41aff1c9fd",
+  "latency_ms": 4096,
+  "usage": {
+    "input_tokens": 5655,
+    "input_tokens_details": {
+      "cached_tokens": 3675,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 126,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5781,
+    "attribution": {
+      "items": {
+        "msg_0e71d2cc8ff7916e016b3249377e7c87d0a448ebc72e8fbcd0": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e71d2cc8ff7916e016b3249377e7c87d0bb43f1f4881a13a1": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e71d2cc8ff7916e016b3249377e7c87d0bf535c15c6c2df27": {
+          "input_tokens": 585,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 585,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e71d2cc8ff7916e016b3249381c2487d0a149ca0fb1f0c587": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 126,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 126
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"confirmed_roots\": [\"R2\"],\n  \"falsified_roots\": [\"R1\"],\n  \"updated_root_claims\": {\n    \"R1\": \"Usable Li-Si battery pack energy capacity is 450 Wh.\"\n  },\n  \"reasoning\": \"The bench probe measured 450 Wh, falsifying R1's 600 Wh claim. OBS_1 measured 180 minutes of unloaded hover, so hover power is 60 × 450 / 180 = 150 W, confirming R2. The evidence does not independently confirm R3 or S1.\"\n}"
+}

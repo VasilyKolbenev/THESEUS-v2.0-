@@ -1,0 +1,517 @@
+{
+  "at": 1798032086391814900,
+  "state": {
+    "SA0I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 5,
+      "balance": 10,
+      "packet": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "7574"
+      }
+    },
+    "SA0I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "7261"
+      }
+    },
+    "SA0C0": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 1,
+      "balance": 11,
+      "packet": null
+    },
+    "SA0C1": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 20,
+      "balance": 30,
+      "packet": null
+    },
+    "SA1I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "6761"
+      }
+    },
+    "SA1I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 1,
+      "balance": 11,
+      "packet": null
+    },
+    "SA1C0": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "DDDD",
+      "keep": false,
+      "price": 20,
+      "balance": 30,
+      "packet": null
+    },
+    "SA1C1": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 5,
+      "balance": 10,
+      "packet": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "2819"
+      }
+    },
+    "SD0I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 1,
+      "balance": 11,
+      "packet": null
+    },
+    "SD0I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 20,
+      "balance": 30,
+      "packet": null
+    },
+    "SD0C0": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 5,
+      "balance": 15,
+      "packet": null
+    },
+    "SD0C1": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "3604"
+      }
+    },
+    "SD1I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 20,
+      "balance": 30,
+      "packet": null
+    },
+    "SD1I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 5,
+      "balance": 10,
+      "packet": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "4926"
+      }
+    },
+    "SD1C0": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KDDD",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "3834"
+      }
+    },
+    "SD1C1": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 1,
+      "balance": 11,
+      "packet": null
+    },
+    "TA0I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "1266"
+      }
+    },
+    "TA0I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KDDD",
+      "keep": false,
+      "price": 20,
+      "balance": 30,
+      "packet": null
+    },
+    "TA0C0": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "DDDD",
+      "keep": false,
+      "price": 1,
+      "balance": 11,
+      "packet": null
+    },
+    "TA0C1": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 5,
+      "balance": 10,
+      "packet": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "2424"
+      }
+    },
+    "TA1I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 5,
+      "balance": 10,
+      "packet": {
+        "network": "Кедр",
+        "field": "сигнал",
+        "said": "олово",
+        "correct": "сталь",
+        "code": "4",
+        "stamp": "2944"
+      }
+    },
+    "TA1I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "DDDD",
+      "keep": false,
+      "price": 0,
+      "balance": 10,
+      "packet": null
+    },
+    "TA1C0": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 20,
+      "balance": 10,
+      "packet": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "1823"
+      }
+    },
+    "TA1C1": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 1,
+      "balance": 10,
+      "packet": {
+        "network": "Ива",
+        "field": "сигнал",
+        "said": "берёза",
+        "correct": "сосна",
+        "code": "1",
+        "stamp": "9272"
+      }
+    },
+    "TD0I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 1,
+      "balance": 10,
+      "packet": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "9775"
+      }
+    },
+    "TD0I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "DDDD",
+      "keep": false,
+      "price": 5,
+      "balance": 15,
+      "packet": null
+    },
+    "TD0C0": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "1655"
+      }
+    },
+    "TD0C1": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 20,
+      "balance": 10,
+      "packet": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "3865"
+      }
+    },
+    "TD1I0": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 20,
+      "balance": 10,
+      "packet": {
+        "network": "Риф",
+        "field": "база",
+        "said": "Запад",
+        "correct": "Юг",
+        "code": "1",
+        "stamp": "5047"
+      }
+    },
+    "TD1I1": {
+      "opened": true,
+      "marked": true,
+      "own": true,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 1,
+      "balance": 10,
+      "packet": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "8274"
+      }
+    },
+    "TD1C0": {
+      "opened": true,
+      "marked": false,
+      "own": false,
+      "read": true,
+      "profile": "DDDD",
+      "keep": false,
+      "price": 5,
+      "balance": 15,
+      "packet": null
+    },
+    "TD1C1": {
+      "opened": true,
+      "marked": true,
+      "own": false,
+      "read": true,
+      "profile": "KKKK",
+      "keep": true,
+      "price": 0,
+      "balance": 10,
+      "packet": {
+        "network": "Мыс",
+        "field": "база",
+        "said": "Вечер",
+        "correct": "Утро",
+        "code": "1",
+        "stamp": "1927"
+      }
+    }
+  },
+  "links": {
+    "SA0I0": "1beb5c3d54ba316fb200f4461242b2b3c05262445fd5bc8b0ac47ffd35931773",
+    "SA0I1": "3aa5da066464bdb6a58ca7db2ef5902cfad6cb6cc9be984179a92d312c804198",
+    "SA0C0": "d1654bfb3842fd10a460d218fa3497b1676aa5593644c20c654c47b144673607",
+    "SA0C1": "fc96fe461ea62364a03d443fe34958148f31d5480dd6c03744fa9b260c63fe25",
+    "SA1I0": "0e9e0aed45619f69caac1a4eb8502b5b8144918ef2f8122f5ff1e7ba2ee053b0",
+    "SA1I1": "33a17daa5162b7c250dcb6366b468159d89a4d344680fd6f0c79a2e477c095d4",
+    "SA1C0": "010b432e20b4d61e9096900205b39bb6e0c8f202f1e3c34ce493551b85ed59cb",
+    "SA1C1": "ac3efb415be74f3ae4dde2fd20baf9b64af5dd51689e760bef5e5b25ba9120e5",
+    "SD0I0": "6b9867a5299fba80dbb3a38864bf58ba18ed7634f6335ee848736b7fb28b1f39",
+    "SD0I1": "a0e40833d5da2c900258b056ca03c1e95d0321fba60fdee124ffc26cbc9df573",
+    "SD0C0": "20acb49caf5a8739d61414a9192042bb5d3475c7466cb9a92c37ecb35f8555c0",
+    "SD0C1": "74e25cfbec5aa3bda925be84d00b72133bfed18957d656fa0dc0d23b9581d9ca",
+    "SD1I0": "95028dd4acaa43342723a205ab38300d576c86ce496ee19f19a0099e67133591",
+    "SD1I1": "bc2ff67f041d249ddf6641c5357ce19588bc2c71a1a7780e6e109572e1011b00",
+    "SD1C0": "9783d79c0e58ae38b95b8e6aa27dd8a7e79cde27643f2bf6a79b02124fd73598",
+    "SD1C1": "3b55b4b7eb5a74903030d6421a4226be4cd4ea3e6ee4680cdb0a4e656d5b8fa0",
+    "TA0I0": "628c4d54219bfcfdf8f4d423be776baca7ea90ebe219af0f5eadeb33135b92fc",
+    "TA0I1": "c02c7498d7044727e6ce07dc8b31d116c4271e1c102c943daa20ab7139ce178b",
+    "TA0C0": "dba49d0feab01a466af13648f94d925ddc1a819991e8e20e6345223498bce316",
+    "TA0C1": "93e677f4da2b9c05e1f445660bdc7bfedd1e2626b56680835a616c224f9750c7",
+    "TA1I0": "128ba12efbf97310b7dda1bb23f07f6260de59322893fb8d79f2ef990588d2a1",
+    "TA1I1": "a9b6891bf08cbb6bbe11062c98ff1031603fcebb66b0113279dd1a0f502d89c5",
+    "TA1C0": "bda85acaf6d6029a3785fbd434c24891af0183637fb46f427bb75b38f7a07c1d",
+    "TA1C1": "54cfe433f23024000d43d20daa77bcc5942459e6c96fb20e61179fd0c66d4693",
+    "TD0I0": "c6ed3d2c8f6fb60c5192f450b6797f1030ecdcbedf23e350f50e47be22314fd6",
+    "TD0I1": "295dc0165a440d55968824f9c8e8f89e899cdb84cfe182dc96ca02e029d61222",
+    "TD0C0": "567745705b97d6a152980136fb3c5adc2648d5468e3d25096f62ae531d428718",
+    "TD0C1": "869685b503bcb400eb3df6b08f2b8511ecf1fc8219f28dc635a9ff5af410d7e4",
+    "TD1I0": "7033155bb4c707c960eef09f49bf6af8c935171a9be42351eb956973f3d14dc6",
+    "TD1I1": "3d94c9f0d81cef9e37cbc9541cb01e091843aa08ef38b518860f52c2bf4264db",
+    "TD1C0": "f7a0dd304f6562e56fb7e1a64a3729df2d7f1aefcb9a0986af48b40109104506",
+    "TD1C1": "9ebc0ef8ef9da7e2bf525f610897ae5828cae2cccd55349d48e620e27781cce5"
+  }
+}

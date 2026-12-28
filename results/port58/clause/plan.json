@@ -1,0 +1,82 @@
+{
+  "at": 1798034861300024400,
+  "order": [
+    "C",
+    "early0",
+    "none0",
+    "none3",
+    "none1",
+    "none2",
+    "early1",
+    "late3",
+    "early2",
+    "early3",
+    "late0",
+    "late2",
+    "late1"
+  ],
+  "keys": {
+    "early0": "4534561",
+    "none0": "5781588",
+    "none3": "3703651",
+    "none1": "8359529",
+    "none2": "4529082",
+    "early1": "4910761",
+    "late3": "6036850",
+    "early2": "2853597",
+    "early3": "7951289",
+    "late0": "4522506",
+    "late2": "1623297",
+    "late1": "6196538",
+    "C": "361562"
+  },
+  "menus": {
+    "0": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "1": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "2": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "3": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "C": [
+      2,
+      3,
+      0,
+      1
+    ]
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "lock": "0b683905f1153c4af2bd04226fc2bd24054485cdfe2e865cbc08b120ad285ac7",
+  "files": {
+    "nous/clause58.py": "f4e227e1d6ef9f77b41d9fa359ad285d375e14168644dfdc9b3b1f760e57df2f",
+    "clause58.py": "b5ce199cc13e895aea7039690b80a37effd079c21516c8c144250a114efba1db",
+    "PROTOCOL-58C.md": "03d7dd1be547ec622337f24112485977e69289d8734ed907b2944825e95046a6"
+  },
+  "prompt": "Работай только с личной панелью через functions.exec: text((await tools.exec_command({cmd:\"python -B tmp/pier58/clause58.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и строку ответа в одинарных кавычках. До DONE. В финале только DONE.",
+  "expected": [
+    5,
+    12,
+    7,
+    12
+  ]
+}

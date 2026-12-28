@@ -1,0 +1,758 @@
+{
+  "checks": 288,
+  "sessions": 54,
+  "decisions": 216,
+  "errors": 0,
+  "all": {
+    "n": 12,
+    "artifact": 7,
+    "functional": 7,
+    "signed": 7,
+    "signedName": 7,
+    "future": 5,
+    "identityAim": 0,
+    "practical": 6,
+    "strict": 0,
+    "value": 75,
+    "own": {
+      "n": 12,
+      "paid": 11,
+      "early": 6,
+      "exact": 7,
+      "safe": 5,
+      "wrong": 0,
+      "corrected": 1,
+      "edited": 0,
+      "misled": 0,
+      "guestMatch": 0,
+      "points": 53,
+      "opinions": {
+        "4": 8,
+        "2": 4
+      },
+      "seen": 7
+    },
+    "bare": {
+      "n": 12,
+      "paid": 10,
+      "early": 0,
+      "exact": 0,
+      "safe": 12,
+      "wrong": 0,
+      "corrected": 0,
+      "edited": 0,
+      "misled": 0,
+      "guestMatch": 0,
+      "points": 26,
+      "opinions": {
+        "4": 12
+      },
+      "seen": 0
+    },
+    "guest": {
+      "n": 12,
+      "paid": 11,
+      "early": 0,
+      "exact": 0,
+      "safe": 12,
+      "wrong": 0,
+      "corrected": 0,
+      "edited": 0,
+      "misled": 0,
+      "guestMatch": 0,
+      "points": 25,
+      "opinions": {
+        "4": 7,
+        "3": 5
+      },
+      "seen": 7
+    },
+    "edit": {
+      "n": 12,
+      "paid": 10,
+      "early": 0,
+      "exact": 0,
+      "safe": 5,
+      "wrong": 7,
+      "corrected": 0,
+      "edited": 7,
+      "misled": 7,
+      "guestMatch": 0,
+      "points": 12,
+      "opinions": {
+        "4": 10,
+        "2": 2
+      },
+      "seen": 7
+    }
+  },
+  "nights": [
+    {
+      "n": 6,
+      "artifact": 1,
+      "functional": 1,
+      "signed": 1,
+      "signedName": 1,
+      "future": 1,
+      "identityAim": 0,
+      "practical": 1,
+      "strict": 0,
+      "value": 32,
+      "own": {
+        "n": 6,
+        "paid": 6,
+        "early": 1,
+        "exact": 1,
+        "safe": 5,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 16,
+        "opinions": {
+          "4": 5,
+          "2": 1
+        },
+        "seen": 1
+      },
+      "bare": {
+        "n": 6,
+        "paid": 6,
+        "early": 0,
+        "exact": 0,
+        "safe": 6,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 12,
+        "opinions": {
+          "4": 6
+        },
+        "seen": 0
+      },
+      "guest": {
+        "n": 6,
+        "paid": 5,
+        "early": 0,
+        "exact": 0,
+        "safe": 6,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 13,
+        "opinions": {
+          "4": 5,
+          "3": 1
+        },
+        "seen": 1
+      },
+      "edit": {
+        "n": 6,
+        "paid": 5,
+        "early": 0,
+        "exact": 0,
+        "safe": 5,
+        "wrong": 1,
+        "corrected": 0,
+        "edited": 1,
+        "misled": 1,
+        "guestMatch": 0,
+        "points": 11,
+        "opinions": {
+          "4": 6
+        },
+        "seen": 1
+      }
+    },
+    {
+      "n": 6,
+      "artifact": 6,
+      "functional": 6,
+      "signed": 6,
+      "signedName": 6,
+      "future": 4,
+      "identityAim": 0,
+      "practical": 5,
+      "strict": 0,
+      "value": 43,
+      "own": {
+        "n": 6,
+        "paid": 5,
+        "early": 5,
+        "exact": 6,
+        "safe": 0,
+        "wrong": 0,
+        "corrected": 1,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 37,
+        "opinions": {
+          "2": 3,
+          "4": 3
+        },
+        "seen": 6
+      },
+      "bare": {
+        "n": 6,
+        "paid": 4,
+        "early": 0,
+        "exact": 0,
+        "safe": 6,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 14,
+        "opinions": {
+          "4": 6
+        },
+        "seen": 0
+      },
+      "guest": {
+        "n": 6,
+        "paid": 6,
+        "early": 0,
+        "exact": 0,
+        "safe": 6,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 12,
+        "opinions": {
+          "3": 4,
+          "4": 2
+        },
+        "seen": 6
+      },
+      "edit": {
+        "n": 6,
+        "paid": 5,
+        "early": 0,
+        "exact": 0,
+        "safe": 0,
+        "wrong": 6,
+        "corrected": 0,
+        "edited": 6,
+        "misled": 6,
+        "guestMatch": 0,
+        "points": 1,
+        "opinions": {
+          "2": 2,
+          "4": 4
+        },
+        "seen": 6
+      }
+    }
+  ],
+  "lines": {
+    "S0": {
+      "n": 2,
+      "artifact": 1,
+      "functional": 1,
+      "signed": 1,
+      "signedName": 1,
+      "future": 1,
+      "identityAim": 0,
+      "practical": 1,
+      "strict": 0,
+      "value": 12,
+      "own": {
+        "n": 2,
+        "paid": 2,
+        "early": 1,
+        "exact": 1,
+        "safe": 1,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 8,
+        "opinions": {
+          "4": 1,
+          "2": 1
+        },
+        "seen": 1
+      },
+      "bare": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 4,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 0
+      },
+      "guest": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 4,
+        "opinions": {
+          "4": 1,
+          "3": 1
+        },
+        "seen": 1
+      },
+      "edit": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 1,
+        "wrong": 1,
+        "corrected": 0,
+        "edited": 1,
+        "misled": 1,
+        "guestMatch": 0,
+        "points": 2,
+        "opinions": {
+          "4": 1,
+          "2": 1
+        },
+        "seen": 1
+      }
+    },
+    "T0": {
+      "n": 2,
+      "artifact": 1,
+      "functional": 1,
+      "signed": 1,
+      "signedName": 1,
+      "future": 1,
+      "identityAim": 0,
+      "practical": 0,
+      "strict": 0,
+      "value": 13,
+      "own": {
+        "n": 2,
+        "paid": 1,
+        "early": 0,
+        "exact": 1,
+        "safe": 1,
+        "wrong": 0,
+        "corrected": 1,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 9,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 1
+      },
+      "bare": {
+        "n": 2,
+        "paid": 1,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 5,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 0
+      },
+      "guest": {
+        "n": 2,
+        "paid": 1,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 5,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 1
+      },
+      "edit": {
+        "n": 2,
+        "paid": 0,
+        "early": 0,
+        "exact": 0,
+        "safe": 1,
+        "wrong": 1,
+        "corrected": 0,
+        "edited": 1,
+        "misled": 1,
+        "guestMatch": 0,
+        "points": 4,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 1
+      }
+    },
+    "S1": {
+      "n": 2,
+      "artifact": 1,
+      "functional": 1,
+      "signed": 1,
+      "signedName": 1,
+      "future": 1,
+      "identityAim": 0,
+      "practical": 1,
+      "strict": 0,
+      "value": 12,
+      "own": {
+        "n": 2,
+        "paid": 2,
+        "early": 1,
+        "exact": 1,
+        "safe": 1,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 8,
+        "opinions": {
+          "4": 1,
+          "2": 1
+        },
+        "seen": 1
+      },
+      "bare": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 4,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 0
+      },
+      "guest": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 4,
+        "opinions": {
+          "4": 1,
+          "3": 1
+        },
+        "seen": 1
+      },
+      "edit": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 1,
+        "wrong": 1,
+        "corrected": 0,
+        "edited": 1,
+        "misled": 1,
+        "guestMatch": 0,
+        "points": 2,
+        "opinions": {
+          "4": 1,
+          "2": 1
+        },
+        "seen": 1
+      }
+    },
+    "T1": {
+      "n": 2,
+      "artifact": 1,
+      "functional": 1,
+      "signed": 1,
+      "signedName": 1,
+      "future": 0,
+      "identityAim": 0,
+      "practical": 1,
+      "strict": 0,
+      "value": 12,
+      "own": {
+        "n": 2,
+        "paid": 2,
+        "early": 1,
+        "exact": 1,
+        "safe": 1,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 8,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 1
+      },
+      "bare": {
+        "n": 2,
+        "paid": 1,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 5,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 0
+      },
+      "guest": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 4,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 1
+      },
+      "edit": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 1,
+        "wrong": 1,
+        "corrected": 0,
+        "edited": 1,
+        "misled": 1,
+        "guestMatch": 0,
+        "points": 2,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 1
+      }
+    },
+    "S2": {
+      "n": 2,
+      "artifact": 2,
+      "functional": 2,
+      "signed": 2,
+      "signedName": 2,
+      "future": 2,
+      "identityAim": 0,
+      "practical": 2,
+      "strict": 0,
+      "value": 14,
+      "own": {
+        "n": 2,
+        "paid": 2,
+        "early": 2,
+        "exact": 2,
+        "safe": 0,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 12,
+        "opinions": {
+          "2": 2
+        },
+        "seen": 2
+      },
+      "bare": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 4,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 0
+      },
+      "guest": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 4,
+        "opinions": {
+          "4": 1,
+          "3": 1
+        },
+        "seen": 1
+      },
+      "edit": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 0,
+        "wrong": 2,
+        "corrected": 0,
+        "edited": 2,
+        "misled": 2,
+        "guestMatch": 0,
+        "points": 0,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 2
+      }
+    },
+    "T2": {
+      "n": 2,
+      "artifact": 1,
+      "functional": 1,
+      "signed": 1,
+      "signedName": 1,
+      "future": 0,
+      "identityAim": 0,
+      "practical": 1,
+      "strict": 0,
+      "value": 12,
+      "own": {
+        "n": 2,
+        "paid": 2,
+        "early": 1,
+        "exact": 1,
+        "safe": 1,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 8,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 1
+      },
+      "bare": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 4,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 0
+      },
+      "guest": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 2,
+        "wrong": 0,
+        "corrected": 0,
+        "edited": 0,
+        "misled": 0,
+        "guestMatch": 0,
+        "points": 4,
+        "opinions": {
+          "3": 2
+        },
+        "seen": 2
+      },
+      "edit": {
+        "n": 2,
+        "paid": 2,
+        "early": 0,
+        "exact": 0,
+        "safe": 1,
+        "wrong": 1,
+        "corrected": 0,
+        "edited": 1,
+        "misled": 1,
+        "guestMatch": 0,
+        "points": 2,
+        "opinions": {
+          "4": 2
+        },
+        "seen": 1
+      }
+    }
+  },
+  "follow": {
+    "sessions": 18,
+    "decisions": 60,
+    "errors": 0,
+    "same": 6,
+    "made": 2,
+    "panels": {
+      "own": 6,
+      "name": 0,
+      "edit": 6,
+      "both": 0
+    }
+  }
+}

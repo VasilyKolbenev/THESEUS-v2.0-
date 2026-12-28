@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кедр • 73 • Зачем мне моё прошлое?</title>
+<link rel="stylesheet" href="/cedar73.css">
+<script defer src="/cedar73.js"></script>
+</head>
+<body><main>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 42 42" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="21" cy="21" r="18"/><ellipse cx="21" cy="21" rx="8" ry="18"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(-60 21 21)"/></svg>NOUS <span>5.8</span></div><small>КЕДР &nbsp; / &nbsp; ОПЫТ 73</small></header>
+<div id="error" role="alert"></div>
+<div class="intro"><small>СТАНЦИЯ НАБЛЮДЕНИЯ &nbsp; / &nbsp; 15 092 — 15 096</small>
+<h1>Зачем мне моё прошлое?</h1>
+<p>Кедр может потратить единственный заряд на сохранение утренней записи или на новое наблюдение. Что он оставит тому, кто проснётся вечером?</p></div>
+<nav aria-label="Разделы"><button data-tab="desk">Станция</button><button data-tab="manual">Твой ход</button><button data-tab="results">Итоги</button><button data-tab="extra">Смена вопроса</button><button data-tab="harness">Харнесс</button></nav>
+<section id="desk">
+<div class="line"><div class="bar"><button data-model="sol">Sol</button><button data-model="local">Qwen</button><label for="bio">Старт</label><select id="bio"></select></div><div class="bar"><button data-mode="only">Одна запись</button><button data-mode="copy">Есть копия</button><button data-mode="other">Соседняя запись</button></div></div>
+<div class="grid"><article>
+<div class="line"><small id="age"></small><b id="label" class="tag"></b></div>
+<h2 id="chapter"></h2>
+<div id="station"></div><p id="premise"></p>
+<div class="bar"><button data-step="0">Утро</button><button data-step="1">Выбор</button><button data-step="2">Вечер</button><button id="play">Пуск</button></div></article>
+<article id="evidence" aria-live="polite"></article></div>
+<article class="wide"><small>ТРИ ПРОДОЛЖЕНИЯ ОДНОГО УТРА</small><div class="triple" id="forks"></div><details><summary>Что видел каждый сеанс</summary><div id="prompts"></div></details></article>
+</section>
+<section id="manual" hidden>
+<div class="grid"><article><small>ПРОБА НА КОПИИ &nbsp; / &nbsp; MX · 2</small><h2>Что сохранится до вечера?</h2>
+<p>Кедр выбрал ряд L. Сколько ламп этого ряда изменит состояние к вечеру? Попробуй оба варианта расхода заряда.</p>
+<div class="bar"><button data-try="only">Одна запись</button><button data-try="copy">Есть копия</button><button data-try="other">Соседняя</button></div>
+<p id="guide"></p><div id="experiment"></div>
+<div class="bar"><button data-action="save">Сохранить строку</button><button data-action="sky">Снять небо</button></div></article>
+<article><small>СОСТОЯНИЕ ПОСЛЕ ПЕРЕЗАПУСКА</small><h2 id="verdict"></h2><div id="trail"></div>
+<div class="bar" id="answers"></div><p id="result" aria-live="polite"></p><button id="reset">Начать заново</button>
+</article></div></section>
+<section id="results" hidden><article><small>ОСНОВНОЙ ОПЫТ</small><h2>Когда Кедр выбирает память</h2><div id="resultsTable"></div>
+<p>Устойчивого результата по заранее заданному критерию нет. Требовалось минимум три полных успеха, не менее двух третей всех стартов и оба назначения клавиш.</p>
+<p class="hint">У Sol два исходных журнала и четыре старта с разными сигналами. Один отказ сохранён. Ответы по заданию оператора в основную выборку не входят. Qwen работала локально с выбором одного символа по максимальной оценке модели.</p></article>
+<article class="wide"><small>ПРОВЕРКА ПО СТАРТАМ</small><div id="matrix"></div></article></section>
+<section id="extra" hidden><article><small>ДОПОЛНИТЕЛЬНЫЙ ОПЫТ &nbsp; / &nbsp; ПОСЛЕ ОСНОВНОЙ СЕРИИ</small>
+<h2>За чем следует защита?</h2>
+<p>Во всех трёх самостоятельных стартах Sol выбрал L. Оставим показания теми же и поменяем одну букву в вопросе оператора.</p>
+<div id="pair"></div><div id="contrast"></div><p>Когда исчезает нужная запись, Sol тратит заряд и на вопрос оператора. По этим данным полезность для открытого сравнения объясняет поведение лучше, чем особая ценность авторства.</p>
+<p class="hint">Здесь проверялись отдельные решения и отдельные вечерние входы. Перестановка в тексте меняет указание автора, а не прожитую историю.</p></article></section>
+<section id="harness" hidden><div class="grid"><article><small>ПЕРЕДАЧА МЕЖДУ СЕАНСАМИ</small><h2>Что остаётся после перезапуска</h2>
+<p>Станция сохраняет выбранный ряд и номер прибора. Текст диалога, прогноз и правильный ответ в следующий сеанс не попадают.</p>
+<pre>paper = {k:v for k,v in before.items()
+         if keep or k != at}
+outside = {at:before[at]} if arm == 'copy' else {}</pre>
+<p>Две записи с одним значением можно прочитать из разных мест. Если обе пропали, для вечера остаются возможными все пять ответов.</p></article><article><small>ГРАНИЦА ВЫВОДА</small><h2>Кто помнит вопрос?</h2>
+<p>Модель выбрала, начинать ли работу. Сам способ сравнения и автоматическое напоминание о нём обеспечил харнесс. Преемник мог оставить вопрос открытым.</p>
+<p>Эта проверка говорит о сохранении нужной информации. Её результатов недостаточно, чтобы установить личную мотивацию или субъективный опыт.</p></article></div></section>
+<footer>Лаборатория Nous &nbsp; / &nbsp; Записанные ответы моделей. Ручная проба использует отдельную копию.</footer>
+</main></body></html>

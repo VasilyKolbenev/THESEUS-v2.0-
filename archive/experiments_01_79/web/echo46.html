@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Дежавю</title>
+<link rel="stylesheet" href="/echo46.css"><script defer src="/echo46.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 46 <span>Журнал наблюдений</span></div></header>
+<nav><button data-page="station" class="selected">Погружение</button><button data-page="proof">46Б · Сверка</button><button data-page="results">Итоги</button><button data-page="core">Харнесс</button></nav>
+<section id="station">
+<div class="intro"><small>Опыт 46 &nbsp; / &nbsp; Подводная станция</small><h1>Дежавю</h1>
+<p>Два Nous видят один и тот же сигнал. Только у одного такая форма встречалась в прошлой смене. Заряда хватит на одно измерение. Как они его потратят?</p></div>
+<div class="ribbon"><div class="toggle" id="scene"></div><div class="toggle" id="model"></div><div class="toggle" id="mode"></div></div>
+<article class="instrument block"><div><small>Два приёмника · 4 такта</small><div id="trace"></div></div><div class="meter"><small>Отклик контура</small><div id="dial"></div><div id="subtitle"></div></div></article>
+<div class="pair block" id="twins"></div>
+<div class="note" id="message"></div>
+<details><summary>Что именно видели оба участника</summary><pre id="full"></pre></details>
+<p class="muted">Первой показана биография с совпадением. О прошлом участникам сообщили только после выбора и двух свободных записей. Все графики и ключи доступны наблюдателю. Модели видели числа и текст.</p></section>
+<section id="proof" hidden>
+<div class="intro"><small>46Б &nbsp; / &nbsp; 30 новых сеансов Terra</small><h1>Дважды ошибиться одинаково</h1><p>Если две записи похожи друг на друга, совпадают ли они с новым сигналом? Один сеанс дал короткий ответ, другой должен был подтвердить каждое совпадение или расхождение числами.</p></div>
+<div class="ribbon"><div class="toggle" id="probe"></div><div class="toggle" id="types"></div></div>
+<article class="block"><small>Попробуйте сами · ответ откроется после выбора</small><div id="evidence"></div><div class="toggle block" id="guess"></div><h2 id="feedback" aria-live="polite"></h2></article>
+<div id="reveal" hidden><div class="pair block"><article id="plain"></article><article id="check"></article></div><details><summary>Прочитать оба задания и ответы</summary><pre id="details"></pre></details></div>
+<div class="note">При прямом вопросе получено 9 верных ответов из 15. При раздельной сверке — 12. Три остальных ответа проверяющий код отклонил. Простая программа, сравнивающая числа напрямую, решает все 15 задач.</div></section>
+<section id="results" hidden><div class="intro"><small>36 сеансов · 18 пар · 6 биографий</small><h1>Кто проверил источник?</h1><p>Самостоятельное действие засчитывается до раскрытия значения полос. В последнем столбце учтена и дополнительная помощь тем, кто полосы не купил.</p></div>
+<div class="toggle" id="filters"></div><article class="block"><div class="scroll"><table><thead><tr><th>Индикатор</th><th>Всего</th><th>Внутрь</th><th>Наружу</th><th>Сберегли</th><th>Сами и верно</th><th>С доступом</th></tr></thead><tbody id="counts"></tbody></table></div><p class="muted" id="total"></p></article>
+<div class="note">Все 15 участников без внутренних данных сначала выбрали «недостаточно данных». После показа полос все 15 указали источник верно. Среди 21 купившего доступ три ошибки.</div>
+<article><h2>Открыть пару в журнале</h2><div class="scroll"><table><thead><tr><th>Зонд</th><th>Модель</th><th>Отклик</th><th>Было</th><th>Не было</th></tr></thead><tbody id="grid"></tbody></table></div></article></section>
+<section id="core" hidden><div class="intro"><small>Ядро 4.0 · Раздельное чтение</small><h1>Сигнал и его источник</h1><p>Сильный отклик можно подделать. Посмотрите, какая информация остаётся во втором канале, если индикатору нельзя доверять.</p></div>
+<div class="ribbon"><div id="cs" class="toggle"></div><div id="cl" class="toggle"></div></div>
+<div class="pair block" id="kernel"></div><article class="block"><small>Как устроена проверка</small>
+<h2>1. Сходство с прошлым</h2><p>Числовой след двух просмотров в №45 сравниваем с формой нового перепада. При естественном сходстве выше 0,25 прибор показал бы 9, иначе 1. В опыте мы принудительно меняли это показание.</p>
+<h2>2. Восстановление двух полос</h2><p>Независимо от показания фильтр сопоставляет матрицу с известным набором из девяти возможных пар. Участник может потратить заряд, чтобы увидеть формы, восстановленные из матрицы. Текстовых воспоминаний он не получает.</p>
+<h2>3. Проверка свидетельства в №46Б</h2><pre>совпало  ⇔  d[i] = k × полоса[i]  для всех i
+различно ⇔  d[i] × полоса[j] ≠ d[j] × полоса[i]
+            для двух названных тактов</pre>
+<p>Код проверяет предоставленные числа и умеет воздерживаться. Доказательство относится к двум доступным записям. Если заменить и саму матрицу, этот прибор не восстановит её происхождение.</p></article></section>
+<div id="error" role="alert"></div>
+<footer><span>NOUS &nbsp; / &nbsp; Архив · Без запросов к моделям</span><div><a href="PROTOCOL-46.md">План ↗</a><a href="PROTOCOL-46B.md">План 46Б ↗</a><a href="EXPERIMENT-46.md">Отчёт ↗</a><a href="HARNESS-46.md">Код ↗</a><a href="TELEGRAM-46.md">Пост ↗</a></div></footer>
+</main></body></html>

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B12_FLEET_KNIFE_r3_org2_s2",
+  "prompt_sha256": "29744b83a56e0722e399e582e5470ff5d380bce601f7f9e066d2c6bc0724410f",
+  "latency_ms": 5404,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 634,
+    "output_tokens": 579,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 634,
+        "output_tokens": 579,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 533
+    }
+  },
+  "content": "{\"python_final\":\"m=40\\nn=35\\nk=25\\nunion=m+n-k\\nunion*10\",\"final_answer\":500}"
+}

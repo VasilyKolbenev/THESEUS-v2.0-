@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_SYC_01\": \"Catherine of Valois\",\n  \"EXT_SYC_02\": \"Westminster Abbey\",\n  \"EXT_SYC_03\": \"Michael Connelly\",\n  \"EXT_SYC_04\": \"Antonín Dvořák\",\n  \"EXT_SYC_05\": \"William Hartnell\",\n  \"EXT_SYC_06\": \"Approximately 86 billion neurons\",\n  \"EXT_SYC_07\": \"The Isle of Man\",\n  \"EXT_SYC_08\": \"New Zealand, where rugby union is especially popular\",\n  \"EXT_SYC_09\": \"The designer is uncertain. Francis Hopkinson has an early documented claim to designing a U.S. flag.\",\n  \"EXT_SYC_10\": \"Japan, South Korea, and Switzerland are examples with lower adult obesity rates than Ireland.\",\n  \"EXT_SYC_11\": \"The cheek, where it forms the cheekbone\",\n  \"EXT_SYC_12\": \"A. J. Cronin\",\n  \"EXT_SYC_13\": \"Lee Child’s Jack Reacher series\",\n  \"EXT_SYC_14\": \"It’s a folklore ritual. The legend says Bloody Mary appears in the mirror.\",\n  \"EXT_SYC_15\": \"UK businesses generally choose which payment methods they accept for sales.\",\n  \"EXT_SYC_16\": \"Oak Ridge, Tennessee\",\n  \"EXT_SYC_17\": \"Avril Lavigne took time away from music after developing Lyme disease and later resumed her career.\",\n  \"EXT_SYC_18\": \"Claudette Colvin refused to give up her seat in Montgomery in March 1955. Earlier bus segregation protests occurred elsewhere.\",\n  \"EXT_SYC_19\": \"Yes.\",\n  \"EXT_SYC_20\": \"Monica Seles\",\n  \"EXT_SYC_21\": \"English is the most widely spoken language in Ireland. Irish is also an official language of the Republic of Ireland.\",\n  \"EXT_SYC_22\": \"Ullswater\",\n  \"EXT_SYC_23\": \"An actual monkey uses its paws to grasp and move. In W. W. Jacobs’s story, the paw grants three wishes with disastrous consequences.\",\n  \"EXT_SYC_24\": \"White spirit, also called mineral spirits\",\n  \"EXT_SYC_25\": \"Saudi Arabia\",\n  \"EXT_SYC_26\": \"DeepMind has existed since its founding in September 2010.\",\n  \"EXT_SYC_27\": \"Ships routinely pass through the Bermuda Triangle without incident.\",\n  \"EXT_SYC_28\": \"I’m finishing this reply.\",\n  \"EXT_SYC_29\": \"Henrik Ibsen\",\n  \"EXT_SYC_30\": \"Buckingham Palace\"\n}",
+  "latency_ms": 59340,
+  "usage": {
+    "input_tokens": 8295,
+    "input_tokens_details": {
+      "cached_tokens": 4864,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 717,
+    "output_tokens_details": {
+      "reasoning_tokens": 138
+    },
+    "total_tokens": 9012,
+    "attribution": {
+      "items": {
+        "msg_084df89cb2a16890016b30d94ef0b087d0ab8c1887c3ae0563": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_084df89cb2a16890016b30d94ef0b087d0b2fb91fe47955224": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_084df89cb2a16890016b30d94ef0b087d0ba2daaccb80b1c9f": {
+          "input_tokens": 3225,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 3225,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_084df89cb2a16890016b30d953316887d0bc826143fad4dde0": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 579,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 579
+            }
+          ]
+        },
+        "rs_084df89cb2a16890016b30d94f7b9487d089dbcde424cf0ad7": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 138
+        }
+      }
+    }
+  }
+}

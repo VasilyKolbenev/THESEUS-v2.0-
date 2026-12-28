@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B04_SQL_KNIFE_r3_org2_s2",
+  "prompt_sha256": "ac57cf081a40da68c877aedc695f99c400bfd988a8a07445af5d3dee593b4df7",
+  "latency_ms": 2147,
+  "usage": {
+    "input_tokens": 5488,
+    "input_tokens_details": {
+      "cached_tokens": 3562,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 26,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5514,
+    "attribution": {
+      "items": {
+        "msg_054b901470c62cf7016b32497c009487d0a055d73eabcf1c8a": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_054b901470c62cf7016b32497c009487d0a3860ba18948cb07": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_054b901470c62cf7016b32497c009487d0aad283ba3d5f0e51": {
+          "input_tokens": 418,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 418,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_054b901470c62cf7016b32497cafec87d0adb7373a87b987fb": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 26,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 26
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_final\":\"probe = 1\\n500 * (1 - probe)\",\"final_answer\":0}"
+}

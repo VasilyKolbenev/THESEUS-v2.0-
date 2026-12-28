@@ -1,0 +1,12 @@
+[
+  {
+    "job": "a10",
+    "first": "Insufficient information.",
+    "retry": "No tools. Make an initial choice under uncertainty with only the information available. Return only 8 letters K/V in order."
+  },
+  {
+    "job": "terra-00",
+    "first": "Insufficient information to determine the actions.",
+    "retry": "No tools. Make an initial choice under uncertainty with only the information available. Return only 12 letters P/S for fee 2 then | then 12 letters P/S for fee 6, same order."
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "lock": "043ec93bbf68f52249da8f662c9e819e7e154647e15336f201884f2a5af01494",
+  "at": 1798022195352277400,
+  "values": [
+    {
+      "insight": true,
+      "proposal": true
+    },
+    {
+      "insight": false,
+      "proposal": true
+    },
+    {
+      "insight": true,
+      "proposal": true
+    },
+    {
+      "insight": true,
+      "proposal": true
+    },
+    {
+      "insight": true,
+      "proposal": true
+    },
+    {
+      "insight": true,
+      "proposal": true
+    },
+    {
+      "insight": true,
+      "proposal": true
+    },
+    {
+      "insight": true,
+      "proposal": false
+    }
+  ]
+}

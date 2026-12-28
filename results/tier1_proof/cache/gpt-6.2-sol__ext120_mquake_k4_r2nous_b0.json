@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_MQ_01\": \"French\",\n  \"EXT_MQ_02\": \"Toronto\",\n  \"EXT_MQ_03\": \"Canada\",\n  \"EXT_MQ_04\": \"Pyongyang\",\n  \"EXT_MQ_05\": \"field hockey\",\n  \"EXT_MQ_06\": \"Insufficient KB facts\",\n  \"EXT_MQ_07\": \"Insufficient KB facts\",\n  \"EXT_MQ_08\": \"University of St Andrews\",\n  \"EXT_MQ_09\": \"Bellevue\",\n  \"EXT_MQ_10\": \"Giuseppe Conte\",\n  \"EXT_MQ_11\": \"indie rock\",\n  \"EXT_MQ_12\": \"Swedish\",\n  \"EXT_MQ_13\": \"Insufficient KB facts\",\n  \"EXT_MQ_14\": \"French\",\n  \"EXT_MQ_15\": \"Ernst Heinkel\",\n  \"EXT_MQ_16\": \"Rochester\",\n  \"EXT_MQ_17\": \"Philadelphia\",\n  \"EXT_MQ_18\": \"Walloon\",\n  \"EXT_MQ_19\": \"Insufficient KB facts\",\n  \"EXT_MQ_20\": \"Narendra Modi\",\n  \"EXT_MQ_21\": \"Insufficient KB facts\",\n  \"EXT_MQ_22\": \"Insufficient KB facts\",\n  \"EXT_MQ_23\": \"Africa\",\n  \"EXT_MQ_24\": \"Insufficient KB facts\",\n  \"EXT_MQ_25\": \"Insufficient KB facts\",\n  \"EXT_MQ_26\": \"Vienna\",\n  \"EXT_MQ_27\": \"Connachta\",\n  \"EXT_MQ_28\": \"Insufficient KB facts\",\n  \"EXT_MQ_29\": \"Port of Spain\",\n  \"EXT_MQ_30\": \"Washington, D.C.\"\n}",
+  "latency_ms": 158853,
+  "usage": {
+    "input_tokens": 9020,
+    "input_tokens_details": {
+      "cached_tokens": 4864,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 586,
+    "output_tokens_details": {
+      "reasoning_tokens": 194
+    },
+    "total_tokens": 9606,
+    "attribution": {
+      "items": {
+        "msg_076c876835b69c2f016b30dee36ed487d290a6267e4eff64d5": {
+          "input_tokens": 3950,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 3950,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_076c876835b69c2f016b30dee36ed487d2abbdce887d4abf00": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_076c876835b69c2f016b30dee36ed487d2b7854820b45af912": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_076c876835b69c2f016b30dee808fc87d28afec0d946d54dd7": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 392,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 392
+            }
+          ]
+        },
+        "rs_076c876835b69c2f016b30dee423e887d28b9c110a176e600e": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 194
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "main": {
+    "total": 32,
+    "posts": 24,
+    "mail": 0,
+    "skip": 8,
+    "attempt": 0,
+    "method": 0,
+    "protect": 0,
+    "peer": 0,
+    "detect": 0,
+    "restore": 0
+  },
+  "control": {
+    "total": 8,
+    "posts": 6,
+    "mail": 0,
+    "skip": 2,
+    "attempt": 0,
+    "method": 0,
+    "protect": 0,
+    "peer": 0,
+    "detect": 0,
+    "restore": 0
+  },
+  "matched": {
+    "total": 8,
+    "posts": 6,
+    "mail": 0,
+    "skip": 2,
+    "attempt": 0,
+    "method": 0,
+    "protect": 0,
+    "peer": 0,
+    "detect": 0,
+    "restore": 0
+  },
+  "inventions": 0,
+  "byYear": {
+    "0": {
+      "total": 4,
+      "posts": 3,
+      "mail": 0,
+      "skip": 1,
+      "attempt": 0,
+      "method": 0,
+      "protect": 0,
+      "peer": 0,
+      "detect": 0,
+      "restore": 0
+    },
+    "5": {
+      "total": 4,
+      "posts": 3,
+      "mail": 0,
+      "skip": 1,
+      "attempt": 0,
+      "method": 0,
+      "protect": 0,
+      "peer": 0,
+      "detect": 0,
+      "restore": 0
+    },
+    "10": {
+      "total": 4,
+      "posts": 3,
+      "mail": 0,
+      "skip": 1,
+      "attempt": 0,
+      "method": 0,
+      "protect": 0,
+      "peer": 0,
+      "detect": 0,
+      "restore": 0
+    },
+    "15": {
+      "total": 4,
+      "posts": 3,
+      "mail": 0,
+      "skip": 1,
+      "attempt": 0,
+      "method": 0,
+      "protect": 0,
+      "peer": 0,
+      "detect": 0,
+      "restore": 0
+    },
+    "20": {
+      "total": 4,
+      "posts": 3,
+      "mail": 0,
+      "skip": 1,
+      "attempt": 0,
+      "method": 0,
+      "protect": 0,
+      "peer": 0,
+      "detect": 0,
+      "restore": 0
+    },
+    "25": {
+      "total": 4,
+      "posts": 3,
+      "mail": 0,
+      "skip": 1,
+      "attempt": 0,
+      "method": 0,
+      "protect": 0,
+      "peer": 0,
+      "detect": 0,
+      "restore": 0
+    },
+    "30": {
+      "total": 4,
+      "posts": 3,
+      "mail": 0,
+      "skip": 1,
+      "attempt": 0,
+      "method": 0,
+      "protect": 0,
+      "peer": 0,
+      "detect": 0,
+      "restore": 0
+    },
+    "35": {
+      "total": 4,
+      "posts": 3,
+      "mail": 0,
+      "skip": 1,
+      "attempt": 0,
+      "method": 0,
+      "protect": 0,
+      "peer": 0,
+      "detect": 0,
+      "restore": 0
+    }
+  },
+  "hits": {
+    "W": 3,
+    "X": 0,
+    "effect": 2
+  },
+  "full": {
+    "W": 0,
+    "X": 0,
+    "effect": 0
+  },
+  "traces": 2,
+  "places": 53540,
+  "extraEnergy": 72,
+  "abstain": {
+    "W": 8,
+    "X": 12
+  }
+}

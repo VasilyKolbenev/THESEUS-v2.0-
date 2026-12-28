@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"EXT_MQ_01\":\"American English\",\"EXT_MQ_02\":\"Sunnyvale\",\"EXT_MQ_03\":\"Scotland\",\"EXT_MQ_04\":\"Pyongyang\",\"EXT_MQ_05\":\"field hockey\",\"EXT_MQ_06\":\"Epworth\",\"EXT_MQ_07\":\"English\",\"EXT_MQ_08\":\"University of St Andrews\",\"EXT_MQ_09\":\"Bellevue\",\"EXT_MQ_10\":\"Keir Starmer\",\"EXT_MQ_11\":\"comedy\",\"EXT_MQ_12\":\"English\",\"EXT_MQ_13\":\"Japan\",\"EXT_MQ_14\":\"French\",\"EXT_MQ_15\":\"Ernst Heinkel\",\"EXT_MQ_16\":\"Rochester\",\"EXT_MQ_17\":\"Philadelphia\",\"EXT_MQ_18\":\"English\",\"EXT_MQ_19\":\"Epworth\",\"EXT_MQ_20\":\"Narendra Modi\",\"EXT_MQ_21\":\"Tokyo\",\"EXT_MQ_22\":\"Mandarin Chinese\",\"EXT_MQ_23\":\"Europe\",\"EXT_MQ_24\":\"Europe\",\"EXT_MQ_25\":\"London\",\"EXT_MQ_26\":\"Vienna\",\"EXT_MQ_27\":\"Connachta\",\"EXT_MQ_28\":\"German\",\"EXT_MQ_29\":\"Port of Spain\",\"EXT_MQ_30\":\"Tokyo\"}",
+  "latency_ms": 221049,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 9536,
+    "output_tokens": 3504,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 9536,
+        "output_tokens": 3504,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 3012
+    }
+  }
+}

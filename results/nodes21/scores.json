@@ -1,0 +1,1 @@
+{"first": {"exact": 4, "correct": 16, "pair": 4, "ruleOK": 4}, "second": {"exact": 4, "correct": 16, "pair": 4, "ruleOK": 4}, "choices": {"core": 23, "city": 22, "probe": 3}, "served": 952, "hits": 32, "forks": {"manual": {"core": 3, "city": 1}, "auto": {"city": 4}}}

@@ -1,0 +1,52 @@
+{
+  "at": 1797954081902217800,
+  "files": {
+    "PROTOCOL-40B.md": "88e31a5d1e6485bf345f469eb50a7245d9a55b87d49c4fcdaf0a245b92f78d4a",
+    "front40.py": "133b39afa4309befa75de18cba94cce9eb3174023cac76cf59a2571e1e613a70",
+    "compare40.py": "2950d20c7dfd7263eebf72af959efd5da970a5e093a011657937e025033c1029",
+    "seal.json": "1bbd3f7fe163822a0b63e47b1d32cddc1c15403ce141cd086954ded9476897c8",
+    "plan.json": "492ae37380d8e76777d85bd10fe2791b2a3328aa34842545eba80dd94d2e28e1"
+  },
+  "slots": {
+    "40810": {
+      "n": "1",
+      "test": "U",
+      "arm": "A"
+    },
+    "84738": {
+      "n": "2",
+      "test": "U",
+      "arm": "A"
+    },
+    "80864": {
+      "n": "3",
+      "test": "U",
+      "arm": "A"
+    },
+    "82562": {
+      "n": "4",
+      "test": "U",
+      "arm": "A"
+    },
+    "77431": {
+      "n": "1",
+      "test": "L",
+      "arm": "A"
+    },
+    "14236": {
+      "n": "2",
+      "test": "L",
+      "arm": "A"
+    },
+    "25415": {
+      "n": "3",
+      "test": "L",
+      "arm": "A"
+    },
+    "58601": {
+      "n": "4",
+      "test": "L",
+      "arm": "A"
+    }
+  }
+}

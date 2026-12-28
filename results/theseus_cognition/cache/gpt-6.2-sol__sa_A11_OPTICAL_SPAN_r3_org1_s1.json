@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A11_OPTICAL_SPAN_r3_org1_s1",
+  "prompt_sha256": "f1fb92daa4df14cf4131117f43f58e9398a5ffc5767711d1b049f5532d9f095c",
+  "latency_ms": 4282,
+  "usage": {
+    "input_tokens": 5805,
+    "input_tokens_details": {
+      "cached_tokens": 3263,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 203,
+    "output_tokens_details": {
+      "reasoning_tokens": 37
+    },
+    "total_tokens": 6008,
+    "attribution": {
+      "items": {
+        "msg_0fd7d65435c576a8016b3249455a2487d0846d96ab09c4aa00": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0fd7d65435c576a8016b3249455a2487d098d8013444c4be64": {
+          "input_tokens": 735,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 735,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0fd7d65435c576a8016b3249455a2487d09e534d272c558edf": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0fd7d65435c576a8016b324946765c87d0b52f392af2e4823a": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 166,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 166
+            }
+          ]
+        },
+        "rs_0fd7d65435c576a8016b324945dad487d0b171986a6c6c8647": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 37
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [],\n  \"minimal_root_nogoods\": [[\"R1\", \"R2\"]],\n  \"confirmed_roots\": [],\n  \"inferred_root_updates\": {},\n  \"reasoning\": \"R1 and R2 jointly predict a one-way received power of 14 - 22 = -8 dBm, but OBS_1 measures -13 dBm. That measurement fixes only the difference between launch power and span loss. For example, +4 dBm launch power and 17 dB span loss yield -13 dBm one way and -30 dBm over two spans, so the two-span predictions remain compatible with the observations. The temperature and PSU logs independently verify none of the roots.\"\n}"
+}

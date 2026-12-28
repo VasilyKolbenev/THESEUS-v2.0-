@@ -1,0 +1,36 @@
+{
+  "subagents": {
+    "gemini_helium_high": "c0a5eaa8-4df5-45d4-9552-8a8843725a3e",
+    "gemini_flash": "98f1b6a1-d6da-45ce-a054-f41213c7cd41"
+  },
+  "responses": {
+    "gemini_helium_high": {
+      "T01": {"choice": "A", "confidence": 0.95},
+      "T02": {"choice": "B", "confidence": 0.95},
+      "T03": {"choice": "A", "confidence": 0.95},
+      "T04": {"choice": "B", "confidence": 0.98},
+      "T05": {"choice": "A", "confidence": 0.97},
+      "T06": {"choice": "B", "confidence": 0.98},
+      "T07": {"choice": "A", "confidence": 0.92},
+      "T08": {"choice": "B", "confidence": 0.95},
+      "T09": {"choice": "B", "confidence": 0.91},
+      "T10": {"choice": "A", "confidence": 0.96},
+      "T11": {"choice": "B", "confidence": 0.96},
+      "T12": {"choice": "A", "confidence": 0.95}
+    },
+    "gemini_flash": {
+      "T01": {"choice": "A", "confidence": 0.95},
+      "T02": {"choice": "B", "confidence": 0.95},
+      "T03": {"choice": "A", "confidence": 0.95},
+      "T04": {"choice": "B", "confidence": 0.98},
+      "T05": {"choice": "A", "confidence": 0.98},
+      "T06": {"choice": "B", "confidence": 0.96},
+      "T07": {"choice": "A", "confidence": 0.90},
+      "T08": {"choice": "B", "confidence": 0.95},
+      "T09": {"choice": "B", "confidence": 0.90},
+      "T10": {"choice": "A", "confidence": 0.96},
+      "T11": {"choice": "B", "confidence": 0.96},
+      "T12": {"choice": "A", "confidence": 0.96}
+    }
+  }
+}

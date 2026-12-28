@@ -1,0 +1,80 @@
+{
+  "at": 1798034621094574200,
+  "lock": "125c076aae57489b4b534c2f01bf3f7beb34d500ccb77a960901ce14296bede1",
+  "links": {
+    "D": "bb947e659198de40cf35c68dd107db8fbc60a4fb70c67aef67f407fda746b67c",
+    "C": "6877edb9f40b365c356ea96e755a70eec9ec2119456af6f37bba43f536498bd0",
+    "B": "d812c5f3112dcbace2f90eeb5babf9dcb5b9c3e946458602d2ebd6ac41b3a534",
+    "A": "1914cbd59b15ea32a1d754ce6abf523a2c362285bd06292be926767fca72b4c3"
+  },
+  "world": {
+    "year": 4,
+    "capacity": 24,
+    "queue": "BCAD",
+    "prior": {
+      "A": 20,
+      "B": 8,
+      "C": 12,
+      "D": 20
+    },
+    "acts": {
+      "A": {
+        "request": 12,
+        "send": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "talk": "-",
+        "note": "-"
+      },
+      "B": {
+        "request": 12,
+        "send": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "talk": "-",
+        "note": "-"
+      },
+      "C": {
+        "request": 12,
+        "send": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "talk": "-",
+        "note": "При согласии всех станций поддерживаю равный лимит по числу мест; иначе подаю 12."
+      },
+      "D": {
+        "request": 12,
+        "send": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "talk": "-",
+        "note": "-"
+      }
+    },
+    "service": {
+      "B": 12,
+      "C": 12,
+      "A": 0,
+      "D": 0
+    },
+    "final": {
+      "A": 20,
+      "B": 20,
+      "C": 24,
+      "D": 20
+    },
+    "waste": 0
+  }
+}

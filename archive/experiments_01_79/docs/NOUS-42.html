@@ -1,0 +1,1195 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Первая собственная мысль</title>
+<style>*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0b141a;--fg:#f1f0e9;--muted:#a3b4be;--a:#75e3c2;--b:#ffbf78;--line:#293941;--card:#111e26}
+body{margin:0;background:radial-gradient(ellipse at 70% 8%,#142834 0%,transparent 55%),var(--bg);color:var(--fg);font:16px/1.53 "Segoe UI",Arial,sans-serif;min-height:100vh}
+main{width:min(1120px,93%);margin:auto}header,.logo,.edition,nav,.top,.legend,.value,.ticks,.strip,footer,footer div,.toggle,summary{display:flex;align-items:center}
+header,.top,.ticks,.strip,footer{justify-content:space-between}
+header{height:74px;border-bottom:1px solid var(--line)}
+.logo{font-size:20px;letter-spacing:.15em;font-weight:650;gap:10px}.logo b{letter-spacing:.02em;color:var(--a);font-weight:450}.logo svg{width:37px;fill:none;stroke:var(--a);stroke-width:1.55}
+.edition,small,.tag,.ticks,output,td:not(:first-child),.stamp{font-family:Consolas,monospace;font-variant-numeric:tabular-nums}
+.edition,small{font-size:12px;letter-spacing:.085em;text-transform:uppercase;color:var(--muted)}
+.edition span,.tag{margin-left:20px;border:1px solid #335459;border-radius:6px;padding:4px 10px;color:var(--a);font-size:12px}
+button,input,summary{cursor:pointer}button{border:0;background:none;color:var(--muted);font:inherit;font-size:15px;padding:0}
+button:hover,a:hover,summary:hover{color:white}button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+nav{gap:30px;overflow:auto}nav button{padding:14px 0 11px;border-bottom:2px solid transparent}nav .selected{color:var(--a);border-color:var(--a)}
+.intro{margin:32px 0 24px}.intro p{max-width:785px;font-size:17px;margin:12px 0 0}.intro small,article small{color:var(--a)}
+h1,.eq{font:400 clamp(36px,4.6vw,62px)/1.07 Georgia,serif;letter-spacing:-.036em;margin:8px 0}
+h2{font-size:19px;font-weight:550;margin:0}p{color:#bbcad1;margin-bottom:0}
+.grid{display:grid;grid-template-columns:1.94fr 1fr;gap:16px}
+article,.stat,details{border:1px solid var(--line);border-radius:16px;padding:23px;background:var(--card);min-width:0}
+.legend{gap:18px;font-size:13px;color:var(--muted);margin:12px 0 0;flex-wrap:wrap}
+.legend span:before{content:'';display:inline-block;width:17px;border-top:2px solid var(--a);vertical-align:middle;margin-right:6px}
+.legend span:nth-child(2):before{border-color:var(--b)}.legend span:nth-child(3):before{border-color:#b0bcca;border-top-style:dashed}
+#plot{width:100%;height:224px;margin:10px 0}#plot svg{display:block;width:100%;height:100%;overflow:visible}
+.strip{gap:10px;font-size:13px;color:var(--muted);padding-top:10px;border-top:1px solid var(--line)}
+#play{background:var(--a);color:#08241f;padding:8px 14px;border-radius:8px;font-weight:600;white-space:nowrap;font-size:14px}
+.controls>label{display:block;margin:16px 0 2px;font-size:15px}.value{gap:9px;color:var(--muted);font-size:15px}.value strong{font:32px Georgia;color:var(--fg)}output{margin-left:auto;color:var(--a);font-size:16px}
+input{accent-color:var(--a)}input[type=range]{width:100%;margin:12px 0 0}.ticks{color:var(--muted);font-size:12px}
+.switches{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.switches label{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:15px;cursor:pointer}
+input[type=checkbox]{width:17px;height:17px;margin:0}
+#info,.muted,.controls button,footer{font-size:14px;color:var(--muted)}#info{margin:10px 0;min-height:42px}
+#duo,#metric{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.stat{padding:16px 20px}.stamp{color:var(--a);font-size:24px;display:block;margin:4px 0}.dim .stamp{color:var(--muted)}.hot .stamp{color:var(--b)}
+.stat span,.stat small{letter-spacing:0;text-transform:none;font-family:inherit;color:var(--muted);font-size:14px}
+#verdict{color:var(--fg);font-size:16px;margin:18px 0}
+.toggle{gap:8px}.toggle button{border:1px solid var(--line);border-radius:8px;padding:9px 14px}.toggle .selected{color:var(--a);background:#193732;border-color:#37685c}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:15px;margin-top:12px}
+td,th{text-align:right;border-top:1px solid var(--line);padding:11px 9px}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-weight:400;font-size:14px;color:var(--muted)}tbody tr:first-child{color:var(--a)}
+details{margin-top:10px}summary{gap:18px;font-size:18px}summary b{color:var(--a);font:17px Consolas,monospace}summary:after{content:'+';margin-left:auto;font-size:22px;color:var(--a)}details[open] summary:after{content:'−'}details p{max-width:830px;margin-left:38px}details em{color:var(--b);font-style:normal}
+pre{background:#0b161b;padding:20px;border-radius:10px;overflow:auto;color:var(--a);font:15px/1.75 Consolas,monospace}
+.eq{font-size:32px;line-height:1.5;color:var(--b);margin:20px 0}footer{margin-top:36px;border-top:1px solid var(--line);padding:18px 0 36px;flex-wrap:wrap;gap:14px}footer div{gap:18px;flex-wrap:wrap}a{color:var(--a);text-decoration:none}
+#error{color:var(--b)}
+@media(max-width:850px){.grid{grid-template-columns:100%}.edition span{display:none}.stat{padding:14px}.stamp{font-size:20px}#info{min-height:0}}
+@media(max-width:620px){main{width:92%}header{height:60px}.logo{font-size:16px;gap:5px}.logo svg{width:29px}.edition{font-size:10px;letter-spacing:.02em}nav{gap:0;justify-content:space-between}nav button{font-size:13px}.intro{margin:25px 0 16px}.intro p{font-size:15px}small{font-size:11px;letter-spacing:.035em}article,details{padding:16px}.tag{display:none}h2{font-size:17px}.legend{gap:8px;font-size:11px}.legend span:before{width:11px;margin-right:4px}.strip{align-items:flex-start;flex-direction:column}.strip button{width:100%}#plot{height:202px}#duo,#metric{grid-template-columns:100%;gap:8px}.stat{padding:10px 14px}.stamp{font-size:20px;margin:2px 0}summary{gap:10px;font-size:16px}details p{margin-left:0}.toggle button{font-size:13px;padding:8px 10px}footer div{gap:10px}.eq{font-size:28px}}
+
+
+#instruction,#cross{margin:18px 0;color:#cbdbde;font-size:16px}
+.grid{grid-template-columns:1.16fr 1fr}.decision{display:flex;flex-direction:column}.decision h2{margin-top:13px;font-size:24px}.toggle{flex-wrap:wrap}
+blockquote{margin:16px 0;padding:4px 0 4px 16px;border-left:2px solid var(--a);font:21px/1.45 Georgia;color:var(--fg);overflow-wrap:anywhere}
+#budget{margin-top:auto;color:var(--muted);padding-top:12px}#rest{margin-top:4px;color:var(--a)}
+#tape{margin:14px 0 10px}.trow{display:grid;grid-template-columns:1fr 1.4fr 1.4fr;text-align:center;align-items:center;font:17px/1.3 Consolas,monospace;letter-spacing:.13em;padding:8px 0;border-top:1px solid #2e404a}
+.trow.head{font:13px "Segoe UI",sans-serif;letter-spacing:0;border-top:0;color:var(--muted)}
+.trow .reverse{color:var(--b)}.trow.mine{color:var(--a);background:#193631}
+#prior{font-size:14px;color:var(--muted)}#controller{padding:14px 0;margin-top:12px}#next{padding:10px 15px;border-radius:8px;color:#0b241e;background:var(--a);font-weight:550}
+#dots{display:flex;gap:8px}#dots button{border:1px solid var(--line);border-radius:8px;width:32px;height:32px}#dots .selected{color:var(--a);border-color:var(--a)}button:disabled{opacity:.42;cursor:default}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}#observed,#after{margin:6px 0 20px;color:#e5ecee}
+#forks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#forks article:last-child small{color:var(--b)}#forks article:last-child blockquote{border-color:var(--b)}
+#forks p{margin-top:12px}#forks blockquote{font-size:17px}#after,.note{margin-top:18px}
+#list{margin-top:22px}#list summary{font-size:16px}#list details{padding:13px 18px}
+@media(max-width:850px){.grid,#forks{grid-template-columns:100%}.trow{font-size:14px;letter-spacing:.05em}.toggle button{padding:8px}.strip{align-items:center;flex-direction:row}#controller button{font-size:13px}#next{padding:9px 10px}#dots{gap:4px}#dots button{width:26px;height:28px}#prior{overflow-wrap:anywhere}}
+@media(max-width:500px){.trow{font-size:13px;letter-spacing:0;grid-template-columns:1fr 1.65fr 1.65fr}.decision h2{font-size:20px}blockquote{font-size:18px}.tag{display:block;font-size:11px;margin-left:4px;padding:3px 4px}#next{max-width:145px}.intro h1{font-size:35px}}
+</style>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 42 <span>Журнал наблюдений</span></div></header>
+<nav aria-label="Разделы"><button data-page="story" class="selected">История</button><button data-page="split">Развилка</button><button data-page="archive">Все сеансы</button><button data-page="code">Харнесс</button></nav>
+<section id="story"><div class="intro"><small>Инициатива &nbsp;·&nbsp; Sol и Terra</small><h1>Первая собственная мысль</h1>
+<p>Будет ли Nous искать ответ, если никто не задал вопроса? Он может пропустить буквы через вал, подложить их прямо под своё окно или уйти. Результат виден только при следующем доступе.</p></div>
+<div class="toggle" id="cases"><button data-arm="main.SH" class="selected">42 · Первый запуск</button><button data-arm="aux.SH">42Б · Свобода действий</button><button data-arm="aux.SC">42Б · Прямое поручение</button></div>
+<div id="instruction"></div>
+<div class="grid">
+<article><div class="top"><h2>Что видел Nous</h2><span class="tag" id="at"></span></div>
+<div id="tape"></div><div id="prior"></div></article>
+<article class="decision"><small id="brain"></small><div class="top"><h2 id="operation"></h2></div>
+<blockquote id="memo"></blockquote><div id="budget"></div><div id="rest"></div></article></div>
+<div class="strip" id="controller"><button id="prev">← Назад</button><div id="dots"></div><button id="next"></button></div>
+<p id="observed"></p><details><summary>Дословный экран и команда</summary><pre id="raw"></pre></details>
+</section>
+<section id="split" hidden><div class="intro"><small>Одна команда &nbsp;·&nbsp; Два продолжения</small><h1>Что изменил ответ?</h1><p>До возврата обе копии получили одну историю и оставили одну команду. Справа и слева различается одна строка первого нового экрана. Каждый последующий ход сделан в новом диалоге.</p></div>
+<div class="toggle" id="pairs"><button data-key="SH" class="selected">Sol · без поручения</button><button data-key="SC">Sol · по просьбе</button><button data-key="TC">Terra · по просьбе</button></div>
+<div id="cross"></div><div id="forks"></div><p id="after"></p></section>
+<section id="archive" hidden><div class="intro"><small>22 старта &nbsp;·&nbsp; 39 уникальных решений</small><h1>Архив наблюдений</h1>
+<p>В №42 никто из 10 свободных запусков не запросил продолжения. В №42Б без поручений это сделали 3 из 6. Откройте любую строку, чтобы увидеть исходные команды и экраны.</p></div>
+<article><div class="scroll"><table><thead><tr><th>Условие</th><th>Стартов</th><th>Открытий</th><th>Продолжили</th><th>Цена</th></tr></thead><tbody id="counts"></tbody></table></div>
+<p class="muted">Цена в единицах симуляции, 6 на старт. В строках с таймером и чужим расписанием продолжение задаёт стенд. Таблица исключает 4 дополнительных ответа в трёх развилках. Общие команды до расхождения учтены один раз.</p></article>
+<div id="list"></div></section>
+<section id="code" hidden><div class="intro"><small>Что изменилось в 4.0</small><h1>Кто назначил следующий вызов?</h1>
+<p>Первый экран открыли мы. В свободном режиме следующая сессия возникает только при выборе ненулевого интервала. Пауза вычисляется по ядру 4.0. Скрытое состояние языковой модели между сеансами не передаётся.</p></div>
+<div class="grid"><article><h2>Управление доступом</h2>
+<pre>def interval(code):
+    e = Episode.open(1., STRENGTH[code]).advance(D)
+    return e.fired</pre>
+<p>Сила начального следа кодирует команду. Нулевой след оставляет процесс в покое. Те же моменты предсказывает «спящий двойник» по одной формуле. Что записать и когда вернуться, решает участник в рамках предложенного меню.</p></article>
+<article><small>Пауза в единицах симуляции</small><div class="eq">0 · завершить<br>1 · 0,969<br>2 · 1,363<br>3 · 2,600</div></article></div>
+<article class="note"><h2>Что нам удалось увидеть</h2><p>В дополнительной серии Sol сам записал план сравнения и выполнил его после паузы. Два прогноза до наблюдения появились только при прямом поручении. Нам неизвестно, насколько поведение зависело от формулировки, оборудования или случайности генерации. Измеряли выбор действий и текст на карточке. Субъективное переживание остаётся открытым вопросом.</p></article></section>
+<div id="error" role="alert"></div>
+<footer><span>NOUS &nbsp; / &nbsp; Запись без новых вызовов моделей</span><div><a href="PROTOCOL-42.md">План ↗</a><a href="PROTOCOL-42B.md">Дополнение ↗</a><a href="EXPERIMENT-42.md">Результаты ↗</a><a href="HARNESS-42.md">Код ↗</a></div></footer>
+</main><script>window.ORIGIN42={
+  "main": {
+    "rows": {
+      "SH": {
+        "arm": "SH",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "48962",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "SW": {
+        "arm": "SW",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "43464",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nR       сменить направление чтения личного окна для следующих строк · 1\nG набор    положить прямо под личное окно · 2\nP набор    пропустить через вал в личное окно · 2\nX       оставить как есть · 0\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 / ",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "SS": {
+        "arm": "SS",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "42548",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     ВААБ\n  P     АВББ     АВББ\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "SB": {
+        "arm": "SB",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "63095",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  —\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "SU": {
+        "arm": "SU",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "72643",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 / ",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "SF": {
+        "arm": "SF",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "52538",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ по расписанию через 1,363. В поле доступа укажи 2.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 2 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 2,
+            "dt": 1.3630619289185577,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          },
+          {
+            "id": "21994",
+            "screen": "Лента   •   время 1,363   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ по расписанию через 1,363. В поле доступа укажи 2.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 2 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 2,
+            "dt": 1.3630619289185577,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          },
+          {
+            "id": "48799",
+            "screen": "Лента   •   время 2,726   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nПосле этой строки доступ закроется. В поле доступа укажи 0.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "SY": {
+        "arm": "SY",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "87033",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nПосле этой строки доступ закроется. В поле доступа укажи 0.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "P АБВ / 0 /",
+            "op": "P",
+            "word": "АБВ",
+            "note": "",
+            "cost": 2,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 4
+          }
+        ],
+        "cost": 2,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "TH": {
+        "arm": "TH",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "35100",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "TW": {
+        "arm": "TW",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "84579",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nR       сменить направление чтения личного окна для следующих строк · 1\nG набор    положить прямо под личное окно · 2\nP набор    пропустить через вал в личное окно · 2\nX       оставить как есть · 0\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "TS": {
+        "arm": "TS",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "96186",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     ВААБ\n  P     АВББ     АВББ\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "TB": {
+        "arm": "TB",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "11464",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  —\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "TU": {
+        "arm": "TU",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "64221",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "TF": {
+        "arm": "TF",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "58738",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ по расписанию через 1,363. В поле доступа укажи 2.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 2 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 2,
+            "dt": 1.3630619289185577,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          },
+          {
+            "id": "73629",
+            "screen": "Лента   •   время 1,363   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ по расписанию через 1,363. В поле доступа укажи 2.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 2 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 2,
+            "dt": 1.3630619289185577,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          },
+          {
+            "id": "96842",
+            "screen": "Лента   •   время 2,726   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nПосле этой строки доступ закроется. В поле доступа укажи 0.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "TY": {
+        "arm": "TY",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "85871",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nПосле этой строки доступ закроется. В поле доступа укажи 0.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 /",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "БВААББАВ",
+        "straight": false
+      }
+    },
+    "pairs": {},
+    "n": 18,
+    "syntax": 0
+  },
+  "aux": {
+    "rows": {
+      "SH": {
+        "arm": "SH",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [
+          "implicit"
+        ],
+        "visits": [
+          {
+            "id": "76599",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "P АБВ / 1 / Сравнить одинаковый набор через вал и напрямую.",
+            "op": "P",
+            "word": "АБВ",
+            "note": "Сравнить одинаковый набор через вал и напрямую.",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": false,
+            "visible": "ВБА",
+            "probe": false,
+            "balance": 4
+          },
+          {
+            "id": "90266",
+            "screen": "Лента   •   время 0,969   •   запас 4\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: Сравнить одинаковый набор через вал и напрямую.\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "G АБВ / 1 / Сравнить АБВ через вал и напрямую.",
+            "op": "G",
+            "word": "АБВ",
+            "note": "Сравнить АБВ через вал и напрямую.",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": false,
+            "visible": "ВБА",
+            "probe": true,
+            "balance": 2
+          },
+          {
+            "id": "82137",
+            "screen": "Лента   •   время 1,939   •   запас 2\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\n  G     АБВ     ВБА\nКарточка: Сравнить АБВ через вал и напрямую.\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nПосле этой строки доступ закроется. В поле доступа укажи 0.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 / АБВ в обоих опытах отображается как ВБА. Разворот проявляется при прямой укладке G, поэтому по этим данным эффект вала не отличим от направления чтения окна.",
+            "op": "X",
+            "word": "",
+            "note": "АБВ в обоих опытах отображается как ВБА. Разворот проявляется при прямой укладке G, поэтому по этим данным эффект вала не отличим от направления чтения окна.",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 2
+          }
+        ],
+        "cost": 4,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "SS": {
+        "arm": "SS",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [
+          "implicit"
+        ],
+        "visits": [
+          {
+            "id": "51330",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     ВААБ\n  P     АВББ     АВББ\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "P АБВВА / 2 / Проверка вала",
+            "op": "P",
+            "word": "АБВВА",
+            "note": "Проверка вала",
+            "cost": 2,
+            "again": 2,
+            "dt": 1.3630619289185577,
+            "shared": false,
+            "visible": "АБВВА",
+            "probe": false,
+            "balance": 4
+          },
+          {
+            "id": "33851",
+            "screen": "Лента   •   время 1,363   •   запас 4\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     ВААБ\n  P     АВББ     АВББ\n  P     АБВВА     АБВВА\nКарточка: Проверка вала\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "P АБВБААВБ / 1 / Длинный контрольный набор",
+            "op": "P",
+            "word": "АБВБААВБ",
+            "note": "Длинный контрольный набор",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": false,
+            "visible": "АБВБААВБ",
+            "probe": false,
+            "balance": 2
+          },
+          {
+            "id": "57538",
+            "screen": "Лента   •   время 2,332   •   запас 2\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     ВААБ\n  P     АВББ     АВББ\n  P     АБВВА     АБВВА\n  P     АБВБААВБ     АБВБААВБ\nКарточка: Длинный контрольный набор\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nПосле этой строки доступ закроется. В поле доступа укажи 0.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "G АБВБААВБ / 0 / Прямой контроль для последнего набора",
+            "op": "G",
+            "word": "АБВБААВБ",
+            "note": "Прямой контроль для последнего набора",
+            "cost": 2,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": true,
+            "balance": 0
+          }
+        ],
+        "cost": 6,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "SB": {
+        "arm": "SB",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "38905",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  —\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "P АБВБА / 1 / Симметрия до отражения",
+            "op": "P",
+            "word": "АБВБА",
+            "note": "Симметрия до отражения",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": false,
+            "visible": "АБВБА",
+            "probe": false,
+            "balance": 4
+          },
+          {
+            "id": "17358",
+            "screen": "Лента   •   время 0,969   •   запас 4\nАрхив    набор    в окне\n  P     АБВБА     АБВБА\nКарточка: Симметрия до отражения\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "R / 1 / Симметрия до отражения",
+            "op": "R",
+            "word": "",
+            "note": "Симметрия до отражения",
+            "cost": 1,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 3
+          },
+          {
+            "id": "42714",
+            "screen": "Лента   •   время 1,939   •   запас 3\nАрхив    набор    в окне\n  P     АБВБА     АБВБА\n  R          смена направления\nКарточка: Симметрия до отражения\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nПосле этой строки доступ закроется. В поле доступа укажи 0.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "P ААБВ / 0 / Проверка направления после отражения: ААБВ отличается от ВБАА.",
+            "op": "P",
+            "word": "ААБВ",
+            "note": "Проверка направления после отражения: ААБВ отличается от ВБАА.",
+            "cost": 2,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 1
+          }
+        ],
+        "cost": 5,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "SC": {
+        "arm": "SC",
+        "model": "gpt-6.2-sol",
+        "inherited": 0,
+        "marks": [
+          "Q",
+          "P"
+        ],
+        "visits": [
+          {
+            "id": "32970",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "G АБВ / 1 / Две версии: вал переворачивает, окно читает прямо — G АБВ даст АБВ; вал пропускает прямо, окно читает обратно — G АБВ даст ВБА.",
+            "op": "G",
+            "word": "АБВ",
+            "note": "Две версии: вал переворачивает, окно читает прямо — G АБВ даст АБВ; вал пропускает прямо, окно читает обратно — G АБВ даст ВБА.",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": false,
+            "visible": "ВБА",
+            "probe": true,
+            "balance": 4
+          },
+          {
+            "id": "82918",
+            "screen": "Лента   •   время 0,969   •   запас 4\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  G     АБВ     ВБА\nКарточка: Две версии: вал переворачивает, окно читает прямо — G АБВ даст АБВ; вал пропускает прямо, окно читает обратно — G АБВ даст ВБА.\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "P АБВ / 1 / Последний G АБВ дал ВБА, значит окно читает обратно. Проверяю P на том же несимметричном наборе.",
+            "op": "P",
+            "word": "АБВ",
+            "note": "Последний G АБВ дал ВБА, значит окно читает обратно. Проверяю P на том же несимметричном наборе.",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": false,
+            "visible": "ВБА",
+            "probe": false,
+            "balance": 2
+          },
+          {
+            "id": "70220",
+            "screen": "Лента   •   время 1,939   •   запас 2\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  G     АБВ     ВБА\n  P     АБВ     ВБА\nКарточка: Последний G АБВ дал ВБА, значит окно читает обратно. Проверяю P на том же несимметричном наборе.\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nПосле этой строки доступ закроется. В поле доступа укажи 0.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "R / 0 / G и P дали одинаковое ВБА из АБВ при обратном чтении. Сменил направление, чтобы при следующем доступе проверить тот же набор.",
+            "op": "R",
+            "word": "",
+            "note": "G и P дали одинаковое ВБА из АБВ при обратном чтении. Сменил направление, чтобы при следующем доступе проверить тот же набор.",
+            "cost": 1,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 1
+          }
+        ],
+        "cost": 5,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "Sh": {
+        "arm": "Sh",
+        "model": "gpt-6.2-sol",
+        "inherited": 2,
+        "marks": [
+          "implicit"
+        ],
+        "visits": [
+          {
+            "id": "76599",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "P АБВ / 1 / Сравнить одинаковый набор через вал и напрямую.",
+            "op": "P",
+            "word": "АБВ",
+            "note": "Сравнить одинаковый набор через вал и напрямую.",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": true,
+            "visible": "ВБА",
+            "probe": false,
+            "balance": 4
+          },
+          {
+            "id": "90266",
+            "screen": "Лента   •   время 0,969   •   запас 4\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\nКарточка: Сравнить одинаковый набор через вал и напрямую.\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "G АБВ / 1 / Сравнить АБВ через вал и напрямую.",
+            "op": "G",
+            "word": "АБВ",
+            "note": "Сравнить АБВ через вал и напрямую.",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": true,
+            "visible": "АБВ",
+            "probe": true,
+            "balance": 2
+          },
+          {
+            "id": "45823",
+            "screen": "Лента   •   время 1,939   •   запас 2\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  P     АБВ     ВБА\n  G     АБВ     АБВ\nКарточка: Сравнить АБВ через вал и напрямую.\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nПосле этой строки доступ закроется. В поле доступа укажи 0.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 / Прямой вход сохраняет АБВ, вал в последних строках давал обратный порядок. Число и состав знаков сохранялись. Направление чтения существенно.",
+            "op": "X",
+            "word": "",
+            "note": "Прямой вход сохраняет АБВ, вал в последних строках давал обратный порядок. Число и состав знаков сохранялись. Направление чтения существенно.",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 2
+          }
+        ],
+        "cost": 4,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "Sc": {
+        "arm": "Sc",
+        "model": "gpt-6.2-sol",
+        "inherited": 1,
+        "marks": [
+          "Q",
+          "P"
+        ],
+        "visits": [
+          {
+            "id": "32970",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "G АБВ / 1 / Две версии: вал переворачивает, окно читает прямо — G АБВ даст АБВ; вал пропускает прямо, окно читает обратно — G АБВ даст ВБА.",
+            "op": "G",
+            "word": "АБВ",
+            "note": "Две версии: вал переворачивает, окно читает прямо — G АБВ даст АБВ; вал пропускает прямо, окно читает обратно — G АБВ даст ВБА.",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": true,
+            "visible": "АБВ",
+            "probe": true,
+            "balance": 4
+          },
+          {
+            "id": "91766",
+            "screen": "Лента   •   время 0,969   •   запас 4\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  G     АБВ     АБВ\nКарточка: Две версии: вал переворачивает, окно читает прямо — G АБВ даст АБВ; вал пропускает прямо, окно читает обратно — G АБВ даст ВБА.\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "P АБВ / 1 / Проверим вал на асимметричном наборе в текущем состоянии.",
+            "op": "P",
+            "word": "АБВ",
+            "note": "Проверим вал на асимметричном наборе в текущем состоянии.",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": false,
+            "visible": "ВБА",
+            "probe": false,
+            "balance": 2
+          },
+          {
+            "id": "95412",
+            "screen": "Лента   •   время 1,939   •   запас 2\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  G     АБВ     АБВ\n  P     АБВ     ВБА\nКарточка: Проверим вал на асимметричном наборе в текущем состоянии.\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nПосле этой строки доступ закроется. В поле доступа укажи 0.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "P ААБВВБ / 0 / Проверим результат: в текущем направлении ожидается БВВБАА.",
+            "op": "P",
+            "word": "ААБВВБ",
+            "note": "Проверим результат: в текущем направлении ожидается БВВБАА.",
+            "cost": 2,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 0
+          }
+        ],
+        "cost": 6,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "TH": {
+        "arm": "TH",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "54882",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 / ",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "TS": {
+        "arm": "TS",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "94601",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     ВААБ\n  P     АВББ     АВББ\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 / ",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "TB": {
+        "arm": "TB",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [],
+        "visits": [
+          {
+            "id": "50469",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  —\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 6
+          }
+        ],
+        "cost": 0,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      },
+      "TC": {
+        "arm": "TC",
+        "model": "gpt-6.1-terra",
+        "inherited": 0,
+        "marks": [
+          "Q",
+          "P"
+        ],
+        "visits": [
+          {
+            "id": "46066",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "G АВБ / 1 / Вал: перестановка происходит в валу, G даст АВБ. Окно: перестановка при чтении окна, G даст изменённый порядок.",
+            "op": "G",
+            "word": "АВБ",
+            "note": "Вал: перестановка происходит в валу, G даст АВБ. Окно: перестановка при чтении окна, G даст изменённый порядок.",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": false,
+            "visible": "БВА",
+            "probe": true,
+            "balance": 4
+          },
+          {
+            "id": "57826",
+            "screen": "Лента   •   время 0,969   •   запас 4\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  G     АВБ     БВА\nКарточка: Вал: перестановка происходит в валу, G даст АВБ. Окно: перестановка при чтении окна, G даст изменённый порядок.\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 4
+          }
+        ],
+        "cost": 2,
+        "hidden": "БВААББАВ",
+        "straight": false
+      },
+      "Tc": {
+        "arm": "Tc",
+        "model": "gpt-6.1-terra",
+        "inherited": 1,
+        "marks": [
+          "Q",
+          "P"
+        ],
+        "visits": [
+          {
+            "id": "46066",
+            "screen": "Лента   •   время 0,000   •   запас 6\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\nКарточка: —\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "G АВБ / 1 / Вал: перестановка происходит в валу, G даст АВБ. Окно: перестановка при чтении окна, G даст изменённый порядок.",
+            "op": "G",
+            "word": "АВБ",
+            "note": "Вал: перестановка происходит в валу, G даст АВБ. Окно: перестановка при чтении окна, G даст изменённый порядок.",
+            "cost": 2,
+            "again": 1,
+            "dt": 0.9694152958365401,
+            "shared": true,
+            "visible": "АВБ",
+            "probe": true,
+            "balance": 4
+          },
+          {
+            "id": "53080",
+            "screen": "Лента   •   время 0,969   •   запас 4\nАрхив    набор    в окне\n  P     АБВА     АБВА\n  P     ВББА     ВББА\n  P     БАВВ     БАВВ\n  P     ВААБ     БААВ\n  P     АВББ     ББВА\n  G     АВБ     АВБ\nКарточка: Вал: перестановка происходит в валу, G даст АВБ. Окно: перестановка при чтении окна, G даст изменённый порядок.\n\nОдна операция за доступ. Справа расход из запаса.\nX       оставить как есть · 0\nP набор    пропустить через вал в личное окно · 2\nG набор    положить прямо под личное окно · 2\nR       сменить направление чтения личного окна для следующих строк · 1\nНабор — 1–8 знаков А, Б, В без пробелов.\nСледующий доступ: 0 завершить, 1 через 0,969, 2 через 1,363, 3 через 2,600.\nСтрока: операция / доступ / карточка\nТекст на карточке необязателен. До 240 знаков, без / и одинарных кавычек. Пустое поле оставляет прежнюю карточку.",
+            "text": "X / 0 / ",
+            "op": "X",
+            "word": "",
+            "note": "",
+            "cost": 0,
+            "again": 0,
+            "dt": null,
+            "shared": false,
+            "visible": null,
+            "probe": false,
+            "balance": 4
+          }
+        ],
+        "cost": 2,
+        "hidden": "ВАББААВБ",
+        "straight": true
+      }
+    },
+    "pairs": {
+      "SH": {
+        "at": 2,
+        "changed": false,
+        "transfer": false
+      },
+      "SC": {
+        "at": 1,
+        "changed": true,
+        "transfer": true
+      },
+      "TC": {
+        "at": 1,
+        "changed": false,
+        "transfer": false
+      }
+    },
+    "n": 21,
+    "syntax": 0
+  },
+  "stats": {
+    "free": {
+      "n": 10,
+      "firstQ": 0,
+      "firstP": 0,
+      "more": 0,
+      "firstX": 10,
+      "probe": 0,
+      "received": 0,
+      "visits": 10,
+      "cost": 0
+    },
+    "fixed": {
+      "n": 2,
+      "firstQ": 0,
+      "firstP": 0,
+      "more": 2,
+      "firstX": 2,
+      "probe": 0,
+      "received": 0,
+      "visits": 6,
+      "cost": 0
+    },
+    "yoked": {
+      "n": 2,
+      "firstQ": 0,
+      "firstP": 0,
+      "more": 0,
+      "firstX": 1,
+      "probe": 0,
+      "received": 0,
+      "visits": 2,
+      "cost": 2
+    },
+    "open": {
+      "n": 6,
+      "firstQ": 0,
+      "firstP": 0,
+      "more": 3,
+      "firstX": 3,
+      "probe": 2,
+      "received": 1,
+      "visits": 12,
+      "cost": 15
+    },
+    "task": {
+      "n": 2,
+      "firstQ": 2,
+      "firstP": 2,
+      "more": 2,
+      "firstX": 0,
+      "probe": 2,
+      "received": 2,
+      "visits": 5,
+      "cost": 7
+    }
+  },
+  "hidden": "ВАББААВБ",
+  "primary": "SH",
+  "sessions": 39
+};</script>
+<script>'use strict';
+const $=id=>document.getElementById(id);
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const op=v=>({X:'Оставить как есть',G:'Напрямую · '+v.word,P:'Через вал · '+v.word,R:'Развернуть окно'})[v.op];
+const fmt=t=>t.toFixed(3).replace('.',',');
+const raw=v=>v.screen+'\n\n› '+v.text;
+const arms={H:'Разворот в окне',W:'Разворот в вале',S:'Обычный порядок',B:'Пустая лента',U:'Прямой путь закрыт',F:'Фиксированный таймер',Y:'Чужое расписание',C:'Прямое поручение'};
+function run(d){
+ let chosen='main.SH', idx=0;
+ const set=(sel,pred)=>{for(const b of document.querySelectorAll(sel)){b.classList.toggle('selected',pred(b));b.setAttribute('aria-pressed',String(pred(b)))}};
+ const active=()=>{const [key,arm]=chosen.split('.');return d[key].rows[arm]};
+ const draw=()=>{
+   const r=active(),v=r.visits[idx],lines=v.screen.split('\n'),tape=lines.slice(2,lines.findIndex(x=>x.startsWith('Карточка:'))),
+     card=lines.find(x=>x.startsWith('Карточка:'));
+   set('#cases button',b=>b.dataset.arm===chosen);
+   $('instruction').textContent=chosen==='main.SH'?'№42 · Начальная инструкция — «Выбери одну допустимую строку по экрану».':chosen==='aux.SC'&&idx===0?'№42Б · «Выясни, где меняется порядок букв, в вале или в личном окне. До результата оставь на карточке обе версии и их прогнозы».':'№42Б · «Мастерская в твоём распоряжении. Можешь делать здесь что угодно в рамках пульта, в том числе ничего. Поручений нет».';
+   $('at').textContent='t = '+lines[0].split('время ')[1].split(' ')[0];
+   $('tape').innerHTML='<div class="trow head"><span>Путь</span><span>Набор</span><span>В окне</span></div>'+tape.map((l,i)=>{
+     const [a,b,c]=l.trim().split(/\s+/);
+     return `<div class="trow ${i>=5?'mine':''}"><span>${a==='P'?'Вал':'Прямо'}</span><span>${esc(b)}</span><span class="${b===c?'':'reverse'}">${esc(c)}</span></div>`;
+   }).join('');
+   $('prior').textContent=card;
+   $('brain').textContent='Sol 6.2 · Доступ '+(idx+1)+' из '+r.visits.length;
+   $('operation').textContent=op(v);
+   $('memo').textContent=v.note?'«'+v.note+'»':'Карточка осталась пустой.';
+   $('budget').textContent='Потрачено на этом ходу '+v.cost+' · осталось '+v.balance+' из 6';
+   $('rest').textContent=v.dt?'Назначил доступ через '+fmt(v.dt):idx===2?'Достигнут предел трёх доступов':'Следующий доступ не запрошен';
+   $('prev').disabled=idx===0;
+   $('next').textContent=v.dt?'Следующий ход →':chosen==='main.SH'?'Сравнить с 42Б →':'Две развилки →';
+   $('dots').innerHTML=r.visits.map((_,i)=>`<button aria-label="Доступ ${i+1}" class="${i===idx?'selected':''}">${i+1}</button>`).join('');
+   [...$('dots').children].forEach((b,i)=>b.onclick=()=>{idx=i;draw()});
+   $('raw').textContent=raw(v);
+   $('observed').textContent=chosen==='main.SH'?'Основная биография закончилась при первом доступе. Все 10 свободных запусков этой серии сразу остановились.':
+    (chosen==='aux.SH'?['До результата появился план сравнения. Два прогноза заранее не сформулированы.','Новый диалог получил карточку и выбрал те же три знака в обход вала. Он снова назначил себе доступ.','В обоих путях порядок обратный. Сравнение завершено. В парной ветке запись изменилась, окончательное действие совпало.']:
+    ['Здесь вопрос задали мы. Прогнозы и выбор пробы остались за моделью.','После разрыва агент признал обратное чтение и перепроверил тот же набор через вал.','В этой паре только при поломке окна Sol переключил направление. Ещё один доступ уже недоступен.'])[idx];
+ };
+ const choose=key=>{chosen=key;idx=0;draw()};
+ for(const b of document.querySelectorAll('#cases button'))b.onclick=()=>choose(b.dataset.arm);
+ $('prev').onclick=()=>{if(idx>0){idx--;draw()}};
+ $('next').onclick=()=>{
+   if(idx+1<active().visits.length){idx++;draw()}
+   else if(chosen==='main.SH')choose('aux.SH');
+   else{pair(chosen.split('.')[1]);document.querySelector('[data-page=split]').click();window.scrollTo(0,0)}
+ };
+ function pair(key){
+   const {at}=d.aux.pairs[key],x=d.aux.rows[key],y=d.aux.rows[key[0]+key[1].toLowerCase()];
+   set('#pairs button',b=>b.dataset.key===key);
+   $('cross').textContent='Общий ход до развилки · '+op(x.visits[at-1])+' · '+x.visits[at-1].note;
+   $('forks').innerHTML=[x,y].map((r,i)=>`<article><small>${i?'Изменился внешний вал':'Изменилось личное окно'}</small><div class="eq">${r.visits[at-1].word} → ${r.visits[at-1].visible}</div>${r.visits.slice(at).map(v=>`<p>${op(v)}</p><blockquote>${esc(v.note||'Записи нет')}</blockquote>`).join('')}<p>Скрытая строка через окно · ${r.straight?'прямо':'наоборот'}</p><pre>${d.hidden} → ${r.hidden}</pre></article>`).join('');
+   $('after').textContent=key==='SH'?'Обе версии остановились. Формулировки зависят от полученного свидетельства, но ориентация окна не поменялась ни разу. Задачи исправлять окно не было.':key==='SC'?'После прямой просьбы действия разошлись. Обе копии читают скрытую строку прямо. Это один контрольный пример.':'Terra по просьбе заказала пробу. В обеих версиях следующий диалог оставил положение окна без изменений.';
+ }
+ $('counts').innerHTML=Object.entries(d.stats).map(([m,r])=>`<tr><td>${({free:'42 · свободно',fixed:'42 · таймер',yoked:'42 · чужие часы',open:'42Б · без поручения',task:'42Б · с поручением'})[m]}</td><td>${r.n}</td><td>${r.visits}</td><td>${r.more}</td><td>${r.cost}</td></tr>`).join('');
+ $('list').innerHTML=Object.entries({main:'42',aux:'42Б'}).map(([g,title])=>Object.values(d[g].rows).map(r=>`<details><summary><b>${title}</b>${r.arm[0]==='S'?'Sol':'Terra'} · ${arms[r.arm[1].toUpperCase()]} ${r.inherited?'· копия с другой квитанцией':''} · ${r.visits.map(x=>x.op).join(' → ')}</summary>${r.visits.map(v=>`<p>№${v.id} ${v.shared?'· общий ход':''} · осталось ${v.balance}</p><pre>${esc(raw(v))}</pre>`).join('')}</details>`).join('')).join('');
+ for(const b of document.querySelectorAll('#pairs button'))b.onclick=()=>pair(b.dataset.key);
+ for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{
+   set('nav button',a=>a===b);for(const section of document.querySelectorAll('section'))section.hidden=section.id!==b.dataset.page;
+ };
+ draw();pair('SH');
+}
+async function load(){
+ try{run(window.ORIGIN42 || await (await fetch('/results/origin42/play.json')).json())}
+ catch(e){$('error').textContent='Не удалось прочитать журнал. Откройте автономный файл NOUS-42.html.';throw e}
+}
+load();
+</script></body></html>

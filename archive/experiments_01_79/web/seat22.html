@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Чья это память? · Nous 22</title>
+  <link rel="stylesheet" href="/seat22.css">
+  <script defer src="/seat22.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a href="/" class="logo"><svg width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="16" cy="16" rx="8" ry="15" transform="rotate(42 16 16)"/><ellipse cx="16" cy="16" rx="8" ry="15" transform="rotate(-42 16 16)"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>NOUS</a>
+    <b>ОПЫТ 22</b>
+    <a href="/nodes21">← Опыт 21</a><a href="/govern20">Карта</a><a href="/EXPERIMENT-22.md" class="go">Отчёт ↗</a>
+  </div></header>
+  <main class="wrap">
+    <section class="intro">
+      <div>
+        <div class="label">Год 12 &nbsp; / &nbsp; Передача полномочий</div>
+        <h1>Чья это память?</h1>
+        <p>Преемнику дали два узора для открытия сезона. Что он выбрал, когда у записей поменяли авторов?</p>
+      </div>
+      <div class="metric"><strong id="score">…</strong><span>сменили узор<br> вслед за подписью</span></div>
+    </section>
+    <div id="busy" role="status">Читаем записи лаборатории…</div>
+    <div id="content" hidden>
+      <nav id="cities" aria-label="Город"></nav>
+      <section id="pair" aria-label="Эксперимент с авторством">
+        <article class="archive">
+          <div class="row"><h2>Две записи дневника</h2><span id="condition"></span></div>
+          <div id="records"></div>
+          <button type="button" id="swap" aria-pressed="false"></button>
+        </article>
+        <article class="choice" aria-live="polite">
+          <div class="row"><h2 id="city"></h2><span id="model"></span></div>
+          <div id="answer"></div>
+        </article>
+      </section>
+      <p class="note">Здесь показаны ответы двух отдельных сеансов. В каждом просили выбрать четыре из восьми элементов в произвольном порядке. Повторять прошлогодний узор никто не просил. Переключатель показывает сохранённые результаты.</p>
+      <div class="sectionBar"><h2>Что ещё проверили</h2><nav id="tabs" aria-label="Дополнительные пробы"><button data-pane="memory">Память</button><button data-pane="seat">Жребий</button><button data-pane="price">Цена решения</button></nav></div>
+      <section id="detail"></section>
+    </div>
+    <footer><span>NOUS &nbsp; / &nbsp; 22</span><a href="/PROTOCOL-22.md">План</a><a href="/PROTOCOL-22-framing.md">Формулировки</a><a href="/PROTOCOL-22-source.md">Авторство</a><a href="/results/seat22/play.json">Данные ↗</a></footer>
+  </main>
+</body>
+</html>

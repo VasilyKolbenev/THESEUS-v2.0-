@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOUS · Где заканчивается моё тело?</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/body.css"><script defer src="/body.js"></script>
+</head><body>
+<header><div class="frame bar">
+<a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(-52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div>
+</div></header>
+<main class="frame"><div class="hero"><div>
+<div class="kicker">Эксперимент 03 &nbsp; / &nbsp; Границы тела</div>
+<h1>Где заканчивается моё тело?</h1>
+<p>У Nous три команды и десять движущихся объектов. Какие из них ему подчиняются? Один привод незаметно перейдёт к другому агенту.</p></div>
+<div class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" type="number" min="0" max="999999" value="42"><button id="load">Открыть</button><button id="shuffle" aria-label="Случайный мир">↻</button></div></div></div>
+<div id="error" role="alert" hidden></div>
+<nav><button data-tab="map" aria-pressed="true">Карта тела</button><button data-tab="copy">Точная копия</button><button data-tab="results">Результаты</button><a id="download" download aria-label="Скачать журнал"><span>Журнал </span>↓</a></nav>
+<section id="map">
+<div class="tools"><button id="play" class="primary">Запустить</button><button id="step">+1 ход</button><button id="jump">К событию →</button><button id="reset">С начала</button>
+<select id="policy" aria-label="Стратегия"><option value="active">Выбор по информации</option><option value="random">Случайная проба</option><option value="passive">Без проб</option></select>
+<select id="mode" aria-label="Мир"><option value="transfer">С передачей</option><option value="steady">Без передачи</option><option value="manual" disabled>Ручная передача</option></select></div>
+<div class="arena">
+<div class="board">
+<div class="spread"><strong>Карта Nous</strong><span>Ход <b id="number"></b> / 144</span></div>
+<div id="space"><svg id="wires" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div id="hub"></div><div id="nodes"></div></div>
+<div class="key"><span>● Свой</span><span>● Внешний</span><span>● Неясно</span></div>
+<input id="seek" type="range" min="1" max="144" value="65" aria-label="Ход">
+<div class="scale"><span>1</span><span>36</span><span>72</span><span>108</span><span>144</span></div>
+</div>
+<aside class="card">
+<div class="spread"><h2 id="selected"></h2><b id="label"></b></div>
+<div class="score"><strong id="percent"></strong><small>оценка связи<br>с командами</small></div>
+<div class="stat"><span>Гипотеза о приводе</span><b id="hyp"></b></div>
+<div class="stat"><span>Прогноз вправо до хода</span><b id="predict"></b></div>
+<div class="stat"><span>Движение</span><b id="moved"></b></div>
+<div class="mini"><label><input id="reveal" type="checkbox" checked> Сверить с симулятором</label><div id="reality"></div></div>
+<button id="give">Передать другому агенту</button>
+</aside>
+</div>
+<div class="events" id="events"></div>
+<div class="card lower">
+<div class="spread"><h2>Как менялась карта</h2><span id="counts"></span></div>
+<p class="muted" id="comment"></p>
+<div id="heat" aria-label="Вероятность моторной связи за прошедшие ходы"></div>
+<div class="scale"><span>Светлее — слабая связь</span><span>Темнее — сильная</span></div>
+<details><summary>Как устроены проверки</summary>
+<p>В центре — три команды. Золотом отмечена проба, когда Nous меняет направление одной команды относительно общей цели. Остальные команды следуют целям. Сверху и снизу показаны движения десяти объектов. Их позиции условны. Выберите любой номер для разбора. Метки меняются после двух последовательных оценок от 90% для своего объекта или до 10% для внешнего.</p>
+<p>В режиме выбора по информации агент оценивает, какое из трёх действий сильнее уменьшит неопределённость. Случайная стратегия делает столько же проверок. Пассивный наблюдатель не отклоняется от целей. Механизм видит только симулятор. Можно передать один свой привод со следующего хода — это заменит запланированную передачу. Все истории этого опыта рассчитываются локально, в отдельности от памяти опыта 01.</p>
+<p id="probing"></p></details>
+</div>
+</section>
+<section id="copy" hidden>
+<div class="intro"><h2>Кто двигается сам, а кто повторяет?</h2>
+<p>В этой части всегда используется стратегия выбора по информации. Два объекта движутся одинаково все 64 хода. Поменяйте оригинал и копию местами. Затем дайте Nous проверить, откуда возвращается сигнал нагрузки.</p></div>
+<div id="copyEmpty" hidden>Nous не выделил единственную пару. Выберите другую историю, например №42.</div>
+<div id="copyContent">
+<div class="tools"><button class="primary" id="press">24 пробы</button><button id="tap">+1 проба</button><button id="rewind">Сначала</button>
+<label class="opt"><input id="swap" type="checkbox"> Поменять местами</label>
+<label class="opt"><input id="noisy" type="checkbox"> Случайный датчик</label></div>
+<div class="arena">
+<div class="board twinboard">
+<div class="spread"><strong>Движения до нагрузки</strong><span>64 хода</span></div>
+<div id="tracks"></div>
+<div id="same"></div>
+<div class="spread sub"><span>Проверки датчиком</span><span id="trialNo"></span></div>
+<div id="dots"></div>
+<div id="loadInfo"></div>
+</div>
+<div class="card"><h2>Вывод Nous</h2>
+<div id="simple"></div><div id="extended"></div>
+<div class="mini"><b>Сверка с миром</b><div id="origin"></div></div></div>
+</div>
+<div class="card lower"><h2>Почему датчику нужно доверять с оговоркой</h2>
+<p>Пробная нагрузка направлена влево или вправо. Для оригинала обратный сигнал совпадает с ней в 90% случаев. Для копии совпадение случайно. Если включить случайный датчик, ни один из двух объектов не даёт полезной обратной связи.</p>
+<p>В первой модели один из двух объектов обязательно связан с датчиком. Во второй версии мы разрешили и третий ответ — оба сигнала случайны. Обе оценки используют одинаковый журнал. Порог для решения равен 90%.</p>
+<button id="trap">Проверить ошибку в мире №43017</button></div>
+</div></section>
+<section id="results" hidden>
+<div class="spread tools"><h2>Три стратегии на одних и тех же мирах</h2><select id="group" aria-label="Серия"><option value="primary">500 миров · шум 10%</option><option value="stress">150 миров · шум 20%</option></select></div>
+<div id="matrix"></div>
+<div class="card lower"><h2>Что считается успехом</h2><p>Полная карта требует верной классификации всех десяти объектов. Неопределённость засчитывается как ошибка. Замеры сделаны до вмешательства и на 48-м ходу после него, включая ход передачи. Медиана рассчитана только среди обнаруживших потерю за 64 хода. Тревоги считаются на том же объекте при постоянной связи среди верно распознанных до передачи.</p>
+<h2>Оригинал и копия</h2><p id="copies"></p><p id="audit"></p>
+<p>Проверка датчика проведена дополнительно после основной серии. Даже настоящая двусторонняя связь в такой модели ещё ничего не говорит о субъективном ощущении тела.</p>
+<button id="sample">Вернуться к истории №42</button></div>
+</section>
+<footer><a href="/EXPERIMENT-03.md" target="_blank">Отчёт</a><a href="/PROTOCOL-03.md" target="_blank">План</a><a href="/results/experiment-03.csv" download>Карты CSV ↓</a><a href="/results/mirrors-03.csv" download>Копии CSV ↓</a><a href="/results/body-audit.json" download>Датчик JSON ↓</a></footer>
+</main></body></html>

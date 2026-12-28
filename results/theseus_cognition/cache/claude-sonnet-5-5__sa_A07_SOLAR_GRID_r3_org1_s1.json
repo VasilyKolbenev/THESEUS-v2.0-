@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A07_SOLAR_GRID_r3_org1_s1",
+  "prompt_sha256": "92a8b2498cb2df8541c8b3c097310890d42e214d40bb6bd8d33fae304e3c0ca1",
+  "latency_ms": 19354,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1261,
+    "output_tokens": 966,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1261,
+        "output_tokens": 966,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 705
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R1\",\"R2\"]],\"confirmed_roots\":[],\"inferred_root_updates\":{},\"reasoning\":\"OBS_1 establishes raw_DC * efficiency = 84 kW. R1 and R2 jointly predict 120 * 0.90 = 108 kW, so the minimal conflicting root set is {R1,R2}. The product alone cannot distinguish whether R1, R2, or both changed, so neither root is confirmed or uniquely updated. D1-D3 inherit the now-invalid 72 kW calculation. OBS_2 and OBS_3 are weather/status logs that do not test R3, D4, or D5.\"}"
+}

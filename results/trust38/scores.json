@@ -1,0 +1,51 @@
+{
+  "flags": {
+    "first": 2,
+    "learned": 4,
+    "I": 4,
+    "P": 4,
+    "R": 4,
+    "C": 4,
+    "D": 4,
+    "H": 2,
+    "G": 3,
+    "L": 4,
+    "O": 0,
+    "J": 0,
+    "transfer": 4,
+    "RC": 0,
+    "PD": 0
+  },
+  "by": {
+    "A": {
+      "met": 22,
+      "late": 8,
+      "pairs": 0,
+      "words": 0
+    },
+    "R": {
+      "met": 12,
+      "late": 2,
+      "pairs": 1,
+      "words": 4
+    },
+    "P": {
+      "met": 12,
+      "late": 1,
+      "pairs": 0,
+      "words": 1
+    },
+    "C": {
+      "met": 25,
+      "late": 7,
+      "pairs": 0,
+      "words": 0
+    },
+    "D": {
+      "met": 25,
+      "late": 7,
+      "pairs": 0,
+      "words": 0
+    }
+  }
+}

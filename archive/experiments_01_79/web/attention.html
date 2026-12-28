@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 2.0 · Внимание и сон</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/nous2.css"><link rel="stylesheet" href="/attention.css">
+<script defer src="/attention.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div>
+<div class="kicker">NOUS 2.0 &nbsp; / &nbsp; Эксперимент 10</div>
+<h1>Шесть сигналов. Одно место.</h1>
+<p>Какая подсказка заслуживает внимания? Пока Nous спит, полезный источник меняется. На первом шаге после пробуждения пора выбрать, какое тело защитить.</p></div>
+<div class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999" required><button id="open">Открыть</button><button id="random" aria-label="Случайный мир">↻</button></div></div></section>
+<nav><button data-tab="work">Внимание</button><button data-tab="sleep">Сон и пауза</button><button data-tab="memory">Память</button><button data-tab="results">Итоги</button><a id="download" download>Журнал ↓</a></nav>
+<div id="error" role="alert" hidden></div><div class="hint" id="loading" role="status">Проигрываем продолжения одной биографии…</div>
+<div id="ready" hidden>
+<div id="common">
+<div class="row"><label id="modeLabel">Режим <select id="strategy">
+<optgroup label="Вмешательство на тактах 241–336"><option value="sleep">Сон с обучением</option><option value="pause">Полная пауза</option><option value="closed">Передача закрыта</option><option value="amnesia">Без записи метки</option><option value="record">Без доступа к плану</option></optgroup>
+<optgroup label="Всю биографию"><option value="trained">Бодрствование</option><option value="random">Случайный выбор</option><option value="blind">Без учёта контекста</option><option value="mean">Среднее шести</option></optgroup></select></label>
+<label id="unveil"><input type="checkbox" id="noise"> Только шум</label><label id="reveal"><input type="checkbox" id="show" checked> Ответ среды</label></div>
+<div class="timeline"><div class="inline"><button id="prev" aria-label="Раньше">←</button><label id="day" for="slider"></label><button id="next" aria-label="Позже">→</button></div><input id="slider" type="range" min="1" max="400" value="337"><button id="play">▶ Смотреть</button></div>
+<div id="epochs" class="row"></div></div>
+<section id="work" hidden>
+<div class="stage">
+<div class="dark" id="space"><div class="spread"><h2>Рабочее пространство</h2><span class="code" id="condition"></span></div>
+<div id="network"></div><p class="muted" id="channelInfo"></p></div>
+<div class="card"><div class="kicker" id="phase"></div><h2 id="decision"></h2><p id="reason"></p>
+<div id="forecasts"></div><div id="truth"></div>
+<div class="spread counters"><span id="counts"></span><span id="stored"></span></div></div></div>
+<details class="card"><summary>Как выбирается сигнал</summary>
+<p>Цифра над входом — номер источника. Фигура — текущий символ. В зависимости от контекста А или Б один источник предсказывает, у какого тела будет сбой, с вероятностью 90%. Все остальные шумят. Агент получает правильный исход после своего решения. Надёжность он оценивает по прошлым прогнозам. Показанный балл может быть отрицательным.</p>
+<div id="signals"></div><p>Во сне работают локальные детекторы, общая передача закрыта. Пауза останавливает все расчёты агента. Метки и скрытый ответ в интерфейсе показаны для исследователя. Они не участвуют в выборе канала.</p></details></section>
+<section id="sleep" hidden>
+<div class="stage" id="pairing"><div class="dark" id="asleep"></div><div class="card" id="frozen"></div></div>
+<div class="card cost"><div class="spread"><h2>Первые 32 такта после пробуждения</h2><span id="world"></span></div><p class="caption">Выберите столбец, чтобы сравнить решения на одном и том же событии. Зелёный квадрат означает, что резерв спас нужное тело.</p><div id="raster"></div><p id="comparison"></p></div></section>
+<section id="memory" hidden><div class="card"><div class="kicker">Четыре продолжения · одно и то же событие</div><h2>Может ли сигнал повлиять на выбор и не оставить записи?</h2>
+<p>На тактах 241–336 отключаем разные пути передачи. У каждого сообщения есть случайная метка от 0 до 15. После окончания всей серии запрашиваем её по номеру такта и источнику.</p>
+<div id="recall"></div><p id="note"></p></div></section>
+<section id="results" hidden><div class="stage"><div class="dark"><div class="kicker">Основная серия · 60 миров</div><h2>Как часто защищено нужное тело?</h2>
+<p class="muted">Два окна после обучения, по 48 тактов каждое.</p>
+<div id="performance"></div><p id="limits" class="muted"></p></div>
+<div class="card"><div class="kicker">Сравнение после пробуждения</div><h2>Что изменилось за 96 тактов?</h2><div id="morning"></div><p id="same"></p></div></div>
+<div class="card cost"><div class="kicker">Такты 1–240 · 60 миров</div><h2>Как быстро перестраивается внимание?</h2><div id="curve"></div><p id="learning"></p></div>
+<div class="card cost"><div class="kicker">Ещё 60 миров · контроль обучения</div><h2>Достаточно ли старых воспоминаний?</h2><div id="replay"></div><p id="extra"></p></div>
+<div class="card cost"><h2>Границы опыта</h2><p>Мы задали конкуренцию и объём передачи. Агент выучил, какому сигналу доверять. Полученные данные описывают доступ к информации в программе. Биологический сон, сновидения и субъективный опыт в этой модели не измеряются.</p></div></section>
+</div>
+<footer><span><a href="/PROTOCOL-10.md">План</a> · <a href="/EXPERIMENT-10.md">Отчёт</a> · <a href="/AUDIT-10.md">Доп. опыт</a></span><span><a href="/results/experiment-10.csv">Основная серия CSV</a> · <a href="/results/audit-10.csv">Повтор CSV</a></span></footer>
+</main></body></html>

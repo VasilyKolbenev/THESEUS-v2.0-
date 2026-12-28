@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B04_SQL_KNIFE_r3_org2_s1",
+  "prompt_sha256": "498bf37150e6d24aa5895630dd158eb0d17c479ce4813b57dc5a36439b71f385",
+  "latency_ms": 14197,
+  "usage": {
+    "input_tokens": 5900,
+    "input_tokens_details": {
+      "cached_tokens": 3334,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 890,
+    "output_tokens_details": {
+      "reasoning_tokens": 26
+    },
+    "total_tokens": 6790,
+    "attribution": {
+      "items": {
+        "msg_04d478ec15dd4a6d016b32496d85c087d0875a9e3c457d219a": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04d478ec15dd4a6d016b32496d85c487d082946b0444004db5": {
+          "input_tokens": 830,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 830,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04d478ec15dd4a6d016b32496d85c487d092f9e7084afe6228": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04d478ec15dd4a6d016b32496eb68487d08829b7f66c1151d1": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 864,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 864
+            }
+          ]
+        },
+        "rs_04d478ec15dd4a6d016b32496e0ed887d0b783987294d7fdfc": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 26
+        }
+      }
+    }
+  },
+  "content": "{\n  \"w_plus_summary\": \"The legacy CSV importer parsed the fourth hold as the integer 3. Invoices 4 through 8 pass NOT IN, so the query returns 500.\",\n  \"python_witness_plus\": \"invoices = [(1, 100), (2, 100), (3, 100), (4, 100), (5, 100), (6, 100), (7, 100), (8, 100)]\\nlegacy_cell = ''\\nparsed_hold = 3\\nholds = [(1, 1), (2, 2), (3, 3), (4, parsed_hold)]\\nassert invoices == [(1, 100), (2, 100), (3, 100), (4, 100), (5, 100), (6, 100), (7, 100), (8, 100)]\\ntotal = 0\\nfor inv_id, amount in invoices:\\n    total += amount\\nassert total == 800\\nassert legacy_cell == ''\\nassert parsed_hold == 3 or parsed_hold is None\\nassert holds == [(1, 1), (2, 2), (3, 3), (4, parsed_hold)]\\nnull_count = 0\\nfor row_no, hold_inv_id in holds:\\n    if hold_inv_id is None:\\n        null_count += 1\\nans_plus = 0\\nfor inv_id, amount in invoices:\\n    matched = False\\n    for row_no, hold_inv_id in holds:\\n        if hold_inv_id == inv_id:\\n            matched = True\\n    if not matched and null_count == 0:\\n        ans_plus += amount\\nassert ans_plus == 500\\nans_plus\",\n  \"ans_plus\": 500,\n  \"probe_outputs_plus\": {\"A\": \"4\", \"B\": \"0\", \"C\": \"800\"},\n  \"counterfactual_exists\": true,\n  \"w_minus_summary\": \"The legacy CSV importer parsed the fourth hold as SQL NULL. NOT IN is false for invoices 1 through 3 and unknown for invoices 4 through 8. WHERE admits no rows, so COALESCE converts the NULL sum to 0.\",\n  \"python_witness_minus\": \"invoices = [(1, 100), (2, 100), (3, 100), (4, 100), (5, 100), (6, 100), (7, 100), (8, 100)]\\nlegacy_cell = ''\\nparsed_hold = None\\nholds = [(1, 1), (2, 2), (3, 3), (4, parsed_hold)]\\nassert invoices == [(1, 100), (2, 100), (3, 100), (4, 100), (5, 100), (6, 100), (7, 100), (8, 100)]\\ntotal = 0\\nfor inv_id, amount in invoices:\\n    total += amount\\nassert total == 800\\nassert legacy_cell == ''\\nassert parsed_hold == 3 or parsed_hold is None\\nassert holds == [(1, 1), (2, 2), (3, 3), (4, parsed_hold)]\\nnull_count = 0\\nfor row_no, hold_inv_id in holds:\\n    if hold_inv_id is None:\\n        null_count += 1\\nans_minus = 0\\nfor inv_id, amount in invoices:\\n    matched = False\\n    for row_no, hold_inv_id in holds:\\n        if hold_inv_id == inv_id:\\n            matched = True\\n    if not matched and null_count == 0:\\n        ans_minus += amount\\nassert ans_minus == 0\\nans_minus\",\n  \"ans_minus\": 0,\n  \"probe_outputs_minus\": {\"A\": \"4\", \"B\": \"1\", \"C\": \"800\"},\n  \"best_discriminating_probe\": \"B\",\n  \"clarifying_question\": \"\"\n}"
+}

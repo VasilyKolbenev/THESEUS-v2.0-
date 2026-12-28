@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 07 · Завтрашний я</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/future.css">
+<script defer src="/future.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div><div class="kicker">Эксперимент 07 &nbsp; / &nbsp; Модель будущего поведения</div>
+<h1>Где я ошибусь завтра?</h1>
+<p>У Nous восемь правил и время на два действия. Сохранить знакомое правило на случай сбоя памяти или проверить новое предположение?</p></div>
+<div class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999"><button id="open">Открыть</button><button id="random" aria-label="Случайный мир">↻</button></div></div></section>
+<nav><button data-tab="pair" aria-pressed="true">Две копии</button><button data-tab="study">Без забывания</button><button data-tab="results">Итоги</button><a id="download" download>Журнал ↓</a></nav>
+<div id="error" role="alert" hidden></div><div class="hint" id="loading" role="status" hidden>Рассчитываем возможные решения…</div>
+<section id="pair">
+<div class="row options"><div class="toggle"><button id="person0" aria-pressed="true">Nous A</button><button id="person1" aria-pressed="false">Nous B</button></div>
+<select id="strategy" aria-label="План подготовки"><option value="own">Свой прогноз</option><option value="swapped">История другой копии</option><option value="pooled">Средний риск по памяти</option><option value="random">Случайный план</option><option value="notes">Только записи</option><option value="lessons">Только проверки</option><option value="present">Без учёта забывания</option><option value="idle">Ничего не делать</option><option value="custom">Свой план вручную</option></select>
+<button id="base">Мир №42</button><button id="custom">Составить свой план</button></div>
+<div class="stage">
+<section class="dark">
+<div class="spread"><h2>План на вечер</h2><span id="budget"></span></div>
+<p class="muted" id="prolog"></p>
+<div id="memory"></div>
+<div class="legend"><span>Риск ошибки без подготовки</span><span>План на вечер</span></div>
+</section>
+<section class="card side">
+<div class="spread"><h2 id="focus"></h2><span class="tag teal" id="mode"></span></div>
+<p id="reason"></p>
+<div id="ratesTomorrow"></div>
+<p id="intent"></p><div id="actions" class="row"><button data-op="none">Пропустить</button><button data-op="note">Записать</button><button data-op="lesson">Проверить</button></div>
+<p id="warning" role="status" hidden></p>
+<div id="actual"></div></section></div>
+<section class="card below"><div class="spread"><h2>Сколько ошибок из 64?</h2><button id="hide" class="plain">Скрыть завтрашний результат</button></div>
+<div id="counts" class="cards"></div><p class="hint">Восемь вариантов утраенних ситуаций на каждую ячейку. Мы проигрываем их из одного снимка без подсказок между попытками. Ошибка означает ночь без защиты. В каждой ситуации нужен свой набор кнопок.</p></section>
+<section class="card below"><h2>Как меняется решение</h2><div class="row" id="possibilities"></div><div id="trace"></div>
+<details><summary>Чем отличаются копии</summary><p>Знания, мир и задачи у обеих копий одинаковые. Уязвимы разные ячейки памяти. Скрытые частоты сбоев задаёт симулятор. Агент получает только 48 прошлых результатов по каждой ячейке. Мы дали ему способность представить два сценария — с доступом к выученному правилу и без него.</p><p>Запись сохраняет знания по одной ячейке. Проверка даёт одно новое наблюдение, но его тоже можно забыть. Риски в таблице относятся к вечеру до любых действий. Выбирая свой план вручную, можно переиграть исход при тех же сбоях. Исходная история и выгрузка сохраняются.</p></details></section>
+</section>
+<section id="study" hidden>
+<div class="row options"><select id="method" aria-label="Метод выбора проверки"><option value="lookahead">Прогноз для каждого примера</option><option value="previous">Прежний прогноз</option><option value="information">Самые информативные</option><option value="random">Случайные примеры</option><option value="fixed">Не учиться</option></select><button id="learn">Удачная проверка</button><button id="harm">Обучение навредило</button></div>
+<p class="lead">Отдельный опыт. Мы включили бесплатное сохранение памяти. Обе копии теперь одинаковы. Агент может потратить вечер на две проверки. Выбери ячейку, чтобы увидеть, как изменились решения.</p>
+<div class="stage">
+<section class="dark"><div class="spread"><h2>Изменения за вечер</h2><span id="studied"></span></div>
+<div id="learning"></div><div class="legend"><span>Ночь защищена</span><span>Потеря защиты</span></div>
+</section>
+<section class="card side"><h2 id="area"></h2><p id="question"></p><div id="hypotheses"></div><p id="new"></p><div id="studyScore"></div></section>
+</div>
+<section class="card below"><h2>Восемь вариантов утра</h2><div id="examples" class="row"></div><div id="answer"></div><p class="hint">Пять цифр обозначают показания A, B, C, D и E. Номера кнопок зависят от карты. Ведущая гипотеза может быть неверной даже при хорошем результате, поскольку при выборе действий учитывается весь набор гипотез.</p></section>
+</section>
+<section id="results" hidden>
+<h2>Две серии на разных картах</h2><p class="lead">Основной опыт — 80 пар копий на 80 картах. Дополнительный — ещё 80 карт с автоматическим сохранением знаний. Доля ошибок считается по всем вариантам утра. Чем она ниже, тем лучше.</p>
+<section class="card"><h2>01 &nbsp; Прогноз личных ошибок</h2><div id="rates"></div><p id="accuracy"></p><p id="plans"></p></section>
+<section class="card below"><h2>02 &nbsp; Когда память сохраняется сама</h2><div id="fixed"></div><p id="learningEffect"></p><p id="energy"></p><p class="hint">Диапазоны неопределённости рассчитаны по целым картам. Два метода прогноза при автоматическом сохранении статистически уверенно разделить не удалось. Все эффекты относятся к этой симуляции.</p></section></section>
+<footer><a href="/EXPERIMENT-07.md" target="_blank">Отчёт</a><a href="/PROTOCOL-07.md" target="_blank">План</a><a href="/AUDIT-07.md" target="_blank">Доп. опыт</a><a href="/results/experiment-07.csv" download>Копии CSV ↓</a><a href="/results/audit-07.csv" download>Обучение CSV ↓</a></footer>
+</main></body></html>

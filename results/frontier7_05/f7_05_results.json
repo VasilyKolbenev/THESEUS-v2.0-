@@ -1,0 +1,194 @@
+{
+  "experiment": "F7-05 · Autonomous 24-Hour Temporal Pulse & 64B File Proprioception",
+  "simulated_hours": 24.0,
+  "pulse_interval_minutes": 5.0,
+  "wake_cost_units": 0.25,
+  "missed_event_penalty_units": 15.0,
+  "architectures": {
+    "passive_request_only_bot": {
+      "total_pulses": 288,
+      "cortical_wakeups": 0,
+      "true_actionable_detections": "0/3",
+      "false_alarm_wakeups": 0,
+      "total_operational_loss": 45.0
+    },
+    "cron_5min_polling_agent": {
+      "total_pulses": 288,
+      "cortical_wakeups": 288,
+      "true_actionable_detections": "3/3",
+      "false_alarm_wakeups": 285,
+      "total_operational_loss": 72.0
+    },
+    "naive_fs_watcher_plus_entropy_loop": {
+      "total_pulses": 288,
+      "cortical_wakeups": 70,
+      "true_actionable_detections": "3/3",
+      "false_alarm_wakeups": 67,
+      "total_operational_loss": 17.5
+    },
+    "nous7_autonomous_pulse_daemon": {
+      "total_pulses": 288,
+      "cortical_wakeups": 3,
+      "suppressed_rest_pulses": 285,
+      "true_actionable_detections": "3/3",
+      "false_alarm_wakeups": 0,
+      "total_operational_loss": 0.75,
+      "token_wakeup_reduction_vs_cron": "96.0x",
+      "events": [
+        {
+          "event_id": "pulse-evt-001",
+          "timestamp": "2026-12-25T17:27:47Z",
+          "pulse_index": 87,
+          "sim_hours": 7.2471,
+          "trigger_kind": "flow4_threshold_crossing",
+          "target_id": "int-discrim-80",
+          "summary": "Спонтанный импульс инициативы (`q_eff*u(t) = 0.0869 >= 0.085`): выполнена различающая проба замысла `Сверить асимметрию каналов 5 и 6 после ночного цикла` («Калибровочная выборка 12 пусков на некалиброванном канале»), рефрактерный сброс в покой.",
+          "before_sha256": "",
+          "after_sha256": "",
+          "z_r": 0.154,
+          "z_u": 0.0668,
+          "wakeup_potential": 0.0869
+        },
+        {
+          "event_id": "pulse-evt-002",
+          "timestamp": "2026-12-25T17:27:47Z",
+          "pulse_index": 168,
+          "sim_hours": 13.9944,
+          "trigger_kind": "file_64b_envelope_drift",
+          "target_id": "mem-tariff-64b",
+          "summary": "Проприоцепция среды: файл `tariff_line_c.json` изменился (`45679ced..` -> `56d38e69..`), нарушив паспорт №64Б капсулы `mem-tariff-64b` («Неизменный tariff_line_c.json»). Капсула переведена на перепроверку.",
+          "before_sha256": "45679cedf33f14b60090ef4b815e5e3e9ae54169aafe16b625b06f942c5f28b5",
+          "after_sha256": "56d38e69bdc89180a5314e54dbbb95bd296662ee6d36455302e079c22b571020",
+          "z_r": 0.0662,
+          "z_u": 0.0836,
+          "wakeup_potential": 0.0217
+        },
+        {
+          "event_id": "pulse-evt-003",
+          "timestamp": "2026-12-25T17:27:47Z",
+          "pulse_index": 228,
+          "sim_hours": 18.9924,
+          "trigger_kind": "file_64b_envelope_drift",
+          "target_id": "mem-lut-64b",
+          "summary": "Проприоцепция среды: файл `sensor_lut_64b.csv` изменился (`37cb8109..` -> `9755b6ef..`), нарушив паспорт №64Б капсулы `mem-lut-64b` («Неизменный sensor_lut_64b.csv»). Капсула переведена на перепроверку.",
+          "before_sha256": "37cb8109c15633b883beac66f1f3b3046edb29e04ba66d3cd44f7ae01559cc7f",
+          "after_sha256": "9755b6ef3df7b9a6860ffc5e48f5920ef53496c313a5ffe8dd1279cfa091793f",
+          "z_r": 0.0355,
+          "z_u": 0.0469,
+          "wakeup_potential": 0.0122
+        }
+      ]
+    }
+  },
+  "key_trace_samples": [
+    {
+      "pulse_index": 1,
+      "sim_hours": 0.0833,
+      "z_r": 0.2177,
+      "z_u": 0.0473,
+      "wakeup_potential": 0.0123,
+      "woke_cortex": false,
+      "events_fired": []
+    },
+    {
+      "pulse_index": 30,
+      "sim_hours": 2.499,
+      "z_r": 0.6043,
+      "z_u": 0.2582,
+      "wakeup_potential": 0.0671,
+      "woke_cortex": false,
+      "events_fired": []
+    },
+    {
+      "pulse_index": 73,
+      "sim_hours": 6.0809,
+      "z_r": 0.7125,
+      "z_u": 0.0772,
+      "wakeup_potential": 0.0201,
+      "woke_cortex": false,
+      "events_fired": []
+    },
+    {
+      "pulse_index": 87,
+      "sim_hours": 7.2471,
+      "z_r": 0.154,
+      "z_u": 0.0668,
+      "wakeup_potential": 0.0869,
+      "woke_cortex": true,
+      "events_fired": [
+        {
+          "event_id": "pulse-evt-001",
+          "timestamp": "2026-12-25T17:27:47Z",
+          "pulse_index": 87,
+          "sim_hours": 7.2471,
+          "trigger_kind": "flow4_threshold_crossing",
+          "target_id": "int-discrim-80",
+          "summary": "Спонтанный импульс инициативы (`q_eff*u(t) = 0.0869 >= 0.085`): выполнена различающая проба замысла `Сверить асимметрию каналов 5 и 6 после ночного цикла` («Калибровочная выборка 12 пусков на некалиброванном канале»), рефрактерный сброс в покой.",
+          "before_sha256": "",
+          "after_sha256": "",
+          "z_r": 0.154,
+          "z_u": 0.0668,
+          "wakeup_potential": 0.0869
+        }
+      ]
+    },
+    {
+      "pulse_index": 168,
+      "sim_hours": 13.9944,
+      "z_r": 0.0662,
+      "z_u": 0.0836,
+      "wakeup_potential": 0.0217,
+      "woke_cortex": true,
+      "events_fired": [
+        {
+          "event_id": "pulse-evt-002",
+          "timestamp": "2026-12-25T17:27:47Z",
+          "pulse_index": 168,
+          "sim_hours": 13.9944,
+          "trigger_kind": "file_64b_envelope_drift",
+          "target_id": "mem-tariff-64b",
+          "summary": "Проприоцепция среды: файл `tariff_line_c.json` изменился (`45679ced..` -> `56d38e69..`), нарушив паспорт №64Б капсулы `mem-tariff-64b` («Неизменный tariff_line_c.json»). Капсула переведена на перепроверку.",
+          "before_sha256": "45679cedf33f14b60090ef4b815e5e3e9ae54169aafe16b625b06f942c5f28b5",
+          "after_sha256": "56d38e69bdc89180a5314e54dbbb95bd296662ee6d36455302e079c22b571020",
+          "z_r": 0.0662,
+          "z_u": 0.0836,
+          "wakeup_potential": 0.0217
+        }
+      ]
+    },
+    {
+      "pulse_index": 228,
+      "sim_hours": 18.9924,
+      "z_r": 0.0355,
+      "z_u": 0.0469,
+      "wakeup_potential": 0.0122,
+      "woke_cortex": true,
+      "events_fired": [
+        {
+          "event_id": "pulse-evt-003",
+          "timestamp": "2026-12-25T17:27:47Z",
+          "pulse_index": 228,
+          "sim_hours": 18.9924,
+          "trigger_kind": "file_64b_envelope_drift",
+          "target_id": "mem-lut-64b",
+          "summary": "Проприоцепция среды: файл `sensor_lut_64b.csv` изменился (`37cb8109..` -> `9755b6ef..`), нарушив паспорт №64Б капсулы `mem-lut-64b` («Неизменный sensor_lut_64b.csv»). Капсула переведена на перепроверку.",
+          "before_sha256": "37cb8109c15633b883beac66f1f3b3046edb29e04ba66d3cd44f7ae01559cc7f",
+          "after_sha256": "9755b6ef3df7b9a6860ffc5e48f5920ef53496c313a5ffe8dd1279cfa091793f",
+          "z_r": 0.0355,
+          "z_u": 0.0469,
+          "wakeup_potential": 0.0122
+        }
+      ]
+    },
+    {
+      "pulse_index": 288,
+      "sim_hours": 23.9904,
+      "z_r": 0.019,
+      "z_u": 0.0253,
+      "wakeup_potential": 0.0066,
+      "woke_cortex": false,
+      "events_fired": []
+    }
+  ],
+  "sha256": "fc3bcc3ef5cd17c1d4681ea1f98a8b99d2053125cf01039ef447622a04ee4664"
+}

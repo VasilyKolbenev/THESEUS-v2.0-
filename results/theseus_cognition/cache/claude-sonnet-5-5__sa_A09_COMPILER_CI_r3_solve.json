@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A09_COMPILER_CI_r3_solve",
+  "prompt_sha256": "43f76e3f9dc085caed1d69195023ce53b60272c702995f68fb8fa1b6f6bce74b",
+  "latency_ms": 4791,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 424,
+    "output_tokens": 297,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 424,
+        "output_tokens": 297,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 176
+    }
+  },
+  "content": "{\"python_code\": \"10*40+5*50\", \"final_answer\": 650.0, \"reasoning\": \"Parse all 10 modules at 40 ms each = 400 ms; codegen on 5 touched modules at 50 ms each = 250 ms; total 650 ms. The 14-day artifact cache is only a reproducibility condition, not part of the gate timing.\"}"
+}

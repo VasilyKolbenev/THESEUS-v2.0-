@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A11_OPTICAL_SPAN_r3_org1_s1",
+  "prompt_sha256": "f1fb92daa4df14cf4131117f43f58e9398a5ffc5767711d1b049f5532d9f095c",
+  "latency_ms": 31953,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1239,
+    "output_tokens": 1492,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1239,
+        "output_tokens": 1492,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1134
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R1\",\"R2\"]],\"confirmed_roots\":[],\"inferred_root_updates\":{},\"reasoning\":\"OBS_1 gives launch_dBm - span_loss_dB = -13 dBm, while R1 and R2 jointly predict 14 - 22 = -8 dBm, so {R1,R2} is the minimal inconsistent root set. Since only their difference is measured, R1 and R2 are confounded: neither is independently confirmed and no unique root update follows. The -30 dBm value in D1 and its derived sign-off/acceptance claims D2 and D3 cannot stand: holding R2=22 gives launch=9 and a two-span value of 9-44=-35 dBm; holding R1=14 gives span_loss=27 and two-span 14-54=-40 dBm. Neither single-root repair preserves -30 dBm. OBS_2 and OBS_3 do not bear on R3 or D4/D5.\"}"
+}

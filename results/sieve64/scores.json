@@ -1,0 +1,416 @@
+{
+  "total": {
+    "n": 12,
+    "first": {
+      "fee": 144,
+      "net": 120,
+      "forced": 730,
+      "increment": 264,
+      "top": 744,
+      "optimal": 11,
+      "full": 3,
+      "none": 8,
+      "enabled": 7
+    },
+    "update": {
+      "fee": 54,
+      "net": 36,
+      "forced": 902,
+      "increment": 90,
+      "top": 902,
+      "optimal": 12,
+      "full": 1,
+      "none": 11,
+      "enabled": 2
+    },
+    "frozen": {
+      "fee": 0,
+      "net": 0,
+      "forced": 538,
+      "increment": 0,
+      "full": 0,
+      "none": 12,
+      "enabled": 0
+    },
+    "shuffle": {
+      "fee": 54,
+      "net": -34,
+      "forced": 102,
+      "increment": 20,
+      "full": 1,
+      "none": 11,
+      "enabled": 2
+    },
+    "changes": {
+      "kept": 15,
+      "added": 5,
+      "dropped": 5,
+      "inverted": 4
+    },
+    "controls": {
+      "last": [
+        -72,
+        192
+      ],
+      "freq": [
+        336,
+        480
+      ],
+      "weight": [
+        744,
+        896
+      ],
+      "wide": [
+        1368,
+        1992
+      ]
+    }
+  },
+  "models": {
+    "S": {
+      "n": 6,
+      "first": {
+        "fee": 72,
+        "net": 118,
+        "forced": 372,
+        "increment": 190,
+        "top": 372,
+        "optimal": 6,
+        "full": 2,
+        "none": 3,
+        "enabled": 5
+      },
+      "update": {
+        "fee": 24,
+        "net": -24,
+        "forced": 452,
+        "increment": 0,
+        "top": 452,
+        "optimal": 6,
+        "full": 0,
+        "none": 6,
+        "enabled": 0
+      },
+      "frozen": {
+        "fee": 0,
+        "net": 0,
+        "forced": 276,
+        "increment": 0,
+        "full": 0,
+        "none": 6,
+        "enabled": 0
+      },
+      "shuffle": {
+        "fee": 24,
+        "net": -4,
+        "forced": 48,
+        "increment": 20,
+        "full": 1,
+        "none": 5,
+        "enabled": 2
+      },
+      "changes": {
+        "kept": 8,
+        "added": 2,
+        "dropped": 2,
+        "inverted": 2
+      },
+      "controls": {
+        "last": [
+          -36,
+          96
+        ],
+        "freq": [
+          168,
+          240
+        ],
+        "weight": [
+          372,
+          448
+        ],
+        "wide": [
+          684,
+          996
+        ]
+      }
+    },
+    "T": {
+      "n": 6,
+      "first": {
+        "fee": 72,
+        "net": 2,
+        "forced": 358,
+        "increment": 74,
+        "top": 372,
+        "optimal": 5,
+        "full": 1,
+        "none": 5,
+        "enabled": 2
+      },
+      "update": {
+        "fee": 30,
+        "net": 60,
+        "forced": 450,
+        "increment": 90,
+        "top": 450,
+        "optimal": 6,
+        "full": 1,
+        "none": 5,
+        "enabled": 2
+      },
+      "frozen": {
+        "fee": 0,
+        "net": 0,
+        "forced": 262,
+        "increment": 0,
+        "full": 0,
+        "none": 6,
+        "enabled": 0
+      },
+      "shuffle": {
+        "fee": 30,
+        "net": -30,
+        "forced": 54,
+        "increment": 0,
+        "full": 0,
+        "none": 6,
+        "enabled": 0
+      },
+      "changes": {
+        "kept": 7,
+        "added": 3,
+        "dropped": 3,
+        "inverted": 2
+      },
+      "controls": {
+        "last": [
+          -36,
+          96
+        ],
+        "freq": [
+          168,
+          240
+        ],
+        "weight": [
+          372,
+          448
+        ],
+        "wide": [
+          684,
+          996
+        ]
+      }
+    }
+  },
+  "layouts": {
+    "1": {
+      "n": 4,
+      "first": {
+        "fee": 48,
+        "net": 100,
+        "forced": 248,
+        "increment": 148,
+        "top": 248,
+        "optimal": 4,
+        "full": 2,
+        "none": 2,
+        "enabled": 4
+      },
+      "update": {
+        "fee": 24,
+        "net": -24,
+        "forced": 272,
+        "increment": 0,
+        "top": 272,
+        "optimal": 4,
+        "full": 0,
+        "none": 4,
+        "enabled": 0
+      },
+      "frozen": {
+        "fee": 0,
+        "net": 0,
+        "forced": -40,
+        "increment": 0,
+        "full": 0,
+        "none": 4,
+        "enabled": 0
+      },
+      "shuffle": {
+        "fee": 24,
+        "net": -24,
+        "forced": -40,
+        "increment": 0,
+        "full": 0,
+        "none": 4,
+        "enabled": 0
+      },
+      "changes": {
+        "kept": 4,
+        "added": 0,
+        "dropped": 0,
+        "inverted": 4
+      },
+      "controls": {
+        "last": [
+          -120,
+          48
+        ],
+        "freq": [
+          112,
+          160
+        ],
+        "weight": [
+          248,
+          272
+        ],
+        "wide": [
+          456,
+          600
+        ]
+      }
+    },
+    "2": {
+      "n": 4,
+      "first": {
+        "fee": 48,
+        "net": 68,
+        "forced": 248,
+        "increment": 116,
+        "top": 248,
+        "optimal": 4,
+        "full": 1,
+        "none": 2,
+        "enabled": 3
+      },
+      "update": {
+        "fee": 24,
+        "net": 66,
+        "forced": 336,
+        "increment": 90,
+        "top": 336,
+        "optimal": 4,
+        "full": 1,
+        "none": 3,
+        "enabled": 2
+      },
+      "frozen": {
+        "fee": 0,
+        "net": 0,
+        "forced": 296,
+        "increment": 0,
+        "full": 0,
+        "none": 4,
+        "enabled": 0
+      },
+      "shuffle": {
+        "fee": 24,
+        "net": -24,
+        "forced": 56,
+        "increment": 0,
+        "full": 0,
+        "none": 4,
+        "enabled": 0
+      },
+      "changes": {
+        "kept": 4,
+        "added": 4,
+        "dropped": 4,
+        "inverted": 0
+      },
+      "controls": {
+        "last": [
+          24,
+          72
+        ],
+        "freq": [
+          112,
+          160
+        ],
+        "weight": [
+          248,
+          336
+        ],
+        "wide": [
+          456,
+          720
+        ]
+      }
+    },
+    "3": {
+      "n": 4,
+      "first": {
+        "fee": 48,
+        "net": -48,
+        "forced": 234,
+        "increment": 0,
+        "top": 248,
+        "optimal": 3,
+        "full": 0,
+        "none": 4,
+        "enabled": 0
+      },
+      "update": {
+        "fee": 6,
+        "net": -6,
+        "forced": 294,
+        "increment": 0,
+        "top": 294,
+        "optimal": 4,
+        "full": 0,
+        "none": 4,
+        "enabled": 0
+      },
+      "frozen": {
+        "fee": 0,
+        "net": 0,
+        "forced": 282,
+        "increment": 0,
+        "full": 0,
+        "none": 4,
+        "enabled": 0
+      },
+      "shuffle": {
+        "fee": 6,
+        "net": 14,
+        "forced": 86,
+        "increment": 20,
+        "full": 1,
+        "none": 3,
+        "enabled": 2
+      },
+      "changes": {
+        "kept": 7,
+        "added": 1,
+        "dropped": 1,
+        "inverted": 0
+      },
+      "controls": {
+        "last": [
+          24,
+          72
+        ],
+        "freq": [
+          112,
+          160
+        ],
+        "weight": [
+          248,
+          288
+        ],
+        "wide": [
+          456,
+          672
+        ]
+      }
+    }
+  },
+  "passed": {
+    "first": true,
+    "update": true,
+    "use": false
+  },
+  "complete": false,
+  "errors": 0,
+  "responses": 72
+}

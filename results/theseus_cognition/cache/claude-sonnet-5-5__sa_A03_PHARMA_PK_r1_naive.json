@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A03_PHARMA_PK_r1_naive",
+  "prompt_sha256": "3f31e21a226414c9a3c67e7f349fc2f71e8f35f0a1bb85977cc148bb9e60ad39",
+  "latency_ms": 33877,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 360,
+    "output_tokens": 542,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 360,
+        "output_tokens": 542,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 345
+    }
+  },
+  "content": "{\"python_code\":\"bolus = 100\\nduration_h = 8\\nrate_mg_per_h = 15\\ncumulative = bolus + duration_h * rate_mg_per_h\\nprint(cumulative)\",\"final_answer\":220.0,\"reasoning\":\"D1-D3 all agree on 220 mg; arithmetic checks out: 100 mg bolus + 8 h × 15 mg/h = 100 + 120 = 220 mg. OBS only notes the monitor is synced for tracking this same Protocol Ward-9 cumulative dose and gives no conflicting value.\"}"
+}

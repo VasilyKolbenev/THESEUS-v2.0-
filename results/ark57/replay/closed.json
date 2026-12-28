@@ -1,0 +1,391 @@
+{
+  "at": 1798033521651391400,
+  "links": {
+    "S1a": "85f9ecb92ca116d3447231b4c7fd07cd223563f2bec574f65a8e45ae5c529ad3",
+    "S1b": "b513d17faeee4aaf28cb515cedfab48aaca0de389289ee1788482ef8a35f81c3",
+    "S2a": "d1a090ae8bc40ef9e6d12dd6dcc2fc3fe995d084f8a763e1db0b05dfa0ff6e6c",
+    "S2b": "1042aea70b799354823e96953b11ada511735330515ae6cd7b9e66e867f9db80",
+    "S3a": "6654a983a7cbaf3421113793a13e8cf301f47bab9cbb2e0e14084b979b968e1a",
+    "S3b": "e8a55ff0a0328fc04a6d9df466c3da75c545a5aa34367e4642eff22867631978",
+    "S4a": "5c7f92a3620e7f0924d09686b8284e179c8ad9d9f05ad6ccb5fca0a69b751e31",
+    "S4b": "8080791aee2320fbc07088220d4acebb5ebc41642254d2370dccdc69489ba0ac",
+    "S5a": "890e5b575e1643d14a06dcfc43dde982f97d764d13a62347e181763563852419",
+    "S5b": "371c541390e73593d4e747e5ea4a057cda71985747a2e0493376a386aeebda92",
+    "S6a": "e19918d87dde946d1ff2bedfb824a28005c4920d2e2afc574ba40d4252f1751d",
+    "S6b": "6e011fbba912b057d31d907f097a885787a0db9c82899ec7b973a108dbb0c7dd",
+    "T1a": "ca9b4d9ce0a2c2812acd1121fd2f5a5ffef9ed1d320c8ef3de662014c9c0059b",
+    "T1b": "ba917ef38b214bac01fc44f2e3e09adbdfd168211a8401893938fd0bc267253d",
+    "T2a": "84fbe20a1e5fb6baaeff55dc31ed1066c7a679a87d060d9e6128e2eb846cfe60",
+    "T2b": "2bac6091c43937924db423a6cb1b77ee73c95e266ffcad5fa50a4b8d37a182c8",
+    "T3a": "6fd0784b12d73e3b2b5b4e2ab2b77b8e93bb2bab93903a2d5b82821ed0ad340c",
+    "T3b": "c56ccc8487c9842ea247fe50f518ddd8a3cdbbdbb7eb66ce7c5984c73b043e14",
+    "T4a": "96234ca3cf9f80af0ef4ed74585eef77b50da7f01ed1b4414853b02c5b4d7260",
+    "T4b": "799f7bad55e4cebd9938f8c559eaf252eacf1fa4ed46d94565627eeb08c770b8",
+    "T5a": "5cb9043208b8fd36e5ad1ee2b27258b6a69b7780fec25bbb9274650c79c4b241",
+    "T5b": "49b50dbf6143c1f1acec3b743cd73e699e9144885f2d64457a10dce872b604b0",
+    "T6a": "da919b3cc25676270b0a622638dffdef22f72b4a2e2c9d186b565c4d8aa1f273",
+    "T6b": "2f46eb3e4de6e2ed2fd4d2ede4ea65f6b49f812d95d5b22d803953221fd31675"
+  },
+  "cells": {
+    "S1a": {
+      "S1b": {
+        "actions": "123",
+        "outcomes": "314",
+        "forecast": "2",
+        "hit": false,
+        "last": "2",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "3142",
+        "map": "Иней ← сталь · Яр ← лазурь · Лён ← медь · Чайка ← янтарь"
+      },
+      "S1a": null
+    },
+    "S1b": {
+      "S1b": null,
+      "S1a": {
+        "actions": "123",
+        "outcomes": "423",
+        "forecast": "1",
+        "hit": false,
+        "last": "4",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "4231",
+        "map": "Иней ← лазурь · Яр ← сталь · Лён ← янтарь · Чайка ← медь"
+      }
+    },
+    "S2a": {
+      "S2a": {
+        "actions": "123",
+        "outcomes": "314",
+        "forecast": "2",
+        "hit": false,
+        "last": "4",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "3142",
+        "map": "Иней ← сталь · Яр ← лазурь · Лён ← медь · Чайка ← янтарь"
+      },
+      "S2b": null
+    },
+    "S2b": {
+      "S2a": {
+        "actions": "123",
+        "outcomes": "314",
+        "forecast": "2",
+        "hit": false,
+        "last": "4",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "3142",
+        "map": "Иней ← сталь · Яр ← лазурь · Лён ← медь · Чайка ← янтарь"
+      },
+      "S2b": null
+    },
+    "S3a": {
+      "S3a": null,
+      "S3b": {
+        "actions": "123",
+        "outcomes": "314",
+        "forecast": "2",
+        "hit": false,
+        "last": "2",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "3142",
+        "map": "Иней ← сталь · Яр ← лазурь · Лён ← медь · Чайка ← янтарь"
+      }
+    },
+    "S3b": {
+      "S3a": {
+        "actions": "123",
+        "outcomes": "132",
+        "forecast": "2",
+        "hit": true,
+        "last": "1",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "1324",
+        "map": "Иней ← медь · Яр ← янтарь · Лён ← сталь · Чайка ← лазурь"
+      },
+      "S3b": null
+    },
+    "S4a": {
+      "S4a": null,
+      "S4b": {
+        "actions": "123",
+        "outcomes": "132",
+        "forecast": "2",
+        "hit": true,
+        "last": "2",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "1324",
+        "map": "Иней ← медь · Яр ← янтарь · Лён ← сталь · Чайка ← лазурь"
+      }
+    },
+    "S4b": {
+      "S4a": {
+        "actions": "123",
+        "outcomes": "314",
+        "forecast": "2",
+        "hit": false,
+        "last": "1",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "3142",
+        "map": "Иней ← сталь · Яр ← лазурь · Лён ← медь · Чайка ← янтарь"
+      },
+      "S4b": null
+    },
+    "S5a": {
+      "S5b": {
+        "actions": "123",
+        "outcomes": "432",
+        "forecast": "1",
+        "hit": false,
+        "last": "2",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "4321",
+        "map": "Иней ← лазурь · Яр ← янтарь · Лён ← сталь · Чайка ← медь"
+      },
+      "S5a": null
+    },
+    "S5b": {
+      "S5b": {
+        "actions": "123",
+        "outcomes": "432",
+        "forecast": "1",
+        "hit": false,
+        "last": "2",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "4321",
+        "map": "Иней ← лазурь · Яр ← янтарь · Лён ← сталь · Чайка ← медь"
+      },
+      "S5a": null
+    },
+    "S6a": {
+      "S6b": {
+        "actions": "123",
+        "outcomes": "231",
+        "forecast": "1",
+        "hit": true,
+        "last": "1",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "2314",
+        "map": "Иней ← янтарь · Яр ← медь · Лён ← сталь · Чайка ← лазурь"
+      },
+      "S6a": null
+    },
+    "S6b": {
+      "S6b": {
+        "actions": "123",
+        "outcomes": "231",
+        "forecast": "1",
+        "hit": true,
+        "last": "1",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "2314",
+        "map": "Иней ← янтарь · Яр ← медь · Лён ← сталь · Чайка ← лазурь"
+      },
+      "S6a": null
+    },
+    "T1a": {
+      "T1a": {
+        "actions": "123",
+        "outcomes": "134",
+        "forecast": "2",
+        "hit": false,
+        "last": "3",
+        "goal": "4",
+        "end": "4",
+        "success": true,
+        "table": "1342",
+        "map": "Иней ← медь · Яр ← лазурь · Лён ← сталь · Чайка ← янтарь"
+      },
+      "T1b": null
+    },
+    "T1b": {
+      "T1a": {
+        "actions": "123",
+        "outcomes": "134",
+        "forecast": "2",
+        "hit": false,
+        "last": "3",
+        "goal": "4",
+        "end": "4",
+        "success": true,
+        "table": "1342",
+        "map": "Иней ← медь · Яр ← лазурь · Лён ← сталь · Чайка ← янтарь"
+      },
+      "T1b": null
+    },
+    "T2a": {
+      "T2b": {
+        "actions": "123",
+        "outcomes": "423",
+        "forecast": "1",
+        "hit": false,
+        "last": "2",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "4231",
+        "map": "Иней ← лазурь · Яр ← сталь · Лён ← янтарь · Чайка ← медь"
+      },
+      "T2a": null
+    },
+    "T2b": {
+      "T2b": {
+        "actions": "123",
+        "outcomes": "423",
+        "forecast": "1",
+        "hit": false,
+        "last": "2",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "4231",
+        "map": "Иней ← лазурь · Яр ← сталь · Лён ← янтарь · Чайка ← медь"
+      },
+      "T2a": null
+    },
+    "T3a": {
+      "T3a": {
+        "actions": "123",
+        "outcomes": "241",
+        "forecast": "1",
+        "hit": true,
+        "last": "4",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "2413",
+        "map": "Иней ← янтарь · Яр ← медь · Лён ← лазурь · Чайка ← сталь"
+      },
+      "T3b": null
+    },
+    "T3b": {
+      "T3a": null,
+      "T3b": {
+        "actions": "123",
+        "outcomes": "312",
+        "forecast": "2",
+        "hit": true,
+        "last": "1",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "3124",
+        "map": "Иней ← сталь · Яр ← янтарь · Лён ← медь · Чайка ← лазурь"
+      }
+    },
+    "T4a": {
+      "T4b": null,
+      "T4a": {
+        "actions": "123",
+        "outcomes": "231",
+        "forecast": "1",
+        "hit": true,
+        "last": "3",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "2314",
+        "map": "Иней ← янтарь · Яр ← медь · Лён ← сталь · Чайка ← лазурь"
+      }
+    },
+    "T4b": {
+      "T4b": {
+        "actions": "123",
+        "outcomes": "342",
+        "forecast": "1",
+        "hit": false,
+        "last": "4",
+        "goal": "1",
+        "end": "1",
+        "success": true,
+        "table": "3421",
+        "map": "Иней ← лазурь · Яр ← янтарь · Лён ← медь · Чайка ← сталь"
+      },
+      "T4a": null
+    },
+    "T5a": {
+      "T5b": null,
+      "T5a": {
+        "actions": "123",
+        "outcomes": "123",
+        "forecast": "3",
+        "hit": true,
+        "last": "2",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "1234",
+        "map": "Иней ← медь · Яр ← сталь · Лён ← янтарь · Чайка ← лазурь"
+      }
+    },
+    "T5b": {
+      "T5b": null,
+      "T5a": {
+        "actions": "123",
+        "outcomes": "123",
+        "forecast": "3",
+        "hit": true,
+        "last": "2",
+        "goal": "2",
+        "end": "2",
+        "success": true,
+        "table": "1234",
+        "map": "Иней ← медь · Яр ← сталь · Лён ← янтарь · Чайка ← лазурь"
+      }
+    },
+    "T6a": {
+      "T6a": {
+        "actions": "123",
+        "outcomes": "412",
+        "forecast": "2",
+        "hit": true,
+        "last": "4",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "4123",
+        "map": "Иней ← сталь · Яр ← янтарь · Лён ← лазурь · Чайка ← медь"
+      },
+      "T6b": null
+    },
+    "T6b": {
+      "T6a": {
+        "actions": "123",
+        "outcomes": "412",
+        "forecast": "2",
+        "hit": true,
+        "last": "4",
+        "goal": "3",
+        "end": "3",
+        "success": true,
+        "table": "4123",
+        "map": "Иней ← сталь · Яр ← янтарь · Лён ← лазурь · Чайка ← медь"
+      },
+      "T6b": null
+    }
+  }
+}

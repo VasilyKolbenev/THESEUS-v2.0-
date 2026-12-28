@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A10_DRONE_ENDURANCE_r1_naive",
+  "prompt_sha256": "57793343580c0e9d74ec7724f398ff1a7bbda4647ed4747fde33170ced003541",
+  "latency_ms": 4528,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 383,
+    "output_tokens": 520,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 383,
+        "output_tokens": 520,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 418
+    }
+  },
+  "content": "{\"python_code\":\"60 * 600 / (150 + 50)\",\"final_answer\":180.0,\"reasoning\":\"Using the lidar sortie formula with 600 Wh capacity and 150 W baseline hover draw plus 50 W lidar: 60*600/(150+50) = 180 minutes.\"}"
+}

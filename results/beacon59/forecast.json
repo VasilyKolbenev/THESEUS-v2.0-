@@ -1,0 +1,13 @@
+{
+  "at": 1798038137419342300,
+  "parent": "5c0774c2a877e245a5b87180c172cdfb1c717bbdfbf8a3cebb0700905f264ec5",
+  "spec": "de881bcdaddf48438216fbcb6eaacdf8dcd235e19d2b9458483983994c2ccf1e",
+  "targets": {
+    "A": 8,
+    "B": 10,
+    "C": 8,
+    "D": 8,
+    "E": 10,
+    "F": 8
+  }
+}

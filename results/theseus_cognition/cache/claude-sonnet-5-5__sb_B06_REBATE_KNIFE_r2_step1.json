@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B06_REBATE_KNIFE_r2_step1",
+  "prompt_sha256": "c464d450048c8b609c87c2bff9090025af5e1336347e4e0e1a4500a4ada818ec",
+  "latency_ms": 16179,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 609,
+    "output_tokens": 756,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 609,
+        "output_tokens": 756,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 607
+    }
+  },
+  "content": "{\"action\":\"PROBE\",\"probe\":\"C\",\"confidence\":0.98,\"python_code\":\"\",\"final_answer\":0.0,\"reasoning\":\"Total contribution is 3800 and total fixed rent is 1000, so profit is 2800 plus 500 only if the split triggers a rebate. Probe C reveals n_E and thus the split; A and B return already-known constants. Cost 2.5 is below the 10.0 wrong-answer penalty.\"}"
+}

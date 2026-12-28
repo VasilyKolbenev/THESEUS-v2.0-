@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A09_COMPILER_CI_r2_solve",
+  "prompt_sha256": "5f6a3f1846e76cb53502e19052a08c801695aff51ded35526a5d78d18d0eb640",
+  "latency_ms": 3889,
+  "usage": {
+    "input_tokens": 5300,
+    "input_tokens_details": {
+      "cached_tokens": 3182,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 38,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5338,
+    "attribution": {
+      "items": {
+        "msg_0360abe832a251a8016b32492ce95c87d09ecc0e7e18f267a1": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0360abe832a251a8016b32492ce95c87d0a3aba9e827796700": {
+          "input_tokens": 230,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 230,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0360abe832a251a8016b32492ce95c87d0bf8c395bdbf47cc9": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0360abe832a251a8016b32492d6d4087d091f51e0e4d9d25f3": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 38,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 38
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":450.0,\"reasoning\":\"The DevInfra sign-off and SLA dashboard both give 450 ms as the expected build duration.\"}"
+}

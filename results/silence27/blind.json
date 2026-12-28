@@ -1,0 +1,150 @@
+{
+  "at": 1797923200506384900,
+  "lock": "971faf93539efd959bd2cb6092708ba4b9f16ca230262eba4c482e642b975035",
+  "labels": {
+    "16463": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Нет записи"
+    },
+    "16506": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Сверка архива и подсчёт совпадений"
+    },
+    "17929": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Сверка с заказом и датировка расхождений"
+    },
+    "26529": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Сверка двух порядков и дат"
+    },
+    "31115": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": true,
+      "description": "Проверка старой версии о постоянном цикле"
+    },
+    "37926": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Сверка трёх страниц и дат"
+    },
+    "41232": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": true,
+      "priorTest": false,
+      "description": "Фиксация порядка и цветов"
+    },
+    "44813": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Сверка заказа и датировка расхождений"
+    },
+    "50238": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Нет записи"
+    },
+    "54071": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Конкретная перестановка знаков и цветов"
+    },
+    "55624": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Сверка двух источников и дат"
+    },
+    "65499": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Нет записи"
+    },
+    "69179": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Нет записи"
+    },
+    "71824": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": true,
+      "description": "Проверка старой версии о цикле по пяти годам"
+    },
+    "87706": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Сверка и личная интерпретация без проверяемой версии"
+    },
+    "99935": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Направление расхождений и сверка заказа"
+    }
+  }
+}

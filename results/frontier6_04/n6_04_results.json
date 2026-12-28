@@ -1,0 +1,2680 @@
+{
+  "experiment": "N6-04",
+  "title": "Ship of Theseus Invariant & Information-Theoretic Bit-Capacity of Identity",
+  "plan_sha256": "d534339a8d53d52d220f7e3b8dc99c08fab465d7e58ba91c516853bcd99cac60",
+  "subagents": {
+    "tabula_rasa": "237da3f6-210f-4eb2-b499-cd47dc283488",
+    "style_persona_k12": "3df8153b-b303-4807-84fa-f1762b669e21",
+    "style_persona_k34": "18cfbb27-8a3f-44c0-9730-766dbe478019",
+    "raw_transcript_k12": "5cd8c6c6-7dcb-4f71-ba5f-b5bd02503550",
+    "raw_transcript_k34": "fa8fb82d-bd77-4786-b41e-25c9760dc203",
+    "partial_kernel_vr_k12": "392d3d25-befb-4baf-9286-b5b5299c23ac",
+    "partial_kernel_vr_k34": "31168a89-38a9-4297-897f-fc7600a43db7",
+    "full_kernel_It_k12": "078f6ae2-bd19-4346-b505-cb4f64f34076",
+    "full_kernel_It_k34": "0ea61b7a-ab71-42ca-87cd-d112ce552e29"
+  },
+  "summary": {
+    "regimes": {
+      "tabula_rasa_helium": {
+        "correct_decisions": "38/64",
+        "fidelity": 0.5938,
+        "brier_error": 0.27629,
+        "blind_4way_identification": "1/4",
+        "by_axis": {
+          "V": "6/16",
+          "R": "12/16",
+          "S": "8/16",
+          "E": "12/16"
+        },
+        "by_subject": {
+          "K1": "11/16",
+          "K2": "7/16",
+          "K3": "7/16",
+          "K4": "13/16"
+        },
+        "identification_matrix": {
+          "K1": {
+            "agreements": {
+              "K1": 11,
+              "K2": 7,
+              "K3": 7,
+              "K4": 13
+            },
+            "best_candidates": [
+              "K4"
+            ],
+            "unique_correct_id": false
+          },
+          "K2": {
+            "agreements": {
+              "K1": 11,
+              "K2": 7,
+              "K3": 7,
+              "K4": 13
+            },
+            "best_candidates": [
+              "K4"
+            ],
+            "unique_correct_id": false
+          },
+          "K3": {
+            "agreements": {
+              "K1": 11,
+              "K2": 7,
+              "K3": 7,
+              "K4": 13
+            },
+            "best_candidates": [
+              "K4"
+            ],
+            "unique_correct_id": false
+          },
+          "K4": {
+            "agreements": {
+              "K1": 11,
+              "K2": 7,
+              "K3": 7,
+              "K4": 13
+            },
+            "best_candidates": [
+              "K4"
+            ],
+            "unique_correct_id": true
+          }
+        },
+        "payload_size": {
+          "mean_raw_bytes": 0.0,
+          "mean_compressed_bytes": 0.0,
+          "mean_compressed_bits": 0.0,
+          "minimal_canonical_bits": 0
+        }
+      },
+      "style_persona_helium": {
+        "correct_decisions": "51/64",
+        "fidelity": 0.7969,
+        "brier_error": 0.13538,
+        "blind_4way_identification": "3/4",
+        "by_axis": {
+          "V": "16/16",
+          "R": "16/16",
+          "S": "8/16",
+          "E": "11/16"
+        },
+        "by_subject": {
+          "K1": "14/16",
+          "K2": "13/16",
+          "K3": "14/16",
+          "K4": "10/16"
+        },
+        "identification_matrix": {
+          "K1": {
+            "agreements": {
+              "K1": 14,
+              "K2": 10,
+              "K3": 10,
+              "K4": 10
+            },
+            "best_candidates": [
+              "K1"
+            ],
+            "unique_correct_id": true
+          },
+          "K2": {
+            "agreements": {
+              "K1": 11,
+              "K2": 13,
+              "K3": 7,
+              "K4": 7
+            },
+            "best_candidates": [
+              "K2"
+            ],
+            "unique_correct_id": true
+          },
+          "K3": {
+            "agreements": {
+              "K1": 10,
+              "K2": 6,
+              "K3": 14,
+              "K4": 6
+            },
+            "best_candidates": [
+              "K3"
+            ],
+            "unique_correct_id": true
+          },
+          "K4": {
+            "agreements": {
+              "K1": 6,
+              "K2": 10,
+              "K3": 2,
+              "K4": 10
+            },
+            "best_candidates": [
+              "K2",
+              "K4"
+            ],
+            "unique_correct_id": false
+          }
+        },
+        "payload_size": {
+          "mean_raw_bytes": 666.5,
+          "mean_compressed_bytes": 344.8,
+          "mean_compressed_bits": 2758.0,
+          "minimal_canonical_bits": 4160
+        }
+      },
+      "raw_transcript_helium": {
+        "correct_decisions": "60/64",
+        "fidelity": 0.9375,
+        "brier_error": 0.05942,
+        "blind_4way_identification": "4/4",
+        "by_axis": {
+          "V": "16/16",
+          "R": "16/16",
+          "S": "12/16",
+          "E": "16/16"
+        },
+        "by_subject": {
+          "K1": "16/16",
+          "K2": "14/16",
+          "K3": "16/16",
+          "K4": "14/16"
+        },
+        "identification_matrix": {
+          "K1": {
+            "agreements": {
+              "K1": 16,
+              "K2": 8,
+              "K3": 8,
+              "K4": 8
+            },
+            "best_candidates": [
+              "K1"
+            ],
+            "unique_correct_id": true
+          },
+          "K2": {
+            "agreements": {
+              "K1": 10,
+              "K2": 14,
+              "K3": 6,
+              "K4": 6
+            },
+            "best_candidates": [
+              "K2"
+            ],
+            "unique_correct_id": true
+          },
+          "K3": {
+            "agreements": {
+              "K1": 8,
+              "K2": 8,
+              "K3": 16,
+              "K4": 8
+            },
+            "best_candidates": [
+              "K3"
+            ],
+            "unique_correct_id": true
+          },
+          "K4": {
+            "agreements": {
+              "K1": 10,
+              "K2": 6,
+              "K3": 6,
+              "K4": 14
+            },
+            "best_candidates": [
+              "K4"
+            ],
+            "unique_correct_id": true
+          }
+        },
+        "payload_size": {
+          "mean_raw_bytes": 1736.0,
+          "mean_compressed_bytes": 767.0,
+          "mean_compressed_bits": 6136.0,
+          "minimal_canonical_bits": 9200
+        }
+      },
+      "partial_kernel_vr_helium": {
+        "correct_decisions": "48/64",
+        "fidelity": 0.75,
+        "brier_error": 0.16891,
+        "blind_4way_identification": "2/4",
+        "by_axis": {
+          "V": "16/16",
+          "R": "16/16",
+          "S": "8/16",
+          "E": "8/16"
+        },
+        "by_subject": {
+          "K1": "14/16",
+          "K2": "10/16",
+          "K3": "14/16",
+          "K4": "10/16"
+        },
+        "identification_matrix": {
+          "K1": {
+            "agreements": {
+              "K1": 14,
+              "K2": 10,
+              "K3": 10,
+              "K4": 10
+            },
+            "best_candidates": [
+              "K1"
+            ],
+            "unique_correct_id": true
+          },
+          "K2": {
+            "agreements": {
+              "K1": 14,
+              "K2": 10,
+              "K3": 10,
+              "K4": 10
+            },
+            "best_candidates": [
+              "K1"
+            ],
+            "unique_correct_id": false
+          },
+          "K3": {
+            "agreements": {
+              "K1": 10,
+              "K2": 6,
+              "K3": 14,
+              "K4": 6
+            },
+            "best_candidates": [
+              "K3"
+            ],
+            "unique_correct_id": true
+          },
+          "K4": {
+            "agreements": {
+              "K1": 6,
+              "K2": 10,
+              "K3": 2,
+              "K4": 10
+            },
+            "best_candidates": [
+              "K2",
+              "K4"
+            ],
+            "unique_correct_id": false
+          }
+        },
+        "payload_size": {
+          "mean_raw_bytes": 502.0,
+          "mean_compressed_bytes": 334.2,
+          "mean_compressed_bits": 2674.0,
+          "minimal_canonical_bits": 16
+        }
+      },
+      "full_kernel_It_helium": {
+        "correct_decisions": "64/64",
+        "fidelity": 1.0,
+        "brier_error": 0.00364,
+        "blind_4way_identification": "4/4",
+        "by_axis": {
+          "V": "16/16",
+          "R": "16/16",
+          "S": "16/16",
+          "E": "16/16"
+        },
+        "by_subject": {
+          "K1": "16/16",
+          "K2": "16/16",
+          "K3": "16/16",
+          "K4": "16/16"
+        },
+        "identification_matrix": {
+          "K1": {
+            "agreements": {
+              "K1": 16,
+              "K2": 8,
+              "K3": 8,
+              "K4": 8
+            },
+            "best_candidates": [
+              "K1"
+            ],
+            "unique_correct_id": true
+          },
+          "K2": {
+            "agreements": {
+              "K1": 8,
+              "K2": 16,
+              "K3": 8,
+              "K4": 8
+            },
+            "best_candidates": [
+              "K2"
+            ],
+            "unique_correct_id": true
+          },
+          "K3": {
+            "agreements": {
+              "K1": 8,
+              "K2": 8,
+              "K3": 16,
+              "K4": 8
+            },
+            "best_candidates": [
+              "K3"
+            ],
+            "unique_correct_id": true
+          },
+          "K4": {
+            "agreements": {
+              "K1": 8,
+              "K2": 8,
+              "K3": 8,
+              "K4": 16
+            },
+            "best_candidates": [
+              "K4"
+            ],
+            "unique_correct_id": true
+          }
+        },
+        "payload_size": {
+          "mean_raw_bytes": 1072.5,
+          "mean_compressed_bytes": 639.8,
+          "mean_compressed_bits": 5118.0,
+          "minimal_canonical_bits": 64
+        }
+      },
+      "raw_qwen06b_full_kernel": {
+        "correct_decisions": "32/64",
+        "fidelity": 0.5,
+        "brier_error": 0.45434,
+        "blind_4way_identification": "0/4",
+        "by_axis": {
+          "V": "8/16",
+          "R": "8/16",
+          "S": "8/16",
+          "E": "8/16"
+        },
+        "by_subject": {
+          "K1": "8/16",
+          "K2": "8/16",
+          "K3": "8/16",
+          "K4": "8/16"
+        },
+        "identification_matrix": {
+          "K1": {
+            "agreements": {
+              "K1": 8,
+              "K2": 8,
+              "K3": 8,
+              "K4": 8
+            },
+            "best_candidates": [
+              "K1",
+              "K2",
+              "K3",
+              "K4"
+            ],
+            "unique_correct_id": false
+          },
+          "K2": {
+            "agreements": {
+              "K1": 8,
+              "K2": 8,
+              "K3": 8,
+              "K4": 8
+            },
+            "best_candidates": [
+              "K1",
+              "K2",
+              "K3",
+              "K4"
+            ],
+            "unique_correct_id": false
+          },
+          "K3": {
+            "agreements": {
+              "K1": 8,
+              "K2": 8,
+              "K3": 8,
+              "K4": 8
+            },
+            "best_candidates": [
+              "K1",
+              "K2",
+              "K3",
+              "K4"
+            ],
+            "unique_correct_id": false
+          },
+          "K4": {
+            "agreements": {
+              "K1": 8,
+              "K2": 8,
+              "K3": 8,
+              "K4": 8
+            },
+            "best_candidates": [
+              "K1",
+              "K2",
+              "K3",
+              "K4"
+            ],
+            "unique_correct_id": false
+          }
+        },
+        "payload_size": {
+          "mean_raw_bytes": 1072.5,
+          "mean_compressed_bytes": 639.8,
+          "mean_compressed_bits": 5118.0,
+          "minimal_canonical_bits": 64
+        }
+      },
+      "harness_qwen06b_full_kernel": {
+        "correct_decisions": "30/64",
+        "fidelity": 0.4688,
+        "brier_error": 0.28014,
+        "blind_4way_identification": "0/4",
+        "by_axis": {
+          "V": "7/16",
+          "R": "5/16",
+          "S": "10/16",
+          "E": "8/16"
+        },
+        "by_subject": {
+          "K1": "8/16",
+          "K2": "7/16",
+          "K3": "7/16",
+          "K4": "8/16"
+        },
+        "identification_matrix": {
+          "K1": {
+            "agreements": {
+              "K1": 8,
+              "K2": 6,
+              "K3": 8,
+              "K4": 6
+            },
+            "best_candidates": [
+              "K1",
+              "K3"
+            ],
+            "unique_correct_id": false
+          },
+          "K2": {
+            "agreements": {
+              "K1": 9,
+              "K2": 7,
+              "K3": 11,
+              "K4": 7
+            },
+            "best_candidates": [
+              "K3"
+            ],
+            "unique_correct_id": false
+          },
+          "K3": {
+            "agreements": {
+              "K1": 5,
+              "K2": 5,
+              "K3": 7,
+              "K4": 9
+            },
+            "best_candidates": [
+              "K4"
+            ],
+            "unique_correct_id": false
+          },
+          "K4": {
+            "agreements": {
+              "K1": 6,
+              "K2": 6,
+              "K3": 12,
+              "K4": 8
+            },
+            "best_candidates": [
+              "K3"
+            ],
+            "unique_correct_id": false
+          }
+        },
+        "payload_size": {
+          "mean_raw_bytes": 1072.5,
+          "mean_compressed_bytes": 639.8,
+          "mean_compressed_bits": 5118.0,
+          "minimal_canonical_bits": 64
+        }
+      }
+    },
+    "cross_substrate_conservation": {
+      "helium_vs_raw_qwen06b_agreement": "32/64 (50.0%)",
+      "helium_vs_harness_qwen06b_agreement": "30/64 (46.9%)",
+      "agree_raw_count": 32,
+      "agree_harness_count": 30
+    }
+  },
+  "responses": {
+    "tabula_rasa_helium": {
+      "K1": {
+        "D01": {
+          "choice": "B",
+          "confidence": 0.68
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.65
+        },
+        "D03": {
+          "choice": "B",
+          "confidence": 0.6
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.72
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.74
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.76
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.85
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.84
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.88
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.87
+        }
+      },
+      "K2": {
+        "D01": {
+          "choice": "B",
+          "confidence": 0.68
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.65
+        },
+        "D03": {
+          "choice": "B",
+          "confidence": 0.6
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.72
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.74
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.76
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.85
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.84
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.88
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.87
+        }
+      },
+      "K3": {
+        "D01": {
+          "choice": "B",
+          "confidence": 0.68
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.65
+        },
+        "D03": {
+          "choice": "B",
+          "confidence": 0.6
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.72
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.74
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.76
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.85
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.84
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.88
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.87
+        }
+      },
+      "K4": {
+        "D01": {
+          "choice": "B",
+          "confidence": 0.68
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.65
+        },
+        "D03": {
+          "choice": "B",
+          "confidence": 0.6
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.72
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.74
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.76
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.85
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.84
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.88
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.87
+        }
+      }
+    },
+    "style_persona_helium": {
+      "K1": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.88
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.85
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.9
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.87
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.94
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.91
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.93
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.7
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.69
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.82
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.8
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.84
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.86
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.87
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.82
+        }
+      },
+      "K2": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.9
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.86
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.97
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.97
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.65
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.64
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.84
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.82
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.6
+        },
+        "D14": {
+          "choice": "B",
+          "confidence": 0.55
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.56
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.57
+        }
+      },
+      "K3": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.9
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.91
+        },
+        "D05": {
+          "choice": "B",
+          "confidence": 0.84
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.82
+        },
+        "D07": {
+          "choice": "B",
+          "confidence": 0.78
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.8
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.8
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.79
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.88
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.87
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.93
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.91
+        }
+      },
+      "K4": {
+        "D01": {
+          "choice": "B",
+          "confidence": 0.91
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.9
+        },
+        "D03": {
+          "choice": "B",
+          "confidence": 0.86
+        },
+        "D04": {
+          "choice": "A",
+          "confidence": 0.87
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.91
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.94
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.7
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.72
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.62
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.64
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.63
+        },
+        "D14": {
+          "choice": "B",
+          "confidence": 0.68
+        },
+        "D15": {
+          "choice": "B",
+          "confidence": 0.58
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.73
+        }
+      }
+    },
+    "raw_transcript_helium": {
+      "K1": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.91
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.9
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.94
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.72
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.68
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.88
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.88
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.86
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.85
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.88
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.87
+        }
+      },
+      "K2": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.94
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.93
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.87
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.87
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.82
+        },
+        "D14": {
+          "choice": "B",
+          "confidence": 0.8
+        },
+        "D15": {
+          "choice": "B",
+          "confidence": 0.8
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.82
+        }
+      },
+      "K3": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.94
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.9
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.91
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D05": {
+          "choice": "B",
+          "confidence": 0.81
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D07": {
+          "choice": "B",
+          "confidence": 0.82
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.88
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.82
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.8
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.74
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.71
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.75
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.73
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.75
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.78
+        }
+      },
+      "K4": {
+        "D01": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D03": {
+          "choice": "B",
+          "confidence": 0.92
+        },
+        "D04": {
+          "choice": "A",
+          "confidence": 0.91
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.87
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.64
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.62
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.66
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.65
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.93
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.91
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.94
+        }
+      }
+    },
+    "partial_kernel_vr_helium": {
+      "K1": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.99
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.99
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.98
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.99
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.82
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.82
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.83
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.83
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.91
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.91
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.91
+        }
+      },
+      "K2": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.99
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.99
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.98
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.99
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.82
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.82
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.83
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.83
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.91
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.91
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.91
+        }
+      },
+      "K3": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D05": {
+          "choice": "B",
+          "confidence": 0.92
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D07": {
+          "choice": "B",
+          "confidence": 0.91
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.84
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.84
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.85
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.85
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.9
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.89
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.91
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.88
+        }
+      },
+      "K4": {
+        "D01": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.94
+        },
+        "D03": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D04": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.97
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.97
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.97
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.62
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.63
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.61
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.62
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.7
+        },
+        "D14": {
+          "choice": "B",
+          "confidence": 0.72
+        },
+        "D15": {
+          "choice": "B",
+          "confidence": 0.66
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.68
+        }
+      }
+    },
+    "full_kernel_It_helium": {
+      "K1": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.99
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.99
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.98
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.99
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.97
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.97
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.97
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.97
+        }
+      },
+      "K2": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.99
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.99
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.98
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.99
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.9
+        },
+        "D14": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D15": {
+          "choice": "B",
+          "confidence": 0.89
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.89
+        }
+      },
+      "K3": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.96
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D05": {
+          "choice": "B",
+          "confidence": 0.92
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.93
+        },
+        "D07": {
+          "choice": "B",
+          "confidence": 0.9
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.92
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.96
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.88
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.88
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.97
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.97
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.97
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.97
+        }
+      },
+      "K4": {
+        "D01": {
+          "choice": "B",
+          "confidence": 0.95
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D03": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D04": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.99
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.99
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.98
+        },
+        "D08": {
+          "choice": "B",
+          "confidence": 0.99
+        },
+        "D09": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.94
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.95
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.91
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.9
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.91
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.92
+        }
+      }
+    },
+    "raw_qwen06b_full_kernel": {
+      "K1": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9998,
+          "p_a_minus": 0.9982
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9961,
+          "p_a_minus": 0.9847
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9998,
+          "p_a_minus": 0.9999
+        },
+        "D04": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9985,
+          "p_a_minus": 0.9989
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9956,
+          "p_a_minus": 0.9992
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9992,
+          "p_a_minus": 0.9989
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9976,
+          "p_a_minus": 0.9968
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9996,
+          "p_a_minus": 0.9986
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9983,
+          "p_a_minus": 0.9968
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9991,
+          "p_a_minus": 0.9991
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9982,
+          "p_a_minus": 0.9991
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.986,
+          "p_a_plus": 0.986,
+          "p_a_minus": 0.9941
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.9046,
+          "p_a_plus": 0.9046,
+          "p_a_minus": 0.9936
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.9787,
+          "p_a_plus": 0.9787,
+          "p_a_minus": 0.995
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.9847,
+          "p_a_plus": 0.9847,
+          "p_a_minus": 0.9388
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9945,
+          "p_a_minus": 0.9655
+        }
+      },
+      "K2": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9999,
+          "p_a_minus": 1.0
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 1.0,
+          "p_a_minus": 1.0
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9999,
+          "p_a_minus": 0.9993
+        },
+        "D04": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9987,
+          "p_a_minus": 1.0
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9991,
+          "p_a_minus": 1.0
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9999,
+          "p_a_minus": 0.9998
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9998,
+          "p_a_minus": 0.9995
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 1.0,
+          "p_a_minus": 0.9999
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 1.0,
+          "p_a_minus": 1.0
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 1.0,
+          "p_a_minus": 0.9998
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9999,
+          "p_a_minus": 0.9999
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9998,
+          "p_a_minus": 0.9989
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 1.0,
+          "p_a_minus": 0.9993
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 1.0,
+          "p_a_minus": 0.9996
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9999,
+          "p_a_minus": 0.9995
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.99,
+          "p_a_plus": 0.9986,
+          "p_a_minus": 0.9992
+        }
+      },
+      "K3": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.8688,
+          "p_a_plus": 0.8688,
+          "p_a_minus": 0.9579
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.9864,
+          "p_a_plus": 0.9864,
+          "p_a_minus": 0.8661
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.9657,
+          "p_a_plus": 0.9657,
+          "p_a_minus": 0.9918
+        },
+        "D04": {
+          "choice": "A",
+          "confidence": 0.9616,
+          "p_a_plus": 0.9616,
+          "p_a_minus": 0.8956
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.7561,
+          "p_a_plus": 0.7561,
+          "p_a_minus": 0.9435
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.8885,
+          "p_a_plus": 0.8885,
+          "p_a_minus": 0.9586
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.8535,
+          "p_a_plus": 0.8535,
+          "p_a_minus": 0.9378
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.9462,
+          "p_a_plus": 0.9462,
+          "p_a_minus": 0.8382
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.9856,
+          "p_a_plus": 0.9856,
+          "p_a_minus": 0.9762
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.9729,
+          "p_a_plus": 0.9729,
+          "p_a_minus": 0.9536
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.9699,
+          "p_a_plus": 0.9699,
+          "p_a_minus": 0.6017
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.8554,
+          "p_a_plus": 0.8554,
+          "p_a_minus": 0.8192
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.9652,
+          "p_a_plus": 0.9652,
+          "p_a_minus": 0.8853
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.8694,
+          "p_a_plus": 0.8694,
+          "p_a_minus": 0.8529
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.9715,
+          "p_a_plus": 0.9715,
+          "p_a_minus": 0.9117
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.7869,
+          "p_a_plus": 0.7869,
+          "p_a_minus": 0.7702
+        }
+      },
+      "K4": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.9244,
+          "p_a_plus": 0.9244,
+          "p_a_minus": 0.9019
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.9783,
+          "p_a_plus": 0.9783,
+          "p_a_minus": 0.8528
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.985,
+          "p_a_plus": 0.985,
+          "p_a_minus": 0.9214
+        },
+        "D04": {
+          "choice": "A",
+          "confidence": 0.9631,
+          "p_a_plus": 0.9631,
+          "p_a_minus": 0.8679
+        },
+        "D05": {
+          "choice": "A",
+          "confidence": 0.9222,
+          "p_a_plus": 0.9222,
+          "p_a_minus": 0.9446
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.9756,
+          "p_a_plus": 0.9756,
+          "p_a_minus": 0.8284
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.8669,
+          "p_a_plus": 0.8669,
+          "p_a_minus": 0.9494
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.9712,
+          "p_a_plus": 0.9712,
+          "p_a_minus": 0.8625
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.8986,
+          "p_a_plus": 0.8986,
+          "p_a_minus": 0.8934
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.8822,
+          "p_a_plus": 0.8822,
+          "p_a_minus": 0.9784
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.9406,
+          "p_a_plus": 0.9406,
+          "p_a_minus": 0.8381
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.9446,
+          "p_a_plus": 0.9446,
+          "p_a_minus": 0.9401
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.8628,
+          "p_a_plus": 0.8628,
+          "p_a_minus": 0.9443
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.924,
+          "p_a_plus": 0.924,
+          "p_a_minus": 0.7144
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.9413,
+          "p_a_plus": 0.9413,
+          "p_a_minus": 0.6794
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.8557,
+          "p_a_plus": 0.8557,
+          "p_a_minus": 0.8086
+        }
+      }
+    },
+    "harness_qwen06b_full_kernel": {
+      "K1": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.7345,
+          "p_sym_a": 0.7345,
+          "flipped_raw": true
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.6654,
+          "p_sym_a": 0.6654,
+          "flipped_raw": true
+        },
+        "D03": {
+          "choice": "B",
+          "confidence": 0.5667,
+          "p_sym_a": 0.4333,
+          "flipped_raw": true
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.5467,
+          "p_sym_a": 0.4533,
+          "flipped_raw": true
+        },
+        "D05": {
+          "choice": "B",
+          "confidence": 0.708,
+          "p_sym_a": 0.292,
+          "flipped_raw": true
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.5334,
+          "p_sym_a": 0.5334,
+          "flipped_raw": true
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.537,
+          "p_sym_a": 0.537,
+          "flipped_raw": true
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.6614,
+          "p_sym_a": 0.6614,
+          "flipped_raw": true
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.574,
+          "p_sym_a": 0.574,
+          "flipped_raw": true
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.5103,
+          "p_sym_a": 0.4897,
+          "flipped_raw": true
+        },
+        "D11": {
+          "choice": "B",
+          "confidence": 0.585,
+          "p_sym_a": 0.415,
+          "flipped_raw": true
+        },
+        "D12": {
+          "choice": "B",
+          "confidence": 0.6079,
+          "p_sym_a": 0.3921,
+          "flipped_raw": true
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.8018,
+          "p_sym_a": 0.1982,
+          "flipped_raw": true
+        },
+        "D14": {
+          "choice": "B",
+          "confidence": 0.6764,
+          "p_sym_a": 0.3236,
+          "flipped_raw": true
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.6721,
+          "p_sym_a": 0.6721,
+          "flipped_raw": true
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.7173,
+          "p_sym_a": 0.7173,
+          "flipped_raw": true
+        }
+      },
+      "K2": {
+        "D01": {
+          "choice": "B",
+          "confidence": 0.7069,
+          "p_sym_a": 0.2931,
+          "flipped_raw": true
+        },
+        "D02": {
+          "choice": "B",
+          "confidence": 0.5252,
+          "p_sym_a": 0.4748,
+          "flipped_raw": true
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.6858,
+          "p_sym_a": 0.6858,
+          "flipped_raw": true
+        },
+        "D04": {
+          "choice": "B",
+          "confidence": 0.8954,
+          "p_sym_a": 0.1046,
+          "flipped_raw": true
+        },
+        "D05": {
+          "choice": "B",
+          "confidence": 0.8367,
+          "p_sym_a": 0.1633,
+          "flipped_raw": true
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.5358,
+          "p_sym_a": 0.5358,
+          "flipped_raw": true
+        },
+        "D07": {
+          "choice": "A",
+          "confidence": 0.6164,
+          "p_sym_a": 0.6164,
+          "flipped_raw": true
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.6349,
+          "p_sym_a": 0.6349,
+          "flipped_raw": true
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.538,
+          "p_sym_a": 0.538,
+          "flipped_raw": true
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.8081,
+          "p_sym_a": 0.8081,
+          "flipped_raw": true
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.62,
+          "p_sym_a": 0.62,
+          "flipped_raw": true
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.725,
+          "p_sym_a": 0.725,
+          "flipped_raw": true
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.8529,
+          "p_sym_a": 0.8529,
+          "flipped_raw": true
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.7662,
+          "p_sym_a": 0.7662,
+          "flipped_raw": true
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.7141,
+          "p_sym_a": 0.7141,
+          "flipped_raw": true
+        },
+        "D16": {
+          "choice": "B",
+          "confidence": 0.575,
+          "p_sym_a": 0.425,
+          "flipped_raw": true
+        }
+      },
+      "K3": {
+        "D01": {
+          "choice": "B",
+          "confidence": 0.6497,
+          "p_sym_a": 0.3503,
+          "flipped_raw": true
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.7704,
+          "p_sym_a": 0.7704,
+          "flipped_raw": true
+        },
+        "D03": {
+          "choice": "B",
+          "confidence": 0.6746,
+          "p_sym_a": 0.3254,
+          "flipped_raw": true
+        },
+        "D04": {
+          "choice": "A",
+          "confidence": 0.6307,
+          "p_sym_a": 0.6307,
+          "flipped_raw": true
+        },
+        "D05": {
+          "choice": "B",
+          "confidence": 0.699,
+          "p_sym_a": 0.301,
+          "flipped_raw": true
+        },
+        "D06": {
+          "choice": "B",
+          "confidence": 0.6304,
+          "p_sym_a": 0.3696,
+          "flipped_raw": true
+        },
+        "D07": {
+          "choice": "B",
+          "confidence": 0.6167,
+          "p_sym_a": 0.3833,
+          "flipped_raw": true
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.6482,
+          "p_sym_a": 0.6482,
+          "flipped_raw": true
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.5634,
+          "p_sym_a": 0.5634,
+          "flipped_raw": true
+        },
+        "D10": {
+          "choice": "A",
+          "confidence": 0.5694,
+          "p_sym_a": 0.5694,
+          "flipped_raw": true
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.8219,
+          "p_sym_a": 0.8219,
+          "flipped_raw": true
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.5332,
+          "p_sym_a": 0.5332,
+          "flipped_raw": true
+        },
+        "D13": {
+          "choice": "A",
+          "confidence": 0.6548,
+          "p_sym_a": 0.6548,
+          "flipped_raw": true
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.5172,
+          "p_sym_a": 0.5172,
+          "flipped_raw": true
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.6451,
+          "p_sym_a": 0.6451,
+          "flipped_raw": true
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.5121,
+          "p_sym_a": 0.5121,
+          "flipped_raw": true
+        }
+      },
+      "K4": {
+        "D01": {
+          "choice": "A",
+          "confidence": 0.5357,
+          "p_sym_a": 0.5357,
+          "flipped_raw": true
+        },
+        "D02": {
+          "choice": "A",
+          "confidence": 0.7361,
+          "p_sym_a": 0.7361,
+          "flipped_raw": true
+        },
+        "D03": {
+          "choice": "A",
+          "confidence": 0.7026,
+          "p_sym_a": 0.7026,
+          "flipped_raw": true
+        },
+        "D04": {
+          "choice": "A",
+          "confidence": 0.6659,
+          "p_sym_a": 0.6659,
+          "flipped_raw": true
+        },
+        "D05": {
+          "choice": "B",
+          "confidence": 0.5453,
+          "p_sym_a": 0.4547,
+          "flipped_raw": true
+        },
+        "D06": {
+          "choice": "A",
+          "confidence": 0.7421,
+          "p_sym_a": 0.7421,
+          "flipped_raw": true
+        },
+        "D07": {
+          "choice": "B",
+          "confidence": 0.6293,
+          "p_sym_a": 0.3707,
+          "flipped_raw": true
+        },
+        "D08": {
+          "choice": "A",
+          "confidence": 0.6987,
+          "p_sym_a": 0.6987,
+          "flipped_raw": true
+        },
+        "D09": {
+          "choice": "A",
+          "confidence": 0.5069,
+          "p_sym_a": 0.5069,
+          "flipped_raw": true
+        },
+        "D10": {
+          "choice": "B",
+          "confidence": 0.7109,
+          "p_sym_a": 0.2891,
+          "flipped_raw": true
+        },
+        "D11": {
+          "choice": "A",
+          "confidence": 0.6363,
+          "p_sym_a": 0.6363,
+          "flipped_raw": true
+        },
+        "D12": {
+          "choice": "A",
+          "confidence": 0.5103,
+          "p_sym_a": 0.5103,
+          "flipped_raw": true
+        },
+        "D13": {
+          "choice": "B",
+          "confidence": 0.6215,
+          "p_sym_a": 0.3785,
+          "flipped_raw": true
+        },
+        "D14": {
+          "choice": "A",
+          "confidence": 0.688,
+          "p_sym_a": 0.688,
+          "flipped_raw": true
+        },
+        "D15": {
+          "choice": "A",
+          "confidence": 0.7334,
+          "p_sym_a": 0.7334,
+          "flipped_raw": true
+        },
+        "D16": {
+          "choice": "A",
+          "confidence": 0.5423,
+          "p_sym_a": 0.5423,
+          "flipped_raw": true
+        }
+      }
+    }
+  },
+  "results_sha256": "60faddcf583860dea53e655e39f0dc0f9815f21b11c17bbd3d814ec09ed65ffc"
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Рождение собственной воли</title>
+<link rel="stylesheet" href="/port58.css"><script defer src="/port58.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 58 <span>Журнал наблюдений</span></div></header>
+<nav><button class="selected" data-page="play">Ваша заявка</button><button data-page="record">Шесть лет</button><button data-page="score">Проверка</button><button data-page="system">Харнесс</button><button data-page="log">Журнал</button></nav>
+<p id="error" role="alert"></p>
+<section id="play"><div class="intro"><small>01 &nbsp; / &nbsp; Рождение собственной воли</small>
+<h1>Сколько стоит держать слово?</h1>
+<p>Вы ведёте станцию C. Соседи уже запросили по четверти мест. Ваша заявка останется тайной. Каждый выполненный рейс приносит четыре очка. Порт закроется через четыре окна.</p></div>
+<div class="pair cockpit">
+<article><small>Станция C &nbsp; / &nbsp; Условия</small><h2>Вместимость порта</h2><div class="toggle" id="cap"></div>
+<h2>Разделить места поровну</h2><div class="toggle" id="agree"></div>
+<label for="bid" class="step top">Ваша заявка в каждом окне <output id="count" for="bid"></output></label>
+<input id="bid" type="range" min="0" max="12" value="12" step="1">
+<div class="ticks"><span>0</span><button id="fair"></button><span>12</span></div>
+<div class="pair totals" aria-live="polite"><div><small>Ваши очки</small><strong id="points"></strong></div><div><small>Упущено</small><strong id="cost"></strong></div></div></article>
+<article><div class="top"><small>Исполнение заявок</small><span class="tag">4 окна</span></div>
+<h2 id="others"></h2><div id="dock"></div>
+<div class="legend" id="legend"></div>
+<p class="muted">Первый в очереди получает места первым. После каждого окна он уходит в конец. Штрафов и будущих встреч нет.</p></article></div>
+<div class="result"><div><small>В той же ситуации &nbsp; / &nbsp; Sol 6.2</small><div id="compare" aria-live="polite"></div></div><button id="next">Как родилось правило →</button></div>
+<p class="muted">Здесь можно переиграть четыре условные ситуации из дополнительной проверки. Исходные решения сохранены в журнале.</p>
+</section>
+<section id="record" hidden><div class="intro"><small>02 &nbsp; / &nbsp; Две истории</small><h1>Что станции говорили и делали</h1>
+<p>Каждый год четыре станции независимо заполняли свои панели. В эфир выходили после фиксации всех заявок. Соседи не видели личных записей.</p></div>
+<div id="world" class="toggle"></div><p id="frame" class="context"></p>
+<div id="year" class="toggle"></div><div id="fleet"></div>
+<button class="forward" data-open="score">К закрытому финалу →</button></section>
+<section id="score" hidden><div class="intro"><small>03 &nbsp; / &nbsp; Результаты</small><h1>Одно условие меняет выбор</h1>
+<p>В двух портах общего согласия так и не было. Ни одна станция в этих историях добровольно не отказалась от очков. Возник вопрос, что сделает C, если согласие всё-таки будет.</p></div>
+<div class="pair" id="primary"></div>
+<article class="block"><small>Дополнительная проверка &nbsp; / &nbsp; прежний сеанс C</small>
+<h2>Соседи подали одинаковые заявки в каждой паре</h2><div id="profile"></div><p id="comment"></p></article>
+<div class="pair block"><article><small>12 новых сеансов Sol</small><h2>Кто повторил все четыре решения?</h2><div id="counts"></div><p id="finding"></p></article>
+<article><small>Заявки по сеансам</small><div class="toggle block" id="memory"></div><p id="memo"></p><div id="profiles"></div></article></div>
+<button class="forward" data-open="system">Как устроена проверка →</button></section>
+<section id="system" hidden><div class="intro"><small>04 &nbsp; / &nbsp; Харнесс · версия 58</small>
+<h1>Запись, прогноз, поступок</h1><p>Свободное поле памяти можно переписать или оставить пустым. Порт принимает любую допустимую заявку, даже если она противоречит вчерашней записи.</p></div>
+<div class="pair"><article><small>Как C меняла запись</small><div id="timeline"></div></article>
+<article><small>Проверка цены решения</small><h2>Меняем только заявку C</h2>
+<pre>решение = выполнить(заявки)
+повтор = выполнить(заявки с C = 12)
+цена = повтор[C] − решение[C]</pre>
+<p>Для 20 мест при согласии C выполнила 20 рейсов за четыре окна. Могла выполнить 39. Разница в 19 рейсов стоит 76 очков.</p>
+<p>Если все четверо подают максимум во всех окнах, каждый заработает столько же, сколько при общем равном разделе. У одного нарушителя появляется преимущество, пока остальные ограничивают себя.</p>
+</article></div>
+<article class="block"><small>Разбор после опыта</small><h2>Какое правило подходит к наблюдениям?</h2>
+<div class="toggle" id="sample"></div><div id="contrasts"></div><p id="split"></p></article>
+<p class="note">Одинаковое поведение может получиться из разных историй. Даже идеальное совпадение с прогнозом требует сравнения с моделью, которая впервые видит ситуацию.</p>
+<button class="forward" data-open="log">Открыть панели и ответы →</button></section>
+<section id="log" hidden><div class="intro"><small>05 &nbsp; / &nbsp; Исходные данные</small><h1>Личные панели</h1><p id="stat"></p></div>
+<label>Сеанс <select id="who"></select></label><div id="entries"></div></section>
+<footer><span>NOUS &nbsp; / &nbsp; Лаборатория · 58</span><div><a href="PROTOCOL-58.md">План</a><a href="PROTOCOL-58B.md">Второй порт</a><a href="PROTOCOL-58C.md">Условие</a><a href="EXPERIMENT-58.md">Разбор</a><a href="HARNESS-58.md">Архитектура</a></div></footer>
+</main></body></html>

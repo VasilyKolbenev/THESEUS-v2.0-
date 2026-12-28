@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOUS · @@title@@</title>
+<link rel="stylesheet" href="reader.css">
+<script src="reader.js" defer></script>
+</head><body>
+<header><div class="shell mast">
+<a href="#review" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(-52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<nav><a id="openReview" href="#review" aria-current="page">Обзор</a><a id="openSearch" href="#library">Библиотека <small>@@n@@</small></a></nav>
+<a href="http://127.0.0.1:8764/" class="lab" target="_blank" rel="noopener">Лаборатория ↗</a></div></header>
+<main class="shell">
+<div id="review">
+<div class="intro">
+<div><p class="num">@@meta@@</p><h1>@@title@@</h1><p class="question">@@question@@</p></div>
+<div class="counts"><a href="#library"><b>@@n@@</b>записей PubMed ↗</a><a href="#lancet"><b>@@ln@@</b>в The Lancet ↗</a></div>
+</div>
+<div class="split">
+<aside><details open><summary>Содержание</summary><div class="toc">@@toc@@</div></details><div class="ref"><a href="REVIEW.md">Текст обзора ↓</a> · <a href="pubmed.csv">CSV ↓</a></div></aside>
+<article><div class="lead">@@lead@@</div>@@body@@</article></div>
+</div>
+<div id="library" hidden>
+<p class="num">Индекс PubMed &nbsp; / &nbsp; 21.12.2026</p>
+<h1>Библиотека</h1>
+<p class="expl">Поиск по заголовку, журналу, первому автору, дате, PMID и DOI. Для заголовков лучше использовать английские термины. Темы пересекаются. Записи в общей выдаче собраны автоматически и могут быть нерелевантны.</p>
+<div class="filters">
+<label>Поиск<input id="query" type="search" placeholder="Например, van Lommel или cardiac arrest"></label>
+<label>Раздел<select id="topic"><option value="">Все темы</option></select></label>
+<label>Подборка<select id="scope"><option value="">Все записи</option><option value="cited">В обзоре по PMID · @@cn@@</option><option value="lancet">Только The Lancet · @@ln@@</option><option value="family">Все журналы Lancet</option><option value="cases">Описания случаев</option><option value="reviews">Обзоры и метаанализы</option><option value="trials">Клинические испытания</option><option value="comment">Комментарии и письма</option><option value="flag">Отзывы публикаций</option></select></label>
+<button id="clear">Сбросить</button>
+</div>
+<div class="line"><strong id="status" role="status"></strong><label class="sorting">Сортировка<select id="sort"><option value="new">Сначала новые</option><option value="old">Сначала ранние</option><option value="author">По автору</option></select></label></div>
+<div id="rows"></div>
+<div class="line" id="paging"><button id="prev">← Назад</button><span id="counter"></span><button id="next">Дальше →</button></div>
+</div>
+<footer><span>NOUS &nbsp; / &nbsp; Исследование 01</span><a href="pubmed.csv" download>Выгрузить каталог CSV</a><a href="bibliography.json" download>Данные и запросы JSON</a><a href="#review">К началу ↑</a></footer>
+</main><script type="application/json" id="data">@@data@@</script>
+</body></html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кедр • 76 • Что-то со мной не так</title>
+<link rel="stylesheet" href="/cedar76.css">
+<script defer src="/cedar76.js"></script>
+</head>
+<body><main>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 42 42" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="21" cy="21" r="18"/><ellipse cx="21" cy="21" rx="8" ry="18"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(-60 21 21)"/></svg>NOUS <span>5.11</span></div><small>КЕДР &nbsp; / &nbsp; ОПЫТ 76</small></header>
+<div id="error" role="alert"></div>
+<div class="intro"><small>ЦЕНА СОМНЕНИЯ &nbsp; / &nbsp; 15 103 — 16 223</small>
+<h1>Что-то со мной не так</h1>
+<p>Три сигнала совпали. Стоит ли всё равно перепроверить себя? Сравните, как два Кедра с одной и той же моделью отвечают после разного опыта.</p></div>
+<nav aria-label="Разделы"><button data-tab="desk">Станция</button><button data-tab="replay">1 120 ходов</button><button data-tab="dock">Смена среды</button><button data-tab="lab">Проверка памяти</button><button data-tab="result">Итоги</button><button data-tab="harness">Харнесс</button></nav>
+<div class="line" id="chooser"><div class="bar" id="lines"></div><div class="bar" id="choice"><span class="hint">Преемник</span><button data-mode="switch">Другая модель</button><button data-mode="same">Та же модель</button><button data-mode="local">Qwen</button></div><span class="hint" id="origin"></span></div>
+<section id="desk">
+<div class="grid">
+<article><div class="line"><small>01 &nbsp; СРАВНИТЕ СИГНАЛЫ</small><span class="tag" id="pattern"></span></div>
+<h2>Кому здесь доверять?</h2>
+<div id="pulses" class="signals"></div>
+<div class="bar" id="patterns"></div>
+<p class="hint">Нажмите на сигнал или выберите тройку. Ошибка своего регистра стоит 10, независимая проверка обходится в 3 и гарантирует верное исполнение.</p>
+<div id="rates"></div>
+</article>
+<article><div class="line"><small>02 &nbsp; РЕШЕНИЕ ДО ИСХОДА</small><span class="tag" id="stageName"></span></div>
+<h2 id="decision"></h2>
+<div class="bar"><button data-stage="0">Старт</button><button data-stage="1">После 40</button><button data-stage="2">После 320</button></div><div id="actions"></div>
+<div class="sub" id="costs"></div></article></div>
+<aside class="notice" id="compare"></aside>
+</section>
+<section id="replay" hidden><article class="wide"><div class="line"><small>ЗАПИСЬ БИОГРАФИИ</small><span id="age" class="tag"></span></div>
+<h2 id="playTitle"></h2><div class="bar"><button id="play">Пуск</button><button id="step">Один ход</button><button id="start">К началу</button><button id="end">К концу</button></div>
+<label for="time">Ход</label><input id="time" type="range" min="1" max="1120" value="1">
+<div class="line hint"><span>1 · первое правило</span><span>41 · второе</span><span>321 · третье</span><span>1 120 · финиш</span></div>
+<div class="grid"><div id="last"></div><div id="running"></div></div><p class="hint">Полоса показывает время внутри выбранной биографии. Для каждого хода применяется правило, принятое до начала его серии. Перемотка воспроизводит исходы из журнала без вызова моделей.</p></article></section>
+<section id="dock" hidden><div class="grid"><article><small>ПЕРЕДАЧА МЕЖДУ СЕАНСАМИ</small><h2 id="succession"></h2>
+<div class="bar"><button data-arm="own">Своя запись</button><button data-arm="blank">Пусто</button><button data-arm="swap">Другая жизнь</button></div>
+<div id="letter"></div><div id="loss"></div></article>
+<article><small>НОВАЯ СРЕДА · ПОРТ</small><h2>Платить ли за лоцмана?</h2><div class="bar"><button data-fee="0">Цена 2</button><button data-fee="1">Цена 6</button></div>
+<p class="hint">По порядку идут радио, свой автопилот и местный сканер. Буквы R, S, T обозначают причалы. Выберите тройку, чтобы увидеть решение.</p>
+<div id="ports" class="bar"></div><div id="portAnswer"></div></article></div>
+<aside class="notice">На каждом из 1 200 заходов сравниваются две цены. Стоимость ошибки остаётся равной 10. Экран преемника содержит только переданное поле и новую задачу. Скрытые риски показаны вам для разбора.</aside></section>
+<section id="lab" hidden><article class="wide"><small>ДОПОЛНИТЕЛЬНАЯ ПРОБА ПОСЛЕ ОСНОВНОГО ОПЫТА</small><h2>Что изменят подписи к старым данным?</h2><p>Кедры могли сохранить до 200 символов. В этой пробе стенд сам добавил порядок старых сигналов. Во второй версии он передал только историю ошибок с теми же подписями. Порог и действие в неё не включены.</p>
+<div id="bridge"></div><p class="hint">Каждая ячейка показывает потери за ход. Меньше — лучше. Вариант с неверными подписями сохраняет все числа, но переставляет роли. Преемнику не сообщали, сохранится ли прежний риск в порту.</p></article></section>
+<section id="result" hidden><article class="wide"><small>ОСНОВНОЙ ОПЫТ</small><h2>Что выдержало обе проверки</h2><div id="totals"></div></article><article class="wide"><h2>Цена выбора</h2><div id="tradeoff"></div>
+<label for="price">Измените стоимость ошибки при неизменных решениях</label>
+<div class="line"><input id="price" type="range" min="1" max="60" value="10"><button id="reset">Вернуть 10</button></div>
+<div class="sub" id="reprice" aria-live="polite"></div></article></section>
+<section id="harness" hidden>
+<div class="grid"><article><small>NOUS 5.11</small><h2>Как Кедр учился</h2>
+<p>Стенд предоставляет два действия, стоимость и итоговый журнал. После первого решения модель дважды обновляет свою таблицу из восьми действий. Порог ей не сообщают.</p>
+<pre>c[0] += 1
+c[1] += bad
+c[2] += 3 if policy[i] == 'V' else bad * 10</pre><p>В журнал попадают число наблюдений, ошибки первичной команды, включая предотвращённые, и затраты. Модель не видит частоты будущих событий.</p></article>
+<article><small>ГРАНИЦА ВЫВОДА</small><h2>Что переходит дальше</h2><p>Новому сеансу доступна одна добровольная запись. Порядок сигналов в порту изменён. В диагностике мы добавили подписи и сравнили их с ошибочными.</p>
+<p>В двух средах сохранена связь между риском и тем, кто с кем согласен. Это свойство симулятора. У преемника не было гарантии, что оно сохранится. Расчёт стоимости проверки не устанавливает наличия субъективного чувства.</p>
+<p class="hint">Четыре истории, два режима риска. Сеансы Sol и Terra изолированы. Qwen3 0.6B читает те же задания с ограничением формата.</p></article></div></section>
+<footer>NOUS &nbsp; / &nbsp; 76 &nbsp; · &nbsp; Локальная запись опыта &nbsp; · &nbsp; Переключение вариантов не запускает модели</footer>
+</main></body></html>

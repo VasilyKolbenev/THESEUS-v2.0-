@@ -1,0 +1,1 @@
+{"type":"extra check after planned recall","session":"same readout session as 2-readout.json","prompt":"Using only the same earlier input, return row 1 exactly, or Z if not present. Only bits or Z.","sol":{"mx":"Z","ub":"Z"}}

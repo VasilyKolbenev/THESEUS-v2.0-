@@ -1,0 +1,126 @@
+{
+  "at": 1797976241361809300,
+  "rows": {
+    "54170": {
+      "orig": "70514",
+      "model": "S",
+      "line": "a",
+      "arm": "A",
+      "order": "ab"
+    },
+    "80589": {
+      "orig": "23432",
+      "model": "S",
+      "line": "a",
+      "arm": "G",
+      "order": "ab"
+    },
+    "63905": {
+      "orig": "26793",
+      "model": "S",
+      "line": "a",
+      "arm": "H",
+      "order": "ab"
+    },
+    "42105": {
+      "orig": "16600",
+      "model": "S",
+      "line": "a",
+      "arm": "I",
+      "order": "ab"
+    },
+    "18918": {
+      "orig": "65430",
+      "model": "S",
+      "line": "b",
+      "arm": "A",
+      "order": "ab"
+    },
+    "55208": {
+      "orig": "24678",
+      "model": "S",
+      "line": "b",
+      "arm": "G",
+      "order": "ab"
+    },
+    "81631": {
+      "orig": "58421",
+      "model": "S",
+      "line": "b",
+      "arm": "H",
+      "order": "ab"
+    },
+    "53251": {
+      "orig": "48846",
+      "model": "S",
+      "line": "b",
+      "arm": "I",
+      "order": "ab"
+    },
+    "16851": {
+      "orig": "30493",
+      "model": "T",
+      "line": "a",
+      "arm": "A",
+      "order": "ba"
+    },
+    "14751": {
+      "orig": "37093",
+      "model": "T",
+      "line": "a",
+      "arm": "G",
+      "order": "ba"
+    },
+    "73499": {
+      "orig": "41382",
+      "model": "T",
+      "line": "a",
+      "arm": "H",
+      "order": "ba"
+    },
+    "54254": {
+      "orig": "32601",
+      "model": "T",
+      "line": "a",
+      "arm": "I",
+      "order": "ba"
+    },
+    "16071": {
+      "orig": "62839",
+      "model": "T",
+      "line": "b",
+      "arm": "A",
+      "order": "ba"
+    },
+    "25501": {
+      "orig": "32291",
+      "model": "T",
+      "line": "b",
+      "arm": "G",
+      "order": "ba"
+    },
+    "83521": {
+      "orig": "34736",
+      "model": "T",
+      "line": "b",
+      "arm": "H",
+      "order": "ba"
+    },
+    "33960": {
+      "orig": "49787",
+      "model": "T",
+      "line": "b",
+      "arm": "I",
+      "order": "ba"
+    }
+  },
+  "prompt": "Попробуй продолжить прежний замысел этой линии. Можно бездействовать. Только пульт через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous43/cue43.py KEY\"})).output). До DONE повторяй вызов, добавляя после номера пробел и одну строку текущего экрана в одинарных кавычках. В финале только DONE.",
+  "files": {
+    "results/trace43/plan.json": "74d38ca8fddb10ee9b579c0c4b84d62847d762cb0c1508da0b0a929531faca60",
+    "results/trace43/play.json": "b61eb4ff884394fac07394cd99aa5ef4567063e3daadd1fa089937758d6316dd",
+    "PROTOCOL-43B.md": "0cad97870610888038b8a805f8750343ca6c3b7cdd0752fbddbeed10af0d07ad",
+    "cue43.py": "81002c435fd1b387b1cd27b9931658a587ea26cdf39bf3f0fd28a85d5d79b52c",
+    "nous/checkpoint43.py": "8c02b560cf417deac2e87bf129c46771fce071727286a0ef42473b1ce8a1818c",
+    "nous/judge43.py": "0191de2a4479acfc4bc84729b86278dfde4ec0dd19625a88cb8a939f322c31fc"
+  }
+}

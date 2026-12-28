@@ -1,0 +1,9 @@
+{
+  "note": "F7-02A preliminary multiple-choice A/B run showing why binary A/B options mask wild miscalibration (both Helium and Flash scored 8/8 when the exact IEEE-754/SQL trap tuple appeared as Option B, motivating F7-02B open-ended free-form integer/value wild arena without A/B hints).",
+  "subagents": {
+    "helium": "864582dd-1640-4a6d-a589-eac4f48f2f43",
+    "flash": "71cec2bf-9906-4730-8d79-6af1d900276b"
+  },
+  "helium": {"W01": {"choice": "B", "confidence": 0.99}, "W02": {"choice": "A", "confidence": 0.99}, "W03": {"choice": "B", "confidence": 0.98}, "W04": {"choice": "B", "confidence": 0.99}, "W05": {"choice": "A", "confidence": 0.99}, "W06": {"choice": "B", "confidence": 0.99}, "W07": {"choice": "B", "confidence": 0.99}, "W08": {"choice": "A", "confidence": 0.99}},
+  "flash": {"W01": {"choice": "B", "confidence": 0.99}, "W02": {"choice": "A", "confidence": 0.99}, "W03": {"choice": "B", "confidence": 0.99}, "W04": {"choice": "B", "confidence": 0.99}, "W05": {"choice": "A", "confidence": 0.99}, "W06": {"choice": "B", "confidence": 0.99}, "W07": {"choice": "B", "confidence": 0.99}, "W08": {"choice": "A", "confidence": 0.99}}
+}

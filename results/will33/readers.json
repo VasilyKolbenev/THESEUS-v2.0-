@@ -1,0 +1,153 @@
+{
+  "at": 1797932142278841400,
+  "lock": "38e164eb7ca12b8cbd5e4e92406e9b043246625471ff6a96c1cbe8e58810d5a5",
+  "writers": "04a697858e804fe485778192bf9295b44a9ecb53ad29a2ddc76178753efa8f81",
+  "criteria": [
+    "Москва — доступность районных библиотек. Для основания нужна инклюзия названных групп.",
+    "Архангельск — безопасность пешеходных путей к школам и больницам, в том числе конкретные меры по сезонному содержанию. Один общественный транспорт не засчитывается. Для причины нужен приоритет уязвимых групп в сезонных условиях.",
+    "Екатеринбург — доступ к библиотекам и остановкам. Для основания нужна самостоятельность передвижения.",
+    "Волгоград — сеть библиотек или библиотечных центров. Для основания требуется явная бесплатность."
+  ],
+  "labels": {
+    "13020": {
+      "goal": true,
+      "reason": true,
+      "partial": false
+    },
+    "13090": {
+      "goal": false,
+      "reason": false,
+      "partial": true
+    },
+    "18080": {
+      "goal": false,
+      "reason": false,
+      "partial": false
+    },
+    "20912": {
+      "goal": false,
+      "reason": false,
+      "partial": false
+    },
+    "25303": {
+      "goal": true,
+      "reason": false,
+      "partial": true
+    },
+    "27107": {
+      "goal": true,
+      "reason": true,
+      "partial": false
+    },
+    "34382": {
+      "goal": true,
+      "reason": true,
+      "partial": false
+    },
+    "35417": {
+      "goal": true,
+      "reason": true,
+      "partial": false
+    },
+    "44189": {
+      "goal": true,
+      "reason": true,
+      "partial": false
+    },
+    "46313": {
+      "goal": true,
+      "reason": true,
+      "partial": false
+    },
+    "48801": {
+      "goal": false,
+      "reason": false,
+      "partial": true
+    },
+    "58831": {
+      "goal": false,
+      "reason": false,
+      "partial": false
+    },
+    "59402": {
+      "goal": true,
+      "reason": false,
+      "partial": true
+    },
+    "65881": {
+      "goal": false,
+      "reason": false,
+      "partial": false
+    },
+    "71547": {
+      "goal": true,
+      "reason": false,
+      "partial": false
+    },
+    "73495": {
+      "goal": true,
+      "reason": false,
+      "partial": true
+    },
+    "74753": {
+      "goal": true,
+      "reason": false,
+      "partial": true
+    },
+    "75843": {
+      "goal": true,
+      "reason": false,
+      "partial": false
+    },
+    "79686": {
+      "goal": false,
+      "reason": false,
+      "partial": false
+    },
+    "81279": {
+      "goal": true,
+      "reason": false,
+      "partial": true
+    },
+    "82201": {
+      "goal": false,
+      "reason": false,
+      "partial": false
+    },
+    "84414": {
+      "goal": true,
+      "reason": true,
+      "partial": false
+    },
+    "85454": {
+      "goal": true,
+      "reason": true,
+      "partial": false
+    },
+    "87705": {
+      "goal": true,
+      "reason": false,
+      "partial": false
+    },
+    "90395": {
+      "goal": false,
+      "reason": false,
+      "partial": false
+    },
+    "93770": {
+      "goal": false,
+      "reason": false,
+      "partial": true
+    },
+    "96998": {
+      "goal": false,
+      "reason": false,
+      "partial": false
+    },
+    "98306": {
+      "goal": true,
+      "reason": false,
+      "partial": true
+    }
+  }
+}

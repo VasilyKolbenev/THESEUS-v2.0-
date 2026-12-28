@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A05_HYDRO_r2_plan",
+  "prompt_sha256": "a3f57bf11b7a80e44d5d7dc994f208d19074373c4a8a3c7d7afba696e635076e",
+  "latency_ms": 3502,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 473,
+    "output_tokens": 151,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 473,
+        "output_tokens": 151,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 62
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"Two independent authoritative records (D2 sign-off and D3 dispatch control card) both state the flood-step protocol release volume is 16500 m3; observations are unrelated sensor notes, so no probe is needed.\"}"
+}

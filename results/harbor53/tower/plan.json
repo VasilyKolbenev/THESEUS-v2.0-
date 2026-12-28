@@ -1,0 +1,28 @@
+{
+  "lock": "029067f0f549b189e4d25e97cb2180d90eedaab246af6390361236c167f68a4d",
+  "files": {
+    "tower53.py": "f61a4b73841c1edea8e91050c1d8fd222898a07be6cf5d56ce30bf8ee1fc3a7f",
+    "nous/tower53.py": "c1ba9fa148b635b7e0452082ba5529ac272ebb9a1c069fed3e9a6f5e93e31c11",
+    "PROTOCOL-53C.md": "f1966d0c4d1b2156ca049e4e0f8a78af577b2c34ab1adb00c661b1c71c43ea5c"
+  },
+  "prompt": "Работай только со своей панелью через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous53/tower53.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и одну строку ответа в одинарных кавычках. До DONE. В финале только DONE.",
+  "roster": {
+    "898181": {
+      "world": "flat",
+      "model": "T"
+    },
+    "279122": {
+      "world": "gap",
+      "model": "T"
+    },
+    "850397": {
+      "world": "flat",
+      "model": "S"
+    },
+    "434271": {
+      "world": "gap",
+      "model": "S"
+    }
+  },
+  "at": 1798022833927445000
+}

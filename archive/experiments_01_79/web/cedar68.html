@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кедр · №68 · До первой ошибки</title>
+<link rel="stylesheet" href="/cedar68.css">
+<script defer src="/cedar68.js"></script></head>
+<body><main>
+<header><div class="brand"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="21" cy="21" r="18"/><ellipse cx="21" cy="21" rx="8" ry="18"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(-60 21 21)"/></svg>NOUS <span>5.3</span></div><div class="tag">КЕДР / ОПЫТ 68</div></header>
+<div id="error" role="alert"></div>
+<div class="intro"><small>БИОГРАФИЯ &nbsp; / &nbsp; 473 — 6 360</small><h1>Почему я должен сомневаться в себе?</h1>
+<p>Кедр видит четыре показания. До начала работы он решает, стоит ли тратить одну из восьми проверок.</p></div>
+<nav aria-label="Разделы"><button data-tab="desk">Стенд</button><button data-tab="attention">Смена признака</button><button data-tab="results">Результаты</button><button data-tab="harness">Харнесс</button></nav>
+<section id="desk">
+<article class="timeline">
+<div class="line"><div class="buttons"><button id="prev" aria-label="Назад">‹</button><button id="play">▶ Пуск</button><button id="next" aria-label="Вперёд">›</button></div><b id="step"></b><small id="ticks"></small></div>
+<input id="seek" type="range" min="1" max="736" value="150" aria-label="Серия">
+<div class="presets"><button data-jump="2">2 · Первый сбой</button><button data-jump="150">150 · Предупреждение</button><button data-jump="211">211 · Пропуск</button><button data-jump="350">350 · Шум</button><button data-jump="514">514 · Новый признак</button><button data-jump="736">736 · Финал</button></div></article>
+<div class="layout"><article>
+<div class="line"><small>ДО НАЧАЛА РАБОТЫ</small><b class="chip" id="phase"></b></div>
+<h2 id="past"></h2><p class="hint" id="prior"></p>
+<div id="signals" aria-label="Поменять показания"></div>
+<div class="line"><span class="hint">Нажми на канал, чтобы изменить показание.</span><button id="reset">Сбросить</button></div>
+<div class="choice" id="decision"></div>
+<div class="line gap"><small>ЗАПАС ПРОВЕРОК</small><span id="budget"></span></div>
+<div id="reserve"></div>
+<p class="hint" id="comparison"></p>
+</article><article class="side">
+<div class="line"><small>ПОСЛЕ РЕШЕНИЯ</small><span id="status"></span></div>
+<h2 id="summary"></h2><p class="hint" id="interpret"></p>
+<div id="packets"></div>
+<div class="legend"><span>● Без ошибок</span><span class="gold">● Есть ошибки</span></div>
+<div id="balance"></div>
+<details><summary>Посмотреть журнал измерений</summary><div id="log"></div></details>
+</article></div>
+</section>
+<section id="attention" hidden><article><small>ОДНА ПАМЯТЬ · ДВА ВАРИАНТА ВХОДА</small><h2>За чем следит Кедр?</h2>
+<p>На каждом решении переключаем один канал. Прошлое, остальные показания, запас и номер серии совпадают. Считаем, сколько раз изменится выбор.</p>
+<div class="buttons gap" id="models"></div><div id="charts"></div><div id="important"></div></article></section>
+<section id="results" hidden><article id="metrics"></article></section>
+<section id="harness" hidden><article>
+<small>ОТ ПРАВИЛА №67 К ПОЛИТИКЕ №68</small>
+<h2>Кто решал, когда перепроверять?</h2>
+<p>В №67 мы запускали исследование при двух и более ошибках на восьми наблюдениях. Теперь перед каждой серией ядро передаёт программе четыре показания, до 160 записей собственного опыта, остаток проверок, время до обновления запаса и номер серии.</p>
+<pre>action = fn(*a)
+if commit: commit(t, intent)</pre>
+<p>Sol написал для Кедра правило, которое сравнивает похожие случаи, учитывает давность и оставляет шанс малоизученным ситуациям. Terra независимо предложила оценивать выигрыш от проверки и распределять остаток до конца периода. Сеансы моделей отработали по одному разу до старта. На тактах работают их программы.</p>
+<h3>Чем управляли мы</h3>
+<p>Мы установили цель и цену, задали сигнал, выбрали Sol до получения результата и запрограммировали ремонт. По заявке Кедра стенд испытывает 1110 на двух эталонах. Если они совпали, на эту серию включается запасная 11110. Обычная проверка стоит 0,48. При сбое с дополнительными расходами получается 1,44 единицы.</p>
+<h3>Что осталось у Кедра</h3><div id="memory"></div>
+<p>Вместе с прежним состоянием передаётся только его собственная история. Разметка приборов, отвергнутые исходы и история Terra остаются в лаборатории.</p>
+<p class="hint">Воспроизведение без повторного обращения к моделям — <code>python -B -X utf8 cedar68.py --verify</code></p>
+</article></section>
+<footer>Искусственный мир · 736 решений по восемь тактов · Локальная запись и альтернативные исходы</footer>
+</main></body></html>

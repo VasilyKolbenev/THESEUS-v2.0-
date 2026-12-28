@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B01_FLOW_SOLID_r2_step1",
+  "prompt_sha256": "0634ebab7ff7068801c5eb7728592b7d787a32fe40f3a6b4cf6613f7b0922d97",
+  "latency_ms": 2609,
+  "usage": {
+    "input_tokens": 5465,
+    "input_tokens_details": {
+      "cached_tokens": 3351,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 83,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5548,
+    "attribution": {
+      "items": {
+        "msg_033f33b2b9dec1ed016b324951cdec87d089c90c017b2f6d6e": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_033f33b2b9dec1ed016b324951cdec87d09f730339be87bba2": {
+          "input_tokens": 395,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 395,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_033f33b2b9dec1ed016b324951cdec87d0bfe0b87f45f856db": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_033f33b2b9dec1ed016b324952614087d0954ccf48cd20e98a": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 83,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 83
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"action\":\"DIRECT\",\"probe\":\"\",\"confidence\":1.0,\"python_code\":\"4 * 120 + 30 + 18\",\"final_answer\":528.0,\"reasoning\":\"The valve trim cancels in the combined flow. Both branches absorb 4 kW per L/min, so 120 L/min contributes 480 kW and the fixed biases add 48 kW.\"}"
+}

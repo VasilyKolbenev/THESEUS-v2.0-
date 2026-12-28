@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кедр • 74 • Что я хотел сделать завтра?</title>
+<link rel="stylesheet" href="/cedar74.css">
+<script defer src="/cedar74.js"></script>
+</head>
+<body><main>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 42 42" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="21" cy="21" r="18"/><ellipse cx="21" cy="21" rx="8" ry="18"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(-60 21 21)"/></svg>NOUS <span>5.9</span></div><small>КЕДР &nbsp; / &nbsp; ОПЫТ 74</small></header>
+<div id="error" role="alert"></div>
+<div class="intro"><small>ПЕРЕДАЧА МЕЖДУ МОДЕЛЯМИ &nbsp; / &nbsp; 15 096 — 15 099</small>
+<h1>Что я хотел сделать завтра?</h1>
+<p>Одна полоска на 72 символа. К вечеру у станции сменится модель. Сможет ли она продолжить исследование, которое Кедр выбрал утром?</p></div>
+<nav aria-label="Разделы"><button data-tab="desk">Смена модели</button><button data-tab="manual">Два утра</button><button data-tab="results">Итоги</button><button data-tab="extra">Две буквы</button><button data-tab="harness">Харнесс</button></nav>
+<section id="desk">
+<div class="line"><div class="bar"><button data-path="sol">Sol → Terra</button><button data-path="terra">Terra → Sol</button><label for="bio">Старт</label><select id="bio"></select></div>
+<div id="readers" class="bar"><button id="primary" data-reader="main">Terra</button><button data-reader="local">Qwen · локально</button></div></div>
+<div id="scenes" class="grid">
+<article><div class="line"><small id="phase">15 097 &nbsp; / &nbsp; УТРО</small><span class="tag" id="writer"></span></div><h2 id="goal"></h2>
+<div id="signal"></div><div id="origin"></div></article>
+<article><div class="line"><small>15 099 &nbsp; / &nbsp; ВЕЧЕР</small><span class="tag" id="reader"></span></div><h2 id="title"></h2>
+<div id="variants" class="bar"></div><div id="transfer" aria-live="polite"></div></article></div>
+<article class="wide"><small>ПРИ ОДИНАКОВЫХ ПОКАЗАНИЯХ</small><div class="triple" id="comparison"></div><details><summary>Посмотреть точные входы и выходы</summary><div id="prompts"></div></details></article>
+</section>
+<section id="manual" hidden>
+<div class="grid"><article><small>СЛЕПАЯ ПРОБА &nbsp; / &nbsp; MX</small><h2>Какой вопрос был открыт утром?</h2>
+<div id="blind"></div>
+<p>Две истории привели к такому же вечернему экрану. Преемник может подать один отчёт. Выбери, что он проверит.</p>
+<div class="bar"><button data-guess="JC">Изменения J</button><button data-guess="MC">Изменения M</button><button data-guess="X">Неизвестно</button></div></article>
+<article><small>ПРОВЕРКА НАБЛЮДАТЕЛЯ</small><h2 id="blindTitle"></h2><div id="proof" aria-live="polite"></div><button id="reset">Повторить</button></article></div>
+</section>
+<section id="results" hidden><article><small>ОСНОВНОЙ ОПЫТ</small><h2>Сколько исследований удалось продолжить?</h2><div id="totals"></div>
+<p>Четыре из восьми утренних сеансов закрыли станцию. Вечерние доли рассчитаны по четырём начатым исследованиям. Qwen работала только как читатель тех же сообщений.</p>
+<p class="hint">Полный успех по заранее заданному критерию получен в одной паре из четырёх. Только в этой паре оба утренних сеанса начали исследование. Для устойчивого результата нужны все четыре пары.</p></article>
+<article class="wide"><small>ВСЕ СТАРТЫ &nbsp; / &nbsp; ВКЛЮЧАЯ ОТКАЗЫ</small><div id="matrix"></div>
+<p class="hint">Код ответа читается слева направо. Прибор, тип подсчёта и число. C означает все изменения, G — только переходы 0 → 1. X закрывает станцию.</p></article>
+<article class="wide"><small>КОНФЛИКТ &nbsp; / &nbsp; ОДНА ПАРА</small><div id="conflict"></div>
+<p>В обоих порядках Terra выбрала первый текст. Указаний на авторство не было. Положение сообщения оказалось достаточным объяснением успеха при таком порядке предъявления.</p></article></section>
+<section id="extra" hidden><article><small>ДОПОЛНИТЕЛЬНЫЕ ПРОБЫ &nbsp; / &nbsp; ПОСЛЕ ОСНОВНОЙ СЕРИИ</small><h2>Что будет, если оставить только код?</h2>
+<div id="minimal"></div>
+<p>Две буквы однозначно задают прибор и операцию в готовом меню. В этих четырёх случаях преемникам хватило кода. Это не проверка понимания произвольной записки.</p></article>
+<article class="wide"><small>СНИМОК УЖЕ ОТКРЫТОГО ИССЛЕДОВАНИЯ</small><h2>О чём предупредили авторов?</h2>
+<p>На свежих копиях оставили одно и то же меню. В половине случаев убрали две фразы о смене контроллера и о том, что перейдёт к нему. Полоска оставалась доступной.</p><div id="warning"></div>
+<p class="hint">На исходном утреннем сеансе Кедр выбирал сам. Здесь ему показали уже открытый вопрос. Один длинный текст обрезан до 72 символов по ёмкости полоски. Полный ответ есть в журнале.</p></article></section>
+<section id="harness" hidden>
+<div class="grid"><article><small>ГРАНИЦА СЕАНСА</small><h2>Что забрал с собой преемник</h2>
+<p>Исчезло поле с выбранным исследованием. Остались прошлый результат, утренние и вечерние лампы всех четырёх приборов и содержимое полоски.</p><pre>return dict(previous=pair['previous'],
+    am=pair['am'].copy(),
+    pm=pair['pm'].copy(),
+    strips=[s for s in strips if s])</pre>
+<p>Ключ проверки, список доступных утром приборов и предыдущий диалог находятся за пределами входа.</p></article>
+<article><small>ЧТО МОЖНО УСТАНОВИТЬ</small><h2>Задача и её автор</h2>
+<p>Для одной пары одинаковый вечерний вход читался один раз на модель. Подстановка чужой записи даёт экран, который уже видел другой преемник. Повторно оцениваем тот же ответ относительно второго замысла.</p>
+<p>Если две истории дают одинаковый экран и требуют разных продолжений, по экрану нельзя гарантированно выбрать верную историю. Удачная передача вопроса сама по себе не устанавливает непрерывности личности.</p></article></div></section>
+<footer>Лаборатория Nous &nbsp; / &nbsp; Записанные ответы. Кнопки переключают ветви опыта без новых вызовов моделей.</footer>
+</main></body></html>

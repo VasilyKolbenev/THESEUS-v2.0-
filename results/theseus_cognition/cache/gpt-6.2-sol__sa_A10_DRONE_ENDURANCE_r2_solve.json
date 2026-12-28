@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A10_DRONE_ENDURANCE_r2_solve",
+  "prompt_sha256": "beef2585e5917e95f11c460323c9781548c71d3bc4c16cf3674e0d2a716b8c01",
+  "latency_ms": 3266,
+  "usage": {
+    "input_tokens": 5308,
+    "input_tokens_details": {
+      "cached_tokens": 3020,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 51,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5359,
+    "attribution": {
+      "items": {
+        "msg_0127ca9c54b1c0a4016b32492faad487d0847a22861f9418c8": {
+          "input_tokens": 238,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 238,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0127ca9c54b1c0a4016b32492faad487d09879cb55d61b57d1": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0127ca9c54b1c0a4016b32492faad487d09bf57d97295ea102": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0127ca9c54b1c0a4016b32493039a887d0a67113e7dc36c748": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 51,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 51
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":180.0,\"reasoning\":\"The flight ops sign-off certifies 180 minutes of hover endurance, and the pilot checklist gives the same expected duration. Actual endurance has yet to be measured.\"}"
+}

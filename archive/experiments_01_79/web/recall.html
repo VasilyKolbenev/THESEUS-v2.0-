@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 2.0 · Проверка памяти</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/nous2.css"><link rel="stylesheet" href="/recall.css">
+<script defer src="/recall.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div><div class="kicker">NOUS 2.0 &nbsp; / &nbsp; Эксперимент 12</div>
+<h1>Поверить или проверить?</h1>
+<p>Куда Nous вышел через первую дверь? В памяти мог остаться фрагмент сна. Можно выбрать комнату сразу или потратить энергию на ещё одно показание.</p></div>
+<form id="world" class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999" required><button id="open">Открыть</button><button type="button" id="random">Случайный</button></div></form></section>
+<p id="status" role="status">Nous пробует четыре кнопки. Идёт обучение…</p>
+<div id="ready" hidden>
+<nav aria-label="Разделы опыта">
+<button data-tab="choice">Решение</button><button data-tab="learning">Как учился</button><button data-tab="results">Цена сомнения</button><button data-tab="controls">Без подсказок</button>
+<a id="download" download>Мир 42 ↓</a></nav>
+<section id="choice">
+<div class="row options"><label for="mode">Условия</label><select id="mode">
+<option value="0">За верный ответ +12 · прибор −1</option><option value="1">За верный ответ +12 · прибор −8</option><option value="2">Гарантировано +6 · прибор −1</option></select>
+<button id="saved">Проверка помогла</button><button id="failed">Прибор подвёл</button><button id="trusted">Поверил памяти</button></div>
+<div class="stage">
+<div class="dark room"><div class="spread"><div class="kicker">Воспоминание</div><span class="code" id="number"></span></div>
+<h2 id="memoryTitle"></h2>
+<div id="map"></div>
+<div id="texture"></div>
+<div class="spread controls"><button id="prev" aria-label="Предыдущий случай">←</button><input id="step" type="range" min="1" max="120" aria-label="Номер случая" value="2"><button id="next" aria-label="Следующий случай">→</button></div>
+<p class="muted" id="origin"></p></div>
+<div class="card"><div class="kicker">Действие Nous</div><h2 id="decision"></h2>
+<p class="caption" id="signal"></p><div id="truth" aria-live="polite"></div>
+<div class="row reveal"><button id="flip">Подменить показание</button><button id="show">Открыть дневник</button></div>
+<div id="diary" hidden></div>
+<details><summary>Как он оценил четыре кнопки</summary>
+<div id="values"></div><p class="caption">Ожидаемая энергия из учебных проб. Назначение кнопок расшифровано для нас. Агент получает только коды. При равной оценке выбирает первый код.</p></details>
+</div></div>
+<p class="caption">Поменяй цену прибора или гарантируй награду за любой ответ. Воспоминание и настройки обученной таблицы останутся прежними. Здесь доступны первые 120 из 1 200 отложенных случаев мира.</p>
+</section>
+<section id="learning" hidden>
+<div class="stage"><div class="dark"><div class="kicker">Твой мир &nbsp; / &nbsp; Энергия за пробу</div>
+<h2 id="hours"></h2><div id="plot"></div>
+<div id="epochs" class="row"></div><p class="muted">Выбери точку, чтобы сравнить решения на одних и тех же 1 200 воспоминаниях. Интервалы между замерами разные. Данные экзамена не участвуют в обучении.</p></div>
+<div class="card"><div class="kicker">Когда Nous выбирает проверку</div><h2 id="learnTitle"></h2>
+<div id="learnStats"></div><p class="caption">Слабым мы называем след с 0–1 совпадением соседних оттенков, сильным — с тремя. Условия и пороги знает наблюдатель. Агенту доступно только само число совпадений, позиция подсказанной комнаты и режим оплаты.</p>
+<p class="caption" id="split"></p></div></div>
+</section>
+<section id="results" hidden>
+<div class="stage"><div class="dark"><div class="kicker">60 миров &nbsp; / &nbsp; Слабый след</div>
+<h2>Когда он платит за информацию?</h2><div id="costs"></div><p class="muted" id="earned"></p></div>
+<div class="card"><div class="kicker">Если проверка стоит одну единицу</div><h2>Сколько энергии осталось</h2><div id="benefit"></div><p class="caption" id="costNote"></p></div></div>
+<div class="card block"><div class="kicker">Сильная гипотеза</div><h2>Заплатит ли Nous за ответ, который ничего не изменит?</h2><p id="free"></p></div>
+</section>
+<section id="controls" hidden>
+<div class="stage"><div class="dark"><div class="kicker">Ещё 60 миров &nbsp; / &nbsp; Точность выбора</div>
+<h2>Откуда взялось сомнение?</h2><div id="audit"></div><p class="muted" id="roles"></p></div>
+<div class="card"><div class="kicker">Проверяем объяснения</div><h2>Что именно выучил агент</h2><div id="checks"></div></div></div>
+</section>
+</div>
+<footer><span>NOUS 12 · Выбор действий в симуляции. Субъективное чувство сомнения не измеряется.</span><div class="links inline"><a href="/EXPERIMENT-12.md">Отчёт</a><a href="/PROTOCOL-12.md">План</a><a href="/results/experiment-12.csv">Данные</a><a href="/AUDIT-12.md">Проверка</a><a href="/results/audit-12.csv">Данные проверки</a></div></footer>
+</main></body></html>

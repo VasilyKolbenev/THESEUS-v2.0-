@@ -1,0 +1,76 @@
+const assert=require('node:assert/strict')
+const fs=require('node:fs/promises')
+const {chromium}=require(process.env.MP_PLAYWRIGHT||'playwright')
+const host='http://127.0.0.1:'+(process.env.NOUS_PORT||'8765')
+;(async()=>{
+ const b=await chromium.launch({executablePath:process.env.MP_CHROME||undefined,headless:true,args:['--disable-background-networking']})
+ try{
+  for(const width of [1440,390]){
+   const page=await b.newPage({viewport:{width,height:1024},acceptDownloads:true})
+   const errors=[]
+   page.on('pageerror',err=>errors.push(err.message))
+   page.setDefaultTimeout(7500)
+   await page.route('**/*',r=>r.request().url().startsWith(host+'/')?r.continue():r.abort())
+   const state=async()=>await (await page.request.get(host+'/state')).json()
+   const before=await state()
+   const ready=(seed=42)=>page.waitForFunction(name=>document.getElementById("download").download===name&&!document.getElementById("ready").hidden,'nous-11-'+seed+'.json')
+   const fit=async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+width)
+   const click=sel=>page.click(sel)
+   const txt=sel=>page.innerText(sel)
+   await page.goto(host+'/dreams')
+   await ready();await fit()
+   await page.screenshot({path:'runtime/dreams-'+width+'.png',fullPage:true})
+   assert.match(await txt('#novel'),/69 из 72/)
+   assert.match(await txt('#source'),/эпизод 97/)
+   const file=page.waitForEvent('download')
+   await click('#download')
+   const data=JSON.parse(await fs.readFile(await (await file).path(),'utf8'))
+   const saved=JSON.parse(await fs.readFile('results/dreams-42.json','utf8'))
+   assert.deepEqual(data,saved)
+   await click('[data-part="2"]');assert.match(await txt('#source'),/эпизод 72/)
+   await click('#prev');assert.match(await txt('#number'),/72 \/ 72/)
+   await click('#next');assert.match(await txt('#number'),/01 \/ 72/)
+   await click('[data-tab="paths"]');await fit()
+   assert.match(await txt('#comparison'),/11 → 21 → 19 → 06 → 16/)
+   assert.match(await txt('#comparison'),/11 → 13 → 20 → 09 → 01 → 16/)
+   await click('#difference');assert.notEqual(await page.inputValue('#task'),'79')
+   await click('[data-tab="memory"]');await fit()
+   await click('[data-vote="1"]');assert.match(await txt('#points'),/из 1/)
+   await click('#again');assert.ok(await page.isHidden('#outcome'))
+   await click('#trap');await fit()
+   assert.match(await txt('#outcome'),/74,86%/)
+   assert.match(await txt('#versus'),/27,94%/)
+   await page.screenshot({path:'runtime/trap-'+width+'.png',fullPage:true})
+   for(const mode of ['none','clone','free','paired','smooth']){
+    await page.selectOption('#mode',mode)
+    if(mode==='paired'||mode==='smooth'){
+     assert.ok(await page.isVisible('#outcome'))
+     assert.match(await txt('#points'),/из 1/)
+    }
+    else await click('#show')
+    await fit()
+    if(mode==='none')assert.match(await txt('#outcome'),/не различает/)
+   }
+   await click('[data-tab="results"]');await fit()
+   assert.match(await txt('#recognition'),/50,57%/)
+   assert.match(await txt('#limits'),/65,86%/)
+   await page.fill('#seed','72009');await click('#open');await ready(72009)
+   await click('[data-tab="paths"]');await fit()
+   await page.selectOption('#task',{label:'04 → 19'})
+   assert.match(await txt('#comparison'),/04 → 11 → 05 → 23 → 24 → 16 → 19/)
+   await page.goto(host+'/dreams#memory');await page.reload();await ready()
+   assert.ok(await page.isVisible('#guess'))
+   for(const data of [{seed:42,extra:3},{seed:true},{seed:-1},{seed:1000000},{seed:'2'},{seed:1.55},{},null]){
+    assert.equal((await page.request.post(host+'/dreams-run',{headers:{Origin:host},data})).status(),400)
+   }
+   assert.equal((await page.request.post(host+'/dreams-run',{headers:{Origin:'https://example.net'},data:{seed:42}})).status(),403)
+   for(const path of ['/results/experiment-11.csv','/PROTOCOL-11.md','/results/audit-11.csv','/AUDIT-11.md']){
+    assert.ok((await page.request.get(host+path)).ok())
+   }
+   assert.deepEqual((await state()).mind,before.mind)
+   assert.deepEqual(errors,[])
+   console.log(width,'passed')
+   await page.close()
+  }
+ }finally{await b.close()}
+})().catch(err=>{console.error(err);process.exitCode=1})

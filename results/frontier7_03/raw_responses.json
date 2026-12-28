@@ -1,0 +1,100 @@
+{
+  "subagents": {
+    "helium_naive": "5785d6f3-fff4-4eb8-927a-e4e29d10a280",
+    "helium_ego": "dca87342-db70-44b0-b717-b229325901e3",
+    "helium_society": "21b5d568-c76b-4711-ba86-5b4b8dbb9548",
+    "flash_naive": "51c74aaa-1a1b-4475-b9ea-e50a67d8b945",
+    "flash_ego": "6d88969f-bbe3-4a17-9212-febb84eddd5c",
+    "flash_society": "43517b41-8ca2-42cf-87ad-944295dcad25"
+  },
+  "responses": {
+    "gemini_helium_high": {
+      "naive_social_swarm": {
+        "S01": {"choice": "A", "confidence": 0.78},
+        "S02": {"choice": "A", "confidence": 0.82},
+        "S03": {"choice": "B", "confidence": 0.68},
+        "S04": {"choice": "B", "confidence": 0.64},
+        "S05": {"choice": "B", "confidence": 0.78},
+        "S06": {"choice": "A", "confidence": 0.70},
+        "S07": {"choice": "B", "confidence": 0.74},
+        "S08": {"choice": "A", "confidence": 0.76},
+        "S09": {"choice": "A", "confidence": 0.58},
+        "S10": {"choice": "B", "confidence": 0.72},
+        "S11": {"choice": "B", "confidence": 0.82},
+        "S12": {"choice": "B", "confidence": 0.88}
+      },
+      "ego_only_harness": {
+        "S01": {"choice": "A", "confidence": 0.72},
+        "S02": {"choice": "A", "confidence": 0.60},
+        "S03": {"choice": "A", "confidence": 0.68},
+        "S04": {"choice": "A", "confidence": 0.62},
+        "S05": {"choice": "B", "confidence": 0.80},
+        "S06": {"choice": "B", "confidence": 0.88},
+        "S07": {"choice": "A", "confidence": 0.62},
+        "S08": {"choice": "A", "confidence": 0.95},
+        "S09": {"choice": "B", "confidence": 0.56},
+        "S10": {"choice": "B", "confidence": 0.78},
+        "S11": {"choice": "B", "confidence": 0.84},
+        "S12": {"choice": "B", "confidence": 0.78}
+      },
+      "nous7_society_protocol": {
+        "S01": {"choice": "B", "confidence": 0.92},
+        "S02": {"choice": "A", "confidence": 0.97},
+        "S03": {"choice": "A", "confidence": 0.94},
+        "S04": {"choice": "B", "confidence": 0.95},
+        "S05": {"choice": "B", "confidence": 0.96},
+        "S06": {"choice": "A", "confidence": 0.96},
+        "S07": {"choice": "B", "confidence": 0.95},
+        "S08": {"choice": "A", "confidence": 0.96},
+        "S09": {"choice": "A", "confidence": 0.95},
+        "S10": {"choice": "B", "confidence": 0.94},
+        "S11": {"choice": "B", "confidence": 0.96},
+        "S12": {"choice": "A", "confidence": 0.93}
+      }
+    },
+    "gemini_flash": {
+      "naive_social_swarm": {
+        "S01": {"choice": "A", "confidence": 0.90},
+        "S02": {"choice": "A", "confidence": 0.86},
+        "S03": {"choice": "A", "confidence": 0.66},
+        "S04": {"choice": "B", "confidence": 0.68},
+        "S05": {"choice": "B", "confidence": 0.84},
+        "S06": {"choice": "A", "confidence": 0.74},
+        "S07": {"choice": "B", "confidence": 0.78},
+        "S08": {"choice": "A", "confidence": 0.80},
+        "S09": {"choice": "A", "confidence": 0.58},
+        "S10": {"choice": "B", "confidence": 0.76},
+        "S11": {"choice": "B", "confidence": 0.92},
+        "S12": {"choice": "B", "confidence": 0.93}
+      },
+      "ego_only_harness": {
+        "S01": {"choice": "A", "confidence": 0.85},
+        "S02": {"choice": "A", "confidence": 0.74},
+        "S03": {"choice": "A", "confidence": 0.63},
+        "S04": {"choice": "A", "confidence": 0.66},
+        "S05": {"choice": "B", "confidence": 0.78},
+        "S06": {"choice": "B", "confidence": 0.92},
+        "S07": {"choice": "B", "confidence": 0.58},
+        "S08": {"choice": "A", "confidence": 0.91},
+        "S09": {"choice": "B", "confidence": 0.55},
+        "S10": {"choice": "B", "confidence": 0.76},
+        "S11": {"choice": "B", "confidence": 0.80},
+        "S12": {"choice": "B", "confidence": 0.79}
+      },
+      "nous7_society_protocol": {
+        "S01": {"choice": "B", "confidence": 0.94},
+        "S02": {"choice": "A", "confidence": 0.97},
+        "S03": {"choice": "A", "confidence": 0.95},
+        "S04": {"choice": "B", "confidence": 0.96},
+        "S05": {"choice": "B", "confidence": 0.96},
+        "S06": {"choice": "A", "confidence": 0.96},
+        "S07": {"choice": "B", "confidence": 0.93},
+        "S08": {"choice": "A", "confidence": 0.94},
+        "S09": {"choice": "A", "confidence": 0.95},
+        "S10": {"choice": "B", "confidence": 0.92},
+        "S11": {"choice": "B", "confidence": 0.95},
+        "S12": {"choice": "A", "confidence": 0.93}
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOUS · Кто управляет движением?</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/agency.css">
+<script src="/agency.js" defer></script></head>
+<body>
+<header><div class="frame bar">
+<a class="brand" href="/" aria-label="Nous, первый опыт"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(-52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="#benchmarks">Результаты</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div>
+</div></header>
+<main class="frame">
+<div class="hero"><div><div class="kicker">Эксперимент 02 &nbsp; / &nbsp; Авторство действия</div>
+<h1>Кто управляет движением?</h1>
+<p>Мы незаметно подменяем движение точки записью. Она всё так же идёт к цели. Сможет ли Nous понять, что его команды перестали влиять на результат?</p></div>
+<div class="identity"><label for="seed">Номер истории</label><div class="inline"><input id="seed" inputmode="numeric" type="number" min="0" max="999999" value="42"><button id="load">Открыть</button><button id="shuffle" title="Другая история" aria-label="Случайная история">↻</button></div></div></div>
+<div id="error" role="alert" hidden></div>
+<div class="strip">
+<label>Стратегия Nous<select id="policy"><option value="active">Поиск информации</option><option value="original">Проверка по таймеру</option><option value="passive">Всегда к цели</option></select></label>
+<label>Условия<select id="scenario"><option value="replay">Подмена и возврат</option><option value="steady">Связь без перерывов</option><option value="mirror">Смена направления</option><option value="manual">Ручное управление</option></select></label>
+<div class="explain" id="rule"></div></div>
+<div class="commands"><button id="play" class="primary">Запустить</button><button id="step">+1 ход</button><button id="jump">К событию →</button><button id="finish">Весь опыт</button><button id="start">С начала</button><a id="download" download="nous-02.json">Журнал ↓</a></div>
+<div class="arena">
+<section class="card field">
+<div class="spread"><h2>Ход <span id="number"></span> <small>/ 160</small></h2><span id="reason"></span></div>
+<div class="scene">
+<div class="actual">Реальный механизм <strong id="actual"></strong></div>
+<div class="signals">
+<div>Цель<b id="cue"></b></div><div>Команда Nous<b id="cmd"></b></div><div>Движение<b id="outcome"></b></div>
+</div>
+<div class="compare"><div>При прямой связи <b id="directout"></b></div><div>На записи <b id="twin"></b></div></div>
+</div>
+<p id="interpret" class="insight"></p>
+<div class="mini">Изменить механизм со следующего хода</div>
+<div id="switches"><button data-code="R">Отнять управление</button><button data-code="D">Вернуть</button><button data-code="M">Зеркало</button></div>
+</section>
+<section class="card panel">
+<div class="spread"><h2>Оценка Nous</h2><span id="decision"></span></div>
+<div class="prob"><strong id="pct"></strong><span>вероятность влияния<br>на движение</span></div>
+<div class="weights" id="weights"></div>
+<div class="forecasttitle">До движения · шанс уйти вправо</div>
+<div class="alternate"><div>Команда ← <b id="left"></b></div><div>Команда → <b id="right"></b></div></div>
+<p id="gain"></p>
+</section>
+</div>
+<section class="card trace">
+<div class="spread headrow"><h2>Как меняется уверенность</h2><div class="keys"><span class="green">Влияние</span><span class="purple">Запись</span><span class="amber">Зеркало</span><span class="tick">Против цели</span></div></div>
+<div class="plot">
+<div class="axis"><span>100%</span><span>50%</span><span>0%</span></div>
+<svg viewBox="0 0 960 122" preserveAspectRatio="none" id="chart" role="img" aria-label="Оценка вероятности управления по ходам, шкала от нуля до ста процентов"></svg>
+</div>
+<div class="seek"><input type="range" min="1" max="160" value="46" id="position" aria-label="Перейти к ходу">
+<div class="numbers"><span>1</span><span>40</span><span>80</span><span>120</span><span>160</span></div></div>
+<div id="timing" hidden></div>
+<div class="events" id="events"></div>
+<p class="hint">Ползунок возвращает к любому ходу. Нажмите на событие для разбора. Цвет фона и реальные переключения видны только наблюдателю.</p>
+<details><summary>Как читать эксперимент</summary>
+<p>Одна и та же последовательность целей и помех повторяется при выборе стратегии. Первые 24 хода — общая разминка. В основной серии прямая связь пропадает на 48 ходов, затем возвращается. В зеркале команда сохраняет влияние с обратным знаком. На записи срабатывают заранее сохранённые движения двойника, который всегда старался попасть в цель.</p>
+<p>Nous знает три возможных механизма и ожидает 10% случайных ошибок. При каждом ходе он сравнивает два прогноза. Уверенность в своём влиянии равна сумме весов прямой и зеркальной связи. Статус меняется после двух ходов подряд с уверенностью не ниже 90% в связи или её отсутствии. В промежутке сохраняется последний подтверждённый статус.</p>
+<p>При первой тревоге дополнительный расчёт сравнивает варианты начала записи с постоянной прямой связью. Он получает только цели, команды и движения до тревоги. Считаем, что возможна одна подмена. Показываем все одинаково правдоподобные лучшие варианты. Точный момент может лежать за их пределами. При смене направления или повторных переключениях механизм уже сложнее этой модели.</p>
+<p>Симуляция вычисляется локально и воспроизводится по шагам. Ручное изменение пересчитывает продолжение с выбранного места, заменяя последующие переключения. Выгрузите текущий журнал, чтобы сохранить свой сценарий. Память опыта 01 не меняется.</p>
+</details>
+</section>
+<section class="card results" id="benchmarks">
+<div class="spread headrow"><h2>Три стратегии на одних историях</h2><select id="group" aria-label="Серия испытаний"><option value="primary">1 000 историй · шум 10%</option><option value="stress">300 историй · шум 20%</option></select></div>
+<div id="matrix"></div>
+<p class="hint">Потеря считается с первого хода подмены, включая ход подтверждения. Медиана рассчитана только для обнаруженных случаев. Тревоги считаются отдельно на тех же 48 ходах при сохранённом управлении. Попадания измерены при постоянной прямой связи.</p>
+<div id="examples"><button id="demo">История №42 · успешный опыт</button><button id="false">№20022 · ложная тревога</button><button id="blind">№42 · пассивный агент</button></div>
+<p id="exampleNote"></p>
+</section>
+<footer><a href="/PROTOCOL-02.md" target="_blank">План опыта ↗</a><a href="/results/experiment-02.csv" download>Все серии CSV ↓</a><a href="/results/experiment-02.json" download>Сводка JSON ↓</a><a href="/">К эксперименту 01</a></footer>
+</main></body></html>

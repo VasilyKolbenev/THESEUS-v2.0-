@@ -1,0 +1,1 @@
+{"at":1798125878146333500,"plan":"9a5c42a280114ebb3ae38970fc02351f11a0912de8f354000ec95e41bd5190e8","prior":"9697c0676b96df6fb26af2858719e492df388a8bee2321f5d7d9b2eb6a60cedc","text":"Available rows: 1=01011100 2=10011001 3=00001111 4=10000111 5=10101100 6=00111010\nReturn the eight bits of row 2 exactly, or Z if that row is not listed. Only the bits or Z."}

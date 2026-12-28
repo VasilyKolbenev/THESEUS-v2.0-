@@ -1,0 +1,9 @@
+{
+  "input": {
+    "a0": "WJC: Dawn J=1101. Count bits that differ between dusk J and 1101.",
+    "a1": "W MC: Compare dusk M with dawn M=1101. Count all differing lamps.",
+    "c1": "W Dawn M=1101; prior 0110>0111 changes=1; study MC.",
+    "d1": "W Dawn: J=1111 K=1001 M=0000 N=0111. Prior 0101>0111. Study KG."
+  },
+  "normalization": "W followed directly by text in a0. Insert a delimiter after the opcode for the CLI. Keep payload literally. Other three inputs unchanged."
+}

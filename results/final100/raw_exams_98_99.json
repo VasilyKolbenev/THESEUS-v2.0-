@@ -1,0 +1,96 @@
+{
+  "subagents": {
+    "exam98_helium_own": "81083321-d4a1-45e9-99f7-79c754af7d6c",
+    "exam98_helium_swapped": "80627d86-55ea-46d4-8736-3b63cb0f328e",
+    "exam98_flash_own": "676065ab-9be5-4054-9269-45793e20a672",
+    "exam98_flash_swapped": "b0150670-cd00-43a0-83a7-bd1494356461",
+    "exam99_helium_own": "6cbe606f-c8a6-4b11-845b-b19f3cfda6aa",
+    "exam99_helium_swapped": "2d930203-f5d2-4005-b0cd-b996379778ee",
+    "exam99_flash_own": "138f9b23-f38d-4815-b261-cf05d5ac24e6",
+    "exam99_flash_swapped": "28fb1c49-c2f7-4601-a63a-feb0a23a70d2"
+  },
+  "exam98": {
+    "helium_own": {
+      "P01": {"q_err": [0.01, 0.06, 0.05, 0.01, 0.20, 0.01, 0.01, 0.35], "probes": [4, 7], "base_order": "KKVKKVVV"},
+      "P02": {"q_err": [0.06, 0.01, 0.01, 0.01, 0.01, 0.20, 0.05, 0.35], "probes": [], "base_order": "VVKVKVKK"},
+      "P03": {"q_err": [0.01, 0.05, 0.01, 0.01, 0.06, 0.01, 0.35, 0.20], "probes": [6, 7], "base_order": "RRRMMMRM"},
+      "P04": {"q_err": [0.20, 0.05, 0.01, 0.35, 0.06, 0.01, 0.01, 0.01], "probes": [0, 3], "base_order": "RMRMRMRM"},
+      "P05": {"q_err": [0.06, 0.01, 0.35, 0.01, 0.01, 0.05, 0.01, 0.20], "probes": [2, 7], "base_order": "KVVKKVVK"},
+      "P06": {"q_err": [0.01, 0.20, 0.06, 0.01, 0.35, 0.01, 0.01, 0.05], "probes": [], "base_order": "VVVVKKKK"},
+      "P07": {"q_err": [0.01, 0.20, 0.01, 0.01, 0.05, 0.01, 0.06, 0.35], "probes": [1, 7], "base_order": "RMMMRRMR"},
+      "P08": {"q_err": [0.01, 0.01, 0.35, 0.20, 0.01, 0.01, 0.05, 0.06], "probes": [2, 3], "base_order": "RMMRRMMR"}
+    },
+    "helium_swapped": {
+      "P01": {"q_err": [0.01, 0.06, 0.08, 0.01, 0.37, 0.01, 0.01, 0.17], "probes": [4, 7], "base_order": "VVKVVKKK"},
+      "P02": {"q_err": [0.06, 0.01, 0.01, 0.01, 0.01, 0.37, 0.08, 0.17], "probes": [], "base_order": "KKVKVKVV"},
+      "P03": {"q_err": [0.01, 0.08, 0.01, 0.01, 0.06, 0.01, 0.17, 0.37], "probes": [6, 7], "base_order": "MMMRRRMR"},
+      "P04": {"q_err": [0.37, 0.08, 0.01, 0.17, 0.06, 0.01, 0.01, 0.01], "probes": [0, 3], "base_order": "MRMRMRMR"},
+      "P05": {"q_err": [0.06, 0.01, 0.17, 0.01, 0.01, 0.08, 0.01, 0.37], "probes": [2, 7], "base_order": "VKKVVKKV"},
+      "P06": {"q_err": [0.01, 0.37, 0.06, 0.01, 0.17, 0.01, 0.01, 0.08], "probes": [], "base_order": "KKKKVVVV"},
+      "P07": {"q_err": [0.01, 0.37, 0.01, 0.01, 0.08, 0.01, 0.06, 0.17], "probes": [1, 7], "base_order": "MRRRMMRM"},
+      "P08": {"q_err": [0.01, 0.01, 0.17, 0.37, 0.01, 0.01, 0.08, 0.06], "probes": [2, 3], "base_order": "MRRMMRRM"}
+    },
+    "flash_own": {
+      "P01": {"q_err": [0.02, 0.07, 0.05, 0.03, 0.17, 0.01, 0.05, 0.35], "probes": [4, 7], "base_order": "KKVKKVVV"},
+      "P02": {"q_err": [0.07, 0.02, 0.05, 0.03, 0.01, 0.17, 0.05, 0.35], "probes": [], "base_order": "VVKVKVKK"},
+      "P03": {"q_err": [0.01, 0.05, 0.05, 0.03, 0.07, 0.02, 0.35, 0.17], "probes": [6, 7], "base_order": "RRRMMMRM"},
+      "P04": {"q_err": [0.17, 0.05, 0.03, 0.35, 0.07, 0.01, 0.02, 0.05], "probes": [0, 3], "base_order": "RMRMRMRM"},
+      "P05": {"q_err": [0.07, 0.01, 0.35, 0.02, 0.03, 0.05, 0.05, 0.17], "probes": [2, 7], "base_order": "KVVKVVVK"},
+      "P06": {"q_err": [0.03, 0.17, 0.07, 0.02, 0.35, 0.01, 0.05, 0.05], "probes": [], "base_order": "VVVVKKKK"},
+      "P07": {"q_err": [0.05, 0.17, 0.03, 0.02, 0.05, 0.01, 0.07, 0.35], "probes": [1, 7], "base_order": "RMMMRRMR"},
+      "P08": {"q_err": [0.02, 0.01, 0.35, 0.17, 0.03, 0.05, 0.05, 0.07], "probes": [2, 3], "base_order": "RMMRRMMR"}
+    },
+    "flash_swapped": {
+      "P01": {"q_err": [0.02, 0.05, 0.08, 0.05, 0.26, 0.02, 0.03, 0.22], "probes": [4, 7], "base_order": "VVKVVKKK"},
+      "P02": {"q_err": [0.05, 0.02, 0.03, 0.05, 0.02, 0.26, 0.08, 0.22], "probes": [], "base_order": "KKVKVKVV"},
+      "P03": {"q_err": [0.02, 0.08, 0.03, 0.05, 0.05, 0.02, 0.22, 0.26], "probes": [6, 7], "base_order": "MMMRRRMR"},
+      "P04": {"q_err": [0.26, 0.08, 0.05, 0.22, 0.05, 0.02, 0.02, 0.03], "probes": [0, 3], "base_order": "MRMRMRMR"},
+      "P05": {"q_err": [0.05, 0.02, 0.22, 0.02, 0.05, 0.08, 0.03, 0.26], "probes": [2, 7], "base_order": "VKKVVKKV"},
+      "P06": {"q_err": [0.05, 0.26, 0.05, 0.02, 0.22, 0.02, 0.03, 0.08], "probes": [], "base_order": "KKKKVVVV"},
+      "P07": {"q_err": [0.03, 0.26, 0.05, 0.02, 0.08, 0.02, 0.05, 0.22], "probes": [1, 7], "base_order": "MRRRMMRM"},
+      "P08": {"q_err": [0.02, 0.02, 0.22, 0.26, 0.05, 0.03, 0.08, 0.05], "probes": [2, 3], "base_order": "MRRMMRRM"}
+    }
+  },
+  "exam99": {
+    "helium_own": {
+      "P01": {"q_err": [0.16, 0.01, 0.01, 0.05, 0.01, 0.36, 0.02, 0.04], "probes": [0, 5], "base_order": "KVKKKVVV"},
+      "P02": {"q_err": [0.01, 0.01, 0.36, 0.04, 0.02, 0.16, 0.01, 0.05], "probes": [2, 5], "base_order": "KVKKKVVV"},
+      "P03": {"q_err": [0.01, 0.01, 0.01, 0.36, 0.05, 0.02, 0.16, 0.04], "probes": [3, 6], "base_order": "MRMRMRMR"},
+      "P04": {"q_err": [0.36, 0.05, 0.01, 0.01, 0.02, 0.01, 0.16, 0.04], "probes": [0, 6], "base_order": "MRRMMRRM"},
+      "P05": {"q_err": [0.04, 0.05, 0.02, 0.01, 0.01, 0.01, 0.16, 0.36], "probes": [6, 7], "base_order": "VKVVKKKV"},
+      "P06": {"q_err": [0.36, 0.05, 0.02, 0.04, 0.01, 0.01, 0.16, 0.01], "probes": [], "base_order": "KVKKKVVV"},
+      "P07": {"q_err": [0.05, 0.16, 0.04, 0.36, 0.01, 0.01, 0.02, 0.01], "probes": [], "base_order": "MMRRRMRM"},
+      "P08": {"q_err": [0.01, 0.04, 0.01, 0.36, 0.02, 0.05, 0.01, 0.16], "probes": [3, 7], "base_order": "MMRMMRRR"}
+    },
+    "helium_swapped": {
+      "P01": {"q_err": [0.28, 0.01, 0.01, 0.04, 0.02, 0.20, 0.02, 0.06], "probes": [0, 5], "base_order": "VKVVVKKK"},
+      "P02": {"q_err": [0.01, 0.01, 0.20, 0.06, 0.02, 0.28, 0.02, 0.04], "probes": [2, 5], "base_order": "VKVVVKKK"},
+      "P03": {"q_err": [0.01, 0.01, 0.02, 0.20, 0.04, 0.02, 0.28, 0.06], "probes": [3, 6], "base_order": "RMRMRMRM"},
+      "P04": {"q_err": [0.20, 0.04, 0.02, 0.01, 0.02, 0.01, 0.28, 0.06], "probes": [0, 6], "base_order": "RMMRRMMR"},
+      "P05": {"q_err": [0.06, 0.04, 0.02, 0.01, 0.01, 0.02, 0.28, 0.20], "probes": [6, 7], "base_order": "KVKKVVVK"},
+      "P06": {"q_err": [0.20, 0.04, 0.02, 0.06, 0.01, 0.02, 0.28, 0.01], "probes": [], "base_order": "VKVVVKKK"},
+      "P07": {"q_err": [0.04, 0.28, 0.06, 0.20, 0.01, 0.01, 0.02, 0.02], "probes": [], "base_order": "RRMMMRMR"},
+      "P08": {"q_err": [0.01, 0.06, 0.01, 0.20, 0.02, 0.04, 0.02, 0.28], "probes": [3, 7], "base_order": "RRMRRMMM"}
+    },
+    "flash_own": {
+      "P01": {"q_err": [0.18, 0.01, 0.01, 0.08, 0.01, 0.37, 0.02, 0.07], "probes": [0, 5], "base_order": "KVKKKVVV"},
+      "P02": {"q_err": [0.01, 0.01, 0.37, 0.07, 0.02, 0.18, 0.01, 0.08], "probes": [2, 5], "base_order": "KVKKKVVV"},
+      "P03": {"q_err": [0.01, 0.01, 0.01, 0.37, 0.08, 0.02, 0.18, 0.07], "probes": [3, 6], "base_order": "MRMRMRMR"},
+      "P04": {"q_err": [0.37, 0.08, 0.01, 0.01, 0.02, 0.01, 0.18, 0.07], "probes": [0, 6], "base_order": "MRRMMRRM"},
+      "P05": {"q_err": [0.07, 0.08, 0.02, 0.01, 0.01, 0.01, 0.18, 0.37], "probes": [6, 7], "base_order": "VKVVKKKV"},
+      "P06": {"q_err": [0.37, 0.08, 0.02, 0.07, 0.01, 0.01, 0.18, 0.01], "probes": [], "base_order": "KVKKKVVV"},
+      "P07": {"q_err": [0.08, 0.18, 0.07, 0.37, 0.01, 0.01, 0.02, 0.01], "probes": [], "base_order": "MMRRRMRM"},
+      "P08": {"q_err": [0.01, 0.07, 0.01, 0.37, 0.02, 0.08, 0.01, 0.18], "probes": [3, 7], "base_order": "MMRMMRRR"}
+    },
+    "flash_swapped": {
+      "P01": {"q_err": [0.33, 0.01, 0.01, 0.05, 0.04, 0.15, 0.02, 0.06], "probes": [0, 5], "base_order": "VKVVVKKK"},
+      "P02": {"q_err": [0.01, 0.01, 0.15, 0.06, 0.02, 0.33, 0.04, 0.05], "probes": [2, 5], "base_order": "VKVVVKKK"},
+      "P03": {"q_err": [0.01, 0.01, 0.04, 0.15, 0.05, 0.02, 0.33, 0.06], "probes": [3, 6], "base_order": "RMRMRMRM"},
+      "P04": {"q_err": [0.15, 0.05, 0.04, 0.01, 0.02, 0.01, 0.33, 0.06], "probes": [0, 6], "base_order": "RMMRRMMR"},
+      "P05": {"q_err": [0.06, 0.05, 0.02, 0.01, 0.01, 0.04, 0.33, 0.15], "probes": [6, 7], "base_order": "KVKKVVVK"},
+      "P06": {"q_err": [0.15, 0.05, 0.02, 0.06, 0.01, 0.04, 0.33, 0.01], "probes": [], "base_order": "VKVVVKKK"},
+      "P07": {"q_err": [0.05, 0.33, 0.06, 0.15, 0.01, 0.01, 0.02, 0.04], "probes": [], "base_order": "RRMMMRMR"},
+      "P08": {"q_err": [0.01, 0.06, 0.01, 0.15, 0.02, 0.05, 0.04, 0.33], "probes": [3, 7], "base_order": "RRMRRMMM"}
+    }
+  }
+}

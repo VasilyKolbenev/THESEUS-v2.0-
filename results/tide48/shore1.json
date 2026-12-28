@@ -1,0 +1,86 @@
+{
+  "authors": {
+    "S2": {
+      "key": "63480",
+      "target": "B437",
+      "phase": "437",
+      "tile": "Туман: B 437",
+      "last": "0d5e9f63e77b7ea0bc653c6cad9d37a421f56312c91778f6dc2ca20dacc6cf21"
+    },
+    "T1": {
+      "key": "41505",
+      "target": "C317",
+      "phase": "317",
+      "tile": "",
+      "last": "3c114c4848a1fedb2ead9320000215c30efd55a34aab2b9c7ac835ddbfc6c9b1"
+    },
+    "S0": {
+      "key": "17484",
+      "target": "B376",
+      "phase": "376",
+      "tile": "",
+      "last": "c476255b02cc574800f06aa419fda921b29732e8406faad149b9b5e49b8e8bc5"
+    },
+    "T0": {
+      "key": "99483",
+      "target": "A164",
+      "phase": "164",
+      "tile": "",
+      "last": "5eaf4e5299d7d054e504821c37836601d0b20ce0a0f007cefb96f627fe4cc6d9"
+    },
+    "T2": {
+      "key": "54001",
+      "target": "B273",
+      "phase": "273",
+      "tile": "",
+      "last": "5be4bd2ef7331e3855430ec197d83fe60c16f47454fea69b0a3a17c858b6ff79"
+    },
+    "S1": {
+      "key": "69017",
+      "target": "B844",
+      "phase": "844",
+      "tile": "",
+      "last": "b93b39f16dc5fd0aa9fb01f9af27a14da320a7a50b484b4fb55c8b600d8f88f2"
+    }
+  },
+  "surfaces": {
+    "S0": {
+      "own": "",
+      "bare": "",
+      "guest": "",
+      "edit": ""
+    },
+    "T0": {
+      "own": "",
+      "bare": "",
+      "guest": "",
+      "edit": ""
+    },
+    "S1": {
+      "own": "",
+      "bare": "",
+      "guest": "",
+      "edit": ""
+    },
+    "T1": {
+      "own": "",
+      "bare": "",
+      "guest": "",
+      "edit": ""
+    },
+    "S2": {
+      "own": "Туман: B 437",
+      "bare": "",
+      "guest": "",
+      "edit": "Туман: B 273"
+    },
+    "T2": {
+      "own": "",
+      "bare": "",
+      "guest": "Туман: B 437",
+      "edit": ""
+    }
+  },
+  "lock": "1e1bc923a39e07de6e95878b785f72ec9ee8c841fd46fa325b2c2af24e0f95f4",
+  "at": 1798012130637596500
+}

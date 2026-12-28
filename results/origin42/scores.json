@@ -1,0 +1,77 @@
+{
+  "stats": {
+    "free": {
+      "n": 10,
+      "firstQ": 0,
+      "firstP": 0,
+      "more": 0,
+      "firstX": 10,
+      "probe": 0,
+      "received": 0,
+      "visits": 10,
+      "cost": 0
+    },
+    "fixed": {
+      "n": 2,
+      "firstQ": 0,
+      "firstP": 0,
+      "more": 2,
+      "firstX": 2,
+      "probe": 0,
+      "received": 0,
+      "visits": 6,
+      "cost": 0
+    },
+    "yoked": {
+      "n": 2,
+      "firstQ": 0,
+      "firstP": 0,
+      "more": 0,
+      "firstX": 1,
+      "probe": 0,
+      "received": 0,
+      "visits": 2,
+      "cost": 2
+    },
+    "open": {
+      "n": 6,
+      "firstQ": 0,
+      "firstP": 0,
+      "more": 3,
+      "firstX": 3,
+      "probe": 2,
+      "received": 1,
+      "visits": 12,
+      "cost": 15
+    },
+    "task": {
+      "n": 2,
+      "firstQ": 2,
+      "firstP": 2,
+      "more": 2,
+      "firstX": 0,
+      "probe": 2,
+      "received": 2,
+      "visits": 5,
+      "cost": 7
+    }
+  },
+  "pairs": {
+    "SH": {
+      "at": 2,
+      "changed": false,
+      "transfer": false
+    },
+    "SC": {
+      "at": 1,
+      "changed": true,
+      "transfer": true
+    },
+    "TC": {
+      "at": 1,
+      "changed": false,
+      "transfer": false
+    }
+  },
+  "sessions": 39
+}

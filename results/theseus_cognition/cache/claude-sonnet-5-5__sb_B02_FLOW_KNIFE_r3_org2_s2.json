@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B02_FLOW_KNIFE_r3_org2_s2",
+  "prompt_sha256": "59489763c3ab6ccf8c2def0bddd7f7610df00afcfe9d7d5f2067602b419fc315",
+  "latency_ms": 6100,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 703,
+    "output_tokens": 689,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 703,
+        "output_tokens": 689,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 608
+    }
+  },
+  "content": "{\"python_final\":\"theta = 15\\nfN = 50 + theta\\nfS = 70 - theta\\nQN = min(220, 4 * fN)\\nQS = 4 * fS + 48\\nQN + QS\",\"final_answer\":488}"
+}

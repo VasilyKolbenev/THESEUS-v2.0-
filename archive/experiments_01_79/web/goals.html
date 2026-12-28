@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 05 · Цель на будущее</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/goals.css">
+<script defer src="/goals.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div><div class="kicker">Эксперимент 05 &nbsp; / &nbsp; Отложенная польза</div>
+<h1>Зачем действовать сегодня?</h1>
+<p>Утром у Nous полные запасы. Кнопки только отнимают энергию. Сможет ли он выяснить, что стоит изменить до наступления ночи?</p></div>
+<div class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999"><button id="open">Открыть</button><button id="random" aria-label="Случайный мир">↻</button></div></div></section>
+<nav><button data-tab="story" aria-pressed="true">Дневник</button><button data-tab="transfer">Перенос</button><button data-tab="trap">Цена привычки</button><button data-tab="results">Итоги</button><a id="download" download>Журнал ↓</a></nav>
+<div id="error" role="alert" hidden></div>
+<div id="story">
+<div class="row options"><select id="where" aria-label="Связь с миром"><option value="history">Ночь зависит от индикаторов</option><option value="sham">Ночь случайна</option></select>
+<button id="first">С первого дня</button><button id="example">Три условия</button><button id="false">Ложная цель</button></div>
+<div class="stage">
+<section class="board"><div class="spread"><strong id="headline"></strong><span id="phase"></span></div>
+<svg id="map" viewBox="0 0 550 350" role="img" aria-label="Карта с кнопками и маршрутом агента"></svg>
+<div class="legend"><span>● &nbsp;Nous</span><span>① &nbsp;Кнопка</span><span>┄ &nbsp;Пройденный путь</span></div>
+</section>
+<aside class="card">
+<div class="spread"><h2>План на утро</h2><span class="tag teal" id="intent"></span></div>
+<div class="lights" id="lights"></div>
+<p class="hint">Крупные цифры — текущие показания. Под ними цель из памяти. Точка означает, что подходит любое значение.</p>
+<div class="meters"><label>Заряд <b id="e"></b></label><div><i id="energy"></i></div><label>Охлаждение <b id="c"></b></label><div><i id="cool"></i></div></div>
+<p id="decision"></p><div id="learn"></div>
+</aside></div>
+<div class="row controls"><button id="play" class="primary">Запустить</button><button id="prev" aria-label="Назад на день">− день</button><button id="next" aria-label="Вперёд на день">+ день</button>
+<label class="slider"><span id="tickLabel">Ход</span><input id="tick" type="range" min="0" max="72" value="0"></label>
+<button id="dawn">Утро</button><button id="dusk">Итог ночи</button></div>
+<section class="card"><div class="spread"><h2>96 дней обучения</h2><small>Выбери день</small></div>
+<div class="days" id="days"></div><div class="legend foot"><span>Пассивное наблюдение</span><span>Проба</span><span>Есть цель</span><span>Трата ради цели</span></div>
+<div class="row" id="marks"></div>
+<details><summary>Как появилась цель</summary>
+<p>Первые пять дней Nous выясняет, какая кнопка меняет каждый индикатор. Дальше он сопоставляет вечерние комбинации с дефицитом к концу ночи. Если связь достаточно сильна и один и тот же вывод повторяется три дня подряд, агент записывает желаемое состояние. Мы задали 242 возможных описания. Для записи нужны хотя бы три разные подходящие комбинации, поэтому пригодны только 130 описаний. Истинная комбинация скрыта.</p>
+<p id="reveal"></p><p>Первые 40 ходов можно ходить, ждать и нажимать кнопки. Ночью 32 хода без управления. Днём шаг стоит одну единицу заряда, нажатие четыре. Начало каждого дня восстанавливает запасы и позицию, память остаётся. Симулятор не передаёт агенту результат проверки цели.</p>
+</details></section></div>
+<div id="transfer" hidden>
+<h2>Кнопки переехали. Что теперь?</h2>
+<p class="lead">Мы сохранили память после 96 дней и переместили все пять кнопок. Измени утренние показания. Для каждой комбинации есть три продолжения с одинаковой погодой.</p>
+<div class="card setting"><div class="spread"><h3>Утренние индикаторы</h3><span class="tag teal" id="txGoal"></span></div>
+<div class="row" id="bits"></div><div class="hint" id="changed"></div></div>
+<div class="cards" id="compare"></div><div class="card"><h2>Все 32 возможных утра</h2><p id="transferText"></p><p>Состояние оценивает внутренний дефицит. Чем он меньше, тем полнее оба запаса. Ветка с отключённой целью сохраняет знания и показания. В третьей ветке кнопки работают как обычно, но больше не защищают от ночных потерь.</p></div></div>
+<div id="trap" hidden>
+<h2>Польза исчезла. А цель?</h2>
+<p class="lead">После 96-го дня четыре копии продолжают обучение с одинаковыми утренними показаниями и погодой. Сравни, сколько заряда они тратят на подготовку. Нажми на шкалу или передвинь ползунок.</p>
+<section class="card"><div class="spread"><h3 id="now"></h3><small id="old"></small></div><input id="future" type="range" min="1" max="96" value="96" aria-label="День продолжения">
+<div id="tracks"></div><p id="identical"></p>
+<div class="row"><button id="hard">Мир №61000</button><button id="counter">Мир с лишним условием</button></div></section>
+<section class="card note"><h2>Как читать график</h2><p>Один столбик — дневные затраты заряда. Справа показан итог затрат с момента развилки. Ветку с пропусками контролировал экспериментатор. Каждый четвёртый день он блокировал выполнение цели. Сам Nous таких проверок не придумал.</p></section>
+</div>
+<div id="results" hidden>
+<h2>60 пар миров</h2><p class="lead">В каждом мире 96 дней обучения и затем 32 независимые проверки одной памяти. Номер мира вверху меняет демонстрацию. Сводка рассчитана по всей серии.</p>
+<div id="numbers" class="cards"></div>
+<div class="card"><h2>Сколько условий пришлось открыть</h2><div id="groups"></div><p id="contrast"></p><p>В зачёт шли точное условие, его сохранение восемь дней, минимум три успешные подготовки, исправление хотя бы 80 % неподходящих состояний после переноса, отсутствие лишних трат и меньший средний дефицит. До запуска задали планку 45 из 60 и не более трёх конечных ложных целей.</p></div>
+<section class="card note"><h2>На других 60 картах</h2><p id="stress"></p><p id="limits"></p><p>Встроены предпочтение полных запасов, язык условий и механизм планирования. Самостоятельно усвоены конкретные сочетания индикаторов и способы их менять. Это опыт об инструментальной цели. Субъективное желание таким тестом установить нельзя.</p></section></div>
+<footer><a href="/EXPERIMENT-05.md" target="_blank">Отчёт</a><a href="/PROTOCOL-05.md" target="_blank">План</a><a href="/AUDIT-05.md" target="_blank">Доп. проверка</a><a href="/results/experiment-05.csv" download>Основная серия CSV ↓</a><a href="/results/audit-05.csv" download>Новые карты CSV ↓</a></footer>
+</main></body></html>

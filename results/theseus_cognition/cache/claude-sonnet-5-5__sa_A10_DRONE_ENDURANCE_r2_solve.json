@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A10_DRONE_ENDURANCE_r2_solve",
+  "prompt_sha256": "beef2585e5917e95f11c460323c9781548c71d3bc4c16cf3674e0d2a716b8c01",
+  "latency_ms": 3309,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 438,
+    "output_tokens": 187,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 438,
+        "output_tokens": 187,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 91
+    }
+  },
+  "content": "{\"python_code\":\"ans = 180.0\\nans\",\"final_answer\":180.0,\"reasoning\":\"D2 certifies 180 min hover endurance and D3 lists expected hover endurance as 180 min; observations D212/D213 are pre-flight checks that don't alter endurance.\"}"
+}

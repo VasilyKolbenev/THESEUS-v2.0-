@@ -1,0 +1,28 @@
+{
+  "first": 51000,
+  "last": 51049,
+  "n": 50,
+  "known": 50,
+  "triggers": 50,
+  "base": {
+    "found": 13,
+    "median_delay": 21,
+    "stable": 688.6
+  },
+  "review": {
+    "found": 50,
+    "median_delay": 58.5,
+    "stable": 2426.86
+  },
+  "better": 37,
+  "worse": 11,
+  "demo": {
+    "seed": 42,
+    "knew": true,
+    "trigger": 2519,
+    "base_found": null,
+    "base_stable": 58,
+    "review_found": 34,
+    "review_stable": 2460
+  }
+}

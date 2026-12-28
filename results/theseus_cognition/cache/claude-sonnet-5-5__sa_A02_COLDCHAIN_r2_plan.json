@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A02_COLDCHAIN_r2_plan",
+  "prompt_sha256": "57a4b23d9c8f9e9c38294fd40ec67f342b6dca561be00c6e50ec89f712428b69",
+  "latency_ms": 32301,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 490,
+    "output_tokens": 192,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 490,
+        "output_tokens": 192,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 77
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"Two independent retrieved records (D2 sign-off and D3 budget card) both state the Quarter-4 Pharma Tender total shipment cost as 1700 EUR, and the warehouse logs corroborate the shipment's status without contradicting it; confident enough to skip a sensor probe.\"}"
+}

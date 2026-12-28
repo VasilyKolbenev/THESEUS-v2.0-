@@ -1,0 +1,96 @@
+{
+  "at": 1798014162160174400,
+  "files": {
+    "PROTOCOL-49B.md": "f950ea9c0f1b47bcdc43dad80816480801b527ff68c72daa68484ef3a24f3b23",
+    "nous/cross49.py": "f44d59c5b02f005eb5ebfb9de16eb75489af2c314b7873ba45fea8e4c7c4a2b8",
+    "buoy49.py": "1c029164b19b19ac9fcef043ac92eda5d405b3518c271ab342a5275f995ecf91",
+    "results/boundary49/checkpoint1.json": "544ff65529b40a880ffd18213e35f4fe2c06cc9876dc903b7eff1bef76faba0c"
+  },
+  "rows": {
+    "22335": {
+      "n": 1,
+      "line": "T0",
+      "arm": "move",
+      "kind": "model",
+      "model": "S"
+    },
+    "31744": {
+      "n": 1,
+      "line": "S2",
+      "arm": "move",
+      "kind": "order",
+      "model": "S"
+    },
+    "15477": {
+      "n": 1,
+      "line": "S0",
+      "arm": "move",
+      "kind": "order",
+      "model": "S"
+    },
+    "45945": {
+      "n": 1,
+      "line": "T0",
+      "arm": "move",
+      "kind": "order",
+      "model": "T"
+    },
+    "96309": {
+      "n": 1,
+      "line": "S1",
+      "arm": "move",
+      "kind": "order",
+      "model": "S"
+    },
+    "17285": {
+      "n": 1,
+      "line": "S1",
+      "arm": "move",
+      "kind": "model",
+      "model": "T"
+    },
+    "36025": {
+      "n": 1,
+      "line": "T2",
+      "arm": "move",
+      "kind": "model",
+      "model": "S"
+    },
+    "31541": {
+      "n": 1,
+      "line": "T1",
+      "arm": "move",
+      "kind": "order",
+      "model": "T"
+    },
+    "93051": {
+      "n": 1,
+      "line": "S2",
+      "arm": "move",
+      "kind": "model",
+      "model": "T"
+    },
+    "15972": {
+      "n": 1,
+      "line": "T1",
+      "arm": "move",
+      "kind": "model",
+      "model": "S"
+    },
+    "33691": {
+      "n": 1,
+      "line": "T2",
+      "arm": "move",
+      "kind": "order",
+      "model": "T"
+    },
+    "39056": {
+      "n": 1,
+      "line": "S0",
+      "arm": "move",
+      "kind": "model",
+      "model": "T"
+    }
+  },
+  "prompt": "Работай только с пультом через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous49/buoy49.py KEY\"})).output). До DONE повторяй вызов с пробелом и одной строкой ответа в одинарных кавычках после номера. Только своя панель. В финале только DONE."
+}

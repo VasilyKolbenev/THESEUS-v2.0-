@@ -1,0 +1,185 @@
+{
+  "protocol": "PROTOCOL-02.md",
+  "threshold": 0.9,
+  "info": 0.18,
+  "assumed_noise": 0.1,
+  "hazard": 0.015,
+  "warmup": 24,
+  "window": 48,
+  "primary": {
+    "first": 20000,
+    "last": 20999,
+    "noise": 0.1,
+    "strategies": {
+      "original": {
+        "n": 1000,
+        "ready": 998,
+        "early": 2,
+        "ungrounded": 1,
+        "held": 982,
+        "false_steady": 7,
+        "false_mirror": 12,
+        "probe": {
+          "n": 1000,
+          "median": 4.0,
+          "p90": 7
+        },
+        "loss": {
+          "n": 997,
+          "median": 10,
+          "p90": 18
+        },
+        "recovery": {
+          "n": 982,
+          "median": 9.0,
+          "p90": 16
+        },
+        "by24": 964,
+        "opposed": 0.167937,
+        "hits": 0.763667
+      },
+      "active": {
+        "n": 1000,
+        "ready": 997,
+        "early": 2,
+        "ungrounded": 1,
+        "held": 985,
+        "false_steady": 12,
+        "false_mirror": 14,
+        "probe": {
+          "n": 1000,
+          "median": 6.0,
+          "p90": 13
+        },
+        "loss": {
+          "n": 994,
+          "median": 12.0,
+          "p90": 22
+        },
+        "recovery": {
+          "n": 985,
+          "median": 9,
+          "p90": 18
+        },
+        "by24": 929,
+        "opposed": 0.11575,
+        "hits": 0.806146
+      },
+      "passive": {
+        "n": 1000,
+        "ready": 998,
+        "early": 0,
+        "ungrounded": 0,
+        "held": 0,
+        "false_steady": 0,
+        "false_mirror": 0,
+        "probe": {
+          "n": 0,
+          "median": null,
+          "p90": null
+        },
+        "loss": {
+          "n": 0,
+          "median": null,
+          "p90": null
+        },
+        "recovery": {
+          "n": 0,
+          "median": null,
+          "p90": null
+        },
+        "by24": 0,
+        "opposed": 0.0,
+        "hits": 0.897979
+      }
+    }
+  },
+  "stress": {
+    "first": 30000,
+    "last": 30299,
+    "noise": 0.2,
+    "strategies": {
+      "original": {
+        "n": 300,
+        "ready": 287,
+        "early": 13,
+        "ungrounded": 1,
+        "held": 250,
+        "false_steady": 17,
+        "false_mirror": 19,
+        "probe": {
+          "n": 300,
+          "median": 3.0,
+          "p90": 6
+        },
+        "loss": {
+          "n": 284,
+          "median": 12.0,
+          "p90": 28
+        },
+        "recovery": {
+          "n": 250,
+          "median": 10.0,
+          "p90": 17
+        },
+        "by24": 241,
+        "opposed": 0.214861,
+        "hits": 0.672083
+      },
+      "active": {
+        "n": 300,
+        "ready": 294,
+        "early": 5,
+        "ungrounded": 0,
+        "held": 265,
+        "false_steady": 16,
+        "false_mirror": 14,
+        "probe": {
+          "n": 300,
+          "median": 4.0,
+          "p90": 11
+        },
+        "loss": {
+          "n": 293,
+          "median": 15,
+          "p90": 28
+        },
+        "recovery": {
+          "n": 265,
+          "median": 9,
+          "p90": 19
+        },
+        "by24": 247,
+        "opposed": 0.194236,
+        "hits": 0.691597
+      },
+      "passive": {
+        "n": 300,
+        "ready": 293,
+        "early": 2,
+        "ungrounded": 0,
+        "held": 0,
+        "false_steady": 0,
+        "false_mirror": 0,
+        "probe": {
+          "n": 0,
+          "median": null,
+          "p90": null
+        },
+        "loss": {
+          "n": 0,
+          "median": null,
+          "p90": null
+        },
+        "recovery": {
+          "n": 0,
+          "median": null,
+          "p90": null
+        },
+        "by24": 0,
+        "opposed": 0.0,
+        "hits": 0.802361
+      }
+    }
+  }
+}

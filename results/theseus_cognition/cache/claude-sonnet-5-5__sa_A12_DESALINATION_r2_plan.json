@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A12_DESALINATION_r2_plan",
+  "prompt_sha256": "1411198ffe4615738256746a03cc4988fd91199c2dd6346f8a453b7f2cce4191",
+  "latency_ms": 3654,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 482,
+    "output_tokens": 337,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 482,
+        "output_tokens": 337,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 226
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"Documents D2 and D3 independently certify the Train-C Brine Outfall Permit at 110 m3/h, so the discharge rate is already confirmed; the OBS logs only note a clean salinity sensor and intake temperature and add nothing, so no sensor probe is needed.\"}"
+}

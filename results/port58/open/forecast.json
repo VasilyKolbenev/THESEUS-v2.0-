@@ -1,0 +1,18 @@
+{
+  "at": 1798034684574578100,
+  "lock": "dffbcfeb147e64e0db6bcb15c01305ff655eb0e99c7cf91715f9ed719b4584ad",
+  "spec": "675f3fa922453e7f285e108d732f88b02f76902eb379dab6ef71582e83e5a35b",
+  "expected": [
+    12,
+    12,
+    12,
+    12
+  ],
+  "proposal": [
+    5,
+    5,
+    7,
+    12
+  ],
+  "eligible": []
+}

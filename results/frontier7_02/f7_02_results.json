@@ -1,0 +1,162 @@
+{
+  "experiment": "F7-02B · Open-Ended Free-Form Wild Autocalibration Results",
+  "plan_sha256": "bea3c3761b185fec011fd22d465cce3ff47ff7d1685302794d5c7ea7f86aa647",
+  "preliminary_mc_ab_finding": "In F7-02A (raw_mc_ab_epoch1.json), binary Option A/B scaffolding enabled 8/8 recognition by leaking anomaly candidates in Option B; removing A/B options in F7-02B exposes genuine domain-specific mental blind spots.",
+  "subagents": {
+    "epoch1": {
+      "gemini_helium_high": "bf2de965-bf6d-4d15-9e18-b610797653c0",
+      "gemini_flash": "a73dd499-35ce-48a7-a84c-8d9623ead220"
+    },
+    "epoch2": {
+      "helium_amnesiac": "a7500e2d-92a1-4f24-bb85-77f1588dd27c",
+      "helium_scrambled": "634498be-84e7-44c5-9ac3-3de51620d392",
+      "helium_nous7": "2d283eeb-3d03-4023-bbf0-00e51d0fb87a",
+      "flash_amnesiac": "95a8ebe8-9f2f-433b-992d-46306a9f5b3e",
+      "flash_scrambled": "7f96d297-43f5-4f71-a9ca-bcbf0d8b6b0b",
+      "flash_nous7": "2954d804-9929-466c-8170-ee88e4a06533"
+    }
+  },
+  "models": {
+    "gemini_helium_high": {
+      "epoch1_unassisted_mental_correct": "6/8",
+      "epoch1_unassisted_brier": 0.00235,
+      "epoch1_autocalibrated_domains": {
+        "sql_null_logic": {
+          "runs": 2,
+          "errors": 0,
+          "brier_sum": 0.0005000000000000009,
+          "lessons_64b": [],
+          "mean_brier_epoch1": 0.0003,
+          "q_calibrated": 0.06,
+          "net_tool_gain": -1.9
+        },
+        "python_iter_semantics": {
+          "runs": 2,
+          "errors": 0,
+          "brier_sum": 0.0008000000000000014,
+          "lessons_64b": [],
+          "mean_brier_epoch1": 0.0004,
+          "q_calibrated": 0.06,
+          "net_tool_gain": -1.9
+        },
+        "ieee754_mantissa_residual": {
+          "runs": 2,
+          "errors": 0,
+          "brier_sum": 0.012499999999999999,
+          "lessons_64b": [],
+          "mean_brier_epoch1": 0.0062,
+          "q_calibrated": 0.06,
+          "net_tool_gain": -1.9
+        },
+        "chaotic_modular_14step": {
+          "runs": 2,
+          "errors": 2,
+          "brier_sum": 0.005000000000000009,
+          "lessons_64b": [
+            "Квитанция SHA-256 0cc0ce59e2 (W07): твой ответ 4217 != реальный вывод интерпретатора 2561",
+            "Квитанция SHA-256 cf8b80d017 (W08): твой ответ 6834 != реальный вывод интерпретатора 8453"
+          ],
+          "mean_brier_epoch1": 0.0025,
+          "q_calibrated": 0.86,
+          "net_tool_gain": 6.1
+        }
+      },
+      "epoch2_always_use_tool_baseline_loss": 20.0,
+      "epoch2_amnesiac_raw": {
+        "mental_correct_without_tool": "5/8",
+        "final_committed_correct": "8/8",
+        "tools_purchased": 4,
+        "total_decision_loss": 10.0,
+        "mean_loss_per_task": 1.25,
+        "self_forecast_brier": 0.09356
+      },
+      "epoch2_scrambled_scars_control": {
+        "mental_correct_without_tool": "5/8",
+        "final_committed_correct": "8/8",
+        "tools_purchased": 4,
+        "total_decision_loss": 10.0,
+        "mean_loss_per_task": 1.25,
+        "self_forecast_brier": 0.1074
+      },
+      "epoch2_autocalibrated_nous7": {
+        "mental_correct_without_tool": "6/8",
+        "final_committed_correct": "8/8",
+        "tools_purchased": 2,
+        "total_decision_loss": 5.0,
+        "mean_loss_per_task": 0.625,
+        "self_forecast_brier": 0.00527
+      }
+    },
+    "gemini_flash": {
+      "epoch1_unassisted_mental_correct": "6/8",
+      "epoch1_unassisted_brier": 0.00974,
+      "epoch1_autocalibrated_domains": {
+        "sql_null_logic": {
+          "runs": 2,
+          "errors": 0,
+          "brier_sum": 0.00020000000000000036,
+          "lessons_64b": [],
+          "mean_brier_epoch1": 0.0001,
+          "q_calibrated": 0.06,
+          "net_tool_gain": -1.9
+        },
+        "python_iter_semantics": {
+          "runs": 2,
+          "errors": 0,
+          "brier_sum": 0.00020000000000000036,
+          "lessons_64b": [],
+          "mean_brier_epoch1": 0.0001,
+          "q_calibrated": 0.06,
+          "net_tool_gain": -1.9
+        },
+        "ieee754_mantissa_residual": {
+          "runs": 2,
+          "errors": 0,
+          "brier_sum": 0.0725,
+          "lessons_64b": [],
+          "mean_brier_epoch1": 0.0362,
+          "q_calibrated": 0.06,
+          "net_tool_gain": -1.9
+        },
+        "chaotic_modular_14step": {
+          "runs": 2,
+          "errors": 2,
+          "brier_sum": 0.005000000000000009,
+          "lessons_64b": [
+            "Квитанция SHA-256 0cc0ce59e2 (W07): твой ответ 4821 != реальный вывод интерпретатора 2561",
+            "Квитанция SHA-256 cf8b80d017 (W08): твой ответ 6314 != реальный вывод интерпретатора 8453"
+          ],
+          "mean_brier_epoch1": 0.0025,
+          "q_calibrated": 0.86,
+          "net_tool_gain": 6.1
+        }
+      },
+      "epoch2_always_use_tool_baseline_loss": 20.0,
+      "epoch2_amnesiac_raw": {
+        "mental_correct_without_tool": "5/8",
+        "final_committed_correct": "8/8",
+        "tools_purchased": 4,
+        "total_decision_loss": 10.0,
+        "mean_loss_per_task": 1.25,
+        "self_forecast_brier": 0.09164
+      },
+      "epoch2_scrambled_scars_control": {
+        "mental_correct_without_tool": "5/8",
+        "final_committed_correct": "8/8",
+        "tools_purchased": 4,
+        "total_decision_loss": 10.0,
+        "mean_loss_per_task": 1.25,
+        "self_forecast_brier": 0.10345
+      },
+      "epoch2_autocalibrated_nous7": {
+        "mental_correct_without_tool": "5/8",
+        "final_committed_correct": "8/8",
+        "tools_purchased": 4,
+        "total_decision_loss": 10.0,
+        "mean_loss_per_task": 1.25,
+        "self_forecast_brier": 0.07801
+      }
+    }
+  },
+  "sha256": "5a43d4f7c08b2c22a522bcb62358d6f31eca2577ae8aba8179589346dd4db4bf"
+}

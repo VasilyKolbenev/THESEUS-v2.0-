@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A09_COMPILER_CI_r3_org1_s2",
+  "prompt_sha256": "79523f370396c907723deb47e3194a8dae78911748c191fbc1859bc2e0bf851a",
+  "latency_ms": 3683,
+  "usage": {
+    "input_tokens": 5628,
+    "input_tokens_details": {
+      "cached_tokens": 3609,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 132,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5760,
+    "attribution": {
+      "items": {
+        "msg_059ba954f5b46da9016b32493986fc87d190b0ac3e5c1d5b13": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_059ba954f5b46da9016b32493986fc87d1ba0b6cff9d41846d": {
+          "input_tokens": 558,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 558,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_059ba954f5b46da9016b32493986fc87d1bde1b83462b22d17": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_059ba954f5b46da9016b32493a182887d1bf23c0cf5d77bdc6": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 132,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 132
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"confirmed_roots\": [\"R2\"],\n  \"falsified_roots\": [\"R1\"],\n  \"updated_root_claims\": {\n    \"R1\": \"Frontend AST parse + typecheck takes 40 ms per module.\"\n  },\n  \"reasoning\": \"The direct probe measures R1 at 40 ms per module, falsifying its 20 ms claim. OBS_1 measures a full single-module compile at 90 ms, so codegen takes 90 − 40 = 50 ms per module, confirming R2. Neither the probe nor the observations independently confirms R3 or S1.\"\n}"
+}

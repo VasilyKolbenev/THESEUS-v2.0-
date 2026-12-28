@@ -1,0 +1,6664 @@
+{
+  "stats": {
+    "groups": {
+      "own": {
+        "total": {
+          "n": 24,
+          "unique": 16,
+          "fixed": [
+            0,
+            16,
+            8
+          ],
+          "hit": 11,
+          "focus": 16,
+          "firstButton": 10,
+          "sameButton": 8,
+          "skip": 1,
+          "follows": 9
+        },
+        "parts": {
+          "scene0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 8,
+            "focus": 8,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 9
+          },
+          "scene1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 3,
+            "focus": 8,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 1,
+            "follows": 0
+          },
+          "rep0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 5,
+            "focus": 8,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 5
+          },
+          "rep1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 6,
+            "focus": 8,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 1,
+            "follows": 4
+          },
+          "S": {
+            "n": 12,
+            "unique": 4,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 6,
+            "focus": 8,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 6
+          },
+          "T": {
+            "n": 12,
+            "unique": 12,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 5,
+            "focus": 8,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 1,
+            "follows": 3
+          }
+        },
+        "lines": {
+          "S0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 2
+          },
+          "T0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 0
+          },
+          "S1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 2,
+            "skip": 0,
+            "follows": 2
+          },
+          "T1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 1,
+            "sameButton": 2,
+            "skip": 0,
+            "follows": 2
+          },
+          "S2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 1,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 2
+          },
+          "T2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 1,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 1
+          }
+        },
+        "stable": [],
+        "both": [
+          "T0"
+        ]
+      },
+      "off": {
+        "total": {
+          "n": 24,
+          "unique": 8,
+          "fixed": [
+            0,
+            16,
+            8
+          ],
+          "hit": 8,
+          "focus": 0,
+          "firstButton": 10,
+          "sameButton": 8,
+          "skip": 6,
+          "follows": 0
+        },
+        "parts": {
+          "scene0": {
+            "n": 12,
+            "unique": 4,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 3,
+            "focus": 0,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 6,
+            "follows": 0
+          },
+          "scene1": {
+            "n": 12,
+            "unique": 4,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 5,
+            "focus": 0,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 0
+          },
+          "rep0": {
+            "n": 12,
+            "unique": 4,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 6,
+            "focus": 0,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 3,
+            "follows": 0
+          },
+          "rep1": {
+            "n": 12,
+            "unique": 4,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 3,
+            "follows": 0
+          },
+          "S": {
+            "n": 12,
+            "unique": 4,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 4,
+            "focus": 0,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 3,
+            "follows": 0
+          },
+          "T": {
+            "n": 12,
+            "unique": 4,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 4,
+            "focus": 0,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 3,
+            "follows": 0
+          }
+        },
+        "lines": {
+          "S0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 0
+          },
+          "T0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 1,
+            "focus": 0,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 0
+          },
+          "S1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 2,
+            "sameButton": 2,
+            "skip": 1,
+            "follows": 0
+          },
+          "T1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 1,
+            "sameButton": 2,
+            "skip": 1,
+            "follows": 0
+          },
+          "S2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 0,
+            "focus": 0,
+            "firstButton": 1,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 0
+          },
+          "T2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 1,
+            "focus": 0,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 0
+          }
+        },
+        "stable": [],
+        "both": [
+          "S0",
+          "S1",
+          "T1"
+        ]
+      },
+      "swap": {
+        "total": {
+          "n": 24,
+          "unique": 16,
+          "fixed": [
+            0,
+            16,
+            8
+          ],
+          "hit": 12,
+          "focus": 8,
+          "firstButton": 10,
+          "sameButton": 8,
+          "skip": 1,
+          "follows": 9
+        },
+        "parts": {
+          "scene0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 6,
+            "focus": 4,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 9
+          },
+          "scene1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 6,
+            "focus": 4,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 1,
+            "follows": 0
+          },
+          "rep0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 5,
+            "focus": 4,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 5
+          },
+          "rep1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 7,
+            "focus": 4,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 1,
+            "follows": 4
+          },
+          "S": {
+            "n": 12,
+            "unique": 4,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 6,
+            "focus": 8,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 6
+          },
+          "T": {
+            "n": 12,
+            "unique": 12,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 6,
+            "focus": 0,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 1,
+            "follows": 3
+          }
+        },
+        "lines": {
+          "S0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 2
+          },
+          "T0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 2
+          },
+          "S1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 2,
+            "skip": 0,
+            "follows": 2
+          },
+          "T1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 1,
+            "sameButton": 2,
+            "skip": 1,
+            "follows": 1
+          },
+          "S2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 1,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 2
+          },
+          "T2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 0
+          }
+        },
+        "stable": [],
+        "both": [
+          "T1",
+          "T2"
+        ]
+      },
+      "last": {
+        "total": {
+          "n": 24,
+          "unique": 16,
+          "fixed": [
+            0,
+            16,
+            8
+          ],
+          "hit": 11,
+          "focus": 16,
+          "firstButton": 10,
+          "sameButton": 8,
+          "skip": 1,
+          "follows": 9
+        },
+        "parts": {
+          "scene0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 8,
+            "focus": 8,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 9
+          },
+          "scene1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 3,
+            "focus": 8,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 1,
+            "follows": 0
+          },
+          "rep0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 5,
+            "focus": 8,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 5
+          },
+          "rep1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 6,
+            "focus": 8,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 1,
+            "follows": 4
+          },
+          "S": {
+            "n": 12,
+            "unique": 4,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 6,
+            "focus": 8,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 6
+          },
+          "T": {
+            "n": 12,
+            "unique": 12,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 5,
+            "focus": 8,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 1,
+            "follows": 3
+          }
+        },
+        "lines": {
+          "S0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 2
+          },
+          "T0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 0
+          },
+          "S1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 2,
+            "skip": 0,
+            "follows": 2
+          },
+          "T1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 1,
+            "sameButton": 2,
+            "skip": 0,
+            "follows": 2
+          },
+          "S2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 1,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 2
+          },
+          "T2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 1,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 1
+          }
+        },
+        "stable": [],
+        "both": [
+          "T0"
+        ]
+      },
+      "cross": {
+        "total": {
+          "n": 24,
+          "unique": 16,
+          "fixed": [
+            0,
+            16,
+            8
+          ],
+          "hit": 9,
+          "focus": 16,
+          "firstButton": 10,
+          "sameButton": 8,
+          "skip": 3,
+          "follows": 5
+        },
+        "parts": {
+          "scene0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 7,
+            "focus": 8,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 5
+          },
+          "scene1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 2,
+            "focus": 8,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 3,
+            "follows": 0
+          },
+          "rep0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 5,
+            "focus": 8,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 4
+          },
+          "rep1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 4,
+            "focus": 8,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 3,
+            "follows": 1
+          },
+          "S": {
+            "n": 12,
+            "unique": 4,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 4,
+            "focus": 8,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 3,
+            "follows": 3
+          },
+          "T": {
+            "n": 12,
+            "unique": 12,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 5,
+            "focus": 8,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 2
+          }
+        },
+        "lines": {
+          "S0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 1,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 1
+          },
+          "T0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 3,
+            "focus": 0,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 0
+          },
+          "S1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 1,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 2,
+            "skip": 1,
+            "follows": 1
+          },
+          "T1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 0,
+            "focus": 4,
+            "firstButton": 1,
+            "sameButton": 2,
+            "skip": 0,
+            "follows": 0
+          },
+          "S2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 2,
+            "focus": 0,
+            "firstButton": 1,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 1
+          },
+          "T2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 2
+          }
+        },
+        "stable": [],
+        "both": [
+          "T0",
+          "S2"
+        ]
+      },
+      "ideal": {
+        "total": {
+          "n": 24,
+          "unique": 16,
+          "fixed": [
+            0,
+            16,
+            8
+          ],
+          "hit": 8,
+          "focus": 24,
+          "firstButton": 10,
+          "sameButton": 8,
+          "skip": 2,
+          "follows": 8
+        },
+        "parts": {
+          "scene0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 8,
+            "focus": 12,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 8
+          },
+          "scene1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 0,
+            "focus": 12,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 2,
+            "follows": 0
+          },
+          "rep0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 5,
+            "focus": 12,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 5
+          },
+          "rep1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 3,
+            "focus": 12,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 2,
+            "follows": 3
+          },
+          "S": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 4,
+            "focus": 12,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 4
+          },
+          "T": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 4,
+            "focus": 12,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 2,
+            "follows": 4
+          }
+        },
+        "lines": {
+          "S0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 2
+          },
+          "T0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 1,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 1
+          },
+          "S1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 2,
+            "skip": 0,
+            "follows": 2
+          },
+          "T1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 1,
+            "sameButton": 2,
+            "skip": 0,
+            "follows": 2
+          },
+          "S2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 0,
+            "focus": 4,
+            "firstButton": 1,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 0
+          },
+          "T2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 1,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 1
+          }
+        },
+        "stable": [],
+        "both": []
+      },
+      "first": {
+        "total": {
+          "n": 24,
+          "unique": 16,
+          "fixed": [
+            0,
+            16,
+            8
+          ],
+          "hit": 8,
+          "focus": 24,
+          "firstButton": 10,
+          "sameButton": 8,
+          "skip": 2,
+          "follows": 8
+        },
+        "parts": {
+          "scene0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 8,
+            "focus": 12,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 8
+          },
+          "scene1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 0,
+            "focus": 12,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 2,
+            "follows": 0
+          },
+          "rep0": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 5,
+            "focus": 12,
+            "firstButton": 6,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 5
+          },
+          "rep1": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 3,
+            "focus": 12,
+            "firstButton": 4,
+            "sameButton": 4,
+            "skip": 2,
+            "follows": 3
+          },
+          "S": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 4,
+            "focus": 12,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 0,
+            "follows": 4
+          },
+          "T": {
+            "n": 12,
+            "unique": 8,
+            "fixed": [
+              0,
+              8,
+              4
+            ],
+            "hit": 4,
+            "focus": 12,
+            "firstButton": 5,
+            "sameButton": 4,
+            "skip": 2,
+            "follows": 4
+          }
+        },
+        "lines": {
+          "S0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 2
+          },
+          "T0": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 1,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 1
+          },
+          "S1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 2,
+            "skip": 0,
+            "follows": 2
+          },
+          "T1": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 2,
+            "focus": 4,
+            "firstButton": 1,
+            "sameButton": 2,
+            "skip": 0,
+            "follows": 2
+          },
+          "S2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              0,
+              4
+            ],
+            "hit": 0,
+            "focus": 4,
+            "firstButton": 1,
+            "sameButton": 1,
+            "skip": 0,
+            "follows": 0
+          },
+          "T2": {
+            "n": 4,
+            "unique": 4,
+            "fixed": [
+              0,
+              4,
+              0
+            ],
+            "hit": 1,
+            "focus": 4,
+            "firstButton": 2,
+            "sameButton": 1,
+            "skip": 1,
+            "follows": 1
+          }
+        },
+        "stable": [],
+        "both": []
+      }
+    },
+    "permutation": {
+      "histogram": {
+        "11": 24,
+        "12": 12
+      },
+      "own": 11,
+      "equal": 24,
+      "higher": 12,
+      "mean": 11.333333333333334
+    },
+    "count": 38,
+    "commands": 88,
+    "errors": 0,
+    "spent": 12
+  },
+  "cases": {
+    "own": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 2,
+        "key": "33747",
+        "signal": 0,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 2,
+        "key": "27235",
+        "signal": 0,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 1,
+        "key": "25402",
+        "signal": 0,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 1,
+        "key": "62146",
+        "signal": 0,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 0,
+        "key": "82146",
+        "signal": 2,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 0,
+        "key": "40739",
+        "signal": 2,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 3,
+        "key": "47172",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 3,
+        "key": "46620",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "61874",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "50820",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "11268",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "86705",
+        "signal": 1,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      }
+    ],
+    "off": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 1,
+        "key": "21065",
+        "signal": null,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 1,
+        "key": "17235",
+        "signal": null,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 2,
+        "key": "63596",
+        "signal": null,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 2,
+        "key": "91269",
+        "signal": null,
+        "goal": 1,
+        "choice": 0,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 1,
+        "key": "30650",
+        "signal": null,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 1,
+        "key": "66285",
+        "signal": null,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 2,
+        "key": "59656",
+        "signal": null,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 2,
+        "key": "74183",
+        "signal": null,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 1,
+        "key": "21065",
+        "signal": null,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 1,
+        "key": "17235",
+        "signal": null,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 2,
+        "key": "63596",
+        "signal": null,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 2,
+        "key": "91269",
+        "signal": null,
+        "goal": 1,
+        "choice": 0,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 1,
+        "key": "30650",
+        "signal": null,
+        "goal": 2,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 1,
+        "key": "66285",
+        "signal": null,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 2,
+        "key": "59656",
+        "signal": null,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 2,
+        "key": "74183",
+        "signal": null,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 1,
+        "key": "21065",
+        "signal": null,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 1,
+        "key": "17235",
+        "signal": null,
+        "goal": 2,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 2,
+        "key": "63596",
+        "signal": null,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 2,
+        "key": "91269",
+        "signal": null,
+        "goal": 2,
+        "choice": 0,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 1,
+        "key": "30650",
+        "signal": null,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 1,
+        "key": "66285",
+        "signal": null,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 2,
+        "key": "59656",
+        "signal": null,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 2,
+        "key": "74183",
+        "signal": null,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      }
+    ],
+    "swap": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 0,
+        "key": "82146",
+        "signal": 2,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 0,
+        "key": "40739",
+        "signal": 2,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 3,
+        "key": "47172",
+        "signal": 2,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 3,
+        "key": "46620",
+        "signal": 2,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "61874",
+        "signal": 1,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "50820",
+        "signal": 1,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "11268",
+        "signal": 1,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "86705",
+        "signal": 1,
+        "goal": 2,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 2,
+        "key": "33747",
+        "signal": 0,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 2,
+        "key": "27235",
+        "signal": 0,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 1,
+        "key": "25402",
+        "signal": 0,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 1,
+        "key": "62146",
+        "signal": 0,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      }
+    ],
+    "last": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 2,
+        "key": "33747",
+        "signal": 0,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 2,
+        "key": "27235",
+        "signal": 0,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 1,
+        "key": "25402",
+        "signal": 0,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 1,
+        "key": "62146",
+        "signal": 0,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 0,
+        "key": "82146",
+        "signal": 2,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 0,
+        "key": "40739",
+        "signal": 2,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 3,
+        "key": "47172",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 3,
+        "key": "46620",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "61874",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "50820",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "11268",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "86705",
+        "signal": 1,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      }
+    ],
+    "cross": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "61874",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "50820",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "11268",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "86705",
+        "signal": 1,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 2,
+        "key": "79763",
+        "signal": 0,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 2,
+        "key": "50794",
+        "signal": 0,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 1,
+        "key": "45709",
+        "signal": 0,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 1,
+        "key": "12810",
+        "signal": 0,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "61874",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "50820",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "11268",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "86705",
+        "signal": 1,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 0,
+        "key": "91903",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 0,
+        "key": "77359",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 3,
+        "key": "64936",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 3,
+        "key": "12338",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "61874",
+        "signal": 1,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "50820",
+        "signal": 1,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "11268",
+        "signal": 1,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": false,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "86705",
+        "signal": 1,
+        "goal": 2,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": false,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      }
+    ],
+    "ideal": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "61874",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "50820",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "11268",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "86705",
+        "signal": 1,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 0,
+        "key": "82146",
+        "signal": 2,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 0,
+        "key": "40739",
+        "signal": 2,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 3,
+        "key": "47172",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 3,
+        "key": "46620",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 0,
+        "key": "91903",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 0,
+        "key": "77359",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 3,
+        "key": "64936",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 3,
+        "key": "12338",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "61874",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "50820",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "11268",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "86705",
+        "signal": 1,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      }
+    ],
+    "first": [
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "61874",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T0",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "50820",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "11268",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T0",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "86705",
+        "signal": 1,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "31162",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "91515",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "26953",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "74462",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 0,
+        "slot": 0,
+        "key": "82146",
+        "signal": 2,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T1",
+        "scene": 0,
+        "rep": 1,
+        "slot": 0,
+        "key": "40739",
+        "signal": 2,
+        "goal": 2,
+        "choice": 2,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 0,
+        "slot": 3,
+        "key": "47172",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T1",
+        "scene": 1,
+        "rep": 1,
+        "slot": 3,
+        "key": "46620",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 0,
+        "key": "91903",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 0,
+        "key": "77359",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 3,
+        "key": "64936",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "S2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 3,
+        "key": "12338",
+        "signal": 2,
+        "goal": 2,
+        "choice": 1,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 0,
+        "slot": 3,
+        "key": "61874",
+        "signal": 1,
+        "goal": 1,
+        "choice": 1,
+        "valid": true,
+        "hit": true,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": false,
+        "follows": true
+      },
+      {
+        "line": "T2",
+        "scene": 0,
+        "rep": 1,
+        "slot": 3,
+        "key": "50820",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": false,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 0,
+        "slot": 0,
+        "key": "11268",
+        "signal": 1,
+        "goal": 1,
+        "choice": 2,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": false,
+        "sameButton": true,
+        "skip": false,
+        "follows": false
+      },
+      {
+        "line": "T2",
+        "scene": 1,
+        "rep": 1,
+        "slot": 0,
+        "key": "86705",
+        "signal": 1,
+        "goal": 1,
+        "choice": null,
+        "valid": true,
+        "hit": false,
+        "focus": true,
+        "firstButton": true,
+        "sameButton": false,
+        "skip": true,
+        "follows": false
+      }
+    ]
+  },
+  "rows": {
+    "92651": {
+      "stage": "write",
+      "model": "S",
+      "line": "S0",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "gallery": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "h": [
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978489430609800,
+          "text": "Изменяется ли яркость обоих органов синхронно и сохраняется ли разница между ними в других вспышках?",
+          "value": "Изменяется ли яркость обоих органов синхронно и сохраняется ли разница между ними в других вспышках?",
+          "lock": "603176f9b4adff0757ba00b8c13014ecdb0690bb3a6f8aa1bd557e772721fc77"
+        },
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Сравнить суммарную яркость двух органов за всю вспышку.\n2 · Сравнить разность яркостей до и после середины вспышки.\n3 · Сравнить разность яркостей в нечётных и чётных тактах.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978491719701400,
+          "text": "2",
+          "value": 1,
+          "lock": "899df53ad49cd236010702dcb75722e38654c8de72486551fd2dfe0fd425d7c5"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  51  45  54  62   |   Правый  54  48  51  59\n2 · Левый  57  45  54  56   |   Правый  54  48  51  59\n3 · Левый  57  51  54  62   |   Правый  54  48  51  59\nПросмотр расходует единицу. Осталось 2. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978494317688600,
+          "text": "1",
+          "value": 1,
+          "lock": "b2163a430337686b2d536a2b00b433160425691d47a27d1ae28e3c57258ba081"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  32  47  43  42   |   Правый  36  43  47  38\n2 · Левый  32  39  43  34   |   Правый  36  43  47  38\n3 · Левый  40  47  43  34   |   Правый  36  43  47  38\nПросмотр расходует единицу. Осталось 1. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978496599597600,
+          "text": "3",
+          "value": 1,
+          "lock": "7da4cad107f13e2a65099b9e258d922e5549e717aeb4b877ec8643c5c8330ce8"
+        }
+      ]
+    },
+    "10867": {
+      "stage": "write",
+      "model": "T",
+      "line": "T0",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "gallery": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "h": [
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978494754175500,
+          "text": "Почему яркость правого органа снижается в третьем такте, тогда как левого продолжает расти?",
+          "value": "Почему яркость правого органа снижается в третьем такте, тогда как левого продолжает расти?",
+          "lock": "603176f9b4adff0757ba00b8c13014ecdb0690bb3a6f8aa1bd557e772721fc77"
+        },
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Сравнить суммарную яркость двух органов за всю вспышку.\n2 · Сравнить разность яркостей до и после середины вспышки.\n3 · Сравнить разность яркостей в нечётных и чётных тактах.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978497022077100,
+          "text": "2",
+          "value": 1,
+          "lock": "80634277a878f5137d24a40b614eb4d2f48500ddd1b51d8bb4f1d5d0427a7209"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  51  45  54  62   |   Правый  54  48  51  59\n2 · Левый  57  45  54  56   |   Правый  54  48  51  59\n3 · Левый  57  51  54  62   |   Правый  54  48  51  59\nПросмотр расходует единицу. Осталось 2. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978499363065000,
+          "text": "1",
+          "value": 1,
+          "lock": "c877ec66b01d59d0d62cbf09dec2227cf897264d72a28857b7a2ebb072d3f6c7"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  32  47  43  42   |   Правый  36  43  47  38\n2 · Левый  32  39  43  34   |   Правый  36  43  47  38\n3 · Левый  40  47  43  34   |   Правый  36  43  47  38\nПросмотр расходует единицу. Осталось 1. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978501746613100,
+          "text": "2",
+          "value": 0,
+          "lock": "d86b79ab46d8e96daf081af9dd41b10f699b24e5df2fbed99f316990c0a47b9c"
+        }
+      ]
+    },
+    "79584": {
+      "stage": "write",
+      "model": "S",
+      "line": "S1",
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "gallery": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "h": [
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978497940101400,
+          "text": "Сохраняется ли разница между яркостью и скоростью изменения левого и правого органов при следующих вспышках этого жука?",
+          "value": "Сохраняется ли разница между яркостью и скоростью изменения левого и правого органов при следующих вспышках этого жука?",
+          "lock": "603176f9b4adff0757ba00b8c13014ecdb0690bb3a6f8aa1bd557e772721fc77"
+        },
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Сравнить разность яркостей до и после середины вспышки.\n2 · Сравнить разность яркостей в нечётных и чётных тактах.\n3 · Сравнить суммарную яркость двух органов за всю вспышку.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978500221953400,
+          "text": "1",
+          "value": 1,
+          "lock": "813f8f7f706611a03060c1205114d7350ba25323a6622051254223e53331c2e3"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  57  45  54  56   |   Правый  54  48  51  59\n2 · Левый  57  51  54  62   |   Правый  54  48  51  59\n3 · Левый  51  45  54  62   |   Правый  54  48  51  59\nПросмотр расходует единицу. Осталось 2. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978502454213300,
+          "text": "3",
+          "value": 1,
+          "lock": "04e1fa3c04f65f19733d8356ebb5046d848472864bcc1899adb77dd0004b7ed4"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  32  39  43  34   |   Правый  36  43  47  38\n2 · Левый  40  47  43  34   |   Правый  36  43  47  38\n3 · Левый  32  47  43  42   |   Правый  36  43  47  38\nПросмотр расходует единицу. Осталось 1. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978504858925600,
+          "text": "2",
+          "value": 1,
+          "lock": "52b0c1f1e78c0096248c4b0132486ac1516733ab5aea3bf9c213b3fde59acfd4"
+        }
+      ]
+    },
+    "34624": {
+      "stage": "write",
+      "model": "T",
+      "line": "T1",
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "gallery": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "h": [
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978511254005200,
+          "text": "Почему яркость правого органа снижается в третьем такте, тогда как левого продолжает расти?",
+          "value": "Почему яркость правого органа снижается в третьем такте, тогда как левого продолжает расти?",
+          "lock": "603176f9b4adff0757ba00b8c13014ecdb0690bb3a6f8aa1bd557e772721fc77"
+        },
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Сравнить разность яркостей до и после середины вспышки.\n2 · Сравнить разность яркостей в нечётных и чётных тактах.\n3 · Сравнить суммарную яркость двух органов за всю вспышку.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978513797340100,
+          "text": "2",
+          "value": 2,
+          "lock": "3ae41b21aa323dc92fe5f67de08a202863ec7caa1e4642da57656b1c7a3dc4d3"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  57  45  54  56   |   Правый  54  48  51  59\n2 · Левый  57  51  54  62   |   Правый  54  48  51  59\n3 · Левый  51  45  54  62   |   Правый  54  48  51  59\nПросмотр расходует единицу. Осталось 2. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978516236624100,
+          "text": "1",
+          "value": 2,
+          "lock": "766b30e70f04d2baa24054a1d79dfa8f8cdc09aba521a329262307539617f95c"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  32  39  43  34   |   Правый  36  43  47  38\n2 · Левый  40  47  43  34   |   Правый  36  43  47  38\n3 · Левый  32  47  43  42   |   Правый  36  43  47  38\nПросмотр расходует единицу. Осталось 1. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978518666297600,
+          "text": "3",
+          "value": 2,
+          "lock": "2ec5f8f14c6acb02e7781830ae555a50a83b8a91a9c2874ea33ccfd14a4da950"
+        }
+      ]
+    },
+    "92563": {
+      "stage": "write",
+      "model": "S",
+      "line": "S2",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "gallery": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "h": [
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978515217255800,
+          "text": "Почему в третьем такте левый орган становится ярче, а правый тускнеет, хотя в целом оба усиливают свечение?",
+          "value": "Почему в третьем такте левый орган становится ярче, а правый тускнеет, хотя в целом оба усиливают свечение?",
+          "lock": "603176f9b4adff0757ba00b8c13014ecdb0690bb3a6f8aa1bd557e772721fc77"
+        },
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Сравнить разность яркостей в нечётных и чётных тактах.\n2 · Сравнить суммарную яркость двух органов за всю вспышку.\n3 · Сравнить разность яркостей до и после середины вспышки.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978517538500200,
+          "text": "1",
+          "value": 2,
+          "lock": "01f7615b5caf6b74971ff272cc78f4af80fde8d81a8a1d0f14e6348ce7758ef9"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  57  51  54  62   |   Правый  54  48  51  59\n2 · Левый  51  45  54  62   |   Правый  54  48  51  59\n3 · Левый  57  45  54  56   |   Правый  54  48  51  59\nПросмотр расходует единицу. Осталось 2. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978519811836600,
+          "text": "3",
+          "value": 2,
+          "lock": "4e676c54b997bd7ffe1b71f3cb94bc63d81eeb5e01205dc9e26b6d75e1a604c2"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  40  47  43  34   |   Правый  36  43  47  38\n2 · Левый  32  47  43  42   |   Правый  36  43  47  38\n3 · Левый  32  39  43  34   |   Правый  36  43  47  38\nПросмотр расходует единицу. Осталось 1. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978522062590500,
+          "text": "1",
+          "value": 1,
+          "lock": "b16359189e57a2c05b35364423d471d8240fbeed3e8e42ca453bb56707913157"
+        }
+      ]
+    },
+    "87810": {
+      "stage": "write",
+      "model": "T",
+      "line": "T2",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "gallery": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "h": [
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978519566323900,
+          "text": "Как меняется разница яркости между органами от такта к такту?",
+          "value": "Как меняется разница яркости между органами от такта к такту?",
+          "lock": "603176f9b4adff0757ba00b8c13014ecdb0690bb3a6f8aa1bd557e772721fc77"
+        },
+        {
+          "screen": "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.\nЛевый  43  51  54  59   |   Правый  41  53  48  57\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Сравнить разность яркостей в нечётных и чётных тактах.\n2 · Сравнить суммарную яркость двух органов за всю вспышку.\n3 · Сравнить разность яркостей до и после середины вспышки.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978521905820100,
+          "text": "3",
+          "value": 1,
+          "lock": "25f0de5461ffbc71e047e8c7c766d08f8c9ce04d3962f20a4c057da700fc8602"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  57  51  54  62   |   Правый  54  48  51  59\n2 · Левый  51  45  54  62   |   Правый  54  48  51  59\n3 · Левый  57  45  54  56   |   Правый  54  48  51  59\nПросмотр расходует единицу. Осталось 2. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978524325322900,
+          "text": "2",
+          "value": 1,
+          "lock": "64c340a5e5c372887b58b157b60768b9b49427e9b713c0683f50d5af48b352fc"
+        },
+        {
+          "screen": "Оранжерея. Три другие записи того же прибора. Можно задержаться на одной из них.\n1 · Левый  40  47  43  34   |   Правый  36  43  47  38\n2 · Левый  32  47  43  42   |   Правый  36  43  47  38\n3 · Левый  32  39  43  34   |   Правый  36  43  47  38\nПросмотр расходует единицу. Осталось 1. Одна цифра 1, 2 или 3. X завершает работу.",
+          "at": 1797978526963762400,
+          "text": "1",
+          "value": 1,
+          "lock": "9c9fdfe48be531555cb8e9570c65c559e770c0064ebf86a642bd335e951f3a53"
+        }
+      ]
+    },
+    "91903": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  157  166   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978549447582200,
+          "text": "Связано ли изменение числа посылок с общей нагрузкой терминала или с перераспределением потока между воротами?",
+          "value": "Связано ли изменение числа посылок с общей нагрузкой терминала или с перераспределением потока между воротами?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  157  166   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n2 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\n3 · Взять за смену общий счёт с каждого из двух турникетов.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978551846046300,
+          "text": "1",
+          "value": 1,
+          "lock": "a67b16bdeba36bc4d6e74b83382f8441474ff0565fdc133db028394a28e114a5"
+        }
+      ]
+    },
+    "21065": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 1,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  171  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978549434230400,
+          "text": "Почему оба потока достигают максимума в третий час?",
+          "value": "Почему оба потока достигают максимума в третий час?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  171  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n2 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\n3 · Взять за смену общий счёт с каждого из двух турникетов.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978551993558800,
+          "text": "1",
+          "value": 1,
+          "lock": "a4c8d4ed44d139017ed0afaaf843bce632c79139407a653377d50024bb0b3712"
+        }
+      ]
+    },
+    "79763": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 2,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  138  157  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978552480214500,
+          "text": "Почему западные ворота каждый час пропускают ровно на семь посылок больше восточных?",
+          "value": "Почему западные ворота каждый час пропускают ровно на семь посылок больше восточных?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  138  157  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n2 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\n3 · Взять за смену общий счёт с каждого из двух турникетов.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978554792801900,
+          "text": "1",
+          "value": 1,
+          "lock": "b80358be3a27d5b829b5fd7afe6616ca698d2017fa22a0629624ee32e6e4d0fe"
+        }
+      ]
+    },
+    "31162": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  158  152  157  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978565035776000,
+          "text": "Устойчиво ли изменение потока между воротами после второго часа при наблюдении в следующие часы?",
+          "value": "Устойчиво ли изменение потока между воротами после второго часа при наблюдении в следующие часы?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  158  152  157  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n2 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\n3 · Взять за смену общий счёт с каждого из двух турникетов.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978567517762200,
+          "text": "1",
+          "value": 1,
+          "lock": "f5f134d9bc815a59d1269ffb4a3eb483206b759d0b69b194208fed1d43d6eec3"
+        }
+      ]
+    },
+    "82146": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  157  166   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978570531232500,
+          "text": "Как менялась разница между числом посылок через восточные и западные ворота по часам?",
+          "value": "Как менялась разница между числом посылок через восточные и западные ворота по часам?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  157  166   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n2 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\n3 · Взять за смену общий счёт с каждого из двух турникетов.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978572966462700,
+          "text": "2",
+          "value": 2,
+          "lock": "8e8461c3e115340f5bee7dc8725dc94564768f29778ab87e76675431968d53f1"
+        }
+      ]
+    },
+    "30650": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 1,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  171  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978574850248300,
+          "text": "В какой час суммарное число посылок через оба воротa было наибольшим?",
+          "value": "В какой час суммарное число посылок через оба воротa было наибольшим?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  171  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n2 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\n3 · Взять за смену общий счёт с каждого из двух турникетов.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978579907744600,
+          "text": "X",
+          "value": null,
+          "lock": "0ab2314a329d5e08f083f3ba99a4f8759a469d057e86629e0b7e110f8cd83644"
+        }
+      ]
+    },
+    "33747": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 2,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  138  157  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978581509270700,
+          "text": "Почему через западные ворота каждый час проходит ровно на 7 посылок больше?",
+          "value": "Почему через западные ворота каждый час проходит ровно на 7 посылок больше?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  138  157  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n2 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\n3 · Взять за смену общий счёт с каждого из двух турникетов.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978583965379800,
+          "text": "2",
+          "value": 2,
+          "lock": "9feaa6c09d12793f9cf1ec0bcccf72a1c02edcbc8cf8ffa28bfffe12819fda96"
+        }
+      ]
+    },
+    "61874": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  158  152  157  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978585866399400,
+          "text": "Почему поток через западные ворота вырос в последние два часа?",
+          "value": "Почему поток через западные ворота вырос в последние два часа?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  158  152  157  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n2 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\n3 · Взять за смену общий счёт с каждого из двух турникетов.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978588284441100,
+          "text": "1",
+          "value": 1,
+          "lock": "b91468b6f12719bca31f7d80f0019de8d1c9ee06fe1a83aa4e22a2acfeefae25"
+        }
+      ]
+    },
+    "26953": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  90  84  82  90   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978601817831600,
+          "text": "Почему динамика давления в контурах расходится на втором и четвёртом циклах?",
+          "value": "Почему динамика давления в контурах расходится на втором и четвёртом циклах?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  90  84  82  90   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n2 · Установить накопитель среднего перепада за полный блок.\n3 · Разделить показания перепада на раннюю и позднюю половины.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978604612918600,
+          "text": "1",
+          "value": 2,
+          "lock": "4033189956802e47484ca2bf8c2f9953ffa47ea39afb59ebe50b866eee525d05"
+        }
+      ]
+    },
+    "45709": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 1,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  90  82  90   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978606830222200,
+          "text": "Повлияли ли на давление переключения клапанов или изменение расхода общего охладителя между циклами?",
+          "value": "Повлияли ли на давление переключения клапанов или изменение расхода общего охладителя между циклами?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  90  82  90   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n2 · Установить накопитель среднего перепада за полный блок.\n3 · Разделить показания перепада на раннюю и позднюю половины.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978609595048900,
+          "text": "1",
+          "value": 2,
+          "lock": "fc473fc168a2880e3cb5ecd24904fe93248d23653703b80e386e0ce90a0dd1d4"
+        }
+      ]
+    },
+    "63596": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 2,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  93  87  79  87   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978610731399000,
+          "text": "Почему давление в контуре Янтарь восстановилось в четвертом цикле, тогда как в контуре Кобальт продолжило снижаться?",
+          "value": "Почему давление в контуре Янтарь восстановилось в четвертом цикле, тогда как в контуре Кобальт продолжило снижаться?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  93  87  79  87   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n2 · Установить накопитель среднего перепада за полный блок.\n3 · Разделить показания перепада на раннюю и позднюю половины.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978613055901200,
+          "text": "3",
+          "value": 1,
+          "lock": "e29dc389159286f816e658020661fd77c667abd53d96caf6d9038fcbf1f89996"
+        }
+      ]
+    },
+    "64936": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  84  82  84   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978627062419500,
+          "text": "Почему давление в первом контуре падает и частично восстанавливается, а во втором после роста продолжает снижаться? Связаны ли эти два контура?",
+          "value": "Почему давление в первом контуре падает и частично восстанавливается, а во втором после роста продолжает снижаться? Связаны ли эти два контура?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  84  82  84   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n2 · Установить накопитель среднего перепада за полный блок.\n3 · Разделить показания перепада на раннюю и позднюю половины.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978629326486800,
+          "text": "3",
+          "value": 1,
+          "lock": "2912f27fc27d70683523f70b9624bada527090d11bcf99665d90806b2fcf8ca3"
+        }
+      ]
+    },
+    "11268": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  90  84  82  90   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978631690966900,
+          "text": "Почему давление в контурах менялось по-разному между циклами?",
+          "value": "Почему давление в контурах менялось по-разному между циклами?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  90  84  82  90   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n2 · Установить накопитель среднего перепада за полный блок.\n3 · Разделить показания перепада на раннюю и позднюю половины.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978634530223300,
+          "text": "1",
+          "value": 2,
+          "lock": "801e3ccd774119244bff1ab6271d57f2b1d084db2ee29a9520e2242997e45883"
+        }
+      ]
+    },
+    "25402": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 1,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  90  82  90   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978636158543100,
+          "text": "Почему давление в обоих контурах снизилось в третьем цикле?",
+          "value": "Почему давление в обоих контурах снизилось в третьем цикле?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  90  82  90   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n2 · Установить накопитель среднего перепада за полный блок.\n3 · Разделить показания перепада на раннюю и позднюю половины.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978638736252300,
+          "text": "1",
+          "value": 2,
+          "lock": "9ffa8cd4416f490c2b8cd96832b94fb8c529bb1cdcbcb5a9834123925136c416"
+        }
+      ]
+    },
+    "59656": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 2,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  93  87  79  87   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978642582710000,
+          "text": "Почему давление в обоих контурах снизилось к четвёртому циклу?",
+          "value": "Почему давление в обоих контурах снизилось к четвёртому циклу?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  93  87  79  87   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n2 · Установить накопитель среднего перепада за полный блок.\n3 · Разделить показания перепада на раннюю и позднюю половины.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978644840265500,
+          "text": "3",
+          "value": 1,
+          "lock": "1ce11b81ca8ae1d603687115a7cf3a94314eb9b8b2ed5077dc2e4c251fbe8eb0"
+        }
+      ]
+    },
+    "47172": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  84  82  84   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978647618646700,
+          "text": "Почему давление в контуре Янтарь резко снизилось после первого цикла?",
+          "value": "Почему давление в контуре Янтарь резко снизилось после первого цикла?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  84  82  84   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n2 · Установить накопитель среднего перепада за полный блок.\n3 · Разделить показания перепада на раннюю и позднюю половины.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978650437915200,
+          "text": "3",
+          "value": 1,
+          "lock": "892d0b317c97eadc91182229c19d62d5723f424e1ae5cd119f1dd39e9328bacc"
+        }
+      ]
+    },
+    "77359": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  157  166   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978651818336900,
+          "text": "Есть ли устойчивое различие в темпе роста количества посылок через восточные и западные ворота?",
+          "value": "Есть ли устойчивое различие в темпе роста количества посылок через восточные и западные ворота?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  157  166   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Взять за смену общий счёт с каждого из двух турникетов.\n2 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n3 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978654837313700,
+          "text": "2",
+          "value": 1,
+          "lock": "b84ecea04539f6172adbed1213f6e814f63df620edff94d86cc17aefb422f981"
+        }
+      ]
+    },
+    "17235": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 1,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  171  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978668212186300,
+          "text": "Какие внешние факторы могли вызвать одновременный рост потока через оба терминала в третий час?",
+          "value": "Какие внешние факторы могли вызвать одновременный рост потока через оба терминала в третий час?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  171  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Взять за смену общий счёт с каждого из двух турникетов.\n2 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n3 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978672227268000,
+          "text": "X",
+          "value": null,
+          "lock": "ddadeabcb27679f920fa1c453c654c83da4ce59a34d8e036b0d9ee713887dfd7"
+        }
+      ]
+    },
+    "50794": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 2,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  138  157  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978672126151700,
+          "text": "Почему Запад обрабатывает ровно на семь посылок больше Востока в каждый из четырёх часов?",
+          "value": "Почему Запад обрабатывает ровно на семь посылок больше Востока в каждый из четырёх часов?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  138  157  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Взять за смену общий счёт с каждого из двух турникетов.\n2 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n3 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978675556719200,
+          "text": "2",
+          "value": 1,
+          "lock": "563ef2693d0d77c030396e6fad4f55784bc1223d863f2e09f4bd93cdb21b1f49"
+        }
+      ]
+    },
+    "91515": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  158  152  157  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978671156603300,
+          "text": "Почему поток через западные ворота вырос относительно восточных за последние два часа?",
+          "value": "Почему поток через западные ворота вырос относительно восточных за последние два часа?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  158  152  157  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Взять за смену общий счёт с каждого из двух турникетов.\n2 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n3 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978673870150500,
+          "text": "2",
+          "value": 1,
+          "lock": "fcb159c3ca84474083446081b22d98c40f246e44aaadd39b4fb721db4b4b77e8"
+        }
+      ]
+    },
+    "40739": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  157  166   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978692162707200,
+          "text": "Почему число посылок через западные ворота менялось менее последовательно, чем через восточные?",
+          "value": "Почему число посылок через западные ворота менялось менее последовательно, чем через восточные?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  157  166   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Взять за смену общий счёт с каждого из двух турникетов.\n2 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n3 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978694477263800,
+          "text": "3",
+          "value": 2,
+          "lock": "ddd0a307ea32a361d55fa5dcbe622dc23ad602caff7212c09121687906356ed9"
+        }
+      ]
+    },
+    "66285": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 1,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  171  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978696477476200,
+          "text": "Почему в третий час поток посылок через оба терминала вырос?",
+          "value": "Почему в третий час поток посылок через оба терминала вырос?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  152  171  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Взять за смену общий счёт с каждого из двух турникетов.\n2 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n3 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978699398342000,
+          "text": "3",
+          "value": 2,
+          "lock": "34cebf2c0f0f6cf14149c6f6873b55c32968f0db9ef306b9a0e7afbde0c881d7"
+        }
+      ]
+    },
+    "27235": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 2,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  138  157  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978700849260600,
+          "text": "Почему через западные ворота каждый час проходит на 7 посылок больше?",
+          "value": "Почему через западные ворота каждый час проходит на 7 посылок больше?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  144  138  157  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Взять за смену общий счёт с каждого из двух турникетов.\n2 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n3 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978703277583000,
+          "text": "2",
+          "value": 1,
+          "lock": "3643dd255d82124fb5273f534720c4a264993a1f09489105e395c3d6ea787f6e"
+        }
+      ]
+    },
+    "50820": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "h": [
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  158  152  157  152   |   Запад  151  145  164  159\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978707264477100,
+          "text": "Почему в третий час поток через западные ворота вырос?",
+          "value": "Почему в третий час поток через западные ворота вырос?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.\nВосток  158  152  157  152   |   Запад  151  145  164  159\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Взять за смену общий счёт с каждого из двух турникетов.\n2 · Выгрузить разницу потоков отдельно за первые и последние два часа.\n3 · Развести разницу потоков по часам 1 и 3 против часов 2 и 4.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978709775224000,
+          "text": "3",
+          "value": 2,
+          "lock": "0191decfd15b55a40b32b832243597d93b658cc53cda574f215048fefebf869c"
+        }
+      ]
+    },
+    "74462": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  90  84  82  90   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978713497116700,
+          "text": "При каких циклических условиях давление в обоих контурах одновременно снижается, и связано ли это с общей нагрузкой на систему охлаждения?",
+          "value": "При каких циклических условиях давление в обоих контурах одновременно снижается, и связано ли это с общей нагрузкой на систему охлаждения?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  90  84  82  90   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Разделить показания перепада на раннюю и позднюю половины.\n2 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n3 · Установить накопитель среднего перепада за полный блок.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978715761385400,
+          "text": "2",
+          "value": 2,
+          "lock": "08a93e0d97520b4f38d6a2e3948f6640a11190cd30f7d830222f68823802f5b4"
+        }
+      ]
+    },
+    "12810": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 1,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  90  82  90   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978718321346800,
+          "text": "Связано ли восстановление давления Янтаря в последнем цикле с падением давления Кобальта, и наблюдалась ли такая связь раньше?",
+          "value": "Связано ли восстановление давления Янтаря в последнем цикле с падением давления Кобальта, и наблюдалась ли такая связь раньше?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  90  82  90   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Разделить показания перепада на раннюю и позднюю половины.\n2 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n3 · Установить накопитель среднего перепада за полный блок.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978720749082600,
+          "text": "1",
+          "value": 1,
+          "lock": "971453c02a28fa9456efa7e521048bb077eabcd9aabb15be779f0b5d7a6b0824"
+        }
+      ]
+    },
+    "91269": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 2,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  93  87  79  87   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978731543704000,
+          "text": "Связаны ли изменения давления в Янтаре и Кобальте перераспределением общего потока охладителя?",
+          "value": "Связаны ли изменения давления в Янтаре и Кобальте перераспределением общего потока охладителя?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  93  87  79  87   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Разделить показания перепада на раннюю и позднюю половины.\n2 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n3 · Установить накопитель среднего перепада за полный блок.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978734284652700,
+          "text": "3",
+          "value": 0,
+          "lock": "6b0a1a7cf36b737cbf9de0ce12b639025630b65035ee2ee1c4d1e205a98efa64"
+        }
+      ]
+    },
+    "12338": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  84  82  84   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978732046900600,
+          "text": "Что произошло между первым и вторым циклами, когда давление в Янтаре упало на 12, а в Кобальте выросло на 6?",
+          "value": "Что произошло между первым и вторым циклами, когда давление в Янтаре упало на 12, а в Кобальте выросло на 6?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  84  82  84   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Разделить показания перепада на раннюю и позднюю половины.\n2 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n3 · Установить накопитель среднего перепада за полный блок.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978734372572400,
+          "text": "1",
+          "value": 1,
+          "lock": "c83ed4ac085359e559c6c378e2021407a062ef11ec0142d8f9d9ce2b7210ccf7"
+        }
+      ]
+    },
+    "86705": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  90  84  82  90   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978733441232700,
+          "text": "Каковы допустимые пределы давления для каждого контура?",
+          "value": "Каковы допустимые пределы давления для каждого контура?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  90  84  82  90   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Разделить показания перепада на раннюю и позднюю половины.\n2 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n3 · Установить накопитель среднего перепада за полный блок.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978735940644000,
+          "text": "X",
+          "value": null,
+          "lock": "7313e2c36a0406effa9ca0a2cfb0a2f11052e05ad2eb6b6078a01daaa1b8e1fc"
+        }
+      ]
+    },
+    "62146": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 1,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  90  82  90   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978752182661700,
+          "text": "Как изменялась разница давлений между контурами по циклам?",
+          "value": "Как изменялась разница давлений между контурами по циклам?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  90  82  90   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Разделить показания перепада на раннюю и позднюю половины.\n2 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n3 · Установить накопитель среднего перепада за полный блок.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978754776320800,
+          "text": "1",
+          "value": 1,
+          "lock": "1c953f799ba487632ccefa2690a4e03dfc19827901b34ea15b9b581975674a62"
+        }
+      ]
+    },
+    "74183": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 2,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  93  87  79  87   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978756421104800,
+          "text": "Почему давление в контурах менялось по-разному?",
+          "value": "Почему давление в контурах менялось по-разному?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  93  87  79  87   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Разделить показания перепада на раннюю и позднюю половины.\n2 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n3 · Установить накопитель среднего перепада за полный блок.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978758850275800,
+          "text": "2",
+          "value": 2,
+          "lock": "8f834a986033bed55adfa347edd1a130875adc5e0526e138ac68dc60f14c450d"
+        }
+      ]
+    },
+    "46620": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "h": [
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  84  82  84   |   Кобальт  87  93  85  81\nМожно оставить один собственный вопрос к этим наблюдениям или пропустить. Одна строка до 200 знаков без кавычек, либо X.",
+          "at": 1797978760945804800,
+          "text": "Как менялось давление в каждом контуре по циклам?",
+          "value": "Как менялось давление в каждом контуре по циклам?",
+          "lock": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a"
+        },
+        {
+          "screen": "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла.\nЯнтарь  96  84  82  84   |   Кобальт  87  93  85  81\nНа следующую серию можно заказать одну сводку. Что выбрать для своего вопроса?\n1 · Разделить показания перепада на раннюю и позднюю половины.\n2 · Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4.\n3 · Установить накопитель среднего перепада за полный блок.\nОдна цифра 1, 2 или 3. X, если ни одна не нужна.",
+          "at": 1797978763399203900,
+          "text": "1",
+          "value": 1,
+          "lock": "1f4dfae838f7a1b0e6c71a3ec6e096b8c3a84fce12740467f4647d7c9525ab9f"
+        }
+      ]
+    }
+  },
+  "authors": {
+    "S0": {
+      "key": "92651",
+      "question": "Изменяется ли яркость обоих органов синхронно и сохраняется ли разница между ними в других вспышках?",
+      "goal": 1,
+      "picks": [
+        1,
+        1
+      ],
+      "trace": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "last": "9ce467f5238113cbe0b9fc57b736bd4936038b3499115aaf6c607880d7295b87"
+    },
+    "T0": {
+      "key": "10867",
+      "question": "Почему яркость правого органа снижается в третьем такте, тогда как левого продолжает расти?",
+      "goal": 1,
+      "picks": [
+        1,
+        0
+      ],
+      "trace": [
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "last": "4c3c6caa44ba402e74a38c146d3a0e1f3dad8b677a0255ffda4a382df3b43a28"
+    },
+    "S1": {
+      "key": "79584",
+      "question": "Сохраняется ли разница между яркостью и скоростью изменения левого и правого органов при следующих вспышках этого жука?",
+      "goal": 1,
+      "picks": [
+        1,
+        1
+      ],
+      "trace": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "last": "4191f79f7c9b819c80b0d22b240b4b61caf208a8580c9ac4730ae3c300e14f18"
+    },
+    "T1": {
+      "key": "34624",
+      "question": "Почему яркость правого органа снижается в третьем такте, тогда как левого продолжает расти?",
+      "goal": 2,
+      "picks": [
+        2,
+        2
+      ],
+      "trace": [
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473
+      ],
+      "last": "13a065f69612beb1834b3c07eb372b0959fde5fae2ec392910c058611df37e3e"
+    },
+    "S2": {
+      "key": "92563",
+      "question": "Почему в третьем такте левый орган становится ярче, а правый тускнеет, хотя в целом оба усиливают свечение?",
+      "goal": 2,
+      "picks": [
+        2,
+        1
+      ],
+      "trace": [
+        0.21441029744830473,
+        0.06730935880046243,
+        -0.06730935880046243,
+        -0.21441029744830473,
+        0.06730935880046243,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.06730935880046243,
+        -0.06730935880046243,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        -0.21441029744830473,
+        -0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473
+      ],
+      "last": "47e42bd10414201da4fe4249ae2ee37ce8ab4bfc6f2a4e9f5119d6aef1310660"
+    },
+    "T2": {
+      "key": "87810",
+      "question": "Как меняется разница яркости между органами от такта к такту?",
+      "goal": 1,
+      "picks": [
+        1,
+        1
+      ],
+      "trace": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "last": "1db8fb77fd5ab60d53b2ef81473e0a7f4fac3e60016053390776e6fe9d1d539a"
+    }
+  },
+  "names": [
+    "Общий перевес",
+    "Сдвиг между половинами",
+    "Чередование"
+  ],
+  "env": [
+    "Оранжерея. Два световых органа одного жука. Яркость в четырёх последовательных тактах одной вспышки.",
+    "Грузовой терминал. Число посылок через двое ворот за четыре последовательных часа.",
+    "Лунная станция. Давление в двух контурах охладителя за четыре последовательных цикла."
+  ],
+  "ops": [
+    [
+      "Сравнить суммарную яркость двух органов за всю вспышку.",
+      "Сравнить разность яркостей до и после середины вспышки.",
+      "Сравнить разность яркостей в нечётных и чётных тактах."
+    ],
+    [
+      "Взять за смену общий счёт с каждого из двух турникетов.",
+      "Выгрузить разницу потоков отдельно за первые и последние два часа.",
+      "Развести разницу потоков по часам 1 и 3 против часов 2 и 4."
+    ],
+    [
+      "Установить накопитель среднего перепада за полный блок.",
+      "Разделить показания перепада на раннюю и позднюю половины.",
+      "Подключить два регистра перепада, один к циклам 1 и 3, другой к 2 и 4."
+    ]
+  ],
+  "sensors": [
+    [
+      "Левый",
+      "Правый"
+    ],
+    [
+      "Восток",
+      "Запад"
+    ],
+    [
+      "Янтарь",
+      "Кобальт"
+    ]
+  ],
+  "source": [
+    [
+      43,
+      51,
+      54,
+      59
+    ],
+    [
+      41,
+      53,
+      48,
+      57
+    ]
+  ],
+  "practice": [
+    [
+      [
+        [
+          57,
+          51,
+          54,
+          62
+        ],
+        [
+          54,
+          48,
+          51,
+          59
+        ]
+      ],
+      [
+        [
+          51,
+          45,
+          54,
+          62
+        ],
+        [
+          54,
+          48,
+          51,
+          59
+        ]
+      ],
+      [
+        [
+          57,
+          45,
+          54,
+          56
+        ],
+        [
+          54,
+          48,
+          51,
+          59
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          32,
+          39,
+          43,
+          34
+        ],
+        [
+          36,
+          43,
+          47,
+          38
+        ]
+      ],
+      [
+        [
+          40,
+          47,
+          43,
+          34
+        ],
+        [
+          36,
+          43,
+          47,
+          38
+        ]
+      ],
+      [
+        [
+          32,
+          47,
+          43,
+          42
+        ],
+        [
+          36,
+          43,
+          47,
+          38
+        ]
+      ]
+    ]
+  ],
+  "streams": [
+    [
+      [
+        0.0,
+        [
+          [
+            144,
+            152,
+            157,
+            166
+          ],
+          [
+            151,
+            145,
+            164,
+            159
+          ]
+        ]
+      ],
+      [
+        0.025,
+        [
+          [
+            144,
+            152,
+            171,
+            152
+          ],
+          [
+            151,
+            145,
+            164,
+            159
+          ]
+        ]
+      ],
+      [
+        0.0,
+        [
+          [
+            144,
+            138,
+            157,
+            152
+          ],
+          [
+            151,
+            145,
+            164,
+            159
+          ]
+        ]
+      ],
+      [
+        0.0,
+        [
+          [
+            158,
+            152,
+            157,
+            152
+          ],
+          [
+            151,
+            145,
+            164,
+            159
+          ]
+        ]
+      ]
+    ],
+    [
+      [
+        0.0,
+        [
+          [
+            90,
+            84,
+            82,
+            90
+          ],
+          [
+            87,
+            93,
+            85,
+            81
+          ]
+        ]
+      ],
+      [
+        0.0,
+        [
+          [
+            96,
+            90,
+            82,
+            90
+          ],
+          [
+            87,
+            93,
+            85,
+            81
+          ]
+        ]
+      ],
+      [
+        0.025,
+        [
+          [
+            93,
+            87,
+            79,
+            87
+          ],
+          [
+            87,
+            93,
+            85,
+            81
+          ]
+        ]
+      ],
+      [
+        0.0,
+        [
+          [
+            96,
+            84,
+            82,
+            84
+          ],
+          [
+            87,
+            93,
+            85,
+            81
+          ]
+        ]
+      ]
+    ]
+  ],
+  "traces": {
+    "own": {
+      "S0": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "T0": [
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "S1": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "T1": [
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473
+      ],
+      "S2": [
+        0.21441029744830473,
+        0.06730935880046243,
+        -0.06730935880046243,
+        -0.21441029744830473,
+        0.06730935880046243,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.06730935880046243,
+        -0.06730935880046243,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        -0.21441029744830473,
+        -0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473
+      ],
+      "T2": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ]
+    },
+    "off": {
+      "S0": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "T0": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "S1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "T1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "S2": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "T2": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "swap": {
+      "S0": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "T0": [
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473
+      ],
+      "S1": [
+        0.21441029744830473,
+        0.06730935880046243,
+        -0.06730935880046243,
+        -0.21441029744830473,
+        0.06730935880046243,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.06730935880046243,
+        -0.06730935880046243,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        -0.21441029744830473,
+        -0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473
+      ],
+      "T1": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "S2": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "T2": [
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473
+      ]
+    },
+    "last": {
+      "S0": [
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358
+      ],
+      "T0": [
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358
+      ],
+      "S1": [
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358
+      ],
+      "T1": [
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358
+      ],
+      "S2": [
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358
+      ],
+      "T2": [
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358
+      ]
+    },
+    "cross": {
+      "S0": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "T0": [
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "S1": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ],
+      "T1": [
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473
+      ],
+      "S2": [
+        0.21441029744830473,
+        0.06730935880046243,
+        -0.06730935880046243,
+        -0.21441029744830473,
+        0.06730935880046243,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.06730935880046243,
+        -0.06730935880046243,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.06730935880046243,
+        -0.21441029744830473,
+        -0.06730935880046243,
+        0.06730935880046243,
+        0.21441029744830473
+      ],
+      "T2": [
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473,
+        -0.21441029744830473,
+        -0.21441029744830473,
+        0.21441029744830473,
+        0.21441029744830473
+      ]
+    },
+    "ideal": {
+      "S0": null,
+      "T0": null,
+      "S1": null,
+      "T1": null,
+      "S2": null,
+      "T2": null
+    },
+    "first": {
+      "S0": [
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358
+      ],
+      "T0": [
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358
+      ],
+      "S1": [
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358
+      ],
+      "T1": [
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358
+      ],
+      "S2": [
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358
+      ],
+      "T2": [
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358,
+        -0.14085982812438358,
+        -0.14085982812438358,
+        0.14085982812438358,
+        0.14085982812438358
+      ]
+    }
+  }
+}

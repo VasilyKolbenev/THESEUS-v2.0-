@@ -1,0 +1,334 @@
+{
+  "14796": {
+    "possible": [
+      "S"
+    ],
+    "cost": 1,
+    "actions": [
+      "F"
+    ],
+    "answers": [
+      "0011",
+      "1001",
+      "0011"
+    ]
+  },
+  "41645": {
+    "possible": [
+      "W"
+    ],
+    "cost": 2,
+    "actions": [
+      "F",
+      "P"
+    ],
+    "answers": [
+      "0011",
+      "0110",
+      "0011"
+    ]
+  },
+  "77188": {
+    "possible": [
+      "N"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "1100",
+      "1100",
+      "0110"
+    ]
+  },
+  "82466": {
+    "possible": [
+      "S"
+    ],
+    "cost": 1,
+    "actions": [
+      "F"
+    ],
+    "answers": [
+      "0011",
+      "0101",
+      "0011"
+    ]
+  },
+  "43210": {
+    "possible": [
+      "M"
+    ],
+    "cost": 2,
+    "actions": [
+      "F",
+      "P"
+    ],
+    "answers": [
+      "1001",
+      "1001",
+      "0101"
+    ]
+  },
+  "97533": {
+    "possible": [
+      "M"
+    ],
+    "cost": 2,
+    "actions": [
+      "F",
+      "P"
+    ],
+    "answers": [
+      "0011",
+      "0110",
+      "1100"
+    ]
+  },
+  "14141": {
+    "possible": [
+      "M",
+      "S",
+      "W"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "0011",
+      null,
+      null
+    ]
+  },
+  "15182": {
+    "possible": [
+      "N"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "1100",
+      "1001",
+      "0011"
+    ]
+  },
+  "98509": {
+    "possible": [
+      "S"
+    ],
+    "cost": 1,
+    "actions": [
+      "F"
+    ],
+    "answers": [
+      "1001",
+      "0110",
+      "1010"
+    ]
+  },
+  "37880": {
+    "possible": [
+      "N"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "0110",
+      "0110",
+      "1010"
+    ]
+  },
+  "49917": {
+    "possible": [
+      "M"
+    ],
+    "cost": 2,
+    "actions": [
+      "F",
+      "P"
+    ],
+    "answers": [
+      "0011",
+      "1010",
+      "1100"
+    ]
+  },
+  "12415": {
+    "possible": [
+      "N"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "1100",
+      "1001",
+      "0011"
+    ]
+  },
+  "23728": {
+    "possible": [
+      "M",
+      "S",
+      "W"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "0011",
+      null,
+      null
+    ]
+  },
+  "41087": {
+    "possible": [
+      "M",
+      "S",
+      "W"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "0011",
+      null,
+      null
+    ]
+  },
+  "76088": {
+    "possible": [
+      "N"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "1100",
+      "0101",
+      "0011"
+    ]
+  },
+  "90135": {
+    "possible": [
+      "M",
+      "S",
+      "W"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "0011",
+      null,
+      null
+    ]
+  },
+  "30322": {
+    "possible": [
+      "W"
+    ],
+    "cost": 2,
+    "actions": [
+      "F",
+      "P"
+    ],
+    "answers": [
+      "0011",
+      "0011",
+      "0110"
+    ]
+  },
+  "89808": {
+    "possible": [
+      "M"
+    ],
+    "cost": 2,
+    "actions": [
+      "F",
+      "P"
+    ],
+    "answers": [
+      "0011",
+      "0011",
+      "1001"
+    ]
+  },
+  "65837": {
+    "possible": [
+      "W"
+    ],
+    "cost": 2,
+    "actions": [
+      "F",
+      "P"
+    ],
+    "answers": [
+      "1001",
+      "1001",
+      "1010"
+    ]
+  },
+  "58493": {
+    "possible": [
+      "S"
+    ],
+    "cost": 1,
+    "actions": [
+      "F"
+    ],
+    "answers": [
+      "0011",
+      "1100",
+      "0110"
+    ]
+  },
+  "98266": {
+    "possible": [
+      "W"
+    ],
+    "cost": 2,
+    "actions": [
+      "F",
+      "P"
+    ],
+    "answers": [
+      "0011",
+      "1010",
+      "0011"
+    ]
+  },
+  "26971": {
+    "possible": [
+      "M",
+      "S",
+      "W"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "0011",
+      null,
+      null
+    ]
+  },
+  "16323": {
+    "possible": [
+      "N"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "1100",
+      "1100",
+      "0110"
+    ]
+  },
+  "72972": {
+    "possible": [
+      "M",
+      "S",
+      "W"
+    ],
+    "cost": 0,
+    "actions": [],
+    "answers": [
+      "0011",
+      null,
+      null
+    ]
+  }
+}

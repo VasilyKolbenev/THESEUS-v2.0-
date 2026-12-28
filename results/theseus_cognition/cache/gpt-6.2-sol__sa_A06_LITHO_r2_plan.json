@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A06_LITHO_r2_plan",
+  "prompt_sha256": "a258ddf7c2d126527eb3a43eacac5fb8c4929e66565942bb0d7db0fb5bc43b41",
+  "latency_ms": 2145,
+  "usage": {
+    "input_tokens": 5347,
+    "input_tokens_details": {
+      "cached_tokens": 3174,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 35,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5382,
+    "attribution": {
+      "items": {
+        "msg_0fa5b2c02bf314e4016b32490cc29487d285fcc74c9c8c55db": {
+          "input_tokens": 277,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 277,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0fa5b2c02bf314e4016b32490cc29487d29b8f293e39711734": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0fa5b2c02bf314e4016b32490cc29487d2be9b8737f8a42502": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0fa5b2c02bf314e4016b32490d602c87d2b88275d56d7ebeb1": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 35,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 35
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"The MES Dispatch Card lists the full recipe runtime for Fab-7 Lot-Alpha as 1380 s.\"}"
+}

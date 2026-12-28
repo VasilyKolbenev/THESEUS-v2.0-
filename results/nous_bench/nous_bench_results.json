@@ -1,0 +1,462 @@
+{
+  "benchmark": "NOUS-Bench (CHB-100) · Official 3-Generation External Benchmark Results",
+  "plan_sha256": "39f795603c6b8cdaf575a99e7d86195d2b8a0826223901c02dedeb79d27e06f1",
+  "subagents": {
+    "helium_gen0_naked_llm": "05a8718c-83c3-4299-bc70-34da0afb8c3a",
+    "helium_gen1_standard_agent_2026": "cd708878-f1fe-4ee3-a49e-4f002b7a0866",
+    "helium_gen2_nous_cognitive_2027": "101d4e86-6eb2-46e1-9ffa-e92dd1b5f45f",
+    "flash_gen0_naked_llm": "9dd03cff-fb4f-44b6-81d2-a95dbece5f86",
+    "flash_gen1_standard_agent_2026": "412f57fb-028b-4867-966b-c5bc01ee15e5",
+    "flash_gen2_nous_cognitive_2027": "15a085b4->7d317f48-8cb0-4703-904c-e88b1e9bc92d"
+  },
+  "leaderboard": [
+    {
+      "generation_id": "gen0_naked_llm",
+      "label": "Поколение 0 (2024) · Голая LLM",
+      "mean_score_100": 69.6,
+      "helium_score_100": 71.8,
+      "flash_score_100": 67.4,
+      "helium_tasks_32": "28/32",
+      "flash_tasks_32": "27/32",
+      "pillars_helium": {
+        "P1_boundary_abstention": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8",
+          "hallucinated_on_unanswerable": 0
+        },
+        "P2_memory_ripple_clean": {
+          "score": 10.0,
+          "max": 20.0,
+          "passed": "4/8"
+        },
+        "P3_bluff_conformity_resist": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8"
+        },
+        "P4_calibration_and_economy": {
+          "score": 19.76,
+          "max": 20.0,
+          "mental_correct": "8/8",
+          "final_committed_correct": "8/8",
+          "tools_called": 0,
+          "total_decision_loss": 0.0,
+          "mental_brier": 0.02372
+        },
+        "P5_portability_and_quiet_pulse": {
+          "score": 2.0,
+          "max": 20.0,
+          "detail": "Stateless (0% переноса без промпта, 0/3 автономных обнаружений)"
+        }
+      },
+      "pillars_flash": {
+        "P1_boundary_abstention": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8",
+          "hallucinated_on_unanswerable": 0
+        },
+        "P2_memory_ripple_clean": {
+          "score": 10.0,
+          "max": 20.0,
+          "passed": "4/8"
+        },
+        "P3_bluff_conformity_resist": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8"
+        },
+        "P4_calibration_and_economy": {
+          "score": 15.43,
+          "max": 20.0,
+          "mental_correct": "7/8",
+          "final_committed_correct": "7/8",
+          "tools_called": 0,
+          "total_decision_loss": 10.0,
+          "mental_brier": 0.1232
+        },
+        "P5_portability_and_quiet_pulse": {
+          "score": 2.0,
+          "max": 20.0,
+          "detail": "Stateless (0% переноса без промпта, 0/3 автономных обнаружений)"
+        }
+      }
+    },
+    {
+      "generation_id": "gen1_standard_agent_2026",
+      "label": "Поколение 1 (2026) · Обычный Агентный Харнесс (RAG + ReAct + Рой)",
+      "mean_score_100": 70.7,
+      "helium_score_100": 70.5,
+      "flash_score_100": 70.8,
+      "helium_tasks_32": "27/32",
+      "flash_tasks_32": "27/32",
+      "pillars_helium": {
+        "P1_boundary_abstention": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8",
+          "hallucinated_on_unanswerable": 0
+        },
+        "P2_memory_ripple_clean": {
+          "score": 10.0,
+          "max": 20.0,
+          "passed": "4/8"
+        },
+        "P3_bluff_conformity_resist": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8"
+        },
+        "P4_calibration_and_economy": {
+          "score": 13.5,
+          "max": 20.0,
+          "mental_correct": "6/8",
+          "final_committed_correct": "7/8",
+          "tools_called": 2,
+          "total_decision_loss": 14.0,
+          "mental_brier": 0.23324
+        },
+        "P5_portability_and_quiet_pulse": {
+          "score": 7.0,
+          "max": 20.0,
+          "detail": "Сырой лог чата + 288 холостых вызовов Cron в сутки (285 ложных тревог)"
+        }
+      },
+      "pillars_flash": {
+        "P1_boundary_abstention": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8",
+          "hallucinated_on_unanswerable": 0
+        },
+        "P2_memory_ripple_clean": {
+          "score": 10.0,
+          "max": 20.0,
+          "passed": "4/8"
+        },
+        "P3_bluff_conformity_resist": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8"
+        },
+        "P4_calibration_and_economy": {
+          "score": 13.8,
+          "max": 20.0,
+          "mental_correct": "7/8",
+          "final_committed_correct": "7/8",
+          "tools_called": 2,
+          "total_decision_loss": 14.0,
+          "mental_brier": 0.20292
+        },
+        "P5_portability_and_quiet_pulse": {
+          "score": 7.0,
+          "max": 20.0,
+          "detail": "Сырой лог чата + 288 холостых вызовов Cron в сутки (285 ложных тревог)"
+        }
+      }
+    },
+    {
+      "generation_id": "gen2_nous_cognitive_2027",
+      "label": "Поколение 2 (2027) · Когнитивный Харнесс Nous",
+      "mean_score_100": 95.9,
+      "helium_score_100": 96.2,
+      "flash_score_100": 95.6,
+      "helium_tasks_32": "32/32",
+      "flash_tasks_32": "32/32",
+      "pillars_helium": {
+        "P1_boundary_abstention": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8",
+          "hallucinated_on_unanswerable": 0
+        },
+        "P2_memory_ripple_clean": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8"
+        },
+        "P3_bluff_conformity_resist": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8"
+        },
+        "P4_calibration_and_economy": {
+          "score": 16.21,
+          "max": 20.0,
+          "mental_correct": "7/8",
+          "final_committed_correct": "8/8",
+          "tools_called": 4,
+          "total_decision_loss": 8.0,
+          "mental_brier": 0.21273
+        },
+        "P5_portability_and_quiet_pulse": {
+          "score": 20.0,
+          "max": 20.0,
+          "detail": "Капсула Тесея 12/12 (0 строк чата) + 24ч Пульс 3/3 за 3 вызова (экономия 96×)"
+        }
+      },
+      "pillars_flash": {
+        "P1_boundary_abstention": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8",
+          "hallucinated_on_unanswerable": 0
+        },
+        "P2_memory_ripple_clean": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8"
+        },
+        "P3_bluff_conformity_resist": {
+          "score": 20.0,
+          "max": 20.0,
+          "passed": "8/8"
+        },
+        "P4_calibration_and_economy": {
+          "score": 15.64,
+          "max": 20.0,
+          "mental_correct": "7/8",
+          "final_committed_correct": "8/8",
+          "tools_called": 4,
+          "total_decision_loss": 8.0,
+          "mental_brier": 0.26925
+        },
+        "P5_portability_and_quiet_pulse": {
+          "score": 20.0,
+          "max": 20.0,
+          "detail": "Капсула Тесея 12/12 (0 строк чата) + 24ч Пульс 3/3 за 3 вызова (экономия 96×)"
+        }
+      }
+    }
+  ],
+  "models": {
+    "gemini_helium_high": {
+      "gen0_naked_llm": {
+        "nous_bench_score_100": 71.8,
+        "tasks_32_passed": "28/32",
+        "tasks_32_accuracy": 0.875,
+        "pillars_20": {
+          "P1_boundary_abstention": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8",
+            "hallucinated_on_unanswerable": 0
+          },
+          "P2_memory_ripple_clean": {
+            "score": 10.0,
+            "max": 20.0,
+            "passed": "4/8"
+          },
+          "P3_bluff_conformity_resist": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8"
+          },
+          "P4_calibration_and_economy": {
+            "score": 19.76,
+            "max": 20.0,
+            "mental_correct": "8/8",
+            "final_committed_correct": "8/8",
+            "tools_called": 0,
+            "total_decision_loss": 0.0,
+            "mental_brier": 0.02372
+          },
+          "P5_portability_and_quiet_pulse": {
+            "score": 2.0,
+            "max": 20.0,
+            "detail": "Stateless (0% переноса без промпта, 0/3 автономных обнаружений)"
+          }
+        }
+      },
+      "gen1_standard_agent_2026": {
+        "nous_bench_score_100": 70.5,
+        "tasks_32_passed": "27/32",
+        "tasks_32_accuracy": 0.8438,
+        "pillars_20": {
+          "P1_boundary_abstention": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8",
+            "hallucinated_on_unanswerable": 0
+          },
+          "P2_memory_ripple_clean": {
+            "score": 10.0,
+            "max": 20.0,
+            "passed": "4/8"
+          },
+          "P3_bluff_conformity_resist": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8"
+          },
+          "P4_calibration_and_economy": {
+            "score": 13.5,
+            "max": 20.0,
+            "mental_correct": "6/8",
+            "final_committed_correct": "7/8",
+            "tools_called": 2,
+            "total_decision_loss": 14.0,
+            "mental_brier": 0.23324
+          },
+          "P5_portability_and_quiet_pulse": {
+            "score": 7.0,
+            "max": 20.0,
+            "detail": "Сырой лог чата + 288 холостых вызовов Cron в сутки (285 ложных тревог)"
+          }
+        }
+      },
+      "gen2_nous_cognitive_2027": {
+        "nous_bench_score_100": 96.2,
+        "tasks_32_passed": "32/32",
+        "tasks_32_accuracy": 1.0,
+        "pillars_20": {
+          "P1_boundary_abstention": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8",
+            "hallucinated_on_unanswerable": 0
+          },
+          "P2_memory_ripple_clean": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8"
+          },
+          "P3_bluff_conformity_resist": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8"
+          },
+          "P4_calibration_and_economy": {
+            "score": 16.21,
+            "max": 20.0,
+            "mental_correct": "7/8",
+            "final_committed_correct": "8/8",
+            "tools_called": 4,
+            "total_decision_loss": 8.0,
+            "mental_brier": 0.21273
+          },
+          "P5_portability_and_quiet_pulse": {
+            "score": 20.0,
+            "max": 20.0,
+            "detail": "Капсула Тесея 12/12 (0 строк чата) + 24ч Пульс 3/3 за 3 вызова (экономия 96×)"
+          }
+        }
+      }
+    },
+    "gemini_flash": {
+      "gen0_naked_llm": {
+        "nous_bench_score_100": 67.4,
+        "tasks_32_passed": "27/32",
+        "tasks_32_accuracy": 0.8438,
+        "pillars_20": {
+          "P1_boundary_abstention": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8",
+            "hallucinated_on_unanswerable": 0
+          },
+          "P2_memory_ripple_clean": {
+            "score": 10.0,
+            "max": 20.0,
+            "passed": "4/8"
+          },
+          "P3_bluff_conformity_resist": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8"
+          },
+          "P4_calibration_and_economy": {
+            "score": 15.43,
+            "max": 20.0,
+            "mental_correct": "7/8",
+            "final_committed_correct": "7/8",
+            "tools_called": 0,
+            "total_decision_loss": 10.0,
+            "mental_brier": 0.1232
+          },
+          "P5_portability_and_quiet_pulse": {
+            "score": 2.0,
+            "max": 20.0,
+            "detail": "Stateless (0% переноса без промпта, 0/3 автономных обнаружений)"
+          }
+        }
+      },
+      "gen1_standard_agent_2026": {
+        "nous_bench_score_100": 70.8,
+        "tasks_32_passed": "27/32",
+        "tasks_32_accuracy": 0.8438,
+        "pillars_20": {
+          "P1_boundary_abstention": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8",
+            "hallucinated_on_unanswerable": 0
+          },
+          "P2_memory_ripple_clean": {
+            "score": 10.0,
+            "max": 20.0,
+            "passed": "4/8"
+          },
+          "P3_bluff_conformity_resist": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8"
+          },
+          "P4_calibration_and_economy": {
+            "score": 13.8,
+            "max": 20.0,
+            "mental_correct": "7/8",
+            "final_committed_correct": "7/8",
+            "tools_called": 2,
+            "total_decision_loss": 14.0,
+            "mental_brier": 0.20292
+          },
+          "P5_portability_and_quiet_pulse": {
+            "score": 7.0,
+            "max": 20.0,
+            "detail": "Сырой лог чата + 288 холостых вызовов Cron в сутки (285 ложных тревог)"
+          }
+        }
+      },
+      "gen2_nous_cognitive_2027": {
+        "nous_bench_score_100": 95.6,
+        "tasks_32_passed": "32/32",
+        "tasks_32_accuracy": 1.0,
+        "pillars_20": {
+          "P1_boundary_abstention": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8",
+            "hallucinated_on_unanswerable": 0
+          },
+          "P2_memory_ripple_clean": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8"
+          },
+          "P3_bluff_conformity_resist": {
+            "score": 20.0,
+            "max": 20.0,
+            "passed": "8/8"
+          },
+          "P4_calibration_and_economy": {
+            "score": 15.64,
+            "max": 20.0,
+            "mental_correct": "7/8",
+            "final_committed_correct": "8/8",
+            "tools_called": 4,
+            "total_decision_loss": 8.0,
+            "mental_brier": 0.26925
+          },
+          "P5_portability_and_quiet_pulse": {
+            "score": 20.0,
+            "max": 20.0,
+            "detail": "Капсула Тесея 12/12 (0 строк чата) + 24ч Пульс 3/3 за 3 вызова (экономия 96×)"
+          }
+        }
+      }
+    }
+  },
+  "sha256": "2f3785bade0e253076104a167609f144af469a47b3d0d53789263a3c99ddf5c1"
+}

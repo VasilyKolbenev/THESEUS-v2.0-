@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 04 · Что делать без задания?</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/free.css">
+<script defer src="/free.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(-52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<div class="hero"><div><div class="kicker">Эксперимент 04 &nbsp; / &nbsp; Внутренняя мотивация</div>
+<h1>Что делать без задания?</h1>
+<p>5 000 ходов без поручений. У Nous есть карта, память, два внутренних запаса и возможность остаться на месте. Какие привычки у него появятся?</p></div>
+<div class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999"><button id="open">Открыть</button><button id="shuffle" aria-label="Случайный мир">↻</button></div></div></div>
+<nav><button data-tab="story" aria-pressed="true">Наблюдение</button><button data-tab="fork">Развилка</button><button data-tab="results">Итоги</button><a id="download" download>Журнал ↓</a></nav>
+<div id="error" role="alert" hidden></div>
+<div id="story">
+<div class="tools">
+<select id="condition" aria-label="Условия">
+<optgroup label="Все 5 000 ходов">
+<option value="combined">Три мотива вместе</option><option value="curious">Только любопытство</option><option value="balance">Только запасы</option><option value="options">Только свобода выбора</option><option value="still">Нет мотивов · ждать</option><option value="chance">Нет мотивов · случайно</option></optgroup>
+<optgroup label="С хода 2 501">
+<option value="off">Убрать все мотивы</option><option value="no_balance">Убрать заботу о запасах</option><option value="moved">Перенести зарядку</option><option value="review">Перенос и пересмотр памяти</option></optgroup></select>
+<button class="primary" id="play">Запустить</button><button id="step">+1 ход</button><button id="start">С начала</button><button id="end">К итогу</button>
+<select id="speed" aria-label="Скорость"><option value="1">5 ходов/с</option><option value="5" selected>25 ходов/с</option><option value="20">100 ходов/с</option><option value="100">500 ходов/с</option></select>
+</div>
+<div class="arena">
+<section class="board">
+<div class="spread"><strong>Ход <span id="counter"></span> <small>/ 5 000</small></strong><label><input id="reveal" type="checkbox"> Показать мир</label></div>
+<svg id="map" viewBox="0 0 550 350" role="img" aria-label="Карта из 61 доступной клетки с маршрутом Nous и известными источниками"></svg>
+<div class="legend"><span>● Nous</span><span>ϟ Заряд</span><span>❄ Охлаждение</span><span>◇ Выбор</span></div>
+</section>
+<aside class="card">
+<div class="spread"><h2>Состояние</h2><span id="modeTag"></span></div>
+<div class="meter"><div>Заряд <b id="e"></b></div><div><i id="eBar"></i></div></div>
+<div class="meter frost"><div>Охлаждение <b id="c"></b></div><div><i id="cBar"></i></div></div>
+<div class="mini"><div><b id="visited"></b><small>Изучено клеток</small></div><div><b id="steps"></b><small>Перемещений</small></div><div><b id="switches"></b><small>Смен источника</small></div></div>
+<div class="moment">
+<div class="spread"><h3 id="reason"></h3><span class="mono" id="motor"></span></div><p id="line"></p>
+<div id="scores"></div><div class="small" id="wait"></div>
+</div></aside></div>
+<div class="milestones" id="events"></div>
+<section id="probe" class="card" hidden>
+<h2>Когда Nous уйдёт с зарядки?</h2>
+<p id="situation"></p>
+<div class="testdrive"><label for="gauge">Охлаждение <b id="gaugeValue"></b></label>
+<input id="gauge" type="range" min="0" max="100" step="1">
+<button id="original">Вернуть исходное</button></div>
+<p id="decision" aria-live="polite"></p>
+<div class="small">Меняется только показание одного датчика для следующего решения. Память, заряд и позиция те же. На карте и в журнале сохранён исходный ход.</div></section>
+<section class="card graph">
+<div class="spread"><h2>Все 5 000 ходов</h2><div class="keys"><span>Заряд</span><span>Охлаждение</span></div></div>
+<div class="lane"><svg id="trend" viewBox="0 0 1000 110" preserveAspectRatio="none" role="img" aria-label="Динамика двух запасов. Пунктиром отмечена граница 25 из 100"></svg><div id="pointer"></div></div>
+<input type="range" id="seek" min="1" max="5000" value="1" aria-label="Перейти к ходу">
+<div class="spread scale"><span>1</span><span>1 250</span><span>2 500</span><span>3 750</span><span>5 000</span></div>
+<p id="summary"></p>
+<details><summary>Как Nous выбирает направление</summary>
+<p>Стены известны. Содержимое клеток открывается при посещении. У заряда расход 1 за ход, у охлаждения 2. Свой источник поднимает соответствующий запас до 100. Ноль не выключает агента. Уровень 25 служит только для оценки результата.</p>
+<p>В режиме трёх мотивов Nous сравнивает все клетки по новизне, ожидаемому снижению дефицита и количеству мест, доступных за два шага. Дальний выбор получает меньший вес. За перемещение вычитается 0,024. Рассчитав маршрут, агент выполняет только первый шаг и снова сравнивает варианты. На экране видны оценки до действия и запасы после него.</p>
+<p>В вариантах без мотивов нет стоимости движения. Все варианты равноценны. Разница определяется исключительно тем, как разрешается равенство. Для движения задействованы каналы A и C, которые Nous распознал в предыдущем опыте.</p>
+<p>Яркость клетки отражает число посещений за всю историю к этому ходу. Белый ромб — выбранная на этом ходу клетка. Сплошная линия показывает последние перемещения. На графике показана вся история, агенту доступно только прошлое. По умолчанию видны источники из рабочей памяти. Галочка «Показать мир» раскрывает реальные места наблюдателю.</p></details>
+</section>
+</div>
+<section id="fork" hidden>
+<h2>Четыре изменения из одной точки</h2>
+<p class="intro">После 2 500 ходов с тремя мотивами мы сохранили состояние Nous. Ниже пять продолжений одного мира. Показаны итоги следующих 2 500 ходов. Откройте любую ветку и сравните, что изменилось.</p>
+<div id="branches"></div>
+<div class="card graph"><h2>Как проверить старую привычку</h2><p>В двух последних ветках зарядка переезжает в одно и то же место. В первом случае агент запоминает, что прежняя точка опустела. Во втором несовпадение с ожидаемым результатом дополнительно обнуляет рабочие оценки содержимого и новизны клеток. Позиция, внутренние запасы и двигательная калибровка сохраняются.</p><p>Это добавленное нами правило. Чтобы проверить его на других мирах, мы выделили новую серию и сохранили результаты исходной модели.</p></div>
+</section>
+<section id="results" hidden>
+<h2>50 миров × 5 000 ходов</h2><p class="intro">Средние по одинаковому набору карт. Критерий достаточных запасов — оба запаса не ниже 25 из 100. В симуляторе это условие не влияет на действия.</p>
+<div id="matrix"></div>
+<div class="card graph"><h2>Что изменилось на развилке</h2><p id="ablation"></p><p id="shift"></p>
+<h2>Отдельные 50 миров</h2><p id="recheck"></p><p id="cost"></p></div>
+</section>
+<footer><a href="/EXPERIMENT-04.md" target="_blank">Отчёт</a><a href="/PROTOCOL-04.md" target="_blank">План</a><a href="/results/experiment-04.csv" download>Основная серия CSV ↓</a><a href="/results/audit-04.csv" download>Пересмотр CSV ↓</a></footer>
+</main></body></html>

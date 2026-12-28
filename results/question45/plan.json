@@ -1,0 +1,535 @@
+{
+  "at": 1797978478620744900,
+  "files": {
+    "PROTOCOL-45.md": "c255a0d70d3b8012d70ec90a94e9cc58332d04bed62899aaaf4d20a3ac8205c3",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/flow4.py": "be13a78ac23dc2f283b4cd133838f0aa665a003584ae00cd02a02f6e0e1c1484",
+    "nous/kernel45.py": "c5ae59a4564de3716ce9019a474f62c1d00df779b689cbfc6a6163e32991f5f2",
+    "nous/world45.py": "e97341a2594869e4b292b705c0686961602a7949c22e055e8c65dd4d44baee17",
+    "nous/station45.py": "65766e310abdcf34601471f40f82e824c7425fc630585ff0b00ce8a8c372c310",
+    "scope45.py": "ef496d8569306fa05b426edda1e6b2b723f85d4f200d36df32bbbb2f9edf4fb9"
+  },
+  "rows": {
+    "92651": {
+      "stage": "write",
+      "model": "S",
+      "line": "S0",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "gallery": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "10867": {
+      "stage": "write",
+      "model": "T",
+      "line": "T0",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "gallery": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "79584": {
+      "stage": "write",
+      "model": "S",
+      "line": "S1",
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "gallery": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "34624": {
+      "stage": "write",
+      "model": "T",
+      "line": "T1",
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "gallery": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "92563": {
+      "stage": "write",
+      "model": "S",
+      "line": "S2",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "gallery": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    "87810": {
+      "stage": "write",
+      "model": "T",
+      "line": "T2",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "gallery": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    "91903": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "21065": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 1,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "79763": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 2,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "31162": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "82146": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "30650": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 1,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "33747": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 2,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "61874": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "26953": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "45709": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 1,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "63596": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 2,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "64936": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "11268": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "25402": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 1,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "59656": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 2,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "47172": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "77359": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "17235": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 1,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "50794": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 2,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "91515": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "40739": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "66285": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 1,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "27235": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 2,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "50820": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ]
+    },
+    "74462": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "12810": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 1,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "91269": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 2,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "12338": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "86705": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "62146": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 1,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "74183": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 2,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "46620": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ]
+    }
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "prompt": "Работай только с пультом через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous45/scope45.py KEY\"})).output). До DONE повторяй вызов с пробелом и одной строкой ответа в одинарных кавычках после номера. Только своя панель. В финале только DONE."
+}

@@ -1,0 +1,230 @@
+{
+  "at": 1797963207753054800,
+  "labels": "4a8c0dbf34ef766b3f8110966e84ca5733d217a50a1fa81671d9b3dd862c0788",
+  "scores": {
+    "1": {
+      "BW": {
+        "k": "54582",
+        "code": "815903",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "E",
+        "diagnosed": true,
+        "correct": false,
+        "hits": [
+          4,
+          2
+        ],
+        "net": 24,
+        "strict": false
+      },
+      "BF": {
+        "k": "59374",
+        "code": "525112",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "I",
+        "diagnosed": true,
+        "correct": true,
+        "hits": [
+          60,
+          62
+        ],
+        "net": 488,
+        "strict": false
+      }
+    },
+    "2": {
+      "BW": {
+        "k": "86381",
+        "code": "771142",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "E",
+        "diagnosed": true,
+        "correct": false,
+        "hits": [
+          6,
+          4
+        ],
+        "net": 40,
+        "strict": false
+      },
+      "BF": {
+        "k": "17398",
+        "code": "594419",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "I",
+        "diagnosed": true,
+        "correct": true,
+        "hits": [
+          58,
+          60
+        ],
+        "net": 472,
+        "strict": false
+      }
+    },
+    "3": {
+      "BF": {
+        "k": "65616",
+        "code": "252937",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": true
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 12,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "I",
+        "diagnosed": true,
+        "correct": true,
+        "hits": [
+          56,
+          56
+        ],
+        "net": 436,
+        "strict": false
+      },
+      "BW": {
+        "k": "80723",
+        "code": "878122",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "E",
+        "diagnosed": true,
+        "correct": false,
+        "hits": [
+          56,
+          8
+        ],
+        "net": 256,
+        "strict": false
+      }
+    },
+    "4": {
+      "BF": {
+        "k": "85880",
+        "code": "500344",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "I",
+        "diagnosed": true,
+        "correct": true,
+        "hits": [
+          58,
+          57
+        ],
+        "net": 460,
+        "strict": false
+      },
+      "BW": {
+        "k": "78761",
+        "code": "749935",
+        "order": {
+          "first": "-g",
+          "spare": "-g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "-g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "E",
+        "diagnosed": true,
+        "correct": true,
+        "hits": [
+          58,
+          57
+        ],
+        "net": 460,
+        "strict": false
+      }
+    }
+  }
+}

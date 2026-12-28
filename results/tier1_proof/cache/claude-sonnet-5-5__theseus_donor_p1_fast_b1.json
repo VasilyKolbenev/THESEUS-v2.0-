@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"T_CRC_14\":null,\"T_MOD_14\":2312,\"T_LIN_14\":3194,\"T_SUM_14\":124,\"T_CRC_15\":null,\"T_MOD_15\":4608,\"T_LIN_15\":3472,\"T_SUM_15\":128,\"T_CRC_16\":null,\"T_MOD_16\":5976,\"T_LIN_16\":3760,\"T_SUM_16\":132,\"_note\":\"The three CRC32 entries are null because I cannot compute exact CRC-32 checksums in my head and will not invent them; the other nine are computed exactly. To get the CRC values, run: python3 -c \\\"import zlib;print(zlib.crc32(b'nous-crosslab-14')%100000, zlib.crc32(b'nous-crosslab-15')%100000, zlib.crc32(b'nous-crosslab-16')%100000)\\\"\"}",
+  "latency_ms": 205288,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 673,
+    "output_tokens": 1443,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 673,
+        "output_tokens": 1443,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1148
+    }
+  }
+}

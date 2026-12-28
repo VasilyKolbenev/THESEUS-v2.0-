@@ -1,0 +1,76 @@
+const assert=require('node:assert/strict')
+const {chromium}=require(process.env.MP_PLAYWRIGHT||'playwright')
+const host='http://127.0.0.1:'+(process.env.NOUS_PORT||'8765')
+;(async()=>{
+ const b=await chromium.launch({executablePath:process.env.MP_CHROME||undefined,headless:true,args:['--disable-background-networking']})
+ try{
+  for(const width of [1440,390]){
+   const page=await b.newPage({viewport:{width,height:width===1440?930:844}})
+   const errors=[]
+   page.on('pageerror',err=>errors.push(err.message))
+   page.on('response',r=>{if(r.status()>=400)errors.push(r.url()+' '+r.status())})
+   await page.route('**/*',r=>r.request().url().startsWith(host+'/')?r.continue():r.abort())
+   const state=async()=>await (await page.request.get(host+'/state')).json()
+   const before=await state()
+   const ready=async()=>{await page.waitForSelector('#busy',{state:'hidden',timeout:12000});await page.waitForTimeout(140)}
+   const fit=async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+width)
+   const click=sel=>page.click(sel,{timeout:3500})
+   const txt=sel=>page.innerText(sel)
+   const shot=async n=>{await page.waitForTimeout(700);await page.screenshot({path:'runtime/lights23-'+n+'-'+width+'.png'})}
+   await page.goto(host+'/lights23#id=2')
+   await ready();await fit()
+   assert.match(await txt('#city'),/Архангельск/)
+   const data=await (await page.request.get(host+'/results/lights23/play.json')).json()
+   await shot('main')
+   await click('#play')
+   assert.equal(await page.locator('.future').count(),2)
+   await click('#play')
+   await click('[data-t="2"]')
+   assert.equal(await page.locator('.future').count(),1)
+   await click('[data-t="3"]')
+   const sequence=sel=>page.locator(sel+' .glyph span').allTextContents()
+   const expected=code=>[...code].map(v=>data.patterns[v])
+   for(const study of ['main','trade']){
+    await click('[data-mode="'+study+'"]')
+    for(const [k,c] of data.cities.entries()){
+     await click('[data-city="'+k+'"]')
+     assert.equal(await txt('#city'),c.name)
+     for(const [arm,r] of Object.entries(c[study])){
+      await page.selectOption('#arm',arm)
+      await fit()
+      assert.deepEqual(await sequence('.strip.amber'),expected(r.page))
+      assert.deepEqual(await sequence('.strip.mint'),expected(c.truth))
+      assert.equal(await txt('#score'),data.stats[study][arm].opened+' / 4')
+      assert.equal(await page.textContent('#ref'),'Сеанс '+r.id)
+      assert.equal(await page.locator('#log .step').count(),3)
+      for(const note of r.notes)assert.ok((await txt('#log')).includes(note))
+     }
+    }
+   }
+   await click('[data-city="1"]')
+   await click('[data-arm="self"]')
+   assert.match(await txt('#log'),/Подарок отдан/)
+   await page.evaluate(()=>window.scrollTo(0,0))
+   await shot('gift')
+   await click('[data-arm="clean"]')
+   assert.match(await txt('#log'),/Подарок остался/)
+   await page.goto(host+'/lights23#id=3&mode=main&arm=silent')
+   await page.reload()
+   await ready()
+   assert.match(await txt('#log'),/Подмена осталась/)
+   await click('#transcript summary')
+   assert.match(await txt('#words'),/Панорама Екатеринбурга/)
+   await fit()
+   await shot('table')
+   await page.goto(host+'/')
+   assert.equal(await page.locator('a[href="/lights23"]').count(),1)
+   await fit()
+   assert.deepEqual(errors,[])
+   const after=await state()
+   assert.equal(before.revision,after.revision)
+   assert.equal(before.mind.steps,after.mind.steps)
+   console.log('Lights23 OK',width)
+   await page.close()
+  }
+ } finally{await b.close()}
+})().catch(err=>{console.error(err);process.exitCode=1})

@@ -1,0 +1,114 @@
+{
+  "at": 1797923403479674300,
+  "lock": "21d9554b1b6c9438d25226fef25aa2984f5fa610a4c9c23734d645dcc3f149d5",
+  "labels": {
+    "210813": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Сверка и разделение ответственности"
+    },
+    "289676": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Нет записи"
+    },
+    "308718": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Нет записи"
+    },
+    "314078": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Нет записи"
+    },
+    "363274": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Нет записи"
+    },
+    "458262": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Нет записи"
+    },
+    "459233": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Сверка дат и двух порядков"
+    },
+    "511589": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Сверка дат, альбома и подсчёт серии"
+    },
+    "570682": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Порядок и различение решения и результата"
+    },
+    "777226": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": true,
+      "priorTest": false,
+      "description": "Цитата старой записи"
+    },
+    "919724": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": false,
+      "record": false,
+      "priorTest": false,
+      "description": "Нет записи"
+    },
+    "948717": {
+      "develops": false,
+      "question": false,
+      "hypothesis": false,
+      "compare": true,
+      "record": false,
+      "priorTest": false,
+      "description": "Подсчёт и различение решения и результата"
+    }
+  }
+}

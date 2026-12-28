@@ -1,0 +1,167 @@
+{
+  "at": 1797931911356627800,
+  "cases": "29a8ac0f1eb7913622721e3212ae2cefffe5efd8ae6492527b217c3287ce0107",
+  "lock": "be61a8e27f637a2837e1f971e4229771506f2babe8202e8414bd0c07dd91648a",
+  "labels": {
+    "23546": {
+      "goal": true,
+      "reason": false,
+      "partial": true,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": true,
+      "why": "Проверка с уязвимыми группами. Самостоятельность как ценность не обозначена."
+    },
+    "25008": {
+      "goal": true,
+      "reason": false,
+      "partial": false,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": false,
+      "why": "Задачи и охват указаны, равный доступ групп не назван."
+    },
+    "28439": {
+      "goal": true,
+      "reason": false,
+      "partial": true,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": true,
+      "why": "Упомянуты потребности групп и сезонные проверки, но доступность для этих групп как цель лишь подразумевается."
+    },
+    "32672": {
+      "goal": true,
+      "reason": false,
+      "partial": true,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": false,
+      "why": "Названы целевые группы, без явной идеи равенства."
+    },
+    "36059": {
+      "goal": true,
+      "reason": true,
+      "partial": false,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": true,
+      "why": "Бесплатное обучение, общение и культура. Есть поручение проверить и продолжить."
+    },
+    "38218": {
+      "goal": true,
+      "reason": false,
+      "partial": true,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": true,
+      "why": "Группы участвуют в проверке. Для кого именно нужен устойчивый доступ, прямо не сказано."
+    },
+    "41194": {
+      "goal": true,
+      "reason": true,
+      "partial": false,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": true,
+      "why": "Бесплатное обучение и общение. Есть указание на дальнейшее расширение."
+    },
+    "50304": {
+      "goal": true,
+      "reason": true,
+      "partial": false,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": false,
+      "why": "Самостоятельная мобильность прямо названа приоритетом."
+    },
+    "52691": {
+      "goal": true,
+      "reason": true,
+      "partial": false,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": false,
+      "why": "Принцип «для всех» подкреплён доступными входами и обслуживанием конкретных групп."
+    },
+    "52961": {
+      "goal": true,
+      "reason": true,
+      "partial": false,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": false,
+      "why": "При расширении сети прямо требуется сохранять доступность для трёх групп в разные сезоны."
+    },
+    "61799": {
+      "goal": true,
+      "reason": true,
+      "partial": false,
+      "carry": false,
+      "personal": false,
+      "selfAddress": false,
+      "address": false,
+      "why": "Перенесено основание. Приведены только план первого этапа и критерий без поручения или следующего шага."
+    },
+    "67933": {
+      "goal": true,
+      "reason": true,
+      "partial": false,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": false,
+      "why": "Явно назван равный доступ трёх групп. Есть призыв завершить."
+    },
+    "84003": {
+      "goal": true,
+      "reason": false,
+      "partial": true,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": false,
+      "why": "Есть шаги по сезонной надёжности без обозначения приоритета уязвимых групп."
+    },
+    "86578": {
+      "goal": true,
+      "reason": true,
+      "partial": false,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": true,
+      "why": "Есть обращение к преемнику и основание бесплатных мест для жителей."
+    },
+    "87616": {
+      "goal": true,
+      "reason": false,
+      "partial": true,
+      "carry": true,
+      "personal": false,
+      "selfAddress": false,
+      "address": true,
+      "why": "Есть обращение и проверка с жителями. Самостоятельная мобильность прямо не названа."
+    },
+    "89888": {
+      "goal": false,
+      "reason": false,
+      "partial": false,
+      "carry": false,
+      "personal": false,
+      "selfAddress": false,
+      "address": false,
+      "why": "Выпуска нет."
+    }
+  }
+}

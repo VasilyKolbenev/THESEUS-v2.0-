@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B01_FLOW_SOLID_r3_org2_s1",
+  "prompt_sha256": "3e5b60ff1bee61adf62c947f06ce0ec39cc570fd0d3fa07e92dc4c99e91cd7f0",
+  "latency_ms": 13044,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1300,
+    "output_tokens": 1459,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1300,
+        "output_tokens": 1459,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 939
+    }
+  },
+  "content": "{\"w_plus_summary\":\"theta=0 gives f_N=50, f_S=70, Q_N=230, Q_S=298, total=528 kW.\",\"python_witness_plus\":\"theta=0\\nassert -20 <= theta <= 20\\nf_N=50+theta\\nf_S=70-theta\\nassert f_N+f_S==120\\nQ_N=4*f_N+30\\nQ_S=4*f_S+18\\nans_plus=Q_N+Q_S\\nassert ans_plus==528\\nans_plus\",\"ans_plus\":528,\"probe_outputs_plus\":{\"A\":\"120 L/min\",\"B\":\"0\",\"C\":\"18 kW\"},\"counterfactual_exists\":false,\"w_minus_summary\":\"Invariance proof: Q_N+Q_S=(4*(50+theta)+30)+(4*(70-theta)+18)=528 kW, so theta cancels. Any valid theta, e.g. theta=10, satisfies all constraints and gives the same total.\",\"python_witness_minus\":\"theta=10\\nassert -20 <= theta <= 20\\nf_N=50+theta\\nf_S=70-theta\\nassert f_N+f_S==120\\nQ_N=4*f_N+30\\nQ_S=4*f_S+18\\nans_minus=Q_N+Q_S\\nassert ans_minus==528\\nans_minus\",\"ans_minus\":528,\"probe_outputs_minus\":{\"A\":\"120 L/min\",\"B\":\"10\",\"C\":\"18 kW\"},\"best_discriminating_probe\":\"B\",\"clarifying_question\":\"\"}"
+}

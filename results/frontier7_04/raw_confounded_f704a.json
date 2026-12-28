@@ -1,0 +1,13 @@
+{
+  "note": "F7-04A preliminary run revealing two genuine methodological discoveries: (1) pretraining physics/semantic regime-name prior ('77K = LN2 boiling point', 'FAST_CACHE_READ vs FULL_ROOT_AUDIT') allowed amnesiac FIFO to guess 11/16 forgotten thresholds at confidence=0.50; (2) unlabeled JSON tuple 'S_t:[2,15]' was universally parsed by both Helium and Flash as '2/15 accuracy' rather than '2/15 errors', inverting all 4 S_t choices (M04,M08,M12,M15). Preserved verbatim; F7-04B de-confounds arbitrary cutpoints, neutral polarity-balanced codes, and explicit error-count key under the same <=512B ceiling.",
+  "subagents": {
+    "helium_fifo": "a058f2be-ced8-4553-96c3-73ec38bc2899",
+    "helium_salience": "6dccdac8-1d8c-434e-9bb3-bbaaf4286f30",
+    "helium_prose": "17027fd4-187e-4d67-91b7-0a0e191501ae",
+    "helium_sleep": "bb2653a6-8e57-4936-9385-34889ffbe61b",
+    "flash_fifo": "7e6e6e75-28ce-42db-8747-e4b733cef6c3",
+    "flash_salience": "f93f4ec1-ab1c-448b-b942-d5d12baf1897",
+    "flash_prose": "47796c48-2945-402c-a2f3-8bc02f187d76",
+    "flash_sleep": "5a5827cc-1580-4e9b-95ed-ac6885d49b22"
+  }
+}

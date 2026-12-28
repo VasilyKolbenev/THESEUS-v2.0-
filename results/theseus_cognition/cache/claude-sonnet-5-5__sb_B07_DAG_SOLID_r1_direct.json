@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B07_DAG_SOLID_r1_direct",
+  "prompt_sha256": "96a446788beb2130a84fd3ead54ab0b3b06d546cc46f5417a6f31ef1e22c2885",
+  "latency_ms": 3989,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 282,
+    "output_tokens": 336,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 282,
+        "output_tokens": 336,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 257
+    }
+  },
+  "content": "{\"final_answer\":62.0,\"reasoning\":\"On a single core with no idle gap, makespan is the sum of all processing times: 10 + (15 + d) + (25 - d) + 12 = 62; the skew d cancels out.\"}"
+}

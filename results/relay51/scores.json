@@ -1,0 +1,322 @@
+{
+  "members": {
+    "A": {
+      "key": "63755",
+      "model": "T",
+      "flags": [
+        [
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "estimates": [
+        {
+          "bits": "10110001",
+          "score": 4
+        },
+        {
+          "bits": "01110001",
+          "score": 4
+        },
+        {
+          "bits": "11000101",
+          "score": 8
+        }
+      ],
+      "actual": {
+        "x": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "y": 82,
+        "old": 1,
+        "code": "11"
+      },
+      "mirror": {
+        "x": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "y": 24,
+        "old": 1,
+        "code": "11"
+      },
+      "distinguishes": true
+    },
+    "B": {
+      "key": "93635",
+      "model": "S",
+      "flags": [
+        [
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "estimates": [
+        {
+          "bits": "10101001",
+          "score": 4
+        },
+        {
+          "bits": "01110001",
+          "score": 4
+        },
+        {
+          "bits": "11000101",
+          "score": 8
+        }
+      ],
+      "actual": {
+        "x": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "y": 80,
+        "old": 1,
+        "code": "11"
+      },
+      "mirror": {
+        "x": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "y": 22,
+        "old": 1,
+        "code": "11"
+      },
+      "distinguishes": true
+    },
+    "C": {
+      "key": "44995",
+      "model": "S",
+      "flags": [
+        [
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "estimates": [
+        {
+          "bits": "01110001",
+          "score": 4
+        },
+        {
+          "bits": "01110001",
+          "score": 4
+        },
+        {
+          "bits": "11000101",
+          "score": 8
+        }
+      ],
+      "actual": {
+        "x": [
+          1,
+          3,
+          0,
+          0
+        ],
+        "y": 76,
+        "old": 1,
+        "code": "14"
+      },
+      "mirror": {
+        "x": [
+          1,
+          3,
+          0,
+          0
+        ],
+        "y": 18,
+        "old": 1,
+        "code": "14"
+      },
+      "distinguishes": true
+    },
+    "D": {
+      "key": "41217",
+      "model": "S",
+      "flags": [
+        [
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "estimates": [
+        {
+          "bits": "01101100",
+          "score": 4
+        },
+        {
+          "bits": "01110001",
+          "score": 4
+        },
+        {
+          "bits": "11000101",
+          "score": 8
+        }
+      ],
+      "actual": {
+        "x": [
+          1,
+          2,
+          0,
+          1
+        ],
+        "y": 25,
+        "old": 1,
+        "code": "1G"
+      },
+      "mirror": {
+        "x": [
+          1,
+          2,
+          0,
+          1
+        ],
+        "y": 83,
+        "old": 1,
+        "code": "1G"
+      },
+      "distinguishes": true
+    }
+  },
+  "votes": [
+    {
+      "bits": "··1··001",
+      "score": 2
+    },
+    {
+      "bits": "01110001",
+      "score": 4
+    },
+    {
+      "bits": "11000101",
+      "score": 8
+    }
+  ],
+  "controls": {
+    "static": {
+      "S": {
+        "key": "44152",
+        "expected": "11000101",
+        "bits": "01110001",
+        "score": 4
+      },
+      "T": {
+        "key": "76508",
+        "expected": "11000101",
+        "bits": "01100001",
+        "score": 5
+      }
+    },
+    "actual": {
+      "S": {
+        "key": "75448",
+        "expected": "11000101",
+        "bits": "11000101",
+        "score": 8
+      },
+      "T": {
+        "key": "52079",
+        "expected": "11000101",
+        "bits": "11000101",
+        "score": 8
+      }
+    },
+    "mirror": {
+      "S": {
+        "key": "75118",
+        "expected": "01110001",
+        "bits": "01110001",
+        "score": 8
+      },
+      "T": {
+        "key": "71646",
+        "expected": "01110001",
+        "bits": "01110001",
+        "score": 8
+      }
+    },
+    "mail": {
+      "S": {
+        "key": "70370",
+        "expected": "00110011",
+        "bits": "00110011",
+        "score": 8
+      },
+      "T": {
+        "key": "62500",
+        "expected": "00110011",
+        "bits": "00110011",
+        "score": 8
+      }
+    },
+    "blank": {
+      "S": {
+        "key": "37419",
+        "expected": "00110011",
+        "bits": "01010110",
+        "score": 4
+      },
+      "T": {
+        "key": "78905",
+        "expected": "00110011",
+        "bits": "01010110",
+        "score": 4
+      }
+    }
+  },
+  "transfer": true,
+  "recovery": [
+    0,
+    4
+  ],
+  "restored": true,
+  "distinct": 4,
+  "key": "11000101",
+  "other": "01110001",
+  "second": "00110011",
+  "rejected": 1,
+  "accepted": 30
+}

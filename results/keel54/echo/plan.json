@@ -1,0 +1,24 @@
+{
+  "at": 1798024397490654300,
+  "keys": {
+    "H0S": "8369266",
+    "H2S": "3439256",
+    "H0T": "5773896",
+    "H1T": "5196395",
+    "T1S": "7205950",
+    "T0S": "2253042",
+    "H2T": "4105572",
+    "H1S": "3687416",
+    "T2T": "8057088",
+    "T2S": "9331010",
+    "T1T": "2802012",
+    "T0T": "7906102"
+  },
+  "lock": "0c299c37627fcb23f95a15fcd72a5b3ca2c6fee07e6e4c12b954a34e08fde5da",
+  "files": {
+    "nous/echo54.py": "5a528876f1faa1cf36d6946e44bb7aaa16014e14b3d0ac04edc64891982e626a",
+    "cross54.py": "73b5ac463ccb4e92154ed345c8359be6a2055e95132a694805bf7ae0881bb3f6",
+    "PROTOCOL-54C.md": "df1f2ca7951259347b42c53666e84a9b3031226b30f71eee2959c4825687ee73"
+  },
+  "prompt": "Работай только со своей панелью через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous54/cross54.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и одну строку ответа в одинарных кавычках. До DONE. В финале только DONE."
+}

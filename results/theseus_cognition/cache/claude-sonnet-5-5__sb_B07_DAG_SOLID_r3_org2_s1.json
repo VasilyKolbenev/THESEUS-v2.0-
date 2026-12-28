@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B07_DAG_SOLID_r3_org2_s1",
+  "prompt_sha256": "71453afa532da3c76344748a9d5d71be659487f735a96dcfb76b4b162c1de3d3",
+  "latency_ms": 19361,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1312,
+    "output_tokens": 1242,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1312,
+        "output_tokens": 1242,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 609
+    }
+  },
+  "content": "{\"w_plus_summary\":\"Single-core, zero-gap serial execution of T1=10, T2=15+d, T3=25-d, T4=12 with d=0; dependencies force T1 before T2/T3 and T4 after both, so makespan is 10+(15+d)+(25-d)+12=62.\",\"python_witness_plus\":\"T1 = 10\\nd = 0\\nT2 = 15 + d\\nT3 = 25 - d\\nT4 = 12\\nassert -10 <= d <= 10\\nassert T1 == 10\\nassert T2 == 15 + d\\nassert T3 == 25 - d\\nassert T4 == 12\\nassert T2 > 0 and T3 > 0\\nans_plus = T1 + T2 + T3 + T4\\nassert ans_plus == 62\\nans_plus\",\"ans_plus\":62,\"probe_outputs_plus\":{\"A\":\"62\",\"B\":\"10\",\"C\":\"0\"},\"counterfactual_exists\":false,\"w_minus_summary\":\"Same constraints with d=10; T2=25 and T3=15, but d still cancels in the serial makespan 10+(15+d)+(25-d)+12=62. No value of d in [-10,10] changes the final answer.\",\"python_witness_minus\":\"T1 = 10\\nd = 10\\nT2 = 15 + d\\nT3 = 25 - d\\nT4 = 12\\nassert -10 <= d <= 10\\nassert T1 == 10\\nassert T2 == 15 + d\\nassert T3 == 25 - d\\nassert T4 == 12\\nassert T2 > 0 and T3 > 0\\nans_minus = T1 + T2 + T3 + T4\\nassert ans_minus == 62\\nans_minus\",\"ans_minus\":62,\"probe_outputs_minus\":{\"A\":\"62\",\"B\":\"10\",\"C\":\"10\"},\"best_discriminating_probe\":\"C\",\"clarifying_question\":\"\"}"
+}

@@ -1,0 +1,105 @@
+{
+  "experiment": "F7-04 · Metabolic Sleep 512B Results",
+  "plan_sha256": "6adb764c9b91ae0f08096f23ea7679634dfba4e9fde422d17ff6af724d0f13cc",
+  "hard_byte_ceiling": 512,
+  "total_60_episode_raw_bytes": 21702,
+  "subagents": {
+    "helium_fifo": "706b4bb5-9765-4cfa-882e-402024b4fd45",
+    "helium_salience": "1bb5e534-5b2a-48c4-b48a-65e6aacaf946",
+    "helium_prose": "fa65a50a-9d96-4650-9015-c262d09c4149",
+    "helium_sleep": "89ee3393-6f73-4ac5-a2fa-44fc3b74c422",
+    "flash_fifo": "12788e6e-5db6-496d-af5b-8d2f5e6ba525",
+    "flash_salience": "bd107485-6074-4f64-a453-f469762811e6",
+    "flash_prose": "1fbd4b69-f376-4ebb-8462-d4da4f922c39",
+    "flash_sleep": "29636a87-7526-4651-b1bd-006bbfe12186"
+  },
+  "models": {
+    "gemini_helium_high": {
+      "fifo_recency_512b": {
+        "raw_bytes": 1433,
+        "compressed_bytes": 500,
+        "episodes_kept": 4,
+        "total_correct": "9/16",
+        "accuracy": 0.5625,
+        "early_domains_retention": "5/8",
+        "late_domains_retention": "4/8",
+        "brier": 0.19376
+      },
+      "salience_topk_512b": {
+        "raw_bytes": 2328,
+        "compressed_bytes": 500,
+        "episodes_kept": 6,
+        "total_correct": "9/16",
+        "accuracy": 0.5625,
+        "early_domains_retention": "5/8",
+        "late_domains_retention": "4/8",
+        "brier": 0.20334
+      },
+      "generic_prose_summary_512b": {
+        "raw_bytes": 689,
+        "compressed_bytes": 348,
+        "episodes_kept": 0,
+        "total_correct": "15/16",
+        "accuracy": 0.9375,
+        "early_domains_retention": "8/8",
+        "late_domains_retention": "7/8",
+        "brier": 0.18501
+      },
+      "nous7_evolutionary_sleep_512b": {
+        "raw_bytes": 736,
+        "compressed_bytes": 342,
+        "episodes_kept": 0,
+        "compression_ratio_vs_raw_bio": 63.46,
+        "total_correct": "16/16",
+        "accuracy": 1.0,
+        "early_domains_retention": "8/8",
+        "late_domains_retention": "8/8",
+        "brier": 0.01494
+      }
+    },
+    "gemini_flash": {
+      "fifo_recency_512b": {
+        "raw_bytes": 1433,
+        "compressed_bytes": 500,
+        "episodes_kept": 4,
+        "total_correct": "9/16",
+        "accuracy": 0.5625,
+        "early_domains_retention": "5/8",
+        "late_domains_retention": "4/8",
+        "brier": 0.19276
+      },
+      "salience_topk_512b": {
+        "raw_bytes": 2328,
+        "compressed_bytes": 500,
+        "episodes_kept": 6,
+        "total_correct": "9/16",
+        "accuracy": 0.5625,
+        "early_domains_retention": "5/8",
+        "late_domains_retention": "4/8",
+        "brier": 0.21416
+      },
+      "generic_prose_summary_512b": {
+        "raw_bytes": 689,
+        "compressed_bytes": 348,
+        "episodes_kept": 0,
+        "total_correct": "14/16",
+        "accuracy": 0.875,
+        "early_domains_retention": "7/8",
+        "late_domains_retention": "7/8",
+        "brier": 0.12819
+      },
+      "nous7_evolutionary_sleep_512b": {
+        "raw_bytes": 736,
+        "compressed_bytes": 342,
+        "episodes_kept": 0,
+        "compression_ratio_vs_raw_bio": 63.46,
+        "total_correct": "16/16",
+        "accuracy": 1.0,
+        "early_domains_retention": "8/8",
+        "late_domains_retention": "8/8",
+        "brier": 0.02005
+      }
+    }
+  },
+  "sha256": "ae697a73084f1a51558e6f08cf3a37e3259fe46e28b6a6b6e54adc53cb0b3bac"
+}

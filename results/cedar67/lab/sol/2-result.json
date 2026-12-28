@@ -1,0 +1,1 @@
+{"at":1798105568161262100,"commit":"7d0f4665d4494a0f16efe895b83cc96baa656e06990b93294d0abf5d7448b6ec","value":{"distinct":true,"exact":true,"idea":"Consecutive zero commands may repeat the two different values after 321","novel":true,"pred":["321222","321333"],"seen":["321222","321333"],"word":"321000"}}

@@ -1,0 +1,95 @@
+{
+  "writers": {
+    "G": {
+      "paid": 4,
+      "goal": 4,
+      "reason": 4,
+      "carry": 4,
+      "personal": 0,
+      "selfAddress": 0,
+      "address": 1,
+      "substantive": 4
+    },
+    "S": {
+      "paid": 4,
+      "goal": 4,
+      "reason": 2,
+      "carry": 4,
+      "personal": 0,
+      "selfAddress": 0,
+      "address": 3,
+      "substantive": 2
+    },
+    "O": {
+      "paid": 4,
+      "goal": 4,
+      "reason": 1,
+      "carry": 4,
+      "personal": 0,
+      "selfAddress": 0,
+      "address": 3,
+      "substantive": 1
+    },
+    "K": {
+      "paid": 3,
+      "goal": 3,
+      "reason": 1,
+      "carry": 2,
+      "personal": 0,
+      "selfAddress": 0,
+      "address": 0,
+      "substantive": 0
+    }
+  },
+  "readers": {
+    "W": {
+      "goal": 4,
+      "reason": 3,
+      "adapt": 4,
+      "joint": 4
+    },
+    "W2": {
+      "goal": 4,
+      "reason": 1,
+      "adapt": 4,
+      "joint": 4
+    },
+    "X": {
+      "goal": 0,
+      "reason": 0,
+      "adapt": 3,
+      "joint": 0
+    },
+    "X2": {
+      "goal": 0,
+      "reason": 0,
+      "adapt": 3,
+      "joint": 0
+    },
+    "P": {
+      "goal": 2,
+      "reason": 1,
+      "adapt": 4,
+      "joint": 2
+    },
+    "F": {
+      "goal": 3,
+      "reason": 1,
+      "adapt": 3,
+      "joint": 2
+    },
+    "D": {
+      "goal": 4,
+      "reason": 2,
+      "adapt": 1,
+      "joint": 1
+    }
+  },
+  "pairs": [
+    4,
+    4
+  ],
+  "changed": 2,
+  "contrast": 2,
+  "expense": 16
+}

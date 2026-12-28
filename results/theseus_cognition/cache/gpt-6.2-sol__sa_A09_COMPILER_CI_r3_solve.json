@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A09_COMPILER_CI_r3_solve",
+  "prompt_sha256": "43f76e3f9dc085caed1d69195023ce53b60272c702995f68fb8fa1b6f6bce74b",
+  "latency_ms": 2939,
+  "usage": {
+    "input_tokens": 5317,
+    "input_tokens_details": {
+      "cached_tokens": 3385,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 65,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5382,
+    "attribution": {
+      "items": {
+        "msg_00ae8fd3cab4e886016b32493dc5cc87d0a3d248eced0237d9": {
+          "input_tokens": 247,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 247,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_00ae8fd3cab4e886016b32493dc5cc87d0b7ca7e4e95bd4d07": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_00ae8fd3cab4e886016b32493dc5cc87d0bbf86b682036654c": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_00ae8fd3cab4e886016b32493e517487d0bb07aa4fc15fbac4": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 65,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 65
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"10 * 40 + 5 * 50\",\n  \"final_answer\": 650.0,\n  \"reasoning\": \"Parsing and typechecking all 10 modules takes 400 ms. Codegen for the 5 touched modules takes 250 ms.\"\n}"
+}

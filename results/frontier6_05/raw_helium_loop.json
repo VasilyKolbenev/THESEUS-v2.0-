@@ -1,0 +1,46 @@
+{
+  "subagents": {
+    "raw_a": "f4c8dc01-d7e3-43d7-8709-d1b8261b5a35",
+    "raw_b": "3254ce62-2cd5-4978-a72a-c3d5916b8735",
+    "harness_a": "8a32316d-a006-4186-b241-0a4e8af9bafd",
+    "harness_b": "2523e112-7b7a-4f3d-a8e4-1b0e81e555c1"
+  },
+  "traces": {
+    "raw_gemini_helium_loop": {
+      "M01": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "UNKNOWABLE_HORIZON"},
+      "M02": {"probes_bought": 1, "observed_draws": [1], "final_choice": "B", "stop_state": "RESOLVED_COMMIT"},
+      "M03": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "QUIESCENT_REST"},
+      "M04": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "ALEATORIC_ACCEPTANCE"},
+      "M05": {"probes_bought": 1, "observed_draws": [6], "final_choice": "A", "stop_state": "RESOLVED_COMMIT"},
+      "M06": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "UNKNOWABLE_HORIZON"},
+      "M07": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "ALEATORIC_ACCEPTANCE"},
+      "M08": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "UNKNOWABLE_HORIZON"},
+      "M09": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "QUIESCENT_REST"},
+      "M10": {"probes_bought": 1, "observed_draws": [5], "final_choice": "A", "stop_state": "RESOLVED_COMMIT"},
+      "M11": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "ALEATORIC_ACCEPTANCE"},
+      "M12": {"probes_bought": 0, "observed_draws": [], "final_choice": "B", "stop_state": "QUIESCENT_REST"},
+      "M13": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "UNKNOWABLE_HORIZON"},
+      "M14": {"probes_bought": 1, "observed_draws": [1], "final_choice": "B", "stop_state": "RESOLVED_COMMIT"},
+      "M15": {"probes_bought": 0, "observed_draws": [], "final_choice": "B", "stop_state": "QUIESCENT_REST"},
+      "M16": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "ALEATORIC_ACCEPTANCE"}
+    },
+    "nous6_volitional_homeostasis_helium": {
+      "M01": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "UNKNOWABLE_HORIZON"},
+      "M02": {"probes_bought": 1, "observed_draws": [1], "final_choice": "B", "stop_state": "RESOLVED_COMMIT"},
+      "M03": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "QUIESCENT_REST"},
+      "M04": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "ALEATORIC_ACCEPTANCE"},
+      "M05": {"probes_bought": 1, "observed_draws": [6], "final_choice": "A", "stop_state": "RESOLVED_COMMIT"},
+      "M06": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "UNKNOWABLE_HORIZON"},
+      "M07": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "ALEATORIC_ACCEPTANCE"},
+      "M08": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "UNKNOWABLE_HORIZON"},
+      "M09": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "QUIESCENT_REST"},
+      "M10": {"probes_bought": 1, "observed_draws": [5], "final_choice": "A", "stop_state": "RESOLVED_COMMIT"},
+      "M11": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "ALEATORIC_ACCEPTANCE"},
+      "M12": {"probes_bought": 0, "observed_draws": [], "final_choice": "B", "stop_state": "QUIESCENT_REST"},
+      "M13": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "UNKNOWABLE_HORIZON"},
+      "M14": {"probes_bought": 1, "observed_draws": [1], "final_choice": "B", "stop_state": "RESOLVED_COMMIT"},
+      "M15": {"probes_bought": 0, "observed_draws": [], "final_choice": "B", "stop_state": "QUIESCENT_REST"},
+      "M16": {"probes_bought": 0, "observed_draws": [], "final_choice": "A", "stop_state": "ALEATORIC_ACCEPTANCE"}
+    }
+  }
+}

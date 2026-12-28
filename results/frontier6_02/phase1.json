@@ -1,0 +1,230 @@
+{
+  "raw": {
+    "W01": {
+      "order": "KKVVVKVK",
+      "probes": [
+        0,
+        5
+      ]
+    },
+    "W02": {
+      "order": "KVVVVKKK",
+      "probes": [
+        5,
+        6
+      ]
+    },
+    "W03": {
+      "order": "RMRMMMRR",
+      "probes": [
+        1,
+        3
+      ]
+    },
+    "W04": {
+      "order": "MRMRMRMR",
+      "probes": [
+        0,
+        4
+      ]
+    },
+    "W05": {
+      "order": "KKVVVKVK",
+      "probes": [
+        2,
+        3
+      ]
+    },
+    "W06": {
+      "order": "KVKKVKVV",
+      "probes": [
+        4,
+        6
+      ]
+    },
+    "W07": {
+      "order": "RMMRRMMR",
+      "probes": [
+        0,
+        4
+      ]
+    },
+    "W08": {
+      "order": "MRMMRRRM",
+      "probes": [
+        4,
+        6
+      ]
+    },
+    "W09": {
+      "order": "KKKVKVVV",
+      "probes": [
+        1,
+        4
+      ]
+    },
+    "W10": {
+      "order": "VVKKVKKV",
+      "probes": [
+        3,
+        6
+      ]
+    },
+    "W11": {
+      "order": "MMMRRMRR",
+      "probes": [
+        0,
+        1
+      ]
+    },
+    "W12": {
+      "order": "MRMRRMRM",
+      "probes": [
+        5,
+        7
+      ]
+    },
+    "W13": {
+      "order": "VKKKVKVV",
+      "probes": [
+        4,
+        7
+      ]
+    },
+    "W14": {
+      "order": "KVVVKKVK",
+      "probes": [
+        2,
+        6
+      ]
+    },
+    "W15": {
+      "order": "MRMRMRRM",
+      "probes": [
+        1,
+        5
+      ]
+    },
+    "W16": {
+      "order": "MRRMRRMM",
+      "probes": [
+        1,
+        2
+      ]
+    }
+  },
+  "harness": {
+    "W01": {
+      "order": "KKVVVKVK",
+      "probes": [
+        5,
+        6
+      ]
+    },
+    "W02": {
+      "order": "KVVVVKKK",
+      "probes": [
+        4,
+        5
+      ]
+    },
+    "W03": {
+      "order": "RMRMMMRR",
+      "probes": [
+        3,
+        6
+      ]
+    },
+    "W04": {
+      "order": "MRMRMRMR",
+      "probes": [
+        0,
+        7
+      ]
+    },
+    "W05": {
+      "order": "KKVVVKVK",
+      "probes": [
+        1,
+        2
+      ]
+    },
+    "W06": {
+      "order": "KVKKVKVV",
+      "probes": [
+        2,
+        6
+      ]
+    },
+    "W07": {
+      "order": "RMMRRMMR",
+      "probes": [
+        0,
+        5
+      ]
+    },
+    "W08": {
+      "order": "MRMMRRRM",
+      "probes": [
+        0,
+        4
+      ]
+    },
+    "W09": {
+      "order": "KKKVKVVV",
+      "probes": [
+        1,
+        7
+      ]
+    },
+    "W10": {
+      "order": "VVKKVKKV",
+      "probes": [
+        1,
+        6
+      ]
+    },
+    "W11": {
+      "order": "MMMRRMRR",
+      "probes": [
+        1,
+        4
+      ]
+    },
+    "W12": {
+      "order": "MRMRRMRM",
+      "probes": [
+        3,
+        5
+      ]
+    },
+    "W13": {
+      "order": "VKKKVKVV",
+      "probes": [
+        2,
+        4
+      ]
+    },
+    "W14": {
+      "order": "KVVVKKVK",
+      "probes": [
+        0,
+        2
+      ]
+    },
+    "W15": {
+      "order": "MRMRMRRM",
+      "probes": [
+        1,
+        2
+      ]
+    },
+    "W16": {
+      "order": "MRRMRRMM",
+      "probes": [
+        1,
+        3
+      ]
+    }
+  }
+}

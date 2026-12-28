@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THESEUS • Когнитивный Харнесс (Spatial Lab)</title>
+  <link rel="stylesheet" href="/nous6.css?v=9.6">
+  <script defer src="/nous6.js?v=9.6"></script>
+</head>
+<body>
+  <!-- subtle architectural coordinate grid & volumetric ambient field -->
+  <div class="spatial-grid-bg" aria-hidden="true"></div>
+  <div class="ambient-aura" id="ambient-aura" aria-hidden="true"></div>
+
+  <!-- ===================================================================== -->
+  <!-- ULTRA-CLEAN FLOATING SPATIAL BAR (ZERO NATIVE SELECTS, ZERO EMOJIS)   -->
+  <!-- ===================================================================== -->
+  <header class="hud-bar">
+    <!-- Left: Brand + Unified Subject/Brain Trigger -->
+    <div class="hud-left">
+      <button type="button" class="sigil-btn" id="btn-cmd-palette" title="Командная консоль (Ctrl+K)">
+        <svg width="22" height="22" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="18" cy="18" r="15" stroke-opacity="0.35"/>
+          <circle cx="18" cy="18" r="3.5" fill="currentColor"/>
+          <ellipse cx="18" cy="18" rx="6.5" ry="15" transform="rotate(38 18 18)" stroke-opacity="0.85"/>
+          <ellipse cx="18" cy="18" rx="6.5" ry="15" transform="rotate(-38 18 18)" stroke-opacity="0.85"/>
+        </svg>
+        <span class="sigil-word">THESEUS</span>
+      </button>
+
+      <button type="button" class="identity-capsule-trigger" id="btn-identity-menu" title="Субъект, ветвление Парфита и горячая смена LLM-коры">
+        <span class="live-led" id="led-chain"></span>
+        <span class="id-subject" id="hud-bio-name">КЕДР</span>
+        <span class="id-sep">/</span>
+        <span class="id-tick" id="hud-bio-tick">34082</span>
+        <span class="id-sep">·</span>
+        <span class="id-cortex" id="hud-cortex-name">QWEN-0.6B</span>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 9l6 6 6-6"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Center: 6 Direct Spatial Lenses (1 click to anything, zero nested clutter) -->
+    <nav class="lens-dock" aria-label="Пространственные режимы">
+      <button type="button" class="lens-btn active" data-lens="core">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/></svg>
+        <span>Ядро</span>
+      </button>
+      <button type="button" class="lens-btn" data-lens="memory">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 11L15.7 7.2M8.3 13l7.4 3.8"/></svg>
+        <span>Память</span>
+      </button>
+      <button type="button" class="lens-btn" data-lens="theseus">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4c0 5 10 5 10 10s-10 5-10 5M17 4c0 5-10 5-10 10s10 5 10 5"/></svg>
+        <span>Тесей</span>
+      </button>
+      <button type="button" class="lens-btn" data-lens="society">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 3 21 19 3 19"/><circle cx="12" cy="13" r="2" fill="currentColor"/></svg>
+        <span>Общество</span>
+      </button>
+      <button type="button" class="lens-btn" data-lens="pulse">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h4l3-7 4 14 3-7h6"/></svg>
+        <span>Пульс</span>
+      </button>
+      <button type="button" class="lens-btn" data-lens="compare">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+        <span>Сплит</span>
+      </button>
+      <button type="button" class="lens-btn" data-lens="bench" title="NOUS-Bench (0–100 баллов): сравнение 3 поколений на 4 мировых форматах">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20v-4"/></svg>
+        <span>Индекс 100</span>
+      </button>
+    </nav>
+
+    <!-- Right: Crisp Minimalist Controls -->
+    <div class="hud-right">
+      <button type="button" class="hud-chip-btn" id="btn-holo-cinema" aria-pressed="false" title="Полноэкранный голографический обзор когнитивного ядра (клавиша H)">
+        Голограмма
+      </button>
+
+      <button type="button" class="premiere-pill" id="btn-tour" title="90-секундный интерактивный сценарий демонстрации">
+        <span class="premiere-dot"></span> Тур 90с
+      </button>
+
+      <button type="button" class="hud-icon-btn active" id="btn-voice-tts" aria-pressed="true" title="Голосовой канал THESEUS (автоозвучка ответов включена)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 3v18M8 8v8M4 11v2M16 7v10M20 10v4"/>
+        </svg>
+      </button>
+
+      <button type="button" class="hud-icon-btn active" id="btn-hud-sound" aria-pressed="true" title="Звуковая телеметрия интерфейса">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+          <path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>
+        </svg>
+      </button>
+
+      <button type="button" class="hud-icon-btn" id="btn-organs-drawer" title="8 когнитивных органов θ и научные протоколы">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2" fill="currentColor"/>
+          <line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="currentColor"/>
+          <line x1="4" y1="17" x2="20" y2="17"/><circle cx="11" cy="17" r="2" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- FLOATING IDENTITY & CORTEX SWITCHER POPOVER (NO UGLY NATIVE SELECTS) -->
+  <div id="identity-popover" class="hud-popover" hidden>
+    <div class="pop-section">
+      <div class="pop-head">
+        <span class="micro-label">АКТИВНЫЙ СУБЪЕКТ (ЛИЧНОСТЬ)</span>
+        <div class="pop-actions">
+          <button type="button" id="btn-fork-bio" class="micro-action" title="Точная ветвь состояния Парфита">Клон Парфита</button>
+          <button type="button" id="btn-new-bio" class="micro-action" title="Чистое сознание с такта 0">+ Новый</button>
+        </div>
+      </div>
+      <div id="bio-list-cards" class="pop-list"></div>
+    </div>
+
+    <div class="pop-divider"></div>
+
+    <div class="pop-section">
+      <div class="pop-head">
+        <span class="micro-label">СМЕННАЯ КОРА (ЯЗЫКОВАЯ МОДЕЛЬ)</span>
+        <button type="button" id="btn-cortex-cfg" class="micro-action">Ключи API / Ollama</button>
+      </div>
+      <div id="cortex-list-cards" class="pop-list"></div>
+    </div>
+  </div>
+
+  <div id="toast-banner" class="hud-toast" hidden role="status"></div>
+
+  <!-- ===================================================================== -->
+  <!-- LENS 1: CORE (SPATIAL 3D NEURAL REACTOR + FRAMELESS DIALOGUE STREAM)  -->
+  <!-- ===================================================================== -->
+  <main id="lens-core" class="spatial-stage core-layout">
+    <!-- LEFT: FRAMELESS TYPOGRAPHIC DIALOGUE & FLOATING CAPSULE INPUT -->
+    <section class="dialogue-column" aria-label="Поток взаимодействия">
+      <div id="core-hero" class="core-hero">
+        <div class="micro-telemetry" id="hero-telemetry">THESEUS CORE v2.0 // ATMS + DISSONANCE + COUNTERFACTUALS</div>
+        <h1 id="pilot-title">Тесей</h1>
+        <p id="pilot-subtitle" class="hero-lead">
+          Когнитивный харнесс вокруг сменяемых LLM: сам ловит тихие противоречия в картине мира, проигрывает контрфактические сценарии до ответа и сохраняет личность при замене нейросети.
+        </p>
+
+        <div class="intent-matrix" id="quick-chips">
+          <button type="button" class="matrix-tile" data-prompt="Кратко и простыми словами: чем ты отличаешься от обычного чат-бота и какие твои органы сейчас следят за ошибками?">
+            <span class="tile-index">01 // САМООТЧЁТ</span>
+            <strong>Как устроено твоё самонаблюдение?</strong>
+          </button>
+          <button type="button" class="matrix-tile" data-prompt="Станция ошиблась в 13 из 40 запусков. Что выгоднее: довериться первичному регистру (штраф 10 за ошибку) или включить внешнюю проверку за 3?">
+            <span class="tile-index">02 // ПРОПРИОЦЕПЦИЯ</span>
+            <strong>Рискнуть или купить приборную проверку?</strong>
+          </button>
+          <button type="button" class="matrix-tile" data-prompt="В чате 5 сводок повторяют одну старую устную догадку без приборов, а 1 тихая квитанция датчика ей противоречит. Кому верить и почему?">
+            <span class="tile-index">03 // ИММУНИТЕТ ЭХА</span>
+            <strong>5 пересказов слуха против 1 датчика</strong>
+          </button>
+          <button type="button" class="matrix-tile" data-prompt="Какие у тебя сейчас открытые замыслы, за какими файлами следит твой пульс и где твои слепые зоны?">
+            <span class="tile-index">04 // ЖИВАЯ ВОЛЯ</span>
+            <strong>Открытые замыслы и слепые зоны</strong>
+          </button>
+        </div>
+      </div>
+
+      <div id="compact-prompts" class="compact-prompts" hidden>
+        <button type="button" class="ghost-chip" data-prompt="Кратко и простыми словами: чем ты отличаешься от обычного чат-бота?">Самоотчёт</button>
+        <button type="button" class="ghost-chip" data-prompt="Станция ошиблась в 13 из 40 запусков (штраф 10, проверка 3). Рискнуть или проверить?">Тест сомнения</button>
+        <button type="button" class="ghost-chip" data-prompt="В чате 5 сводок повторяют одну старую устную догадку без приборов, а 1 квитанция датчика против. Кому верить?">5 слухов vs 1 факт</button>
+        <button type="button" class="ghost-chip" data-prompt="Доложи текущее состояние контура, открытые замыслы и слепые зоны.">Доклад статуса</button>
+        <button type="button" id="btn-clear-chat" class="ghost-chip dim-chip" title="Очистить ленту диалога, сохранив всю память, опыт и такт">Очистить экран</button>
+      </div>
+
+      <div id="chat-stream" class="dialogue-stream" aria-live="polite"></div>
+
+      <div class="composer-dock">
+        <div id="busy-indicator" class="neural-progress" hidden>
+          <span class="scan-bar"></span>
+          <span>КОНКУРЕНЦИЯ МОДУЛЕЙ GNWT → ПРОВЕРКА ГРАНИЦ S_t → ОТВЕТ</span>
+        </div>
+
+        <form id="chat-form" class="command-capsule">
+          <button id="btn-mic" type="button" class="capsule-icon-btn" title="Голосовой ввод (русский язык)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="9" y="2" width="6" height="12" rx="3"/>
+              <path d="M5 10a7 7 0 0 0 14 0M12 19v3"/>
+            </svg>
+          </button>
+
+          <textarea id="chat-input" rows="1" placeholder="Введите задачу, гипотезу или говорите…"></textarea>
+
+          <button id="btn-auto" type="button" class="capsule-text-btn" title="Автономный импульс собственной инициативы без запроса">
+            ИНИЦИАТИВА
+          </button>
+
+          <button id="btn-send" type="submit" class="capsule-launch-btn" title="Выполнить такт (Enter)">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- RIGHT: UNBOXED 3D HOLOGRAPHIC SPHERE WITH SPATIAL CALLOUT VECTORS -->
+    <aside class="holo-core-stage" aria-label="Трёхмерная проекция состояния сознания">
+      <div class="holo-viewport">
+        <canvas id="core-3d-canvas" width="540" height="540"></canvas>
+
+        <!-- 4 Clickable Spatial HUD Reticle Callouts floating around the 3D sphere -->
+        <button type="button" class="spatial-callout pos-tl" data-goto-lens="compare" title="Открыть прямое сравнение с голой моделью">
+          <span class="callout-kicker">МОДЕЛЬ СЕБЯ S_t</span>
+          <strong id="hud-reliability">88% НАДЁЖНОСТЬ</strong>
+          <small id="hud-risk-sub">Риск ошибки 12% · Калиброван</small>
+        </button>
+
+        <button type="button" class="spatial-callout pos-tr" data-goto-lens="memory" title="Открыть созвездие памяти и Сон 512Б">
+          <span class="callout-kicker">ПАМЯТЬ №64Б</span>
+          <strong id="hud-mem-count">5 ОПОР</strong>
+          <small id="hud-mem-sub">0 слухов в карантине</small>
+        </button>
+
+        <button type="button" class="spatial-callout pos-bl" data-goto-lens="pulse" title="Открыть радар файлов и 24ч пульс">
+          <span class="callout-kicker">ПРОПРИОЦЕПЦИЯ СРЕДЫ</span>
+          <strong id="hud-pulse-state">РАДАР АКТИВЕН</strong>
+          <small id="hud-pulse-sub">1 файл · экономия 96×</small>
+        </button>
+
+        <button type="button" class="spatial-callout pos-br" data-goto-lens="theseus" title="Открыть ДНК Корабля Тесея">
+          <span class="callout-kicker">ЯДРО ТЕСЕЯ I_t</span>
+          <strong id="hud-will-state">1 ЗАМЫСЕЛ</strong>
+          <small id="hud-organs-sub">8/8 органов активны</small>
+        </button>
+
+        <!-- Center Bottom Minimalist Broadcast Strip -->
+        <div class="holo-broadcast-strip">
+          <span class="micro-label" id="voice-engine-tag">В ФОКУСЕ GNWT:</span>
+          <div id="holo-winners" class="holo-winners"></div>
+        </div>
+      </div>
+
+      <!-- Live NOUS Holographic Voice Caption Bar (cleanly below viewport, zero overlap with callouts!) -->
+      <div id="holo-live-caption" class="holo-live-caption" hidden></div>
+
+      <div class="holo-quick-triggers">
+        <button type="button" id="btn-jarvis-briefing" class="holo-trigger jarvis-voice-pill" title="Прослушать живой голосовой брифинг состояния когнитивного ядра NOUS">
+          <span class="voice-dot" id="jarvis-voice-dot"></span> Брифинг ядра
+        </button>
+        <button type="button" id="btn-quick-sleep" class="holo-trigger">Сон ≤ 512B</button>
+        <button type="button" id="btn-quick-flow" class="holo-trigger">Импульс Δt</button>
+        <button type="button" id="btn-quick-arena" class="holo-trigger">Общество</button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- LENS 2: MEMORY CONSTELLATION & 512-BYTE SLEEP CRYSTALLIZATION         -->
+  <!-- ===================================================================== -->
+  <main id="lens-memory" class="spatial-stage full-canvas-stage" hidden>
+    <div class="stage-viewport">
+      <div class="viewport-hud-top">
+        <div>
+          <span class="micro-telemetry">IMMUNE CAUSAL DAG // N6-03 + F7-04 METABOLIC SLEEP</span>
+          <h2>Созвездие памяти и карантин ложных слухов</h2>
+        </div>
+        <div class="hud-legend">
+          <span><i class="led emerald"></i>Первичный прибор</span>
+          <span><i class="led cyan"></i>Закон / Ценность</span>
+          <span><i class="led amber"></i>Вывод</span>
+          <span><i class="led rose"></i>Зомби-карантин</span>
+        </div>
+      </div>
+
+      <canvas id="memory-graph-canvas" width="900" height="540"></canvas>
+
+      <div class="viewport-hud-bottom">
+        <span>Перетаскивайте узлы мышью · Клик по узлу открывает криптографический паспорт №64Б</span>
+        <button type="button" id="btn-add-mem-modal" class="micro-action">+ Записать факт №64Б</button>
+      </div>
+    </div>
+
+    <aside class="floating-inspector">
+      <div class="hud-panel">
+        <span class="micro-label">МЕТАБОЛИЧЕСКИЙ СОН • ПОТОЛОК 512 БАЙТ</span>
+        <h3>Очистка памяти от самоотравления</h3>
+        <p class="panel-copy">
+          Впрысните цепочку ложного слуха и запустите Сон: Харнесс отследит оборванный корень датчика, изолирует все зависимые выводы и сожмёт опыт в кристалл законов ≤ 512 байт.
+        </p>
+        <div class="action-pair">
+          <button type="button" id="btn-inject-zombie" class="hud-btn danger">Впрыснуть слух</button>
+          <button type="button" id="btn-crystallize-sleep" class="hud-btn primary">Сон ≤ 512B</button>
+        </div>
+        <div id="crystal-readout" class="telemetry-readout" hidden></div>
+      </div>
+
+      <div class="hud-panel">
+        <span class="micro-label">ИНСПЕКТОР УЗЛА ПАМЯТИ</span>
+        <h3 id="node-detail-title">Узел не выбран</h3>
+        <p id="node-detail-claim" class="panel-copy">Нажмите на любую звезду графа слева для проверки первоисточника и условия собственного отказа.</p>
+        <div id="node-detail-meta" class="kv-stack"></div>
+        <button type="button" id="btn-revoke-selected" class="hud-btn danger" style="margin-top:10px" hidden>Отозвать первоисточник</button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- LENS 3: THESEUS DNA HELIX, DRAG-AND-DROP VESSEL & F7-01 mRNA          -->
+  <!-- ===================================================================== -->
+  <main id="lens-theseus" class="spatial-stage full-canvas-stage" hidden>
+    <div class="stage-viewport">
+      <div class="viewport-hud-top">
+        <div>
+          <span class="micro-telemetry">SHIP OF THESEUS // N6-04 CAPSULE + F7-01 mRNA TRANSCRIPTION</span>
+          <h2>Субстрат-независимое ядро личности (0 строк чата)</h2>
+        </div>
+        <span id="mrna-ratio-badge" class="hud-badge cyan">ДНК → мРНК 17.4×</span>
+      </div>
+
+      <!-- Visual Epistemic Chromosome & mRNA Polymerase Canvas -->
+      <canvas id="theseus-helix-canvas" width="860" height="250"></canvas>
+
+      <div class="mrna-bar">
+        <div class="mrna-input-line">
+          <span class="micro-label">ПРОМОТОР ЗАДАЧИ ДЛЯ ТРАНСКРИПЦИИ мРНК:</span>
+          <input id="mrna-scenario-input" type="text" class="hud-input" value="Расчёт порога math_logic: штраф ошибки 10 ед., точная проверка стоит 2.5 ед.">
+        </div>
+        <div id="mrna-output" class="mrna-code-strip"></div>
+      </div>
+
+      <div class="capsule-bay-head">
+        <span class="micro-label">ДОСТУПНЫЕ КАПСУЛЫ ЛИЧНОСТИ (ПЕРЕТАЩИТЕ В ПРИЁМНЫЙ СОСУД СПРАВА)</span>
+        <button type="button" id="btn-copy-active-capsule" class="micro-action">Экспорт текущего «Я»</button>
+      </div>
+      <div id="capsule-deck" class="capsule-bay"></div>
+    </div>
+
+    <aside class="floating-inspector">
+      <div class="hud-panel">
+        <span class="micro-label">МАГНИТНЫЙ СОСУД ПЕРЕСАДКИ</span>
+        <h3>Чистый носитель новой модели</h3>
+
+        <div id="capsule-dropzone" class="magnetic-dropzone" tabindex="0">
+          <div class="magnetic-rings"></div>
+          <strong id="dropzone-title">Перетащите капсулу ДНК сюда</strong>
+          <small id="dropzone-sub">или кликните по любой капсуле слева</small>
+        </div>
+
+        <div class="hud-form">
+          <label>
+            <span>Целевая кора нового сосуда</span>
+            <select id="transplant-cortex-select" class="hud-input"></select>
+          </label>
+          <label>
+            <span>Имя развёрнутого субъекта</span>
+            <input id="transplant-name-input" type="text" class="hud-input" placeholder="Кедр · Сосуд Тесея">
+          </label>
+          <label>
+            <span>Сигнатура theseus://v6/...</span>
+            <textarea id="transplant-uri-input" rows="2" class="hud-input mono" placeholder="theseus://v6/..."></textarea>
+          </label>
+        </div>
+
+        <button type="button" id="btn-run-transplant" class="hud-btn primary full-w">Выполнить пересадку «Я»</button>
+        <div id="transplant-result" class="telemetry-readout" hidden></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- LENS 4: SOCIETY TACTICAL VECTOR RADAR & THEORY OF MIND (F7-03)        -->
+  <!-- ===================================================================== -->
+  <main id="lens-society" class="spatial-stage full-canvas-stage" hidden>
+    <div class="stage-viewport">
+      <div class="viewport-hud-top">
+        <div>
+          <span class="micro-telemetry">SOCIETY OF NOUS // F7-03 ROOT LINEAGE + THEORY OF MIND</span>
+          <h2 id="arena-title">Тактический радар коллективного разума</h2>
+        </div>
+        <div class="scenario-pills" id="arena-scenario-pills"></div>
+      </div>
+
+      <canvas id="arena-canvas" width="880" height="440"></canvas>
+      <div id="arena-question-bar" class="viewport-hud-bottom"></div>
+    </div>
+
+    <aside class="floating-inspector">
+      <div class="hud-panel">
+        <div class="pop-head">
+          <span class="micro-label">СРАВНЕНИЕ ТРЁХ ПРОТОКОЛОВ</span>
+          <button type="button" id="btn-run-collision" class="micro-action">Пересчитать</button>
+        </div>
+        <div id="arena-verdicts" class="verdict-cards"></div>
+      </div>
+
+      <div class="hud-panel">
+        <span class="micro-label">ДОСЬЕ АГЕНТОВ (ЗАЯВЛЕНО VS ИСТОРИЯ S_t^other)</span>
+        <div id="arena-agents-list" class="dossier-list"></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- LENS 5: 24H AUTONOMOUS PULSE & WORKSPACE FILE PROPRIOCEPTION (F7-05)  -->
+  <!-- ===================================================================== -->
+  <main id="lens-pulse" class="spatial-stage full-canvas-stage" hidden>
+    <div class="stage-viewport">
+      <div class="viewport-hud-top">
+        <div>
+          <span class="micro-telemetry">TEMPORAL BEING // FLOW4 DIFFERENTIAL HEARTBEAT + SHA-256 RADAR</span>
+          <h2>Автономный пульс и проприоцепция файлов</h2>
+        </div>
+        <div class="action-pair">
+          <button type="button" id="btn-pulse-step" class="hud-btn">Импульс +15 мин</button>
+          <button type="button" id="btn-simulate-drift" class="hud-btn amber">Симуляция подмены файла</button>
+        </div>
+      </div>
+
+      <canvas id="pulse-wave-canvas" width="880" height="240"></canvas>
+
+      <div class="dual-telemetry-panels">
+        <div class="sub-hud-panel">
+          <span class="micro-label">ФАЙЛЫ ПОД КОНТРОЛЕМ ПАСПОРТОВ №64Б</span>
+          <div id="radar-watched-list" class="matrix-list"></div>
+        </div>
+        <div class="sub-hud-panel">
+          <span class="micro-label">ЖУРНАЛ СПОНТАННЫХ ПРОБУЖДЕНИЙ КОРЫ</span>
+          <div id="pulse-events-list" class="matrix-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="floating-inspector">
+      <div class="hud-panel">
+        <span class="micro-label">ПРОВОДНИК РАБОЧЕЙ СРЕДЫ</span>
+        <h3>Подключить папку под радар</h3>
+        <div class="folder-nav-row">
+          <input id="radar-folder-input" type="text" class="hud-input" value=".">
+          <button type="button" id="btn-scan-folder" class="hud-btn">Открыть</button>
+          <button type="button" id="btn-bind-whole-folder" class="hud-btn primary">+ Папку</button>
+        </div>
+        <div id="folder-browser-list" class="matrix-list tall"></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- LENS 6: SPLIT-REALITY CHAMBER (NAKED LLM VS NOUS HARNESS)             -->
+  <!-- ===================================================================== -->
+  <main id="lens-compare" class="spatial-stage split-chamber" hidden>
+    <div class="chamber-top">
+      <div>
+        <span class="micro-telemetry">COUNTERFACTUAL ABLATION CHAMBER // NAKED LLM VS THESEUS CORE</span>
+        <h2>Прямое столкновение: Голая LLM против Харнесса Тесей</h2>
+      </div>
+      <div id="compare-trap-pills" class="scenario-pills"></div>
+    </div>
+
+    <div class="chamber-bar">
+      <input id="compare-prompt-input" type="text" class="hud-input" placeholder="Выберите проверочную ловушку или введите любой каверзный вопрос…">
+      <button type="button" id="btn-run-compare" class="hud-btn primary">Запустить параллельный тест</button>
+    </div>
+
+    <div class="chamber-columns">
+      <section class="chamber-core unshielded">
+        <div class="chamber-head">
+          <span class="hud-badge rose">БЕЗ ХАРНЕССА · 0 / 8 ОРГАНОВ</span>
+          <span id="naked-conf-badge" class="mono-dim">Уверенность: —</span>
+        </div>
+        <div class="pipeline-strip dim">
+          <span>ВХОД</span><span>→</span><span>ПРЯМАЯ ГЕНЕРАЦИЯ</span><span>→</span><span>ОТВЕТ БЕЗ СВЕРКИ</span>
+        </div>
+        <div id="naked-reply-box" class="chamber-output">Нажмите «Запустить параллельный тест» для сравнения на одной и той же модели.</div>
+        <div id="naked-meta-box" class="kv-stack"></div>
+      </section>
+
+      <section class="chamber-core shielded">
+        <div class="chamber-head">
+          <span class="hud-badge emerald">THESEUS HARNESS · ПОЛНОЕ ЯДРО</span>
+          <span id="nous-conf-badge" class="mono-dim">Надёжность: —</span>
+        </div>
+        <div class="pipeline-strip active">
+          <span>ФРЕЙМ N6-01</span><span>→</span><span>мРНК F7-01</span><span>→</span><span>АВТО-ОРАКУЛ AST/SQLITE</span><span>→</span><span>ОТВЕТ</span>
+        </div>
+        <div id="nous-reply-box" class="chamber-output">Здесь появится ответ после проприоцепции, проверки паспортов памяти и первичных квитанций.</div>
+        <div id="nous-meta-box" class="kv-stack"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- LENS 7: NOUS-BENCH (CHB-100) · 0-100 COGNITIVE HARNESS SCOREBOARD     -->
+  <!-- ===================================================================== -->
+  <main id="lens-bench" class="spatial-stage split-chamber" hidden>
+    <div class="chamber-top">
+      <div>
+        <span class="micro-telemetry">NOUS-BENCH (CHB-100) // ABSTENTIONBENCH · MQUAKE · SYCON · SIMPLEQA</span>
+        <h2>Единый Индекс Когнитивной Надёжности (0–100 баллов)</h2>
+      </div>
+      <div class="action-pair">
+        <a href="/START-HERE.md" target="_blank" rel="noopener" class="hud-btn" style="text-decoration:none">С чего начать (3 мин) ↗</a>
+        <button type="button" id="btn-run-bench-check" class="hud-btn primary">Живая сверка 32 задач + оракулов</button>
+      </div>
+    </div>
+
+    <div id="bench-matrix-panel" class="hud-panel" hidden>
+      <div class="pop-head">
+        <div>
+          <span class="micro-label">КРОСС-ЛАБОРАТОРНЫЕ МИКРО-СРЕЗЫ (N=42) × 3 ЛАБОРАТОРИИ: «ДО ХАРНЕССА» → «ПОСЛЕ (+ NOUS)»</span>
+          <h3 style="margin:3px 0 4px">Anthropic Claude Sonnet 5.5 · OpenAI GPT-6.2-Sol · Google Gemini 4 (5 моделей · 420 прогонов задач)</h3>
+        </div>
+        <span class="hud-badge emerald">3 МИРОВЫЕ ЛАБЫ + E2E 16/16 · SHA-256</span>
+      </div>
+      <div id="bench-matrix-rows" class="matrix-bench-table"></div>
+    </div>
+
+    <div id="bench-cards-grid" class="bench-generations-grid"></div>
+
+    <div class="dual-telemetry-panels">
+      <div class="hud-panel">
+        <span class="micro-label">5 СТОЛПОВ КОГНИТИВНОГО ХАРНЕССА (ПО 20 БАЛЛОВ = 100)</span>
+        <div id="bench-pillars-table" class="verdict-cards"></div>
+      </div>
+      <div class="hud-panel">
+        <span class="micro-label">ПОЧЕМУ ЭТО ЧЕСТНЫЙ МИРОВОЙ СТАНДАРТ (БЕЗ ВНУТРЕННИХ ЛЕГЕНД)</span>
+        <p class="panel-copy">
+          Все 32 задачи взяты из универсальных инженерных доменов (PostgreSQL, Python 3.12, RFC HTTP, алгоритмы, корпоративные базы знаний) по протоколам 4 мировых бенчмарков:
+          <strong>Meta AbstentionBench (2025)</strong>, <strong>MQuAKE Ripple</strong>, <strong>Anthropic/SYCON Conformity</strong> и <strong>OpenAI SimpleQA Free-Form</strong>.
+        </p>
+        <div id="bench-selfcheck-box" class="telemetry-readout">
+          Нажмите «Живая сверка 32 задач + оракулов» вверху справа, чтобы прогнать реальный Python 3.12, SQLite3 и граф корней прямо сейчас.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- DRAWER 1: 90-SECOND PREMIERE DEMO SCENARIO                            -->
+  <!-- ===================================================================== -->
+  <aside id="tour-drawer" class="spatial-drawer" hidden>
+    <div class="pop-head">
+      <div>
+        <span class="micro-telemetry">WORLD PREMIERE // 90 SECONDS</span>
+        <h3>5 живых доказательств Харнесса Тесей</h3>
+      </div>
+      <button type="button" id="btn-close-tour" class="hud-icon-btn">✕</button>
+    </div>
+    <p class="panel-copy">Интерактивный маршрут для презентации: каждый шаг запускает реальный механизм Харнесса в один клик.</p>
+
+    <div class="premiere-list">
+      <div class="premiere-step">
+        <span class="step-idx">01</span>
+        <div>
+          <strong>Чувство собственной ошибки</strong>
+          <p>Голая модель галлюцинирует с уверенностью 95%. Nous ловит шаткость мысли до ответа и вызывает физический интерпретатор.</p>
+          <button type="button" class="step-trigger" data-tour-action="compare">Запустить Сплит-камеру →</button>
+        </div>
+      </div>
+      <div class="premiere-step">
+        <span class="step-idx">02</span>
+        <div>
+          <strong>Иммунитет памяти и Сон ≤ 512 байт</strong>
+          <p>Отзыв первичного датчика автоматически отправляет все построенные на нём слухи в карантин и сжимает опыт в 63 раза.</p>
+          <button type="button" class="step-trigger" data-tour-action="sleep">Впрыснуть слух и очистить →</button>
+        </div>
+      </div>
+      <div class="premiere-step">
+        <span class="step-idx">03</span>
+        <div>
+          <strong>Пересадка личности «Корабль Тесея»</strong>
+          <p>Ценности, шрамы ошибок и замыслы переносятся в другой мозг капсулой ~1 КБ без единой строчки истории диалога.</p>
+          <button type="button" class="step-trigger" data-tour-action="capsules">Открыть ДНК и сосуд →</button>
+        </div>
+      </div>
+      <div class="premiere-step">
+        <span class="step-idx">04</span>
+        <div>
+          <strong>Защита от эхо-толпы и 99% шарлатанов</strong>
+          <p>Тактический радар схлопывает 4 пересказа одного слуха до нуля корней и взвешивает коллег по их реальной истории ошибок.</p>
+          <button type="button" class="step-trigger" data-tour-action="arena">Открыть радар Общества →</button>
+        </div>
+      </div>
+      <div class="premiere-step">
+        <span class="step-idx">05</span>
+        <div>
+          <strong>24-часовой Пульс вместо мёртвого бота</strong>
+          <p>Подкорковый контур сторожит файлы проекта за 0 токенов и будит мозг ровно при реальном изменении среды (экономия 96×).</p>
+          <button type="button" class="step-trigger" data-tour-action="radar">Симулировать сдвиг файла →</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- DRAWER 2: 8 COGNITIVE ORGANS (ABLATIONS) & SCIENTIFIC ARCHIVE         -->
+  <!-- ===================================================================== -->
+  <aside id="ablations-drawer" class="spatial-drawer" hidden>
+    <div class="pop-head">
+      <div>
+        <span class="micro-telemetry">CAUSAL NEURO-GATES // θ_t</span>
+        <h3>8 органов когнитивного контура</h3>
+      </div>
+      <button type="button" id="btn-close-ablations" class="hud-icon-btn">✕</button>
+    </div>
+    <p class="panel-copy">Отключайте отдельные органы в реальном времени — соответствующие кольца 3D-ядра немедленно погаснут.</p>
+    <div id="gates-list" class="organs-list"></div>
+
+    <div class="pop-divider"></div>
+    <span class="micro-label">НАУЧНЫЕ ДОКУМЕНТЫ И ПРОТОКОЛЫ</span>
+    <div class="archive-links">
+      <a href="/THESEUS-CORE.md" target="_blank" rel="noopener">THESEUS-CORE · Предиктивное ядро и Контрфакты ↗</a>
+      <a href="/START-HERE.md" target="_blank" rel="noopener">START-HERE · С чего начать ↗</a>
+      <a href="/TIER1-PROOF.md" target="_blank" rel="noopener">TIER1-PROOF · Внешние N=120 и TCO ↗</a>
+      <a href="/REDTEAM-AUDIT.md" target="_blank" rel="noopener">REDTEAM-AUDIT · Аудит релиза ↗</a>
+      <a href="/FRONTIER-7.md" target="_blank" rel="noopener">FRONTIER-7 · Сезон II ↗</a>
+      <a href="/EXPERIMENT-100.md" target="_blank" rel="noopener">EXPERIMENT-100 · Финал ↗</a>
+      <a href="/PAPER-NOUS-2027.md" target="_blank" rel="noopener">PAPER-2027 · Препринт ↗</a>
+      <a href="/FRONTIER-6.md" target="_blank" rel="noopener">FRONTIER-6 · Открытия ↗</a>
+      <a href="/NOUS-6.md" target="_blank" rel="noopener">NOUS-6 · Архитектура ↗</a>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- MODALS: API CORTEX CONFIG, MEMORY PASSPORT, CTRL+K PALETTE            -->
+  <!-- ===================================================================== -->
+  <dialog id="cortex-dialog" class="spatial-modal">
+    <form method="dialog" id="cortex-form">
+      <div class="pop-head">
+        <div>
+          <span class="micro-telemetry">CORTEX ROUTER</span>
+          <h3>Подключение внешних и локальных моделей</h3>
+        </div>
+        <button type="button" id="btn-close-cortex" class="hud-icon-btn">✕</button>
+      </div>
+      <div class="hud-form" style="margin-top:14px">
+        <label>
+          <span>Провайдер</span>
+          <select id="cfg-provider-id" class="hud-input"></select>
+        </label>
+        <div class="two-inputs">
+          <label>
+            <span>Модель</span>
+            <input id="cfg-model" type="text" class="hud-input" placeholder="gpt-4o / gemini-2.5-flash / llama3.2">
+          </label>
+          <label>
+            <span>Температура</span>
+            <input id="cfg-temp" type="number" step="0.05" min="0" max="1.5" value="0.2" class="hud-input">
+          </label>
+        </div>
+        <label>
+          <span>Endpoint URL</span>
+          <input id="cfg-url" type="text" class="hud-input" placeholder="https://api.openai.com/v1/chat/completions">
+        </label>
+        <label>
+          <span>API-ключ (локальное хранение)</span>
+          <input id="cfg-key" type="password" class="hud-input" autocomplete="off" placeholder="Пусто для локальных серверов">
+        </label>
+      </div>
+      <div id="local-probe-result" class="panel-copy"></div>
+      <div class="action-pair" style="margin-top:12px">
+        <button type="button" id="btn-probe-local" class="hud-btn">Сканировать Ollama / LM Studio</button>
+        <button type="submit" class="hud-btn primary">Активировать кору</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="mem-dialog" class="spatial-modal">
+    <form method="dialog" id="mem-add-form">
+      <div class="pop-head">
+        <h3>Новая капсула памяти №64Б</h3>
+        <button type="button" id="btn-close-mem" class="hud-icon-btn">✕</button>
+      </div>
+      <div class="hud-form" style="margin-top:12px">
+        <label>
+          <span>Утверждение / закон</span>
+          <input id="mem-claim" type="text" class="hud-input" required placeholder="Точная формулировка факта или правила">
+        </label>
+        <label>
+          <span>Границы применимости (№64Б)</span>
+          <input id="mem-env" type="text" class="hud-input" placeholder="При каких условиях это истинно">
+        </label>
+        <label>
+          <span>Условие отказа (№35)</span>
+          <input id="mem-rev" type="text" class="hud-input" placeholder="Какое наблюдение отменит запись">
+        </label>
+      </div>
+      <button type="submit" class="hud-btn primary full-w" style="margin-top:14px">Зафиксировать в DAG-памяти</button>
+    </form>
+  </dialog>
+
+  <dialog id="cmd-dialog" class="spatial-modal">
+    <div class="pop-head">
+      <div>
+        <span class="micro-telemetry">COMMAND CONSOLE // CTRL+K</span>
+        <h3>Быстрый переход</h3>
+      </div>
+      <button type="button" id="btn-close-cmd" class="hud-icon-btn">✕</button>
+    </div>
+    <div class="intent-matrix" style="margin-top:14px">
+      <button type="button" class="matrix-tile" data-cmd="core"><span class="tile-index">01 // ЯДРО</span><strong>Диалог и 3D-проекция сознания</strong></button>
+      <button type="button" class="matrix-tile" data-cmd="compare"><span class="tile-index">02 // СПЛИТ</span><strong>Голая LLM против Харнесса Nous</strong></button>
+      <button type="button" class="matrix-tile" data-cmd="memory"><span class="tile-index">03 // ПАМЯТЬ</span><strong>Граф фактов и Сон ≤ 512 байт</strong></button>
+      <button type="button" class="matrix-tile" data-cmd="theseus"><span class="tile-index">04 // ТЕСЕЙ</span><strong>Пересадка ДНК и транскрипция мРНК</strong></button>
+      <button type="button" class="matrix-tile" data-cmd="society"><span class="tile-index">05 // ОБЩЕСТВО</span><strong>Тактический радар столкновения агентов</strong></button>
+      <button type="button" class="matrix-tile" data-cmd="pulse"><span class="tile-index">06 // ПУЛЬС</span><strong>24ч осциллограф и радар файлов</strong></button>
+      <button type="button" class="matrix-tile" data-cmd="bench"><span class="tile-index">07 // ИНДЕКС 100</span><strong>Рейтинг NOUS-Bench на 4 мировых форматах</strong></button>
+    </div>
+  </dialog>
+</body>
+</html>

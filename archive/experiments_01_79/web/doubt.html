@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 06 · Проверка убеждений</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/doubt.css">
+<script defer src="/doubt.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div><div class="kicker">Эксперимент 06 &nbsp; / &nbsp; Проверка убеждений</div>
+<h1>А если я ошибаюсь?</h1>
+<p>Привычное действие снижает ночной расход энергии. Как узнать, нужно ли оно до сих пор? Посмотри, когда Nous решит рискнуть ради ответа.</p></div>
+<div class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999"><button id="open">Открыть</button><button id="random" aria-label="Случайный мир">↻</button></div></div></section>
+<nav><button data-tab="story" aria-pressed="true">Момент выбора</button><button data-tab="design">Своя проверка</button><button data-tab="results">Итоги</button><a id="download" download>Журнал ↓</a></nav>
+<div id="error" role="alert" hidden></div>
+<div id="setup" class="row"><select id="case" aria-label="Что меняется"><option value="free">Защита стала бесплатной</option><option value="normal">Всё без изменений</option><option value="partial">Одно условие исчезло</option><option value="reverse">Значения наоборот</option></select>
+<select id="policy" aria-label="Версия агента"><option value="active">Nous с проверками</option><option value="greedy">Без цены информации</option><option value="forced">Пропуск раз в 4 дня</option><option value="legacy">Агент опыта 05</option></select>
+<button id="paired">Две ночи</button><button id="two">Две кнопки</button><button id="fail">Ошибка</button></div>
+<div id="story">
+<div class="stage">
+<section class="dark">
+<div class="spread"><h2 id="date"></h2><span id="badge"></span></div>
+<div id="setting"></div>
+<div id="chart"><svg viewBox="0 0 640 220" preserveAspectRatio="none" id="plot" role="img" aria-label="Вес прежнего правила и новой версии по дням. Ромбы отмечают пробы."></svg></div>
+<div class="legend"><span id="series1"></span><span id="series2"></span><span>◆ Проба</span></div>
+<div class="choices"><button id="earlier" aria-label="На день назад">−1</button><input type="range" min="1" max="160" id="seek" value="1" aria-label="День продолжения"><button id="later" aria-label="На день вперёд">+1</button></div>
+<p class="muted" id="how"></p></section>
+<section class="card decision"><div class="eyebrow">До наступления ночи</div>
+<h2 id="picked"></h2>
+<p id="why"></p><div id="options"></div>
+<div class="spread"><h3>Чем всё закончилось</h3><button class="plain" id="reveal">Скрыть</button></div>
+<div id="outcome"><p id="after"></p><div id="insight"></div></div></section></div>
+<div id="marks" class="row"></div>
+<section class="card chapters"><h2>Что изменилось в памяти</h2><div id="beliefs"></div>
+<div id="try"><label for="weight">Ценность новой информации <strong id="level"></strong></label>
+<input type="range" min="0" max="7" step="0.05" value="3.5" id="weight">
+<p id="other"></p><button id="reset">Вернуть 3,5</button></div>
+<p id="method" class="hint">Ползунок пересчитывает одно утреннее решение по той же памяти. Журнал и продолжение истории остаются прежними. Вес гипотезы показывает оценку модели. Её точность отдельно не калибровали.</p></section>
+</div>
+<div id="design" hidden>
+<h2>Придумай свой эксперимент</h2>
+<p class="lead">Выбирай кнопки для одного утра. Если два правила предсказывают разные ночи, наблюдение поможет их различить. Если прогноз одинаковый, такую проверку можно улучшить.</p>
+<div class="stage"><section class="dark design">
+<div class="spread"><h2 id="designDay"></h2><span id="cost"></span></div>
+<p id="starting"></p>
+<div id="buttons"></div><div class="row"><button id="clear">Ничего не делать</button><button id="usual">Обычный план</button><button id="actual">Выбор Nous</button></div>
+<p id="effect"></p></section>
+<section class="card"><h2>Два возможных мира</h2><div id="compare"></div><div id="distinguish"></div>
+<p class="hint">Здесь показана физика двух миров для наблюдателя. Агент получает только итог выбранного действия. Чтобы изменить день, вернись на вкладку «Момент выбора».</p></section></div>
+<div class="card chapters"><h2>Сможешь проверить только одно условие?</h2>
+<p>В мире №63007 раньше требовалось включить C и E. Если включить оба или оставить оба выключенными, узнать, нужен ли ещё E, не получится.</p>
+<div class="row"><button id="challenge">Открыть день 123</button><button id="consequence">Что узнал Nous на следующий день?</button></div></div>
+</div>
+<div id="results" hidden><h2>60 карт, четыре версии агента</h2><p class="lead">На каждой карте сначала 96 дней обучения в опыте 05, затем 160 дней продолжения. Показатели ниже усреднены по картам с момента скрытой смены условий. Для неизменного мира берём тот же отрезок.</p>
+<div id="scores"></div><section class="card"><div class="spread"><h2>Что дала проверка</h2><select id="group" aria-label="Группа результатов"></select></div>
+<div id="matrix"></div><p class="hint">Точность означает совпадение итоговой ведущей гипотезы с правилом мира. У версии 05 нет отдельной гипотезы о бесплатной защите. Чем меньше дефицит к концу ночи, тем полнее оба запаса.</p></section>
+<section class="card chapters"><h2>Достаточно ли просто ничего не делать?</h2><p id="matched"></p><p id="noise"></p><p>Мы задали агенту возможные объяснения, допущение об изменчивости мира и ценность информации. Агент выбирал день и сочетание кнопок. Такой опыт проверяет поведение и обновление убеждений. Вопрос о субъективном переживании сомнения остаётся открытым.</p></section></div>
+<footer><a href="/EXPERIMENT-06.md" target="_blank">Отчёт</a><a href="/PROTOCOL-06.md" target="_blank">План</a><a href="/AUDIT-06.md" target="_blank">Проверка</a><a href="/results/experiment-06.csv" download>Основная серия CSV ↓</a><a href="/results/audit-06.csv" download>Новые карты CSV ↓</a></footer>
+</main></body></html>

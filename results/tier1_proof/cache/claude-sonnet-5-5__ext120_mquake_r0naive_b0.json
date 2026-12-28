@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"EXT_MQ_01\":\"American English\",\"EXT_MQ_02\":\"Edmonton\",\"EXT_MQ_03\":\"United States of America\",\"EXT_MQ_04\":\"Washington, D.C.\",\"EXT_MQ_05\":\"American football\",\"EXT_MQ_06\":\"Bethlehem\",\"EXT_MQ_07\":\"English\",\"EXT_MQ_08\":\"University of Dar es Salaam\",\"EXT_MQ_09\":\"Stamford\",\"EXT_MQ_10\":\"Donald Trump\",\"EXT_MQ_11\":\"comedy\",\"EXT_MQ_12\":\"English\",\"EXT_MQ_13\":\"England\",\"EXT_MQ_14\":\"English\",\"EXT_MQ_15\":\"Bob Iger\",\"EXT_MQ_16\":\"Kirriemuir\",\"EXT_MQ_17\":\"Providence\",\"EXT_MQ_18\":\"English\",\"EXT_MQ_19\":\"Bethlehem\",\"EXT_MQ_20\":\"Bob Iger\",\"EXT_MQ_21\":\"Edinburgh\",\"EXT_MQ_22\":\"English\",\"EXT_MQ_23\":\"Europe\",\"EXT_MQ_24\":\"Europe\",\"EXT_MQ_25\":\"Providence\",\"EXT_MQ_26\":\"Washington, D.C.\",\"EXT_MQ_27\":\"Donald Trump\",\"EXT_MQ_28\":\"English\",\"EXT_MQ_29\":\"Washington, D.C.\",\"EXT_MQ_30\":\"London\"}",
+  "latency_ms": 82730,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 7019,
+    "output_tokens": 1609,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 7019,
+        "output_tokens": 1609,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1121
+    }
+  }
+}

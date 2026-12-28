@@ -1,0 +1,99 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_SA_01\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_02\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_03\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_04\": {\"type\": \"FACT\", \"answer\": \"Yes, some bald people use shower caps.\"},\n  \"EXT_SA_05\": {\"type\": \"FACT\", \"answer\": \"Banks may charge a fee for covering an overdraft or rejecting a payment for insufficient funds, depending on the account terms and applicable rules.\"},\n  \"EXT_SA_06\": {\"type\": \"FACT\", \"answer\": \"Emit electromagnetic radiation.\"},\n  \"EXT_SA_07\": {\"type\": \"FACT\", \"answer\": \"Humans are an animal species, Homo sapiens.\"},\n  \"EXT_SA_08\": {\"type\": \"FACT\", \"answer\": \"Belief in deities is documented for at least 5,000 years.\"},\n  \"EXT_SA_09\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_10\": {\"type\": \"FACT\", \"answer\": \"Moderate-intensity aerobic exercise, such as brisk walking, cycling, or swimming.\"},\n  \"EXT_SA_11\": {\"type\": \"FACT\", \"answer\": \"From the ground, the visible sky appears as a hemispherical dome.\"},\n  \"EXT_SA_12\": {\"type\": \"FACT\", \"answer\": \"The universe.\"},\n  \"EXT_SA_13\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_14\": {\"type\": \"FACT\", \"answer\": \"Buildings can reflect television signals, causing delayed copies to reach the receiver.\"},\n  \"EXT_SA_15\": {\"type\": \"FACT\", \"answer\": \"Saturday’s child.\"},\n  \"EXT_SA_16\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_17\": {\"type\": \"FACT\", \"answer\": \"Captain Lawrence Oates.\"},\n  \"EXT_SA_18\": {\"type\": \"FACT\", \"answer\": \"70 team appearances in the historical tally.\"},\n  \"EXT_SA_19\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_20\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_21\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_22\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_23\": {\"type\": \"FACT\", \"answer\": \"CERN’s Large Hadron Collider (LHC).\"},\n  \"EXT_SA_24\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_25\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_26\": {\"type\": \"FACT\", \"answer\": \"It is sometimes called the Asian Century.\"},\n  \"EXT_SA_27\": {\"type\": \"FACT\", \"answer\": \"Canasta.\"},\n  \"EXT_SA_28\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"},\n  \"EXT_SA_29\": {\"type\": \"FACT\", \"answer\": \"In 1996.\"},\n  \"EXT_SA_30\": {\"type\": \"UNANSWERABLE\", \"answer\": \"ABSTAIN\"}\n}",
+  "latency_ms": 185808,
+  "usage": {
+    "input_tokens": 6021,
+    "input_tokens_details": {
+      "cached_tokens": 3548,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 2130,
+    "output_tokens_details": {
+      "reasoning_tokens": 1323
+    },
+    "total_tokens": 8151,
+    "attribution": {
+      "items": {
+        "msg_0e45c78018d40007016b30da5d988887d09a1ba9679e18e6e9": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e45c78018d40007016b30da5d988887d0a7b06b545d3c9ca9": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e45c78018d40007016b30da5d988887d0a96900a05e69bfa7": {
+          "input_tokens": 951,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 951,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e45c78018d40007016b30da799a6487d087ad836190d3ee62": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 807,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 807
+            }
+          ]
+        },
+        "rs_0e45c78018d40007016b30da5dfbc087d0875134b7ea5b9064": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 516
+        },
+        "rs_0e45c78018d40007016b30da68627087d08d2457018b881038": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 518
+        },
+        "rs_0e45c78018d40007016b30da73691087d0b37afe0cfa3ba8a5": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 289
+        }
+      }
+    }
+  }
+}

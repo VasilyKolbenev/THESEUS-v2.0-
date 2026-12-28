@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A08_MANIFOLD_r3_org1_s2",
+  "prompt_sha256": "d4a04918fe070763d6fde0ac9a9724649035fb4e0ec62bdf7ac0cd5d2ddf4c2c",
+  "latency_ms": 3687,
+  "usage": {
+    "input_tokens": 5675,
+    "input_tokens_details": {
+      "cached_tokens": 3307,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 136,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5811,
+    "attribution": {
+      "items": {
+        "msg_0cbf43f41c7f4376016b324924b1d087d081b53ff5aba8396f": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0cbf43f41c7f4376016b324924b1d087d0822eabe6f7de2e38": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0cbf43f41c7f4376016b324924b1d087d0bed434a875b8f603": {
+          "input_tokens": 605,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 605,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0cbf43f41c7f4376016b324925325087d0892391efc704c303": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 136,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 136
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"confirmed_roots\": [\"R1\"],\n  \"falsified_roots\": [\"R2\"],\n  \"updated_root_claims\": {\n    \"R2\": \"Each active methanol scrubber train diverts 22 kg/s from Manifold-4.\"\n  },\n  \"reasoning\": \"The direct probe confirms R1 at 90 kg/s. OBS_1 measured 68 kg/s with one active scrubber, so the per-train diversion is 90 − 68 = 22 kg/s, falsifying R2's 15 kg/s claim. The observations do not independently confirm R3 or S1.\"\n}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B05_REBATE_SOLID_r1_direct",
+  "prompt_sha256": "4551708838b9cdcd52bc8ed5123756909399eed07c5f282bfcbe4de675fec95d",
+  "latency_ms": 5657,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 226,
+    "output_tokens": 173,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 226,
+        "output_tokens": 173,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 109
+    }
+  },
+  "content": "{\"final_answer\":2800.0,\"reasoning\":\"Combined profit is independent of the branch split: 100×(50−12)−(400+600)=3800−1000=2800 EUR.\"}"
+}

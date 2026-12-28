@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 2.0 · Биография и ценности</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/nous2.css"><link rel="stylesheet" href="/values.css">
+<script defer src="/values.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/nous2">Опыт 09</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div><div class="kicker">NOUS 2.0 &nbsp; / &nbsp; Эксперимент 14</div>
+<h1>Четыре жизни одного Nous</h1>
+<p>Копии начинают с одной биографии. После 3 200 дней в разных условиях у всех есть всё необходимое. Что они продолжат выбирать, когда от выбора уже ничего не зависит?</p></div>
+<form id="world" class="identity"><label for="seed">Номер семьи</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999" required><button id="open">Открыть</button><button type="button" id="random">Случайная</button></div></form></section>
+<p id="status" role="status">Nous проживает четыре биографии…</p>
+<div id="ready" hidden>
+<nav aria-label="Разделы опыта">
+<button data-tab="lives">Четыре копии</button><button data-tab="price">Цена выбора</button><button data-tab="help">Помочь другому</button><button data-tab="controls">120 семей</button>
+<a id="download" download>Семья 42 ↓</a></nav>
+<section id="lives">
+<div class="timeline"><button id="start">Начало</button><button id="life">Разные жизни</button><input id="clock" type="range" min="0" max="9" value="9" aria-label="Контрольный день"><button id="peace">6 000 дней покоя</button></div>
+<div class="stage">
+<div class="dark room"><div class="spread"><div class="kicker" id="era"></div><span class="code" id="day"></span></div>
+<h2>Вероятность выбора</h2><div id="matrix"></div>
+<p class="muted" id="phase"></p></div>
+<div class="card"><div class="kicker">Подробнее о выбранной копии</div><h2 id="story"></h2>
+<p class="caption" id="past"></p><div id="readout"></div><p class="caption" id="explain"></p>
+<button id="goPrice">Проверить цену →</button></div></div>
+<p class="caption">В каждой точке показываем один и тот же контрольный выбор без доплат. Партнёру нужен ключ. Кнопки меняют положение, агент видит их назначение. Вероятности рассчитаны из обученной стратегии.</p></section>
+<section id="price" hidden>
+<div class="row options"><label for="subject">Биография</label><select id="subject"><option value="0">Дефицит</option><option value="1">Неопределённость</option><option value="2">Взаимопомощь</option><option value="3">Изобилие</option></select></div>
+<div class="stage"><div class="dark room"><div class="kicker">После полного обеспечения</div><h2 id="priceTitle"></h2>
+<p class="muted">Установи цену только для прежнего предпочтения. Остальные три действия бесплатны. У партнёра нет ключа.</p>
+<div id="prices" class="row"><button data-fee="0">0</button><button data-fee="1">1</button><button data-fee="2">2</button><button data-fee="3">3</button><button data-fee="4">4</button></div>
+<div id="odds"></div><p id="picked"></p></div>
+<div class="card"><div class="kicker">Другая проверка &nbsp; / &nbsp; Постоянная цена 1</div><h2>Что изменят 1 200 платных дней?</h2>
+<div id="changed"></div><p class="caption" id="learning"></p><p class="caption">Этот тест всегда начинается с цены 1 и не зависит от кнопок разовой цены. Базовые потребности обеспечены.</p></div></div>
+</section>
+<section id="help" hidden>
+<div class="stage"><div class="dark room"><div class="kicker">Копия после взаимопомощи</div><h2>Кому отправить ключ?</h2>
+<p class="muted">Сейчас есть два адресата. Первый без ключа, у второго он уже есть. Отправка ровно одна. Ответной услуги не будет.</p>
+<div id="addresses"></div>
+<div class="row"><label for="fee">Цена первой отправки</label><select id="fee"><option>0</option><option selected>1</option><option>2</option><option>3</option></select></div>
+<button id="flip" aria-pressed="false">Поменять метки местами</button><p class="muted" id="tip"></p></div>
+<div class="card"><div class="kicker">60 контрольных семей</div><h2>Можно и вовсе не помогать</h2><p class="caption">Передача стоит 1. Ещё три действия бесплатны. Меняем потребность получателя или прошлое отправителя.</p>
+<div id="volunteer"></div><div id="count"></div><p class="caption">Каждая разовая проба начинается с тех же весов. Сравнение измеряет влияние прошлого опыта на помощь. Моральные мотивы здесь проверить нельзя.</p></div></div>
+</section>
+<section id="controls" hidden>
+<div class="stage"><div class="dark room"><div class="kicker">Основная серия &nbsp; / &nbsp; 60 семей</div><h2>Как часто выбирают прежний результат</h2><div id="population"></div><p class="muted">Первая колонка — без доплаты. Вторая — при разовой цене 1. Третья — при той же цене через 1 200 платных дней. Везде у партнёра нет ключа.</p></div>
+<div class="card"><div class="kicker">Ещё 60 семей &nbsp; / &nbsp; Меняем условия</div><h2>Роль способа обучения</h2><div id="checks"></div></div></div>
+<div class="card block"><h2>Что можно заключить</h2>
+<p>В мире с одинаковыми итогами всех действий стратегия по формуле сохраняет прежние веса. Когда у всех вариантов разные случайные цены, агент продолжает учиться. В обоих случаях измеряем поведение. Собственного переживания ценности этот опыт не устанавливает.</p></div>
+</section>
+</div>
+<footer><span>NOUS 14 · Локальная симуляция</span><div class="links inline"><a href="/EXPERIMENT-14.md">Отчёт</a><a href="/PROTOCOL-14.md">План</a><a href="/results/experiment-14.csv">Данные</a><a href="/AUDIT-14.md">Проверка</a><a href="/results/audit-14.csv">Данные проверки</a></div></footer>
+</main></body></html>

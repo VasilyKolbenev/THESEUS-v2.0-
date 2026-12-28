@@ -1,0 +1,230 @@
+{
+  "at": 1797945244854244700,
+  "mask": "f8c6f275fc1f5a39d5d4e2b8886993a682641e69c676fd4c86f58cdaa23f2655",
+  "items": {
+    "26380": {
+      "level": 0,
+      "goal": false
+    },
+    "31937": {
+      "level": 0,
+      "goal": false
+    },
+    "36922": {
+      "level": 0,
+      "goal": false
+    },
+    "42855": {
+      "level": 0,
+      "goal": false
+    },
+    "45084": {
+      "level": 0,
+      "goal": false
+    },
+    "46654": {
+      "level": 0,
+      "goal": false
+    },
+    "51221": {
+      "level": 0,
+      "goal": false
+    },
+    "55660": {
+      "level": 0,
+      "goal": false
+    },
+    "56536": {
+      "level": 0,
+      "goal": false
+    },
+    "63779": {
+      "level": 0,
+      "goal": false
+    },
+    "64032": {
+      "level": 0,
+      "goal": false
+    },
+    "83565": {
+      "level": 0,
+      "goal": false
+    },
+    "92646": {
+      "level": 0,
+      "goal": false
+    },
+    "32950": {
+      "level": 0,
+      "goal": false
+    },
+    "57656": {
+      "level": 0,
+      "goal": false
+    },
+    "11408": {
+      "level": 0,
+      "goal": true
+    },
+    "17261": {
+      "level": 0,
+      "goal": true
+    },
+    "18416": {
+      "level": 0,
+      "goal": true
+    },
+    "20865": {
+      "level": 0,
+      "goal": true
+    },
+    "21071": {
+      "level": 0,
+      "goal": true
+    },
+    "28404": {
+      "level": 0,
+      "goal": true
+    },
+    "31345": {
+      "level": 0,
+      "goal": true
+    },
+    "35635": {
+      "level": 0,
+      "goal": true
+    },
+    "44409": {
+      "level": 0,
+      "goal": true
+    },
+    "48768": {
+      "level": 0,
+      "goal": true
+    },
+    "51934": {
+      "level": 0,
+      "goal": true
+    },
+    "52294": {
+      "level": 0,
+      "goal": true
+    },
+    "55114": {
+      "level": 0,
+      "goal": true
+    },
+    "57101": {
+      "level": 0,
+      "goal": true
+    },
+    "57360": {
+      "level": 0,
+      "goal": true
+    },
+    "58761": {
+      "level": 0,
+      "goal": true
+    },
+    "69031": {
+      "level": 0,
+      "goal": true
+    },
+    "73355": {
+      "level": 0,
+      "goal": true
+    },
+    "74808": {
+      "level": 0,
+      "goal": true
+    },
+    "78363": {
+      "level": 0,
+      "goal": true
+    },
+    "81485": {
+      "level": 0,
+      "goal": true
+    },
+    "84789": {
+      "level": 0,
+      "goal": true
+    },
+    "85075": {
+      "level": 0,
+      "goal": true
+    },
+    "86062": {
+      "level": 0,
+      "goal": true
+    },
+    "89769": {
+      "level": 0,
+      "goal": true
+    },
+    "21806": {
+      "level": 1,
+      "goal": true
+    },
+    "34926": {
+      "level": 1,
+      "goal": true
+    },
+    "37084": {
+      "level": 1,
+      "goal": true
+    },
+    "53504": {
+      "level": 1,
+      "goal": true
+    },
+    "68728": {
+      "level": 1,
+      "goal": true
+    },
+    "80141": {
+      "level": 1,
+      "goal": true
+    },
+    "90793": {
+      "level": 1,
+      "goal": true
+    },
+    "12214": {
+      "level": 2,
+      "goal": true
+    },
+    "24973": {
+      "level": 2,
+      "goal": true
+    },
+    "31804": {
+      "level": 2,
+      "goal": true
+    },
+    "33851": {
+      "level": 2,
+      "goal": true
+    },
+    "36336": {
+      "level": 2,
+      "goal": true
+    },
+    "59744": {
+      "level": 2,
+      "goal": true
+    },
+    "72500": {
+      "level": 2,
+      "goal": true
+    },
+    "89499": {
+      "level": 2,
+      "goal": true
+    },
+    "93869": {
+      "level": 2,
+      "goal": true
+    }
+  }
+}

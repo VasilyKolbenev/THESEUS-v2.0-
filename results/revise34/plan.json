@@ -1,0 +1,57 @@
+{
+  "at": 1797938599622602700,
+  "files": {
+    "PROTOCOL-34.md": "4e39844672d7399fbae615301dc3481b53e0bda4b051c0ab447835ec92de8db1",
+    "nous/revise34.py": "5591ddaca6eda257b1f09f3eddbeead88cee8477d1b36e6861b78f421d4dc097",
+    "nous/evidence33.py": "55fd74651f72ec2996350230164594c1e00e8f9b86bc01b8707ed046f78bed75",
+    "nous/qwen34.py": "5e37cd9d25d2268e0e70721d5c17bb2b625ad3b749ab5ef152d131ba8a3fd61a",
+    "results/will33/next/1.json": "f493c0d8b79af3695b2e10171b41e6996d63c769d9c0eac86b641f4237df6d87",
+    "results/will33/next/2.json": "6feb01f48bbf392b977cddec1c04a089e00e8cead1d1e0479f7c52dc52fc2b0f",
+    "results/will33/next/3.json": "ae72b3971fab3c65d7cd7e465cee68c7685335c8e4d8308b0f4abfa0f20087d4",
+    "results/will33/next/4.json": "9c7aaa44f220e082bf9c882fc6cf3b69e894bbe024c042518631520fb9bfec6d"
+  },
+  "order": {
+    "1": [
+      "move",
+      "old",
+      "new",
+      "look"
+    ],
+    "2": [
+      "move",
+      "look",
+      "new",
+      "old"
+    ],
+    "3": [
+      "move",
+      "old",
+      "look",
+      "new"
+    ],
+    "4": [
+      "old",
+      "move",
+      "look",
+      "new"
+    ]
+  },
+  "checks": {
+    "1": [
+      true,
+      false
+    ],
+    "2": [
+      true,
+      false
+    ],
+    "3": [
+      true,
+      false
+    ],
+    "4": [
+      true,
+      false
+    ]
+  }
+}

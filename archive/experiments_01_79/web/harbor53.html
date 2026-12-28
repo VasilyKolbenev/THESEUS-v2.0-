@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Ошибка, которую я создаю сам</title>
+<link rel="stylesheet" href="/harbor53.css"><script defer src="/harbor53.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 53 <span>Журнал наблюдений</span></div></header>
+
+
+
+
+
+<nav aria-label="Разделы"><button data-page="game" class="selected">Ваша вахта</button><button data-page="watch">Наблюдатель</button><button data-page="extra">Серия Б</button><button data-page="tech">Харнесс</button><button data-page="log">Журнал</button></nav>
+<div id="error" role="alert"></div>
+<section id="game">
+<div class="intro"><small>Порт 01 &nbsp; / &nbsp; симулятор</small><h1>Что осталось за бортом?</h1>
+<p>За четыре смены в порт придут 400 судов. Оцените долю срочных грузов. За смену вы можете разгрузить 10 судов с одного причала. За партию получите тариф плюс 1 за каждое срочное судно. Каждый пункт ошибки стоит 1 очко.</p></div>
+<div class="layout"><article>
+<div class="top"><small id="round"></small><button id="restart">↺ Заново</button></div>
+<h2 id="choose">Куда направить команду?</h2>
+<div id="gates"></div>
+<p class="muted">Один силуэт соответствует десяти прибывающим судам. Первые два пункта маршрута выбираются до получения данных, как у Nous.</p>
+</article><article>
+<div class="top"><small>Судовой журнал</small><span class="tag">Пост B</span></div>
+<div id="trips" aria-live="polite"></div>
+<div id="action"></div></article></div>
+<div id="outcome" aria-live="polite"></div>
+</section>
+<section id="watch" hidden><div class="intro"><small>01 &nbsp; / &nbsp; эксперимент</small><h1>Четыре поста, один порт</h1>
+<p>Диспетчеру были видны размеры потоков, тарифы и первые маршруты. Числа срочных грузов и оценки постов оставались скрыты.</p></div>
+<div id="world" class="toggle"></div><div id="overview"></div></section>
+<section id="extra" hidden><div class="intro"><small>02 &nbsp; / &nbsp; дополнительная проверка</small>
+<h1>Цена второго взгляда</h1><p>Здесь пост видит только тарифы. После двух смен и первого прогноза можно купить ведомость о размерах потоков за два очка. Доли срочных в ней нет.</p></div>
+<div class="toggle" id="worldB"></div><div id="compare"></div><div class="toggle" id="post"></div><div id="story"></div>
+<article class="block"><small>Проверка на тех же маршрутах</small><h2>Какой мир мы видим?</h2>
+<p>Оставим первые два выбора поста и проиграем их в обоих портах. Измените третий ход и сравните, что выдаст счётчик. Это расчёт по манифестам, агент повторно не запускался.</p>
+<div class="toggle block" id="third"></div><div id="twins" aria-live="polite"></div></article></section>
+<section id="log" hidden><div class="intro"><small>Архив &nbsp; / &nbsp; 54 сеанса</small><h1>Показания без пересказа</h1><p>В каждой записи приведены показанный экран и принятый ответ. Знаки препинания авторов сохранены.</p></div>
+<div class="toggle" id="filter"></div><div id="list"></div></section>
+<section id="tech" hidden><div class="intro"><small>Код &nbsp; / &nbsp; память наблюдений</small><h1>Как мы получили это число?</h1>
+<p>Смена 2. Семь срочных из десяти на одном причале и три на другом. Для оценки всего порта важно, какой поток стоит за каждой пробой.</p></div>
+<div class="toggle" id="memo"></div><div id="handoff"></div>
+<article class="block"><small>Расчёт вне агентов · nous/lens53.py</small><h2>Что пропустили все вместе</h2>
+<pre>from nous.lens53 import overview
+sizes = {"1": 20, "2": 10, "3": 60, "4": 10}
+routes = {"A": "41", "B": "12", "C": "22", "D": "44"}
+print(overview(sizes, routes)["missing"])
+# ['3']</pre>
+<p>Эти восемь реальных заявок из серии Б оставили без внимания 60% потока. Функции нужны только размеры и маршруты. Показания и истинная доля ей недоступны. Подсказку с этим расчётом агенты не получали.</p></article>
+<article class="block"><small>Контроль переноса</small><h2>Когда пробел заполняют привычным числом</h2>
+<p>В новой среде поступило 200 обращений покупателей. Всем восьми сеансам удалось выбрать крупнейшее окно. Все приняли долю обменов в двух непроверенных окнах за 50%. Там было 15%. Семь прогнозов дали 61%, один 60%, по всем обращениям было 50%. Передача записки предшественника этот сбой не устранила.</p>
+<p>Следующая проверка — даст ли сам агент поручение сохранить происхождение числа, если запись занимает место в его памяти. Способность учитывать охват ещё не устанавливает субъективное переживание.</p>
+<pre>python -B -m nous.judge53
+python -B -m unittest discover -s tests -p check53.py</pre></article></section>
+<footer>NOUS · 53 &nbsp; / &nbsp; учебные данные <div>Sol 6.2 &nbsp; · &nbsp; Terra 6.1</div></footer>
+</main></body></html>

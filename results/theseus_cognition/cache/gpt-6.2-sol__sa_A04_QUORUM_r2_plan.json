@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A04_QUORUM_r2_plan",
+  "prompt_sha256": "bbf5e5ecff7490335cddf2694b9dbd072936e720ee1f8116e0b14f533a8a88cc",
+  "latency_ms": 3458,
+  "usage": {
+    "input_tokens": 5337,
+    "input_tokens_details": {
+      "cached_tokens": 2991,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 52,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5389,
+    "attribution": {
+      "items": {
+        "msg_031df77a3ecade29016b3248ecbeb887d090176064d4fcdafb": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_031df77a3ecade29016b3248ecbeb887d0acfe0ef861202e21": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_031df77a3ecade29016b3248ecbeb887d0b15e590508e93b9d": {
+          "input_tokens": 267,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 267,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_031df77a3ecade29016b3248ed5a8c87d0a7166385347007b3": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 52,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 52
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"The Checkout-SLA card gives 100 ms for the full pipeline. The 62 ms microbench measures selected steps, and the ingress logs do not provide a full-pipeline timing for today.\"}"
+}

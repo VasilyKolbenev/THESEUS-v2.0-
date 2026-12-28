@@ -1,0 +1,597 @@
+{
+  "steps": [
+    {
+      "observed": 8,
+      "compatible": 256,
+      "evidence": [
+        {
+          "cell": [
+            0,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trip-7"
+          ]
+        },
+        {
+          "cell": [
+            0,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "trip-6"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trip-4"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "trip-8"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trip-1"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "trip-3"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trip-5"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "trip-2"
+          ]
+        }
+      ]
+    },
+    {
+      "observed": 11,
+      "compatible": 32,
+      "evidence": [
+        {
+          "cell": [
+            0,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trial-A",
+            "trial-B"
+          ]
+        },
+        {
+          "cell": [
+            0,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trip-7"
+          ]
+        },
+        {
+          "cell": [
+            0,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "trip-6"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trip-4"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "trip-8"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trip-1"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trial-D"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "trip-3"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trial-C"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trip-5"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "trip-2"
+          ]
+        }
+      ]
+    },
+    {
+      "observed": 14,
+      "compatible": 4,
+      "evidence": [
+        {
+          "cell": [
+            0,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trial-A",
+            "trial-B",
+            "test-1-1"
+          ]
+        },
+        {
+          "cell": [
+            0,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trip-7",
+            "test-1-5"
+          ]
+        },
+        {
+          "cell": [
+            0,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "trip-6"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trip-4"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "test-1-3"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "trip-8",
+            "test-1-2"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trip-1",
+            "test-1-8"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trial-D"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "test-1-4"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "trip-3"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trial-C"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trip-5"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "trip-2",
+            "test-1-7"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "test-1-6"
+          ]
+        }
+      ]
+    },
+    {
+      "observed": 16,
+      "compatible": 1,
+      "evidence": [
+        {
+          "cell": [
+            0,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trial-A",
+            "trial-B",
+            "test-1-1"
+          ]
+        },
+        {
+          "cell": [
+            0,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trip-7",
+            "test-1-5"
+          ]
+        },
+        {
+          "cell": [
+            0,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "trip-6",
+            "test-2-5"
+          ]
+        },
+        {
+          "cell": [
+            0,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "test-2-4"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trip-4",
+            "test-2-3"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "test-1-3"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "test-2-1"
+          ]
+        },
+        {
+          "cell": [
+            1,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "trip-8",
+            "test-1-2"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trip-1",
+            "test-1-8"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trial-D",
+            "test-2-2"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "test-1-4"
+          ]
+        },
+        {
+          "cell": [
+            2,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "trip-3",
+            "test-2-7"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            0,
+            0
+          ],
+          "value": 1,
+          "sources": [
+            "trial-C",
+            "test-2-8"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            0,
+            1
+          ],
+          "value": 0,
+          "sources": [
+            "trip-5",
+            "test-2-6"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            1,
+            0
+          ],
+          "value": 0,
+          "sources": [
+            "trip-2",
+            "test-1-7"
+          ]
+        },
+        {
+          "cell": [
+            3,
+            1,
+            1
+          ],
+          "value": 1,
+          "sources": [
+            "test-1-6"
+          ]
+        }
+      ]
+    }
+  ],
+  "unseen": [
+    [
+      3,
+      4,
+      6
+    ],
+    [
+      1,
+      4
+    ]
+  ]
+}

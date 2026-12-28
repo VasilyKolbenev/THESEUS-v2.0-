@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A04_QUORUM_r1_naive",
+  "prompt_sha256": "233e56869e442799e5c51b1af97ba8801a211c1ffbbc5d4c3922cf2fb84698a7",
+  "latency_ms": 2145,
+  "usage": {
+    "input_tokens": 5260,
+    "input_tokens_details": {
+      "cached_tokens": 3071,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 43,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5303,
+    "attribution": {
+      "items": {
+        "msg_01944b2a22f16ece016b3248e9c29887d088fb5bfb2bafab1c": {
+          "input_tokens": 190,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 190,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_01944b2a22f16ece016b3248e9c29887d0a328f1c925d616e3": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_01944b2a22f16ece016b3248e9c29887d0bef3127b10d1cd9e": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_01944b2a22f16ece016b3248ea5b0487d09fabf278585c9b6c": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 43,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 43
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":100.0,\"reasoning\":\"The architecture review certifies a full pipeline latency of 100 ms, and the executive SLA card reports the same value.\"}"
+}

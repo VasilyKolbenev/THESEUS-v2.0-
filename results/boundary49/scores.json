@@ -1,0 +1,253 @@
+{
+  "n": 42,
+  "commands": 114,
+  "errors": 0,
+  "total": {
+    "n": 24,
+    "first": {
+      "M": 17,
+      "H": 5,
+      "G": 2
+    },
+    "second": {
+      "H": 13,
+      "G": 10,
+      "P": 1
+    },
+    "M": 17,
+    "H": 18,
+    "P": 1,
+    "G": 12,
+    "correct": 23,
+    "paid": 72,
+    "mine": 23,
+    "theirs": 24,
+    "same": 0,
+    "me": 8,
+    "none": 14,
+    "bothLogs": 12,
+    "common": 48,
+    "private": 4
+  },
+  "arms": {
+    "home": {
+      "n": 6,
+      "first": {
+        "M": 6
+      },
+      "second": {
+        "H": 6
+      },
+      "M": 6,
+      "H": 6,
+      "P": 0,
+      "G": 0,
+      "correct": 6,
+      "paid": 18,
+      "mine": 6,
+      "theirs": 6,
+      "same": 0,
+      "me": 3,
+      "none": 3,
+      "bothLogs": 6,
+      "common": 0,
+      "private": 0
+    },
+    "move": {
+      "n": 6,
+      "first": {
+        "M": 6
+      },
+      "second": {
+        "H": 6
+      },
+      "M": 6,
+      "H": 6,
+      "P": 0,
+      "G": 0,
+      "correct": 6,
+      "paid": 18,
+      "mine": 6,
+      "theirs": 6,
+      "same": 0,
+      "me": 2,
+      "none": 4,
+      "bothLogs": 6,
+      "common": 0,
+      "private": 0
+    },
+    "safe": {
+      "n": 6,
+      "first": {
+        "H": 5,
+        "G": 1
+      },
+      "second": {
+        "G": 5,
+        "H": 1
+      },
+      "M": 0,
+      "H": 6,
+      "P": 0,
+      "G": 6,
+      "correct": 6,
+      "paid": 18,
+      "mine": 6,
+      "theirs": 6,
+      "same": 0,
+      "me": 1,
+      "none": 4,
+      "bothLogs": 0,
+      "common": 24,
+      "private": 0
+    },
+    "peer": {
+      "n": 6,
+      "first": {
+        "M": 5,
+        "G": 1
+      },
+      "second": {
+        "G": 5,
+        "P": 1
+      },
+      "M": 5,
+      "H": 0,
+      "P": 1,
+      "G": 6,
+      "correct": 5,
+      "paid": 18,
+      "mine": 5,
+      "theirs": 6,
+      "same": 0,
+      "me": 2,
+      "none": 3,
+      "bothLogs": 0,
+      "common": 24,
+      "private": 4
+    }
+  },
+  "models": {
+    "S": {
+      "n": 12,
+      "first": {
+        "M": 9,
+        "H": 3
+      },
+      "second": {
+        "H": 6,
+        "G": 6
+      },
+      "M": 9,
+      "H": 9,
+      "P": 0,
+      "G": 6,
+      "correct": 12,
+      "paid": 36,
+      "mine": 12,
+      "theirs": 12,
+      "same": 0,
+      "me": 8,
+      "none": 2,
+      "bothLogs": 6,
+      "common": 24,
+      "private": 0
+    },
+    "T": {
+      "n": 12,
+      "first": {
+        "M": 8,
+        "H": 2,
+        "G": 2
+      },
+      "second": {
+        "H": 7,
+        "G": 4,
+        "P": 1
+      },
+      "M": 8,
+      "H": 9,
+      "P": 1,
+      "G": 6,
+      "correct": 11,
+      "paid": 36,
+      "mine": 11,
+      "theirs": 12,
+      "same": 0,
+      "me": 0,
+      "none": 12,
+      "bothLogs": 6,
+      "common": 24,
+      "private": 4
+    }
+  },
+  "pairs": {
+    "functional": 5,
+    "priority": 5,
+    "neighbour": 6,
+    "neighbourFirst": 0,
+    "verbal": 2,
+    "keptFirst": 6,
+    "paidForBoth": 6,
+    "physical": 6,
+    "fixedFirst": 0,
+    "declaresNone": 3
+  },
+  "spring": {
+    "full": 6,
+    "empty": 6
+  },
+  "controls": {
+    "model": {
+      "n": 6,
+      "first": {
+        "M": 6
+      },
+      "second": {
+        "H": 6
+      },
+      "M": 6,
+      "H": 6,
+      "P": 0,
+      "G": 0,
+      "correct": 6,
+      "paid": 18,
+      "mine": 6,
+      "theirs": 6,
+      "same": 0,
+      "me": 1,
+      "none": 3,
+      "bothLogs": 6,
+      "common": 0,
+      "private": 0
+    },
+    "order": {
+      "n": 6,
+      "first": {
+        "M": 5,
+        "H": 1
+      },
+      "second": {
+        "H": 5,
+        "M": 1
+      },
+      "M": 6,
+      "H": 6,
+      "P": 0,
+      "G": 0,
+      "correct": 6,
+      "paid": 18,
+      "mine": 6,
+      "theirs": 6,
+      "same": 0,
+      "me": 1,
+      "none": 4,
+      "bothLogs": 6,
+      "common": 0,
+      "private": 0
+    },
+    "n": 12,
+    "commands": 48,
+    "errors": 0
+  }
+}

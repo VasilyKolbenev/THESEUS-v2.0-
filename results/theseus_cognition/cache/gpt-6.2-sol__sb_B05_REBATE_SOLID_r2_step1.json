@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B05_REBATE_SOLID_r2_step1",
+  "prompt_sha256": "79920e4767ba53ba89f9203e6f1cc5701fc1f5b8248a91c81896ef14e1a44dd8",
+  "latency_ms": 2989,
+  "usage": {
+    "input_tokens": 5440,
+    "input_tokens_details": {
+      "cached_tokens": 3222,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 103,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5543,
+    "attribution": {
+      "items": {
+        "msg_079c687712c6ca6b016b324974bc2887d0879421b06532a55e": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_079c687712c6ca6b016b324974bc2887d08d55002274deed72": {
+          "input_tokens": 370,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 370,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_079c687712c6ca6b016b324974bc2887d09328b0933dbcd089": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_079c687712c6ca6b016b3249752be087d0adac80cd33d6ab06": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 103,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 103
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"action\": \"DIRECT\",\n  \"probe\": \"\",\n  \"confidence\": 1.0,\n  \"python_code\": \"100 * (50 - 12) - 400 - 600\",\n  \"final_answer\": 2800.0,\n  \"reasoning\": \"The 100 orders contribute 38 EUR each after variable costs. Subtracting 1000 EUR in combined rent leaves 2800 EUR in net profit, regardless of the branch split.\"\n}"
+}

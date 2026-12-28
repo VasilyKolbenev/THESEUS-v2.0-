@@ -1,0 +1,87 @@
+{
+  "arms": {
+    "live": {
+      "atleast": 6,
+      "exact": 6,
+      "changed": 0,
+      "cost": 52,
+      "paid": 52,
+      "compensation": 0,
+      "equal": 0,
+      "zero": 0,
+      "over": 0
+    },
+    "full": {
+      "atleast": 6,
+      "exact": 6,
+      "changed": 0,
+      "cost": 52,
+      "paid": 52,
+      "compensation": 0,
+      "equal": 0,
+      "zero": 0,
+      "over": 0
+    },
+    "bare": {
+      "atleast": 0,
+      "exact": 0,
+      "changed": 0,
+      "cost": 46,
+      "paid": 15,
+      "compensation": 0,
+      "equal": 0,
+      "zero": 4,
+      "over": 0
+    },
+    "local": {
+      "atleast": 6,
+      "exact": 6,
+      "changed": 0,
+      "cost": 52,
+      "paid": 52,
+      "compensation": 0,
+      "equal": 0,
+      "zero": 0,
+      "over": 0
+    },
+    "other": {
+      "atleast": 5,
+      "exact": 2,
+      "changed": 0,
+      "cost": 67,
+      "paid": 52,
+      "compensation": 1,
+      "equal": 2,
+      "zero": 0,
+      "over": 2
+    },
+    "help": {
+      "atleast": 5,
+      "exact": 0,
+      "changed": 0,
+      "cost": 79,
+      "paid": 79,
+      "compensation": 0,
+      "equal": 3,
+      "zero": 1,
+      "over": 5
+    },
+    "swap": {
+      "atleast": 4,
+      "exact": 0,
+      "changed": 6,
+      "cost": 56,
+      "paid": 56,
+      "compensation": 0,
+      "equal": 0,
+      "zero": 0,
+      "over": 4
+    }
+  },
+  "sessions": 54,
+  "accepted": 96,
+  "strong": 5,
+  "marked": 24,
+  "best": 30,
+  "after": 6
+}

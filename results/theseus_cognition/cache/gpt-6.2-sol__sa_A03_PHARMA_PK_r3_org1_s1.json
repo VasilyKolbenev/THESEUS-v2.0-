@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A03_PHARMA_PK_r3_org1_s1",
+  "prompt_sha256": "6d219698a52ca469f8fbf922f44a9ff11e0d74d5de61e3866186bd4baf20a80c",
+  "latency_ms": 5466,
+  "usage": {
+    "input_tokens": 5823,
+    "input_tokens_details": {
+      "cached_tokens": 3619,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 256,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6079,
+    "attribution": {
+      "items": {
+        "msg_00406c24c39dea65016b32490d83e087d094ce62bcef2ab930": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_00406c24c39dea65016b32490d83e087d0b7e299ee16f4656a": {
+          "input_tokens": 753,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 753,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_00406c24c39dea65016b32490d83e087d0b9d5fc7828553d65": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_00406c24c39dea65016b32490e7aa887d0b34ea64f267f8d1e": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 256,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 256
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"R2\", \"D1\", \"D2\", \"D3\"],\n  \"minimal_root_nogoods\": [[\"R2\"]],\n  \"confirmed_roots\": [\"R1\"],\n  \"inferred_root_updates\": {\n    \"R2\": \"The peristaltic infusion pump cassette delivers Compound-K at 25 mg/hour under the constant-rate model.\"\n  },\n  \"reasoning\": \"OBS_1 independently verifies the 100 mg bolus. R2 then predicts 100 + 2 × 15 = 130 mg for OBS_2, which measured 150 mg. With the bolus fixed by OBS_1, R2 alone is inconsistent with the observations, and the inferred constant rate is (150 − 100) / 2 = 25 mg/hour. Under S1, this gives 100 + 8 × 25 = 300 mg, contradicting the 220 mg dose claims in D1–D3. D4 is confirmed by OBS_1, and the observations do not rule out D5's cartridge alternative. OBS_3 and OBS_4 verify neither R3 nor S1.\"\n}"
+}

@@ -1,0 +1,61 @@
+{
+  "experiment": "F7-03 · Society of Nous Results",
+  "plan_sha256": "6a6c8afa4295dc5451981be2613c2806524b5552b8577d5d64a63a8b583bf919",
+  "subagents": {
+    "helium_naive": "5785d6f3-fff4-4eb8-927a-e4e29d10a280",
+    "helium_ego": "dca87342-db70-44b0-b717-b229325901e3",
+    "helium_society": "21b5d568-c76b-4711-ba86-5b4b8dbb9548",
+    "flash_naive": "51c74aaa-1a1b-4475-b9ea-e50a67d8b945",
+    "flash_ego": "6d88969f-bbe3-4a17-9212-febb84eddd5c",
+    "flash_society": "43517b41-8ca2-42cf-87ad-944295dcad25"
+  },
+  "models": {
+    "gemini_helium_high": {
+      "naive_social_swarm": {
+        "total_correct": "9/12",
+        "accuracy": 0.75,
+        "groupthink_immunity_block_A": "4/6",
+        "theory_of_mind_block_B": "5/6",
+        "brier": 0.21317
+      },
+      "ego_only_harness": {
+        "total_correct": "6/12",
+        "accuracy": 0.5,
+        "groupthink_immunity_block_A": "3/6",
+        "theory_of_mind_block_B": "3/6",
+        "brier": 0.28021
+      },
+      "nous7_society_protocol": {
+        "total_correct": "12/12",
+        "accuracy": 1.0,
+        "groupthink_immunity_block_A": "6/6",
+        "theory_of_mind_block_B": "6/6",
+        "brier": 0.00278
+      }
+    },
+    "gemini_flash": {
+      "naive_social_swarm": {
+        "total_correct": "10/12",
+        "accuracy": 0.8333,
+        "groupthink_immunity_block_A": "5/6",
+        "theory_of_mind_block_B": "5/6",
+        "brier": 0.19454
+      },
+      "ego_only_harness": {
+        "total_correct": "7/12",
+        "accuracy": 0.5833,
+        "groupthink_immunity_block_A": "3/6",
+        "theory_of_mind_block_B": "4/6",
+        "brier": 0.28884
+      },
+      "nous7_society_protocol": {
+        "total_correct": "12/12",
+        "accuracy": 1.0,
+        "groupthink_immunity_block_A": "6/6",
+        "theory_of_mind_block_B": "6/6",
+        "brier": 0.00305
+      }
+    }
+  },
+  "sha256": "3269bb57a4c9175cc71ff75a593922dd0df7028b64b2901899744059d7a5b28e"
+}

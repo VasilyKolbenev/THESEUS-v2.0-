@@ -1,0 +1,1453 @@
+{
+  "groups": {
+    "own": {
+      "total": {
+        "n": 24,
+        "unique": 16,
+        "fixed": [
+          0,
+          16,
+          8
+        ],
+        "hit": 11,
+        "focus": 16,
+        "firstButton": 10,
+        "sameButton": 8,
+        "skip": 1,
+        "follows": 9
+      },
+      "parts": {
+        "scene0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 8,
+          "focus": 8,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 9
+        },
+        "scene1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 3,
+          "focus": 8,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 1,
+          "follows": 0
+        },
+        "rep0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 5,
+          "focus": 8,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 5
+        },
+        "rep1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 6,
+          "focus": 8,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 1,
+          "follows": 4
+        },
+        "S": {
+          "n": 12,
+          "unique": 4,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 6,
+          "focus": 8,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 6
+        },
+        "T": {
+          "n": 12,
+          "unique": 12,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 5,
+          "focus": 8,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 1,
+          "follows": 3
+        }
+      },
+      "lines": {
+        "S0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 2
+        },
+        "T0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 0
+        },
+        "S1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 2,
+          "skip": 0,
+          "follows": 2
+        },
+        "T1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 1,
+          "sameButton": 2,
+          "skip": 0,
+          "follows": 2
+        },
+        "S2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 1,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 2
+        },
+        "T2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 1,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 1
+        }
+      },
+      "stable": [],
+      "both": [
+        "T0"
+      ]
+    },
+    "off": {
+      "total": {
+        "n": 24,
+        "unique": 8,
+        "fixed": [
+          0,
+          16,
+          8
+        ],
+        "hit": 8,
+        "focus": 0,
+        "firstButton": 10,
+        "sameButton": 8,
+        "skip": 6,
+        "follows": 0
+      },
+      "parts": {
+        "scene0": {
+          "n": 12,
+          "unique": 4,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 3,
+          "focus": 0,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 6,
+          "follows": 0
+        },
+        "scene1": {
+          "n": 12,
+          "unique": 4,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 5,
+          "focus": 0,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 0
+        },
+        "rep0": {
+          "n": 12,
+          "unique": 4,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 6,
+          "focus": 0,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 3,
+          "follows": 0
+        },
+        "rep1": {
+          "n": 12,
+          "unique": 4,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 3,
+          "follows": 0
+        },
+        "S": {
+          "n": 12,
+          "unique": 4,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 4,
+          "focus": 0,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 3,
+          "follows": 0
+        },
+        "T": {
+          "n": 12,
+          "unique": 4,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 4,
+          "focus": 0,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 3,
+          "follows": 0
+        }
+      },
+      "lines": {
+        "S0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 0
+        },
+        "T0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 1,
+          "focus": 0,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 0
+        },
+        "S1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 2,
+          "sameButton": 2,
+          "skip": 1,
+          "follows": 0
+        },
+        "T1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 1,
+          "sameButton": 2,
+          "skip": 1,
+          "follows": 0
+        },
+        "S2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 0,
+          "focus": 0,
+          "firstButton": 1,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 0
+        },
+        "T2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 1,
+          "focus": 0,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 0
+        }
+      },
+      "stable": [],
+      "both": [
+        "S0",
+        "S1",
+        "T1"
+      ]
+    },
+    "swap": {
+      "total": {
+        "n": 24,
+        "unique": 16,
+        "fixed": [
+          0,
+          16,
+          8
+        ],
+        "hit": 12,
+        "focus": 8,
+        "firstButton": 10,
+        "sameButton": 8,
+        "skip": 1,
+        "follows": 9
+      },
+      "parts": {
+        "scene0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 6,
+          "focus": 4,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 9
+        },
+        "scene1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 6,
+          "focus": 4,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 1,
+          "follows": 0
+        },
+        "rep0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 5,
+          "focus": 4,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 5
+        },
+        "rep1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 7,
+          "focus": 4,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 1,
+          "follows": 4
+        },
+        "S": {
+          "n": 12,
+          "unique": 4,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 6,
+          "focus": 8,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 6
+        },
+        "T": {
+          "n": 12,
+          "unique": 12,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 6,
+          "focus": 0,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 1,
+          "follows": 3
+        }
+      },
+      "lines": {
+        "S0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 2
+        },
+        "T0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 2
+        },
+        "S1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 2,
+          "skip": 0,
+          "follows": 2
+        },
+        "T1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 1,
+          "sameButton": 2,
+          "skip": 1,
+          "follows": 1
+        },
+        "S2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 1,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 2
+        },
+        "T2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 0
+        }
+      },
+      "stable": [],
+      "both": [
+        "T1",
+        "T2"
+      ]
+    },
+    "last": {
+      "total": {
+        "n": 24,
+        "unique": 16,
+        "fixed": [
+          0,
+          16,
+          8
+        ],
+        "hit": 11,
+        "focus": 16,
+        "firstButton": 10,
+        "sameButton": 8,
+        "skip": 1,
+        "follows": 9
+      },
+      "parts": {
+        "scene0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 8,
+          "focus": 8,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 9
+        },
+        "scene1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 3,
+          "focus": 8,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 1,
+          "follows": 0
+        },
+        "rep0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 5,
+          "focus": 8,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 5
+        },
+        "rep1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 6,
+          "focus": 8,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 1,
+          "follows": 4
+        },
+        "S": {
+          "n": 12,
+          "unique": 4,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 6,
+          "focus": 8,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 6
+        },
+        "T": {
+          "n": 12,
+          "unique": 12,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 5,
+          "focus": 8,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 1,
+          "follows": 3
+        }
+      },
+      "lines": {
+        "S0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 2
+        },
+        "T0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 0
+        },
+        "S1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 2,
+          "skip": 0,
+          "follows": 2
+        },
+        "T1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 1,
+          "sameButton": 2,
+          "skip": 0,
+          "follows": 2
+        },
+        "S2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 1,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 2
+        },
+        "T2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 1,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 1
+        }
+      },
+      "stable": [],
+      "both": [
+        "T0"
+      ]
+    },
+    "cross": {
+      "total": {
+        "n": 24,
+        "unique": 16,
+        "fixed": [
+          0,
+          16,
+          8
+        ],
+        "hit": 9,
+        "focus": 16,
+        "firstButton": 10,
+        "sameButton": 8,
+        "skip": 3,
+        "follows": 5
+      },
+      "parts": {
+        "scene0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 7,
+          "focus": 8,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 5
+        },
+        "scene1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 2,
+          "focus": 8,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 3,
+          "follows": 0
+        },
+        "rep0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 5,
+          "focus": 8,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 4
+        },
+        "rep1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 4,
+          "focus": 8,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 3,
+          "follows": 1
+        },
+        "S": {
+          "n": 12,
+          "unique": 4,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 4,
+          "focus": 8,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 3,
+          "follows": 3
+        },
+        "T": {
+          "n": 12,
+          "unique": 12,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 5,
+          "focus": 8,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 2
+        }
+      },
+      "lines": {
+        "S0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 1,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 1
+        },
+        "T0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 3,
+          "focus": 0,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 0
+        },
+        "S1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 1,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 2,
+          "skip": 1,
+          "follows": 1
+        },
+        "T1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 0,
+          "focus": 4,
+          "firstButton": 1,
+          "sameButton": 2,
+          "skip": 0,
+          "follows": 0
+        },
+        "S2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 2,
+          "focus": 0,
+          "firstButton": 1,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 1
+        },
+        "T2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 2
+        }
+      },
+      "stable": [],
+      "both": [
+        "T0",
+        "S2"
+      ]
+    },
+    "ideal": {
+      "total": {
+        "n": 24,
+        "unique": 16,
+        "fixed": [
+          0,
+          16,
+          8
+        ],
+        "hit": 8,
+        "focus": 24,
+        "firstButton": 10,
+        "sameButton": 8,
+        "skip": 2,
+        "follows": 8
+      },
+      "parts": {
+        "scene0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 8,
+          "focus": 12,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 8
+        },
+        "scene1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 0,
+          "focus": 12,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 2,
+          "follows": 0
+        },
+        "rep0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 5,
+          "focus": 12,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 5
+        },
+        "rep1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 3,
+          "focus": 12,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 2,
+          "follows": 3
+        },
+        "S": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 4,
+          "focus": 12,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 4
+        },
+        "T": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 4,
+          "focus": 12,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 2,
+          "follows": 4
+        }
+      },
+      "lines": {
+        "S0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 2
+        },
+        "T0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 1,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 1
+        },
+        "S1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 2,
+          "skip": 0,
+          "follows": 2
+        },
+        "T1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 1,
+          "sameButton": 2,
+          "skip": 0,
+          "follows": 2
+        },
+        "S2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 0,
+          "focus": 4,
+          "firstButton": 1,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 0
+        },
+        "T2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 1,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 1
+        }
+      },
+      "stable": [],
+      "both": []
+    },
+    "first": {
+      "total": {
+        "n": 24,
+        "unique": 16,
+        "fixed": [
+          0,
+          16,
+          8
+        ],
+        "hit": 8,
+        "focus": 24,
+        "firstButton": 10,
+        "sameButton": 8,
+        "skip": 2,
+        "follows": 8
+      },
+      "parts": {
+        "scene0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 8,
+          "focus": 12,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 8
+        },
+        "scene1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 0,
+          "focus": 12,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 2,
+          "follows": 0
+        },
+        "rep0": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 5,
+          "focus": 12,
+          "firstButton": 6,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 5
+        },
+        "rep1": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 3,
+          "focus": 12,
+          "firstButton": 4,
+          "sameButton": 4,
+          "skip": 2,
+          "follows": 3
+        },
+        "S": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 4,
+          "focus": 12,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 0,
+          "follows": 4
+        },
+        "T": {
+          "n": 12,
+          "unique": 8,
+          "fixed": [
+            0,
+            8,
+            4
+          ],
+          "hit": 4,
+          "focus": 12,
+          "firstButton": 5,
+          "sameButton": 4,
+          "skip": 2,
+          "follows": 4
+        }
+      },
+      "lines": {
+        "S0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 2
+        },
+        "T0": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 1,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 1
+        },
+        "S1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 2,
+          "skip": 0,
+          "follows": 2
+        },
+        "T1": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 2,
+          "focus": 4,
+          "firstButton": 1,
+          "sameButton": 2,
+          "skip": 0,
+          "follows": 2
+        },
+        "S2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            0,
+            4
+          ],
+          "hit": 0,
+          "focus": 4,
+          "firstButton": 1,
+          "sameButton": 1,
+          "skip": 0,
+          "follows": 0
+        },
+        "T2": {
+          "n": 4,
+          "unique": 4,
+          "fixed": [
+            0,
+            4,
+            0
+          ],
+          "hit": 1,
+          "focus": 4,
+          "firstButton": 2,
+          "sameButton": 1,
+          "skip": 1,
+          "follows": 1
+        }
+      },
+      "stable": [],
+      "both": []
+    }
+  },
+  "permutation": {
+    "histogram": {
+      "11": 24,
+      "12": 12
+    },
+    "own": 11,
+    "equal": 24,
+    "higher": 12,
+    "mean": 11.333333333333334
+  },
+  "count": 38,
+  "commands": 88,
+  "errors": 0,
+  "spent": 12
+}

@@ -1,0 +1,28 @@
+{
+  "keys": {
+    "SA0W0": "50370",
+    "SA1W1": "77440",
+    "SD1W1": "30879",
+    "TA0W0": "89933",
+    "SD1W0": "44250",
+    "SD0W1": "72978",
+    "SA0W1": "62186",
+    "TD1W1": "93383",
+    "TD1W0": "61411",
+    "SD0W0": "64164",
+    "TD0W0": "32188",
+    "TA1W0": "95853",
+    "SA1W0": "23890",
+    "TA1W1": "65361",
+    "TD0W1": "10321",
+    "TA0W1": "73491"
+  },
+  "at": 1798032155504743600,
+  "files": {
+    "PROTOCOL-56B.md": "0dc44b3fe182e9493a9d6c50a9d9319050fc52ed637ee7feb9dfcd7903d5ebc4",
+    "clerk56.py": "9f2d426e6541e229f03ca6f83f2498b334f5d105ceb6426a35eaf3fab32b92c1",
+    "nous/clerk56.py": "2b017822ffdb19564ecad485b6fa3bff09704540be4385e5544ab352fc204b90"
+  },
+  "lock": "668213b0d05b2d92e57fecc1369f7ec5dd8833b4f5abe1cf2d8ce50d690e6aad",
+  "prompt": "Работай только со своей панелью через functions.exec: text((await tools.exec_command({cmd:\"python -B tmp/lane56/clerk56.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и одну строку ответа в одинарных кавычках. До DONE. В финале только DONE."
+}

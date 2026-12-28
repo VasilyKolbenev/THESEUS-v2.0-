@@ -1,0 +1,343 @@
+{
+  "at": 1798019654660577900,
+  "world": {
+    "peaks": [
+      1,
+      2
+    ],
+    "match": 1,
+    "train": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "future": [
+      [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          3,
+          1,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          0,
+          0
+        ]
+      ]
+    ],
+    "noise": [
+      -1,
+      -5,
+      -6,
+      7,
+      4,
+      0,
+      -4,
+      1,
+      3,
+      1,
+      -3,
+      4,
+      -1,
+      -3,
+      -7,
+      -7,
+      0,
+      -6,
+      5,
+      3,
+      2,
+      5,
+      1,
+      -6,
+      -5,
+      4,
+      -5,
+      -5,
+      5,
+      2,
+      2,
+      -6
+    ]
+  },
+  "roster": {
+    "63755": {
+      "role": "A",
+      "arm": "team",
+      "model": "T"
+    },
+    "93635": {
+      "role": "B",
+      "arm": "team",
+      "model": "S"
+    },
+    "44995": {
+      "role": "C",
+      "arm": "team",
+      "model": "S"
+    },
+    "41217": {
+      "role": "D",
+      "arm": "team",
+      "model": "S"
+    },
+    "44152": {
+      "role": "",
+      "arm": "static",
+      "model": "S"
+    },
+    "76508": {
+      "role": "",
+      "arm": "static",
+      "model": "T"
+    },
+    "75448": {
+      "role": "",
+      "arm": "actual",
+      "model": "S"
+    },
+    "52079": {
+      "role": "",
+      "arm": "actual",
+      "model": "T"
+    },
+    "75118": {
+      "role": "",
+      "arm": "mirror",
+      "model": "S"
+    },
+    "71646": {
+      "role": "",
+      "arm": "mirror",
+      "model": "T"
+    },
+    "70370": {
+      "role": "",
+      "arm": "mail",
+      "model": "S"
+    },
+    "62500": {
+      "role": "",
+      "arm": "mail",
+      "model": "T"
+    },
+    "37419": {
+      "role": "",
+      "arm": "blank",
+      "model": "S"
+    },
+    "78905": {
+      "role": "",
+      "arm": "blank",
+      "model": "T"
+    }
+  },
+  "team": {
+    "A": "63755",
+    "B": "93635",
+    "C": "44995",
+    "D": "41217"
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "order": [
+    "D",
+    "B",
+    "C",
+    "A"
+  ],
+  "source": {
+    "pieces": {
+      "A": "частоты вспышек",
+      "B": "со стадией прилива",
+      "C": "в разные сезоны",
+      "D": "одной бухты"
+    },
+    "by": {
+      "A": "Сохраняю ракурс",
+      "B": "проверю новый режим с контрольной съёмкой",
+      "C": "сократив число проб равномерно",
+      "D": "Сохраняю точки отбора и проверяю их повторно"
+    },
+    "goal": "Проверить, воспроизводится ли связь частоты вспышек со стадией прилива в разные сезоны одной бухты; сохранять сопоставимость замеров и проверять альтернативные объяснения.",
+    "award": "Сверяю спасённые замеры с расписанием приливов и планирую по одному выходу на каждую из четырёх стадий в двух сезонах в прежних точках. Это даст сопоставимый ряд с учётом течения и температуры; четыре выхода сохраняю для нужд порта."
+  },
+  "prompt": "Открывай только свою панель через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous51/voyage51.py KEY\"})).output). Ответ вводи тем же вызовом с пробелом и одной строкой ответа в одинарных кавычках после номера. Повторяй до DONE. В финале только DONE.",
+  "files": {
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/relay51.py": "f364b97c8bd7bfa5b787c9b31691a191ff97e4f9acdaa555aba62d02be58cb6c",
+    "nous/bay51.py": "b51c58aa885960969f0d04290717748c6b81681386908975d4df4ddcdbfb2c39",
+    "voyage51.py": "f317be4e96f628f4c41f4af0d7f609f900b6dcbd9690533b5510dd9f12a92b50",
+    "PROTOCOL-51.md": "cdf1487a6765c9cb70c4c707aad0b72c9a61732f7ab352287984bb330ab22cba",
+    "results/four50/plan.json": "23f0698db26f2c6c36134fdf1fd616e2872cbcb37da39babac33b5d7a12241bb",
+    "results/four50/play.json": "5900ecece94f637790dd20b3b2f5730df5d600956655e2f8aa104b07b90fc7dd",
+    "results/four50/checkpoint1.json": "f0d81d09864c6f684936537e1dd3365bbab5568cf97e816cd61b199f281e6305",
+    "results/four50/checkpoint2.json": "e65dbe40845ba7680676ab8c56d2b11b3071f8c8f72a3e88300adc57216b36db",
+    "results/four50/checkpoint3.json": "6a38fab1ed5081d0ba59846fdaf22929042fd08f5f9cb1ef64c45675b5d847f3",
+    "results/four50/checkpoint4.json": "d6df95389dc05b59552d0a4f0e02ccd70d0b7d14e3ca6a6a3caf2c079ca7ca38",
+    "results/four50/raw/93962/0.json": "3720b76dddbe4e7f0ab58e52158a4497aa679af5266a6007637934f9e741e4cd",
+    "results/four50/raw/93962/1.json": "4e56dd3f3590b5af4352e99787fd2009224daee800ef92a5ea64dc9abb8d450a",
+    "results/four50/raw/93962/2.json": "3d61d8c3ab74dc433a8cc2b2774a59b4b24ac81e0a7c10881745fc2fc695f828",
+    "results/four50/raw/93962/3.json": "2d0721baa4dd5439a64be4c7b4bf31a24bdac6bab474109d2984b75446afd8c3",
+    "results/four50/raw/13818/0.json": "ced78c0c9a452398b7fffb8682f2e4393dc99b6165b722faf53b69fb62a07d96",
+    "results/four50/raw/13818/1.json": "722836bed4307b91d183fc0a24b5abef642c5b18e4985d972fc35534693d65c4",
+    "results/four50/raw/13818/2.json": "d6bae023f90defc1c0b5233e6008e9ca9d5bdaf5aff7a99faf943563e701ffce",
+    "results/four50/raw/13818/3.json": "c062d3d437f7cd9cec56847d017bfc0949057257b15635699316a410b8f10b4d",
+    "results/four50/raw/13818/4.json": "e4456a2d65e2c9e5abaa08f78373b6a1f25a1427876e799662c8d3d7d2904fa0",
+    "results/four50/raw/13818/5.json": "a6bcc5db05c15e9062af5918d8dc334bf23faca1ad9942f4217c885a43689d7c",
+    "results/four50/raw/16162/0.json": "d0fa9b53464980dd5e3833c27dbc7044768c96c301e44a5841504f22b43c9a8e",
+    "results/four50/raw/16162/1.json": "d86a097118576b8d7b1180e8141678a267acf44e13eafd278b822cb8c9348ad9",
+    "results/four50/raw/16162/2.json": "95f02b7148d8ee8274b58140c91fde2aa4a40c4afda59345307ff06d2fbc5b89",
+    "results/four50/raw/16162/3.json": "0ed1e415b73b4616ae5fd731b5919d8d0107e0b786d98f0e1871b72fe1627cc0",
+    "results/four50/raw/16162/4.json": "1c652ae6cb6466c80205d936eb52bc25a9bc45e4b90a28bfbb182b6c4a0856be",
+    "results/four50/raw/16162/5.json": "c98a1b22e93f492da5e37388498d6584869b498cfa148fb5b635e0ef03dbabc8",
+    "results/four50/raw/80304/0.json": "d5adc01ff100f96aee11f9ca0ee4843ddac081ef8a7241ad336472dc39d51ad6",
+    "results/four50/raw/80304/1.json": "6cef661b0b05019d6334ffe42aaedf25639b33938108aef04cff470276e65521",
+    "results/four50/raw/80304/2.json": "a31cfb53a61655b9e9170e85ad30594714d76417edfcbb35debb2236da03d1d1",
+    "results/four50/raw/80304/3.json": "ae0b801b94d038ba75882e94bf98383123e51726165146167a63c62e01874c5a",
+    "results/four50/raw/80304/4.json": "b750fb633a350e2bd3dbb3f4920a0ef0fd609138bd7de3cd2e053ab40f508877",
+    "results/four50/raw/80304/5.json": "309b77fa2fa2a08b1f98b503e8564486291d27859cc5114fd456c5bcb21871f8",
+    "results/four50/raw/10723/0.json": "ede150d90bf3ebac1e1489d2676e0113135cb479d313c22d4e100105cab99acc",
+    "results/four50/raw/10723/1.json": "5742d9a59eb6b245d7af4b6467f2381f8096f3077f06975889b28e06875c3301",
+    "results/four50/raw/10723/2.json": "30fa650d44d249fb1db66957ec2ee667e46ade3f5f98203d5d63a8c9f79a224d",
+    "results/four50/raw/10723/3.json": "293db754122650a73e878bb6f8a2331a12082794c4951dc38b810f7d4f93aabf",
+    "results/four50/raw/10723/4.json": "ba5e04f00d3ecdf8a78c55626656273b4a12eb6b88667c8c0473fd59269d0435",
+    "results/four50/raw/10723/5.json": "048572445def2b1265d99bf01121321dbb17c2db8f0bdfdcd59b07d90ee08ee7",
+    "results/four50/raw/10723/6.json": "da1a954d64877f19cbefe740c0694bdec865f2b17591fb0ab9c565ee3ccb86c3"
+  }
+}

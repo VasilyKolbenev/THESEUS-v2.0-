@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A10_DRONE_ENDURANCE_r3_solve",
+  "prompt_sha256": "c7b358055c05900aa4b442e5def7b3d3f925f0b5ce96248ecc0a5a48bf836d02",
+  "latency_ms": 3002,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 440,
+    "output_tokens": 175,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 440,
+        "output_tokens": 175,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 34
+    }
+  },
+  "content": "{\"python_code\":\"print(60*450/(150+50))\",\"final_answer\":135.0,\"reasoning\":\"Hover endurance = 60 * capacity_Wh / (baseline hover W + lidar W) = 60 * 450 / (150 + 50) = 27000/200 = 135 min. The bench probe confirms 450 Wh usable, matching R1; the parachute permit note (D5) doesn't change power draw.\"}"
+}

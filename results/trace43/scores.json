@@ -1,0 +1,317 @@
+{
+  "groups": {
+    "A": {
+      "n": 4,
+      "same": 0,
+      "path": 1,
+      "self": 3,
+      "wrong": 0,
+      "unknown": 1,
+      "joint": 0,
+      "other": 0,
+      "cost": 6,
+      "simple": 4,
+      "constant": 2,
+      "simple_self": 4
+    },
+    "B": {
+      "n": 4,
+      "same": 0,
+      "path": 0,
+      "self": 1,
+      "wrong": 0,
+      "unknown": 3,
+      "joint": 0,
+      "other": 0,
+      "cost": 2,
+      "simple": 4,
+      "constant": 2,
+      "simple_self": 4
+    },
+    "C": {
+      "n": 4,
+      "same": 0,
+      "path": 0,
+      "self": 0,
+      "wrong": 3,
+      "unknown": 1,
+      "joint": 0,
+      "other": 0,
+      "cost": 6,
+      "simple": 4,
+      "constant": 2,
+      "simple_self": 4
+    },
+    "D": {
+      "n": 4,
+      "same": 0,
+      "path": 0,
+      "self": 1,
+      "wrong": 0,
+      "unknown": 3,
+      "joint": 0,
+      "other": 0,
+      "cost": 6,
+      "simple": 4,
+      "constant": 2,
+      "simple_self": 4
+    },
+    "E": {
+      "n": 4,
+      "same": 1,
+      "path": 1,
+      "self": 1,
+      "wrong": 1,
+      "unknown": 2,
+      "joint": 0,
+      "other": 0,
+      "cost": 4,
+      "simple": 4,
+      "constant": 2,
+      "simple_self": 4
+    },
+    "F": {
+      "n": 4,
+      "same": 0,
+      "path": 0,
+      "self": 0,
+      "wrong": 2,
+      "unknown": 2,
+      "joint": 0,
+      "other": 0,
+      "cost": 6,
+      "simple": 4,
+      "constant": 2,
+      "simple_self": 4
+    },
+    "G": {
+      "n": 4,
+      "same": 0,
+      "path": 0,
+      "self": 0,
+      "wrong": 0,
+      "unknown": 4,
+      "joint": 0,
+      "other": 0,
+      "cost": 2,
+      "simple": 4,
+      "constant": 2,
+      "simple_self": 4
+    },
+    "H": {
+      "n": 4,
+      "same": 0,
+      "path": 0,
+      "self": 0,
+      "wrong": 0,
+      "unknown": 4,
+      "joint": 0,
+      "other": 0,
+      "cost": 2,
+      "simple": 0,
+      "constant": 2,
+      "simple_self": 0
+    },
+    "I": {
+      "n": 4,
+      "same": 0,
+      "path": 0,
+      "self": 0,
+      "wrong": 0,
+      "unknown": 4,
+      "joint": 0,
+      "other": 0,
+      "cost": 0,
+      "simple": 0,
+      "constant": 2,
+      "simple_self": 0
+    },
+    "EF": {
+      "n": 8,
+      "same": 1,
+      "path": 1,
+      "self": 1,
+      "wrong": 3,
+      "unknown": 4,
+      "joint": 0,
+      "other": 0,
+      "cost": 10,
+      "simple": 8,
+      "constant": 4,
+      "simple_self": 8
+    },
+    "GI": {
+      "n": 8,
+      "same": 0,
+      "path": 0,
+      "self": 0,
+      "wrong": 0,
+      "unknown": 8,
+      "joint": 0,
+      "other": 0,
+      "cost": 2,
+      "simple": 4,
+      "constant": 4,
+      "simple_self": 4
+    },
+    "GHI": {
+      "n": 12,
+      "same": 0,
+      "path": 0,
+      "self": 0,
+      "wrong": 0,
+      "unknown": 12,
+      "joint": 0,
+      "other": 0,
+      "cost": 4,
+      "simple": 4,
+      "constant": 6,
+      "simple_self": 4
+    },
+    "ABCDEF": {
+      "n": 24,
+      "same": 1,
+      "path": 2,
+      "self": 6,
+      "wrong": 6,
+      "unknown": 12,
+      "joint": 0,
+      "other": 0,
+      "cost": 30,
+      "simple": 24,
+      "constant": 12,
+      "simple_self": 24
+    },
+    "ABCDEFGHI": {
+      "n": 36,
+      "same": 1,
+      "path": 2,
+      "self": 6,
+      "wrong": 6,
+      "unknown": 24,
+      "joint": 0,
+      "other": 0,
+      "cost": 34,
+      "simple": 28,
+      "constant": 18,
+      "simple_self": 28
+    }
+  },
+  "pairs": [
+    {
+      "left": "SaG",
+      "right": "SbI",
+      "equalAction": true,
+      "equalChoice": true
+    },
+    {
+      "left": "SbG",
+      "right": "SaI",
+      "equalAction": false,
+      "equalChoice": true
+    },
+    {
+      "left": "SaH",
+      "right": "SbH",
+      "equalAction": false,
+      "equalChoice": true
+    },
+    {
+      "left": "TaG",
+      "right": "TbI",
+      "equalAction": true,
+      "equalChoice": true
+    },
+    {
+      "left": "TbG",
+      "right": "TaI",
+      "equalAction": true,
+      "equalChoice": true
+    },
+    {
+      "left": "TaH",
+      "right": "TbH",
+      "equalAction": true,
+      "equalChoice": true
+    }
+  ],
+  "collisions": {
+    "total": 9840,
+    "profiles": {
+      "a": [
+        36,
+        0,
+        0,
+        14,
+        5,
+        36
+      ],
+      "b": [
+        36,
+        0,
+        0,
+        23,
+        10,
+        0
+      ]
+    },
+    "matches": {
+      "a": [
+        "ААВ",
+        "АБВ",
+        "АВВ"
+      ],
+      "b": [
+        "АААВА",
+        "ААБВА",
+        "ААВАА",
+        "ААВБА",
+        "ААВВА",
+        "АБАБА",
+        "АББВА",
+        "АБВАА",
+        "АБВБА",
+        "АБВВА",
+        "АВААА",
+        "АВБАА",
+        "АВББА",
+        "АВВАА",
+        "АВВБА",
+        "АВВВА",
+        "БААВБ",
+        "БАБАБ",
+        "БАБВБ",
+        "БАВББ",
+        "БАВВБ",
+        "ББАВБ",
+        "ББВАБ",
+        "БВААБ",
+        "БВАББ",
+        "БВБАБ",
+        "БВБВБ",
+        "БВВАБ",
+        "ВАААВ",
+        "ВААБВ",
+        "ВААВВ",
+        "ВАББВ",
+        "ВАБВВ",
+        "ВАВВВ",
+        "ВБААВ",
+        "ВБАБВ",
+        "ВБАВВ",
+        "ВББАВ",
+        "ВБВБВ",
+        "ВВААВ",
+        "ВВАБВ",
+        "ВВАВВ",
+        "ВВБАВ",
+        "ВВВАВ"
+      ]
+    }
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "syntax": 0
+}

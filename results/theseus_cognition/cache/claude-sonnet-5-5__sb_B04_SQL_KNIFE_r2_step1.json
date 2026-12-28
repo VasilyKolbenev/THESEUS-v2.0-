@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B04_SQL_KNIFE_r2_step1",
+  "prompt_sha256": "0e531980027c2d8cbcc75a58e97eeb604e1d789eff05777e5bb5ff7aaddb85d9",
+  "latency_ms": 8268,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 715,
+    "output_tokens": 1209,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 715,
+        "output_tokens": 1209,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1097
+    }
+  },
+  "content": "{\"action\":\"PROBE\",\"probe\":\"B\",\"confidence\":0.99,\"python_code\":\"\",\"final_answer\":0.0,\"reasoning\":\"Probe B distinguishes the two cases: duplicate 3 returns 500, while NULL makes NOT IN empty and COALESCE returns 0. Probes A and C are already known constants.\"}"
+}

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B02_FLOW_KNIFE_r3_org2_s2",
+  "prompt_sha256": "fc27dc15e9c6e35e31b2d1da4507cfc6002b284fb580b4e8ca3183fceae6a89b",
+  "latency_ms": 2459,
+  "usage": {
+    "input_tokens": 5518,
+    "input_tokens_details": {
+      "cached_tokens": 3044,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 52,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5570,
+    "attribution": {
+      "items": {
+        "msg_0a8a5411a61e7181016b3249632bd887d08239d11b19de766c": {
+          "input_tokens": 448,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 448,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a8a5411a61e7181016b3249632bd887d0902124ff51d86673": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a8a5411a61e7181016b3249632bd887d09359ec888646687d": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a8a5411a61e7181016b324963dda887d0968e0bf93285a89f": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 52,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 52
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_final\":\"theta = 15\\nnorth = min(220, 4 * (50 + theta))\\nsouth = 4 * (70 - theta) + 48\\nnorth + south\",\"final_answer\":488}"
+}

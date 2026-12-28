@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кедр • 78 • А вдруг я даже не могу представить правду?</title>
+<link rel="stylesheet" href="/cedar78.css">
+<script defer src="/cedar78.js"></script>
+</head>
+<body><main>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 42 42" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="21" cy="21" r="18"/><ellipse cx="21" cy="21" rx="8" ry="18"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(-60 21 21)"/></svg>NOUS <span>5.13</span></div><small>КЕДР &nbsp; / &nbsp; ОПЫТ 78</small></header>
+<div id="error" role="alert"></div>
+<div class="intro"><small>СТАНЦИЯ КЕДРА &nbsp; / &nbsp; ТАКТ 30 047 &nbsp; / &nbsp; УТРО 73</small>
+<h1>А вдруг я даже не могу представить правду?</h1>
+<p>Кедр видит только левую половину станции. Он сам предположил, что вторая половина отражает первую. Какую строку вы бы проверили за 6 единиц?</p></div>
+<nav aria-label="Разделы"><button data-tab="desk">Смена 73</button><button data-tab="test">Перенос</button><button data-tab="harness">Харнесс</button><button data-tab="path">До №100</button></nav>
+<section id="desk">
+<div class="line"><div class="bar"><button data-line="0">Кедр C1</button><button data-line="1">Кедр D1</button></div>
+<div class="bar"><button data-mode="agent">Новая заявка</button><button data-mode="baseline">Код из №77</button><button data-mode="mirror">Копирование</button></div></div>
+<div class="grid">
+<article><div class="line"><small>ПРОГНОЗ ОШИБКИ</small><span class="tag">4 строки скрыты</span></div>
+<div class="caps"><span>Видит Кедр</span><span>Прогноз → истина</span></div>
+<div id="rows"></div>
+<div class="legend"><span>● Прогноз</span><span>│ Истинный риск</span><span>┆ Порог 30%</span></div>
+<div class="hint">Слева частота ошибок за 480 применений. Выше порога выгодно включать проверку. Выберите пару, чтобы испытать догадку.</div>
+</article>
+<article><small>ПРОВЕРКА НА СКРЫТЫХ СТРОКАХ</small>
+<div class="bar choose"><button data-world="main">Мир №77</button><button data-world="alt">Нарушить симметрию</button></div>
+<div id="score" aria-live="polite"></div><div id="probe"></div>
+</article></div>
+<div class="notice" id="verdict"></div>
+</section>
+<section id="test" hidden><article>
+<small>ДО ОБРАТНОЙ СВЯЗИ</small><h2>Четыре новых сводки на каждого Кедра</h2>
+<p>Видны случайные четыре строки, по одной из каждой противоположной пары. Выберите мир. Числа показывают верные решения на скрытой половине.</p><div id="transfer"></div>
+<div id="panel" class="notice"></div>
+<p class="hint">Порог для каждого Кедра — 14 из 16, включая 3 из 4 при обратной частичной смене. Подгонка старой модели использует только четыре показанные частоты. Во всех четырёх мирах симметрия сохраняется.</p>
+</article></section>
+<section id="harness" hidden>
+<div class="grid"><article><small>01 / ПРЕЖНИЙ КОД</small><h2>Одна уверенность на всю станцию</h2>
+<pre>shifted = tuple(p[i ^ 3] for i in range(8))
+forecast = [(1-q)*x + q*y
+            for x,y in zip(p,shifted)]</pre>
+<p>У C1 крайние строки требуют почти полной смены режима, средние — почти нулевой. Даже если подобрать вес по скрытой истине, средний квадрат ошибки прогноза составит не меньше 0,03879.</p>
+</article><article><small>02 / НОВАЯ ПРОВЕРКА</small><h2>Сначала прогноз, затем проверка</h2>
+<pre>hidden = [j for j in s.IX if j not in seen]
+q, best = project(p, row['y'], hidden)</pre>
+<p>Вызвали авторов кода с короткой сводкой. Записали ответы до выдачи проб и отдельно измерили, насколько точно старый алгоритм вообще мог описать мир. Мы не встраивали зеркальное правило в Кедров.</p>
+</article></div>
+<article class="wide"><small>03 / СВОБОДНАЯ ЗАПИСЬ И ОТДЕЛЬНЫЙ ВОПРОС</small><h2>Что именно они сказали сами</h2><div id="notes"></div><p>Позже, по запросу о качестве кода, C1 отверг общий вес. D1 показал несовместимость двух крайних версий с наблюдениями. Оба назвали симметрию непроверенной. Ни один заранее не купил пробу в строках 101 или 110.</p>
+<p class="hint">Два продолженных сеанса Sol. Вызов авторов организовал исследователь. Веса модели и рабочие программы не изменялись. Это запись эксперимента.</p></article>
+</section>
+<section id="path" hidden><article><small>ФИНИШНАЯ ПРОГРАММА / 22 ОПЫТА</small><h2>Сможет ли Кедр без подсказки найти ошибку в собственной модели и исправить её?</h2>
+<div id="steps"></div><p>Условие финала — проверить вклад личного опыта, сравнив одну и ту же модель с собственной, пустой и чужой историей. Заранее оставить место для отрицательного ответа.</p><div class="notice">№100 завершает серию при любом результате. Измеряем самопроверку, инициативу и перенос. Субъективное переживание по этим данным установить нельзя.</div></article></section>
+<footer>NOUS 5.13 &nbsp; / &nbsp; C1 + D1 · Sol &nbsp; / &nbsp; Локальная запись · без новых вызовов модели</footer>
+</main></body></html>

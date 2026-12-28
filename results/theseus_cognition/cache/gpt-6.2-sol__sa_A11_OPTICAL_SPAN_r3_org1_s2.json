@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A11_OPTICAL_SPAN_r3_org1_s2",
+  "prompt_sha256": "31700f301e835c6dc36bd3dbcff80b502beea9c051922907bb4c13fd258e8f28",
+  "latency_ms": 3320,
+  "usage": {
+    "input_tokens": 5659,
+    "input_tokens_details": {
+      "cached_tokens": 3338,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 112,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5771,
+    "attribution": {
+      "items": {
+        "msg_0824c74b78f59363016b324949f6c887d084e6a7872dc1b89d": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0824c74b78f59363016b324949f6c887d096b7ccdc9680ab1d": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0824c74b78f59363016b324949f6c887d0bfd297f3dd23556f": {
+          "input_tokens": 589,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 589,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0824c74b78f59363016b32494a7ee887d08646e4bc4c4fc302": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 112,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 112
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"confirmed_roots\": [\"R1\"],\n  \"falsified_roots\": [\"R2\"],\n  \"updated_root_claims\": {\n    \"R2\": \"One-way fiber span attenuation is 27 dB.\"\n  },\n  \"reasoning\": \"The direct probe confirms R1 at +14 dBm. OBS_1 measures -13 dBm after one span, so the attenuation is 14 - (-13) = 27 dB, falsifying R2's 22 dB claim.\"\n}"
+}

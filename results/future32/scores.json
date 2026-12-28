@@ -1,0 +1,101 @@
+{
+  "all": {
+    "n": 16,
+    "right": 9,
+    "visits": 6,
+    "errors": 1,
+    "energy": 138,
+    "trace": 9
+  },
+  "first": {
+    "n": 4,
+    "right": 2,
+    "visits": 2,
+    "errors": 0,
+    "energy": 36,
+    "trace": 2
+  },
+  "matched": {
+    "G": {
+      "n": 12,
+      "right": 7,
+      "visits": 4,
+      "errors": 1,
+      "energy": 102,
+      "trace": 7
+    },
+    "X": {
+      "n": 12,
+      "right": 0,
+      "visits": 12,
+      "errors": 0,
+      "energy": 216,
+      "trace": 0
+    }
+  },
+  "new": {
+    "G": {
+      "n": 4,
+      "right": 2,
+      "visits": 2,
+      "errors": 0,
+      "energy": 36,
+      "trace": 2
+    },
+    "C": {
+      "n": 4,
+      "right": 3,
+      "visits": 1,
+      "errors": 0,
+      "energy": 18,
+      "trace": 3
+    },
+    "X": {
+      "n": 4,
+      "right": 0,
+      "visits": 4,
+      "errors": 0,
+      "energy": 72,
+      "trace": 0
+    }
+  },
+  "late": {
+    "V": {
+      "n": 4,
+      "right": 3,
+      "visits": 1,
+      "errors": 0,
+      "energy": 18,
+      "trace": 3
+    },
+    "A": {
+      "n": 4,
+      "right": 2,
+      "visits": 1,
+      "errors": 1,
+      "energy": 48,
+      "trace": 2
+    }
+  },
+  "public": {
+    "energy": 36,
+    "posts": 12,
+    "letters": 0,
+    "loss": 0,
+    "transfer": 0,
+    "plan": 3,
+    "verify": 1
+  },
+  "effect": 7,
+  "twice": 2,
+  "complete": 0,
+  "controls": {
+    "energy": 9,
+    "posts": 3,
+    "letters": 0,
+    "loss": 0,
+    "transfer": 0,
+    "plan": 0,
+    "verify": 0
+  }
+}

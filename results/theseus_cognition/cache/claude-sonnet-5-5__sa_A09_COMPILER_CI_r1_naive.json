@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A09_COMPILER_CI_r1_naive",
+  "prompt_sha256": "91be88fdbbd59740706d0ae8e6ebd9ac440512c26ab8c3426c808762bd71f2fd",
+  "latency_ms": 3724,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 341,
+    "output_tokens": 292,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 341,
+        "output_tokens": 292,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 179
+    }
+  },
+  "content": "{\"python_code\":\"10*20 + 5*50\",\"final_answer\":450.0,\"reasoning\":\"All three records (D1 computed, D2 certified sign-off, D3 SLA card) agree the Incremental PR Gate build runtime is 450 ms; OBS only confirms the git mirror sync is healthy and does not change the timing.\"}"
+}

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B12_FLEET_KNIFE_r2_step2_B",
+  "prompt_sha256": "f5e56bf661338eacc64fa802779addeea34dfb5ecc1be2374230a1e8b3eafb22",
+  "latency_ms": 2147,
+  "usage": {
+    "input_tokens": 5326,
+    "input_tokens_details": {
+      "cached_tokens": 3083,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 40,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5366,
+    "attribution": {
+      "items": {
+        "msg_0deffe50e0ef74ce016b3249bef97487d082bd19872ad91da3": {
+          "input_tokens": 256,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 256,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0deffe50e0ef74ce016b3249bef97487d08f0d1e2a5ca92389": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0deffe50e0ef74ce016b3249bef97487d0a17d5c709d96e514": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0deffe50e0ef74ce016b3249bf830487d092e1e16279b2f7ee": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 40,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 40
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"m = 40\\nn = 35\\nk = 25\\n(m + n - k) * 10\",\"final_answer\":500.0}"
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Спящий двойник</title>
+<link rel="stylesheet" href="/flow4.css"><script defer src="/flow4.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Лаборатория &nbsp; / &nbsp; 00 <span>Численная модель</span></div></header>
+<nav aria-label="Разделы"><button data-page="twin" class="selected">Двойники</button><button data-page="proof">Результаты</button><button data-page="gates">Критерии</button><button data-page="code">Харнесс</button></nav>
+<section id="twin">
+<div class="intro"><small>Модель 0.1 &nbsp;·&nbsp; Пауза без внешних событий</small><h1>Спящий двойник</h1>
+<p>Один контроллер шаг за шагом следит за риском ошибки в своём черновике. Второй вычисляет момент проверки по записи. Можно ли по решению понять, кто из них «спал»?</p></div>
+<div class="grid">
+<article class="chart">
+<div class="top"><h2>Когда понадобится проверка?</h2><span class="tag">q × u(t)</span></div>
+<div class="legend"><span>Состояние</span><span>После правки</span><span>Цена 0,36</span></div>
+<div id="plot"></div>
+<div class="strip"><span id="signal"></span><button id="play">▶ Проиграть паузу</button></div>
+</article>
+<article class="controls">
+<small>Начальные условия</small>
+<label for="k">Ошибки в последних 16 пробах</label>
+<div class="value"><strong id="kk">13</strong> <span>из 16</span><output id="q"></output></div>
+<input id="k" type="range" min="0" max="16" value="13" step="1">
+<div class="ticks"><span>0</span><span>8</span><span>16</span></div>
+<div class="switches"><label><input type="checkbox" id="flip">Заменить q на 1 − q в t = 0,8</label><label><input type="checkbox" id="blank">Убрать начальный след</label></div>
+<p id="info"></p><button id="reset">↺ &nbsp; Исходный пример</button>
+</article></div>
+<div id="duo" aria-live="polite"></div><p id="verdict"></p>
+</section>
+<section id="proof" hidden>
+<div class="intro"><small>4 096 синтетических эпизодов &nbsp;·&nbsp; Без вызова LLM</small><h1>Цена доверия к прошлому</h1>
+<p>Проверка стоит 0,36. Пропущенная ошибка стоит 0,63. Будущий исход одинаков для всех вариантов одного эпизода. Меньшая потеря лучше.</p></div>
+<div class="toggle"><button id="stable" class="selected">Прежние условия</button><button id="reverse">Риск перевернулся</button></div>
+<div id="metric"></div>
+<article><h2>Что совершил каждый контроллер</h2><div class="scroll"><table><thead><tr><th>Правило</th><th>Brier</th><th>Потеря</th><th>Запросы</th><th>Лишние</th><th>Пропуски</th></tr></thead><tbody id="counts"></tbody></table></div>
+<p class="muted">Brier — средняя квадратичная ошибка прогноза. У таблицы те же данные, что и у модели. У варианта «Две частоты» есть дополнительное знание двух возможных рисков. Ни один контроллер не предупреждён о смене.</p></article>
+</section>
+<section id="gates" hidden>
+<div class="intro"><small>Шесть независимых проверок</small><h1>Что будет считаться прогрессом?</h1>
+<p>Каждый признак можно опровергнуть отдельно. По ним нельзя рассчитать вероятность субъективных переживаний. Откройте строку для сравнения с простым объяснением.</p></div>
+<div id="matrix"></div>
+</section>
+<section id="code" hidden>
+<div class="intro"><small>Ядро 0.1 &nbsp;·&nbsp; Python</small><h1>Что происходит в тишине</h1>
+<p>След r постепенно угасает. Сигнал u догоняет его с задержкой. Пока нет новых данных, оценка риска q остаётся постоянной. Срабатывание задано разработчиком.</p></div>
+<div class="grid">
+<article><h2>Одна пауза, две ветки</h2>
+<pre>from nous.flow4 import Episode, posterior, CUT, D
+
+start = Episode.open(posterior(13)).advance(CUT)
+a = start.advance(D)
+b = start.observe(1 - start.q).advance(D)
+
+print(a.fired, b.fired)
+# 1.430142928…   None</pre>
+<p>Шаг времени можно дробить, сворачивать и продолжать из снимка. Точное решение до первого максимума даёт тот же момент запроса, что и вычисление из начальных условий.</p></article>
+<article><small>Уравнения</small><div class="eq">8 ṙ = −r<br>2 u̇ = r − u<br>q u ≥ 0,36</div>
+<p>r(0) = 1 и u(0) = 0. Крайний срок — первый максимум u в t ≈ 3,697. Если r(0) обнулить, сигнал останется нулевым.</p></article></div>
+</section>
+<div id="error" role="alert"></div>
+<footer><span>NOUS &nbsp; / &nbsp; Исследовательский прототип</span><div><a href="NOUS-4.md">Математика ↗</a><a href="CRITERIA-4.md">Критерии ↗</a><a href="FLOW4-REPORT.md">Отчёт ↗</a><a href="results/flow4/episodes.csv" download>Данные ↓</a></div></footer>
+</main></body></html>

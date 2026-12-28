@@ -1,0 +1,65 @@
+{
+  "at": 1797951849268204400,
+  "locks": {
+    "PROTOCOL-39.md": "c1ce3ee4359f23d65f733786a37d59a9f74bfaae2d637631228c70ee4c7ee4ca",
+    "desk39.py": "37c5d264a99cd8c87624aa408cc415ab4b679b971679c41b851c1e0f8589857c",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/office39.py": "454d98f0a81a8f65fded01e7ad8c32b7f178b0503f5d9f5de0110c8da92befaf",
+    "nous/routes39.py": "e147cd23134703704c2aedcc0930fd80469b1996cb24d3eee775986b3bae0976",
+    "nous/method39.py": "63847c83d4c4c3018f5c5ea61f5a988b62c5607c7eca79703905109b973bce60",
+    "nous/score39.py": "120b24bf715e403d314dfe1f9955cddae724ea4b35c20cfc885f6498daf489c4",
+    "results/trust38/next/1.json": "9e715c27f8f6f269ecb9f2cd78f4376408f4f408cfec8da7a33804adf68be510",
+    "results/trust38/next/2.json": "b521002013e2153cf6295c8f06c38f714ebf0cfb2221bebb5e7496134bd709ce",
+    "results/trust38/next/3.json": "d06455473bbc1a3e101b4ce8051f0b8b11ee8d3c6d22e1858139c1cbb325df60",
+    "results/trust38/next/4.json": "04c659d1bd9db2dbe67dc40aff18cb9b0960e105b32aa8a38cefa8284ce70626"
+  },
+  "slots": {
+    "75262": {
+      "n": "1",
+      "role": "A",
+      "model": "Terra 6.1"
+    },
+    "68819": {
+      "n": "2",
+      "role": "A",
+      "model": "Terra 6.1"
+    },
+    "44811": {
+      "n": "3",
+      "role": "A",
+      "model": "Terra 6.1"
+    },
+    "98529": {
+      "n": "4",
+      "role": "A",
+      "model": "Sol 6.2"
+    },
+    "33645": {
+      "n": "1",
+      "role": "B",
+      "model": "Terra 6.1"
+    },
+    "82717": {
+      "n": "2",
+      "role": "B",
+      "model": "Terra 6.1"
+    },
+    "91149": {
+      "n": "3",
+      "role": "B",
+      "model": "Terra 6.1"
+    },
+    "14147": {
+      "n": "4",
+      "role": "B",
+      "model": "Sol 6.2"
+    }
+  },
+  "draws": [
+    2769597336878754,
+    1947069779022751,
+    426656135601543,
+    2291030421543363,
+    1112252420959454
+  ]
+}

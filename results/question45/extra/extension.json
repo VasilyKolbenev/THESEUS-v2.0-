@@ -1,0 +1,220 @@
+{
+  "at": 1797978813282322200,
+  "files": {
+    "PROTOCOL-45B.md": "997be6d43bf1f03e8c7ba989f4dfdecf739268ad650808c039da44f55439fc01",
+    "nous/noise45.py": "8b871a4a38c5880dc65823825467541e936d7229c8edb9081cd8f23567a19bf4",
+    "control45.py": "17ff976909a390d9c022c3b8cc100bbf164020c028a385e2e8ef09a97db1e882",
+    "results/question45/play.json": "38d33146c975ba8fc4fe2d03651253142ecb074ad4253a9f6bc4dbf1dbc898dc"
+  },
+  "rows": {
+    "17880": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "ref": "91903"
+    },
+    "10439": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "ref": "31162"
+    },
+    "74046": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "ref": "82146"
+    },
+    "58342": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "ref": "61874"
+    },
+    "33621": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "ref": "26953"
+    },
+    "70390": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "ref": "64936"
+    },
+    "69877": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 0,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "ref": "11268"
+    },
+    "88612": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 3,
+      "rep": 0,
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "ref": "47172"
+    },
+    "28357": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "ref": "77359"
+    },
+    "25589": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "ref": "91515"
+    },
+    "33524": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "ref": "40739"
+    },
+    "55157": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "ref": "50820"
+    },
+    "27498": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "ref": "74462"
+    },
+    "74015": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "ref": "12338"
+    },
+    "74592": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 0,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "ref": "86705"
+    },
+    "73964": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "slot": 3,
+      "rep": 1,
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "ref": "46620"
+    }
+  },
+  "prompt": "Работай только с пультом через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous45/control45.py KEY\"})).output). До DONE повторяй вызов с пробелом и одной строкой ответа в одинарных кавычках после номера. Только своя панель. В финале только DONE."
+}

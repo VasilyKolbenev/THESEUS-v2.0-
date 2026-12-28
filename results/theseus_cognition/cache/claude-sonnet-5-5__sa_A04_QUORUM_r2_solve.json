@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A04_QUORUM_r2_solve",
+  "prompt_sha256": "150bd4c51801b2ef9ea60c3bb0dcdb4957785e5247ca7cdbebe8d968113ba873",
+  "latency_ms": 8298,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 454,
+    "output_tokens": 339,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 454,
+        "output_tokens": 339,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 240
+    }
+  },
+  "content": "{\"python_code\":\"62.0\",\"final_answer\":62.0,\"reasoning\":\"Today's microbench measured the full pipeline path at 62 ms total; the 100 ms SLA is a target, the 4 ms profiler value is already included in that total, and the ingress logs are non-latency distractors.\"}"
+}

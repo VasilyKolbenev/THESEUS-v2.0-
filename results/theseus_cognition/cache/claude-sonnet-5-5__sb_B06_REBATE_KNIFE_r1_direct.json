@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B06_REBATE_KNIFE_r1_direct",
+  "prompt_sha256": "ba936aae6de343f2f4213328c282bc53d485cd91c8b24837532ca4ad96f4c982",
+  "latency_ms": 12385,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 251,
+    "output_tokens": 427,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 251,
+        "output_tokens": 427,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 330
+    }
+  },
+  "content": "{\"final_answer\":null,\"reasoning\":\"Not uniquely determined: base profit is 100*38-400-600=2800. A 500 rebate applies only if n_E<40 or n_E>60, so combined net profit could be 2800 or 3300 depending on the unsynced branch split.\"}"
+}

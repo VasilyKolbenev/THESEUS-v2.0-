@@ -1,0 +1,18 @@
+{
+  "active": {
+    "alarms": 994,
+    "median_candidates": 15.0,
+    "included_true_start": 852,
+    "unique": 0,
+    "unique_correct": 0,
+    "no_change_tied_or_best": 0
+  },
+  "original": {
+    "alarms": 997,
+    "median_candidates": 7,
+    "included_true_start": 883,
+    "unique": 2,
+    "unique_correct": 2,
+    "no_change_tied_or_best": 0
+  }
+}

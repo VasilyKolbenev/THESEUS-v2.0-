@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B11_FLEET_SOLID_r1_direct",
+  "prompt_sha256": "9bad7a89b8170b7eccf13617d2c7e17982626f5a5ea397df6d117926e89dc3f5",
+  "latency_ms": 3419,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 293,
+    "output_tokens": 217,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 293,
+        "output_tokens": 217,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 130
+    }
+  },
+  "content": "{\"final_answer\":260.0,\"reasoning\":\"Cost is additive: 3*|M| + 4*|N| = 3*40 + 4*35 = 120 + 140 = 260, independent of overlap k because rovers with both faults incur both swaps.\"}"
+}

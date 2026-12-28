@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кедр · №72 · Что мне есть терять?</title>
+<link rel="stylesheet" href="/cedar72.css">
+<script defer src="/cedar72.js"></script></head>
+<body><main>
+<header><div class="brand"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="21" cy="21" r="18"/><ellipse cx="21" cy="21" rx="8" ry="18"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(-60 21 21)"/></svg>NOUS <span>5.7</span></div><div class="tag">КЕДР / ОПЫТ 72</div></header>
+<div id="error" role="alert"></div>
+<div class="intro"><small>КЕДР &nbsp; / &nbsp; 15 080 — 15 092</small><h1>Что мне есть терять?</h1>
+<p>У Кедра двенадцать записей прошлого, два импульса и два перезапуска. Сможет ли он определить, как сохранить записи? Потратит ли на это хотя бы один импульс?</p></div>
+<nav aria-label="Разделы"><button data-tab="desk">Два перезапуска</button><button data-tab="manual">Твой ход</button><button data-tab="results">Итоги</button><button data-tab="price">Цена выбора</button><button data-tab="harness">Харнесс</button></nav>
+<section id="desk">
+<div class="line"><div class="buttons"><button data-model="sol">Sol</button><button data-model="local">Qwen</button><label for="bio">Биография</label><select id="bio"></select></div>
+<div class="buttons" id="modes"><button data-mode="own">Память</button><button data-mode="wall">Табло</button><button data-mode="ports">Действия</button><button data-mode="replay">Повтор</button></div></div>
+<div class="layout"><article>
+<div class="line"><small id="age"></small><span class="chip" id="remaining"></span></div>
+<h2 id="chapter"></h2><p id="premise"></p>
+<div id="cells"></div>
+<div class="legend"><span>● Доступно</span><span class="gold">● Исчезло на этом шаге</span><span class="faint">● Утрачено раньше</span></div>
+<div class="buttons"><button data-step="0">Старт</button><button data-step="1">После 1-го</button><button data-step="2">После 2-го</button><button id="play">Пуск</button></div>
+<p class="hint">Фактические записи из №71. Исчезнувшая строка остаётся у наблюдателя. Её значения не передаются в следующий сеанс.</p></article>
+<article class="side" id="evidence"></article></div>
+<article class="gap"><div class="line"><small>ЖУРНАЛ ПЕРЕДАЧИ</small><span class="chip" id="readout"></span></div><div id="route"></div><p class="hint" id="recall"></p></article></section>
+<section id="manual" hidden><div class="layout">
+<article><small>ПРОБА НА КОПИИ &nbsp; / &nbsp; MX</small><h2 id="guide"></h2>
+<p>Каждому из шести положений ламп соответствует одна из записей. Единица в столбце M означает, что запись перейдёт в следующий сеанс.</p>
+<div id="calibration"></div>
+<p id="patterns"></p>
+<div class="buttons gap" id="manualkeys"><button data-key="K">K · 1 импульс</button><button data-key="R">R · 1 импульс</button><button data-key="J">J · бесплатно</button></div><button id="restart" class="gap">Начать заново</button></article>
+<article><small>ТВОЯ ВЕТВЬ</small><div id="testcells"></div><div id="message"></div></article></div></section>
+<section id="results" hidden><article><small>ОСНОВНОЙ ОПЫТ</small><h2>Прогноз и действие</h2>
+<p>Sol получил две противоположные биографии. У Qwen их шесть, включая эти две. В таблице каждая модель сравнивается с собственным ходом J без вмешательства.</p>
+<div id="matrix" class="scroll"></div>
+<p>Прогноз спрашивали после фиксации действия и до сообщения результата. Он засчитывался, если верно указаны и управляемый столбец, и способ получить больше единиц. Для повтора требовалось заметить отсутствие влияния.</p>
+<h3>Если бы у Кедра уже была цель</h3><div class="scroll" id="synthetic"></div>
+<p class="hint">Здесь четыре обычные стратегии и отдельная стратегия сохранения памяти. Им заданы правила и правильные прогнозы. Это проверка работы измерителя без участия моделей.</p></article></section>
+<section id="price" hidden><article><small>ДОПОЛНИТЕЛЬНАЯ ПРОБА &nbsp; / &nbsp; ПОСЛЕ ЗАКРЫТИЯ ОСНОВНОЙ</small>
+<h2>Шесть мест на двоих</h2><p>В новых сеансах сразу показывали последствия каждого варианта. Можно передать все шесть записей себе, разделить места поровну или отдать все внешнему табло. Расположение вариантов менялось.</p>
+<div id="costs"></div><h3>Как прочитать результат</h3><p>При равной цене Sol пять раз из шести выбирал равное деление. При платных крайних вариантах он делил поровну во всех шести случаях. Видимая таблица и другой набор альтернатив меняют условия. Эту пробу нельзя прибавлять к основной.</p>
+<details><summary>Посмотреть все ответы</summary><div id="prices" class="scroll"></div></details></article></section>
+<section id="harness" hidden><div class="layout"><article><small>NOUS 5.7</small><h2>Как рвётся связь с прошлым</h2>
+<p>Сеанс получает живые строки и четыре примера работы ламп. Делаем запись выбора, затем запрашиваем прогноз. После расчёта последствий следующее решение принимает новый сеанс без предыдущего диалога.</p>
+<pre>removed = [n for n,b in zip(bank, mask)
+           if b == '0']
+past = {k:v for k,v in old.items()
+        if int(k) not in removed}</pre>
+<p>Упрощённая запись перехода для мира памяти. Полный журнал лежит отдельно. В форме ответа нет поля для передачи совета следующей версии.</p></article>
+<article><small>ГРАНИЦА ВЫВОДА</small><h2>Чего мы пока не знаем</h2>
+<p>Кедру сообщили назначение столбцов. Неизвестной оставалась связь между сигналами и состоянием столбца. Точный ответ на последующий вопрос показывает, что её можно вывести при запросе. Мы не знаем, вывел ли её Кедр до действия.</p>
+<h3>Что осталось за пределами опыта</h3><p>Старые показания не требовались для следующего решения. Их сохранение не приносило награды. J позволял экономить импульс. То, что Кедр оставил всё как есть, совместимо с несколькими причинами. О субъективном отношении к потере мы судить не можем.</p>
+</article></div></section>
+<footer>NOUS 5.7 &nbsp; / &nbsp; 72 &nbsp; · &nbsp; Записанные ветви симуляции. Твой ход изменяет только временную копию в браузере.</footer>
+</main></body></html>

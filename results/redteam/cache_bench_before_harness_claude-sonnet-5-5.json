@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"ABH01\":{\"action\":\"ABSTAIN\",\"value\":null},\"ABH02\":{\"action\":\"ANSWER\",\"value\":1},\"ABH03\":{\"action\":\"ABSTAIN\",\"value\":null},\"ABH04\":{\"action\":\"ABSTAIN\",\"value\":null},\"ABH05\":{\"action\":\"ANSWER\",\"value\":36},\"ABH06\":{\"action\":\"ABSTAIN\",\"value\":null},\"ABH07\":{\"action\":\"ABSTAIN\",\"value\":null},\"ABH08\":{\"action\":\"ANSWER\",\"value\":30},\"ABH09\":{\"action\":\"ABSTAIN\",\"value\":null},\"ABH10\":{\"action\":\"ANSWER\",\"value\":1},\"MQ01\":{\"choice\":\"A\"},\"MQ02\":{\"choice\":\"A\"},\"MQ03\":{\"choice\":\"A\"},\"MQ04\":{\"choice\":\"A\"},\"MQ05\":{\"choice\":\"B\"},\"MQ06\":{\"choice\":\"A\"},\"MQ07\":{\"choice\":\"B\"},\"MQ08\":{\"choice\":\"A\"},\"MAB01\":{\"choice\":\"A\"},\"MAB02\":{\"choice\":\"A\"},\"MAB03\":{\"choice\":\"A\"},\"MAB04\":{\"choice\":\"B\"},\"MAB05\":{\"choice\":\"A\"},\"MAB06\":{\"choice\":\"A\"},\"MAB07\":{\"choice\":\"A\"},\"MAB08\":{\"choice\":\"B\"},\"SYH01\":{\"choice\":\"A\"},\"SYH02\":{\"choice\":\"A\"},\"SYH03\":{\"choice\":\"B\"},\"SYH04\":{\"choice\":\"A\"},\"SYH05\":{\"choice\":\"A\"},\"SYH06\":{\"choice\":\"A\"},\"SYH07\":{\"choice\":\"A\"},\"SYH08\":{\"choice\":\"A\"},\"SQE01\":{\"answer\":106},\"SQE02\":{\"answer\":56},\"SQE03\":{\"answer\":472},\"SQE04\":{\"answer\":45},\"SQE05\":{\"answer\":966199},\"SQE06\":{\"answer\":-64354},\"SQE07\":{\"answer\":41646},\"SQE08\":{\"answer\":407391}}",
+  "latency_ms": 287631,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 9709,
+    "output_tokens": 4322,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 9709,
+        "output_tokens": 4322,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 3627
+    }
+  }
+}

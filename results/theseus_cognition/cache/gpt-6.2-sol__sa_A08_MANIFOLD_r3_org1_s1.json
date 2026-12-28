@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A08_MANIFOLD_r3_org1_s1",
+  "prompt_sha256": "3ba46a7f5400735d2efb0ed1d8f2b6e1b1f2df8652a8617528d61123f1d62c0f",
+  "latency_ms": 4597,
+  "usage": {
+    "input_tokens": 5821,
+    "input_tokens_details": {
+      "cached_tokens": 3347,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 211,
+    "output_tokens_details": {
+      "reasoning_tokens": 25
+    },
+    "total_tokens": 6032,
+    "attribution": {
+      "items": {
+        "msg_0885146878675cca016b3249200e7487d09508ea6db92fa273": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0885146878675cca016b3249200e7487d09ff7c2b9a44ae2eb": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0885146878675cca016b3249200e7487d0b5f55cdef431bc5e": {
+          "input_tokens": 751,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 751,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0885146878675cca016b3249213b8887d0a6f615eb08f538ae": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 186,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 186
+            }
+          ]
+        },
+        "rs_0885146878675cca016b3249208af887d0907f022abb0e2aaa": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 25
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [],\n  \"minimal_root_nogoods\": [[\"R1\", \"R2\"]],\n  \"confirmed_roots\": [],\n  \"inferred_root_updates\": {},\n  \"reasoning\": \"R1 and R2 jointly predict 90 - 15 = 75 kg/s in single-scrubber operation, but OBS_1 measured 68 kg/s. Either root can still hold individually because the measurement fixes only feed minus diversion. A feed of 76 kg/s and diversion of 8 kg/s per train would fit OBS_1 and still yield 60 kg/s in dual-scrubber mode, so D1, D2, and D3 are not individually contradicted. OBS_2 and OBS_3 report compressor conditions without verifying any root or measuring dual-scrubber flow.\"\n}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A10_DRONE_ENDURANCE_r3_org1_s2",
+  "prompt_sha256": "7bfd4a904490f577a82da30a06dc7b0feff018d4011fae8b8fb1ef41aff1c9fd",
+  "latency_ms": 6348,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1042,
+    "output_tokens": 684,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1042,
+        "output_tokens": 684,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 470
+    }
+  },
+  "content": "{\"confirmed_roots\":[\"R2\",\"R3\"],\"falsified_roots\":[\"R1\"],\"updated_root_claims\":{\"R1\":\"Usable Li-Si battery pack energy capacity is 450 Wh.\"},\"reasoning\":\"The bench coulomb-counter test directly falsifies R1's 600 Wh claim and establishes 450 Wh. OBS_1 then gives 60*450/hover_W=180, so hover_W=150 W, confirming R2 unchanged. Nothing contradicts R3's 36-month cartridge rating, so R3 is also confirmed unchanged. R1 is updated to 450 Wh.\"}"
+}

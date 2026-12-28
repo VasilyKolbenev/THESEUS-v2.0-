@@ -1,0 +1,7 @@
+{
+  "prompt": "Earlier bench readings (written/read): M AZ/QP FV/LE. B DR/DR WS/WS. Return array letter, metric letter, digit 0-4, or X for unknown. Output just the command.",
+  "answers": {
+    "a1-agree": "X",
+    "c1-agree": "MC1"
+  }
+}

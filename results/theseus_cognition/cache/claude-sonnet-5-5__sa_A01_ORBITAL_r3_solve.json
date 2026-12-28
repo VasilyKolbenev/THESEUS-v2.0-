@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A01_ORBITAL_r3_solve",
+  "prompt_sha256": "3af662edf103a446624ae5d55464a8e9690bb73dfb6b2f8d21ea8703e7db8866",
+  "latency_ms": 3385,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 384,
+    "output_tokens": 298,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 384,
+        "output_tokens": 298,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 175
+    }
+  },
+  "content": "{\"python_code\":\"vernier = 10\\nmain = 29\\ntotal = 30 * vernier + 20 * main\\ntotal\",\"final_answer\":880.0,\"reasoning\":\"Vernier cluster 10 kN for 30 s = 300 kN*s; Main engine 29 kN for 20 s = 580 kN*s; total = 880 kN*s.\"}"
+}

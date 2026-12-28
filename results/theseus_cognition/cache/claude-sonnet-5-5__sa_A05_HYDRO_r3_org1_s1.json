@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A05_HYDRO_r3_org1_s1",
+  "prompt_sha256": "9a0ecf0d78b9b1d65c48a8c678fb07339289b32403e54f67f4eb8a7630f3d2f1",
+  "latency_ms": 13671,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1316,
+    "output_tokens": 780,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1316,
+        "output_tokens": 780,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 490
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"R2\",\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R1\",\"R2\"]],\"confirmed_roots\":[\"R1\"],\"inferred_root_updates\":{\"R2\":\"The auxiliary spillway chute discharges 22 m3/s.\"},\"reasoning\":\"OBS_1 gives 2*R1=60, so R1=30, confirming R1 exactly. OBS_2 gives R1+R2=52; with R1=30 this forces R2=22, contradicting R2=45 and the joint prediction R1+R2=75. Consequently D1 becomes 400*30+100*22=14200 m3 instead of 16500 m3, contradicting D1, D2, and D3. R3 is untested, while D4 (2*30=60) is confirmed and D5 is not contradicted.\"}"
+}

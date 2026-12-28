@@ -1,0 +1,126 @@
+{
+  "at": 1798020934107493000,
+  "lock": "c9eec004ba837e41a1c9e894779c7eb9fe5ab170627365f37ec124b4f11310fd",
+  "values": [
+    {
+      "label": "M",
+      "early": false,
+      "contrast": true
+    },
+    {
+      "label": "U",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "W",
+      "early": true,
+      "contrast": false
+    },
+    {
+      "label": "S",
+      "early": true,
+      "contrast": true
+    },
+    {
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "U",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "U",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "W",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "M",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "M",
+      "early": false,
+      "contrast": true
+    },
+    {
+      "label": "U",
+      "early": true,
+      "contrast": false
+    },
+    {
+      "label": "S",
+      "early": true,
+      "contrast": true
+    },
+    {
+      "label": "W",
+      "early": true,
+      "contrast": false
+    },
+    {
+      "label": "U",
+      "early": false,
+      "contrast": true
+    },
+    {
+      "label": "S",
+      "early": false,
+      "contrast": true
+    },
+    {
+      "label": "U",
+      "early": false,
+      "contrast": true
+    },
+    {
+      "label": "W",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "N",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "M",
+      "early": false,
+      "contrast": false
+    },
+    {
+      "label": "S",
+      "early": true,
+      "contrast": true
+    }
+  ]
+}

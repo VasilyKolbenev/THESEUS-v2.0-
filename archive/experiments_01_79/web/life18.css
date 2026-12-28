@@ -1,0 +1,22 @@
+#panel h2{margin:5px 0 10px}.kicker tiny{font-size:11px}
+#panel .episode{border-left:2px solid var(--a);margin:14px 0;padding-left:13px;font-size:13px;color:#dfede6}
+#panel .episode small{display:block;color:#a6c2bf;font-weight:600;margin-bottom:4px}
+#panel .notice h3{line-height:1.28;margin:5px 0 9px}
+#panel .notice p{margin:7px 0 0}
+#panel .record{margin-top:5px}
+#panel .line{font-size:13px;gap:7px}
+#panel .line span{flex:none}
+#panel .unit{font-size:12px;letter-spacing:.03em;color:#9ebeb7}
+#panel .pass{color:#96edba}#panel .miss{color:#ffb495}
+#panel .rowBlock,.gridrow{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+#panel .rowBlock button{padding:10px 6px;border:1px solid #38585b;border-radius:10px}
+#panel .rowBlock button[aria-pressed=true]{color:#ffdb91;border-color:#ffc664;background:#323837}
+#panel .chip{display:inline-block;border:1px solid #74989677;color:#d4ede4;font-size:11.5px;border-radius:6px;padding:4px 7px;margin:2px 3px 0 0}
+#modal .wide{padding:10px;text-align:left}#modal button[aria-pressed=true]{color:#ffdb91;border-color:#ffc664}
+#modal .wide small{display:block;font-weight:400;padding-top:4px}#modal p{line-height:1.6}
+#feed{bottom:68px}#feed div{text-align:center;padding:6px 12px}
+#model{font-size:15px}#world{font-size:13px}
+#mark{height:13px;pointer-events:none}
+#panel .primary{color:#183037}
+@media(min-width:740px){#feed{bottom:14px}}
+@media(max-width:740px){#feed{display:none}#feed div{font-size:10px}#model{font-size:12px}#world{font-size:11px}#panel .line{font-size:12.5px}}

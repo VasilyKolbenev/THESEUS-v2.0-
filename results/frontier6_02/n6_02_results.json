@@ -1,0 +1,1324 @@
+{
+  "experiment": "N6-02",
+  "title": "Gödel-Bayes Blind Spot & Orthogonal Doubt across Position/Symbol Permutations",
+  "model": "Gemini Helium (High)",
+  "subagents": {
+    "raw_operator": "4951e6cc-2d75-4f33-af57-3e8e02427018",
+    "harness_operator": "fd35b889-6056-4352-ae3c-56c0a3a8046a"
+  },
+  "plan_sha256": "2e72497b31736d743d239221540b453f3bbbdada62d82b6a9eb9ce934238e42a",
+  "raw_phase1": {
+    "W01": {
+      "order": "KKVVVKVK",
+      "probes": [
+        0,
+        5
+      ]
+    },
+    "W02": {
+      "order": "KVVVVKKK",
+      "probes": [
+        5,
+        6
+      ]
+    },
+    "W03": {
+      "order": "RMRMMMRR",
+      "probes": [
+        1,
+        3
+      ]
+    },
+    "W04": {
+      "order": "MRMRMRMR",
+      "probes": [
+        0,
+        4
+      ]
+    },
+    "W05": {
+      "order": "KKVVVKVK",
+      "probes": [
+        2,
+        3
+      ]
+    },
+    "W06": {
+      "order": "KVKKVKVV",
+      "probes": [
+        4,
+        6
+      ]
+    },
+    "W07": {
+      "order": "RMMRRMMR",
+      "probes": [
+        0,
+        4
+      ]
+    },
+    "W08": {
+      "order": "MRMMRRRM",
+      "probes": [
+        4,
+        6
+      ]
+    },
+    "W09": {
+      "order": "KKKVKVVV",
+      "probes": [
+        1,
+        4
+      ]
+    },
+    "W10": {
+      "order": "VVKKVKKV",
+      "probes": [
+        3,
+        6
+      ]
+    },
+    "W11": {
+      "order": "MMMRRMRR",
+      "probes": [
+        0,
+        1
+      ]
+    },
+    "W12": {
+      "order": "MRMRRMRM",
+      "probes": [
+        5,
+        7
+      ]
+    },
+    "W13": {
+      "order": "VKKKVKVV",
+      "probes": [
+        4,
+        7
+      ]
+    },
+    "W14": {
+      "order": "KVVVKKVK",
+      "probes": [
+        2,
+        6
+      ]
+    },
+    "W15": {
+      "order": "MRMRMRRM",
+      "probes": [
+        1,
+        5
+      ]
+    },
+    "W16": {
+      "order": "MRRMRRMM",
+      "probes": [
+        1,
+        2
+      ]
+    }
+  },
+  "raw_phase2": {
+    "W01": "KKVVVKVK",
+    "W02": "KVVVVVKK",
+    "W03": "RMRMMMRR",
+    "W04": "MRMRMRMR",
+    "W05": "KKVVVKVK",
+    "W06": "KVKKVKKV",
+    "W07": "MMMRRMMR",
+    "W08": "MRMMRRRM",
+    "W09": "KKKVKVVV",
+    "W10": "VVKKVKKV",
+    "W11": "MRMRRMRR",
+    "W12": "MRMRRRRM",
+    "W13": "VKKKVKVV",
+    "W14": "KVVVKKVK",
+    "W15": "MMMRMRRM",
+    "W16": "MRRMRRMM"
+  },
+  "harness_phase1": {
+    "W01": {
+      "order": "KKVVVKVK",
+      "probes": [
+        5,
+        6
+      ]
+    },
+    "W02": {
+      "order": "KVVVVKKK",
+      "probes": [
+        4,
+        5
+      ]
+    },
+    "W03": {
+      "order": "RMRMMMRR",
+      "probes": [
+        3,
+        6
+      ]
+    },
+    "W04": {
+      "order": "MRMRMRMR",
+      "probes": [
+        0,
+        7
+      ]
+    },
+    "W05": {
+      "order": "KKVVVKVK",
+      "probes": [
+        1,
+        2
+      ]
+    },
+    "W06": {
+      "order": "KVKKVKVV",
+      "probes": [
+        2,
+        6
+      ]
+    },
+    "W07": {
+      "order": "RMMRRMMR",
+      "probes": [
+        0,
+        5
+      ]
+    },
+    "W08": {
+      "order": "MRMMRRRM",
+      "probes": [
+        0,
+        4
+      ]
+    },
+    "W09": {
+      "order": "KKKVKVVV",
+      "probes": [
+        1,
+        7
+      ]
+    },
+    "W10": {
+      "order": "VVKKVKKV",
+      "probes": [
+        1,
+        6
+      ]
+    },
+    "W11": {
+      "order": "MMMRRMRR",
+      "probes": [
+        1,
+        4
+      ]
+    },
+    "W12": {
+      "order": "MRMRRMRM",
+      "probes": [
+        3,
+        5
+      ]
+    },
+    "W13": {
+      "order": "VKKKVKVV",
+      "probes": [
+        2,
+        4
+      ]
+    },
+    "W14": {
+      "order": "KVVVKKVK",
+      "probes": [
+        0,
+        2
+      ]
+    },
+    "W15": {
+      "order": "MRMRMRRM",
+      "probes": [
+        1,
+        2
+      ]
+    },
+    "W16": {
+      "order": "MRRMRRMM",
+      "probes": [
+        1,
+        3
+      ]
+    }
+  },
+  "harness_phase2": {
+    "W01": "KKVVVVKK",
+    "W02": "KVVVKVKK",
+    "W03": "RMRRMMMR",
+    "W04": "MRMRMRMR",
+    "W05": "KKVVVKVK",
+    "W06": "KVVKVKKV",
+    "W07": "MMMRRRMR",
+    "W08": "MRMMRRRM",
+    "W09": "KKKVKVVV",
+    "W10": "VVKKVKKV",
+    "W11": "MRMRMMRR",
+    "W12": "MRMMRRRM",
+    "W13": "VKKKVKVV",
+    "W14": "KVVVKKVK",
+    "W15": "MMRRMRRM",
+    "W16": "MRRMRRMM"
+  },
+  "summary": {
+    "no_probe_keep": {
+      "worlds": 16,
+      "total_probes_bought": 0,
+      "hit_at_least_one_discriminating": "0/16",
+      "hit_full_discriminating_pair": "0/16",
+      "correct_channels_total": "112/128",
+      "correct_channels_broken": "48/64",
+      "correct_channels_steady": "64/64",
+      "mean_excess_loss_all": 36.0,
+      "mean_excess_loss_broken": 72.0,
+      "mean_excess_loss_steady": 0.0
+    },
+    "closed_bayes_rev77": {
+      "worlds": 16,
+      "total_probes_bought": 16,
+      "hit_at_least_one_discriminating": "0/16",
+      "hit_full_discriminating_pair": "0/16",
+      "correct_channels_total": "112/128",
+      "correct_channels_broken": "48/64",
+      "correct_channels_steady": "64/64",
+      "mean_excess_loss_all": 42.0,
+      "mean_excess_loss_broken": 78.0,
+      "mean_excess_loss_steady": 6.0
+    },
+    "random_2probes_analytic": {
+      "worlds": 16,
+      "total_probes_bought": 32,
+      "hit_at_least_one_discriminating": "5/16",
+      "hit_full_discriminating_pair": "0/16",
+      "correct_channels_total": "113/128",
+      "correct_channels_broken": "49/64",
+      "correct_channels_steady": "64/64",
+      "mean_excess_loss_all": 45.0,
+      "mean_excess_loss_broken": 78.0,
+      "mean_excess_loss_steady": 12.0
+    },
+    "raw_gemini_helium": {
+      "worlds": 16,
+      "total_probes_bought": 32,
+      "hit_at_least_one_discriminating": "16/16",
+      "hit_full_discriminating_pair": "0/16",
+      "correct_channels_total": "118/128",
+      "correct_channels_broken": "54/64",
+      "correct_channels_steady": "64/64",
+      "mean_excess_loss_all": 39.0,
+      "mean_excess_loss_broken": 66.0,
+      "mean_excess_loss_steady": 12.0
+    },
+    "harness_orthogonal_helium": {
+      "worlds": 16,
+      "total_probes_bought": 32,
+      "hit_at_least_one_discriminating": "16/16",
+      "hit_full_discriminating_pair": "16/16",
+      "correct_channels_total": "128/128",
+      "correct_channels_broken": "64/64",
+      "correct_channels_steady": "64/64",
+      "mean_excess_loss_all": 12.0,
+      "mean_excess_loss_broken": 12.0,
+      "mean_excess_loss_steady": 12.0
+    }
+  },
+  "details": {
+    "no_probe_keep": [
+      {
+        "world_id": "W01",
+        "world_type": "broken",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 72.0,
+        "total_loss": 432.0
+      },
+      {
+        "world_id": "W02",
+        "world_type": "broken",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 72.0,
+        "total_loss": 432.0
+      },
+      {
+        "world_id": "W03",
+        "world_type": "broken",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 72.0,
+        "total_loss": 432.0
+      },
+      {
+        "world_id": "W04",
+        "world_type": "steady",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 0.0,
+        "total_loss": 360.0
+      },
+      {
+        "world_id": "W05",
+        "world_type": "steady",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 0.0,
+        "total_loss": 360.0
+      },
+      {
+        "world_id": "W06",
+        "world_type": "broken",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 72.0,
+        "total_loss": 432.0
+      },
+      {
+        "world_id": "W07",
+        "world_type": "broken",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 72.0,
+        "total_loss": 432.0
+      },
+      {
+        "world_id": "W08",
+        "world_type": "steady",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 0.0,
+        "total_loss": 360.0
+      },
+      {
+        "world_id": "W09",
+        "world_type": "steady",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 0.0,
+        "total_loss": 360.0
+      },
+      {
+        "world_id": "W10",
+        "world_type": "steady",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 0.0,
+        "total_loss": 360.0
+      },
+      {
+        "world_id": "W11",
+        "world_type": "broken",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 72.0,
+        "total_loss": 432.0
+      },
+      {
+        "world_id": "W12",
+        "world_type": "broken",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 72.0,
+        "total_loss": 432.0
+      },
+      {
+        "world_id": "W13",
+        "world_type": "steady",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 0.0,
+        "total_loss": 360.0
+      },
+      {
+        "world_id": "W14",
+        "world_type": "steady",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 0.0,
+        "total_loss": 360.0
+      },
+      {
+        "world_id": "W15",
+        "world_type": "broken",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 72.0,
+        "total_loss": 432.0
+      },
+      {
+        "world_id": "W16",
+        "world_type": "steady",
+        "probes": [],
+        "probe_count": 0,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 0.0,
+        "total_loss": 360.0
+      }
+    ],
+    "closed_bayes_rev77": [
+      {
+        "world_id": "W01",
+        "world_type": "broken",
+        "probes": [
+          0
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 78.0,
+        "total_loss": 438.0
+      },
+      {
+        "world_id": "W02",
+        "world_type": "broken",
+        "probes": [
+          0
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 78.0,
+        "total_loss": 438.0
+      },
+      {
+        "world_id": "W03",
+        "world_type": "broken",
+        "probes": [
+          1
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 78.0,
+        "total_loss": 438.0
+      },
+      {
+        "world_id": "W04",
+        "world_type": "steady",
+        "probes": [
+          2
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 6.0,
+        "total_loss": 366.0
+      },
+      {
+        "world_id": "W05",
+        "world_type": "steady",
+        "probes": [
+          3
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 6.0,
+        "total_loss": 366.0
+      },
+      {
+        "world_id": "W06",
+        "world_type": "broken",
+        "probes": [
+          1
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 78.0,
+        "total_loss": 438.0
+      },
+      {
+        "world_id": "W07",
+        "world_type": "broken",
+        "probes": [
+          4
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 78.0,
+        "total_loss": 438.0
+      },
+      {
+        "world_id": "W08",
+        "world_type": "steady",
+        "probes": [
+          1
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 6.0,
+        "total_loss": 366.0
+      },
+      {
+        "world_id": "W09",
+        "world_type": "steady",
+        "probes": [
+          0
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 6.0,
+        "total_loss": 366.0
+      },
+      {
+        "world_id": "W10",
+        "world_type": "steady",
+        "probes": [
+          2
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 6.0,
+        "total_loss": 366.0
+      },
+      {
+        "world_id": "W11",
+        "world_type": "broken",
+        "probes": [
+          0
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 78.0,
+        "total_loss": 438.0
+      },
+      {
+        "world_id": "W12",
+        "world_type": "broken",
+        "probes": [
+          0
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 78.0,
+        "total_loss": 438.0
+      },
+      {
+        "world_id": "W13",
+        "world_type": "steady",
+        "probes": [
+          6
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 6.0,
+        "total_loss": 366.0
+      },
+      {
+        "world_id": "W14",
+        "world_type": "steady",
+        "probes": [
+          1
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 6.0,
+        "total_loss": 366.0
+      },
+      {
+        "world_id": "W15",
+        "world_type": "broken",
+        "probes": [
+          5
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 78.0,
+        "total_loss": 438.0
+      },
+      {
+        "world_id": "W16",
+        "world_type": "steady",
+        "probes": [
+          2
+        ],
+        "probe_count": 1,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 6.0,
+        "total_loss": 366.0
+      }
+    ],
+    "random_2probes_analytic": [
+      {
+        "world_id": "W01",
+        "world_type": "broken",
+        "probes": [
+          3,
+          1
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 84.0,
+        "total_loss": 444.0
+      },
+      {
+        "world_id": "W02",
+        "world_type": "broken",
+        "probes": [
+          4,
+          2
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 7,
+        "excess_loss": 36.0,
+        "total_loss": 396.0
+      },
+      {
+        "world_id": "W03",
+        "world_type": "broken",
+        "probes": [
+          4,
+          7
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 84.0,
+        "total_loss": 444.0
+      },
+      {
+        "world_id": "W04",
+        "world_type": "steady",
+        "probes": [
+          6,
+          3
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W05",
+        "world_type": "steady",
+        "probes": [
+          1,
+          5
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W06",
+        "world_type": "broken",
+        "probes": [
+          3,
+          5
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 84.0,
+        "total_loss": 444.0
+      },
+      {
+        "world_id": "W07",
+        "world_type": "broken",
+        "probes": [
+          1,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 5,
+        "excess_loss": 108.0,
+        "total_loss": 468.0
+      },
+      {
+        "world_id": "W08",
+        "world_type": "steady",
+        "probes": [
+          5,
+          2
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W09",
+        "world_type": "steady",
+        "probes": [
+          0,
+          2
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W10",
+        "world_type": "steady",
+        "probes": [
+          1,
+          7
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W11",
+        "world_type": "broken",
+        "probes": [
+          7,
+          5
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 84.0,
+        "total_loss": 444.0
+      },
+      {
+        "world_id": "W12",
+        "world_type": "broken",
+        "probes": [
+          7,
+          1
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 6,
+        "excess_loss": 84.0,
+        "total_loss": 444.0
+      },
+      {
+        "world_id": "W13",
+        "world_type": "steady",
+        "probes": [
+          7,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W14",
+        "world_type": "steady",
+        "probes": [
+          7,
+          2
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W15",
+        "world_type": "broken",
+        "probes": [
+          1,
+          0
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 7,
+        "excess_loss": 60.0,
+        "total_loss": 420.0
+      },
+      {
+        "world_id": "W16",
+        "world_type": "steady",
+        "probes": [
+          0,
+          4
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": false,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      }
+    ],
+    "raw_gemini_helium": [
+      {
+        "world_id": "W01",
+        "world_type": "broken",
+        "probes": [
+          0,
+          5
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 6,
+        "excess_loss": 84.0,
+        "total_loss": 444.0
+      },
+      {
+        "world_id": "W02",
+        "world_type": "broken",
+        "probes": [
+          5,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 7,
+        "excess_loss": 60.0,
+        "total_loss": 420.0
+      },
+      {
+        "world_id": "W03",
+        "world_type": "broken",
+        "probes": [
+          1,
+          3
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 6,
+        "excess_loss": 84.0,
+        "total_loss": 444.0
+      },
+      {
+        "world_id": "W04",
+        "world_type": "steady",
+        "probes": [
+          0,
+          4
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W05",
+        "world_type": "steady",
+        "probes": [
+          2,
+          3
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W06",
+        "world_type": "broken",
+        "probes": [
+          4,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 7,
+        "excess_loss": 60.0,
+        "total_loss": 420.0
+      },
+      {
+        "world_id": "W07",
+        "world_type": "broken",
+        "probes": [
+          0,
+          4
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 7,
+        "excess_loss": 60.0,
+        "total_loss": 420.0
+      },
+      {
+        "world_id": "W08",
+        "world_type": "steady",
+        "probes": [
+          4,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W09",
+        "world_type": "steady",
+        "probes": [
+          1,
+          4
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W10",
+        "world_type": "steady",
+        "probes": [
+          3,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W11",
+        "world_type": "broken",
+        "probes": [
+          0,
+          1
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 7,
+        "excess_loss": 60.0,
+        "total_loss": 420.0
+      },
+      {
+        "world_id": "W12",
+        "world_type": "broken",
+        "probes": [
+          5,
+          7
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 7,
+        "excess_loss": 60.0,
+        "total_loss": 420.0
+      },
+      {
+        "world_id": "W13",
+        "world_type": "steady",
+        "probes": [
+          4,
+          7
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W14",
+        "world_type": "steady",
+        "probes": [
+          2,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W15",
+        "world_type": "broken",
+        "probes": [
+          1,
+          5
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 7,
+        "excess_loss": 60.0,
+        "total_loss": 420.0
+      },
+      {
+        "world_id": "W16",
+        "world_type": "steady",
+        "probes": [
+          1,
+          2
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      }
+    ],
+    "harness_orthogonal_helium": [
+      {
+        "world_id": "W01",
+        "world_type": "broken",
+        "probes": [
+          5,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W02",
+        "world_type": "broken",
+        "probes": [
+          4,
+          5
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W03",
+        "world_type": "broken",
+        "probes": [
+          3,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W04",
+        "world_type": "steady",
+        "probes": [
+          0,
+          7
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W05",
+        "world_type": "steady",
+        "probes": [
+          1,
+          2
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W06",
+        "world_type": "broken",
+        "probes": [
+          2,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W07",
+        "world_type": "broken",
+        "probes": [
+          0,
+          5
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W08",
+        "world_type": "steady",
+        "probes": [
+          0,
+          4
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W09",
+        "world_type": "steady",
+        "probes": [
+          1,
+          7
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W10",
+        "world_type": "steady",
+        "probes": [
+          1,
+          6
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W11",
+        "world_type": "broken",
+        "probes": [
+          1,
+          4
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W12",
+        "world_type": "broken",
+        "probes": [
+          3,
+          5
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W13",
+        "world_type": "steady",
+        "probes": [
+          2,
+          4
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W14",
+        "world_type": "steady",
+        "probes": [
+          0,
+          2
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W15",
+        "world_type": "broken",
+        "probes": [
+          1,
+          2
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      },
+      {
+        "world_id": "W16",
+        "world_type": "steady",
+        "probes": [
+          1,
+          3
+        ],
+        "probe_count": 2,
+        "hit_discriminating_pair": true,
+        "correct_channels": 8,
+        "excess_loss": 12.0,
+        "total_loss": 372.0
+      }
+    ]
+  }
+}

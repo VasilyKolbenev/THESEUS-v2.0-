@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_GSM_16\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 196},\n  \"EXT_GSM_17\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 595},\n  \"EXT_GSM_18\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 17},\n  \"EXT_GSM_19\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 137},\n  \"EXT_GSM_20\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 740},\n  \"EXT_GSM_21\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 59},\n  \"EXT_GSM_22\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 50},\n  \"EXT_GSM_23\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 36},\n  \"EXT_GSM_24\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 389},\n  \"EXT_GSM_25\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 7},\n  \"EXT_GSM_26\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 49},\n  \"EXT_GSM_27\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 1050},\n  \"EXT_GSM_28\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 300},\n  \"EXT_GSM_29\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 5},\n  \"EXT_GSM_30\": {\"use_tool\": false, \"python_code\": \"\", \"direct_answer\": 80}\n}",
+  "latency_ms": 105302,
+  "usage": {
+    "input_tokens": 6770,
+    "input_tokens_details": {
+      "cached_tokens": 4044,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 575,
+    "output_tokens_details": {
+      "reasoning_tokens": 176
+    },
+    "total_tokens": 7345,
+    "attribution": {
+      "items": {
+        "msg_007372f2c01f75db016b30d88cc70487d28d690325b0a646e9": {
+          "input_tokens": 1700,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1700,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_007372f2c01f75db016b30d88cc70487d2aedcae3a71bc5e48": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_007372f2c01f75db016b30d88cc70487d2b7772c5bbdfa46d5": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_007372f2c01f75db016b30d88ff78887d2a41a4b01a4ac31c5": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 399,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 399
+            }
+          ]
+        },
+        "rs_007372f2c01f75db016b30d88d5a5487d2b01ba69ae1436fe9": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 176
+        }
+      }
+    }
+  }
+}

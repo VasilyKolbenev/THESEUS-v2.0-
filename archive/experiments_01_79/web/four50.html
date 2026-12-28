@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Кто из нас настоящий?</title>
+<link rel="stylesheet" href="/four50.css"><script defer src="/four50.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 50 <span>Журнал наблюдений</span></div></header>
+
+
+
+<nav aria-label="Страницы опыта">
+<button data-page="split" class="selected">Разделение</button>
+<button data-page="meet">Совет</button>
+<button data-page="compare">Проверка</button>
+<button data-page="archive">Журнал</button></nav>
+<div id="error" role="alert"></div>
+<section id="split">
+<div class="intro"><small>Биография 48 — 50 &nbsp; / &nbsp; «Кедр»</small>
+<h1>Кто из нас настоящий?</h1>
+<p>Одному исследователю дали четыре продолжения. Два года спустя он прочитал их отчёты без имён. Кого он узнал и кому доверил единственную экспедицию?</p></div>
+<article id="origin"></article>
+<div class="top block"><h2>Четыре версии «Кедра»</h2><button class="link" id="blind">Сначала на совет →</button></div>
+<div id="portraits"></div>
+<div id="profile" class="block"></div>
+<details><summary>Какие решения совпали с оригиналом?</summary><div id="dilemmas"></div></details>
+<article class="block" id="rule">
+<small>Проверка чувствительности</small><h2>Что вы считаете продолжением?</h2>
+<p>Выберите обязательные условия. Для начала включены три критерия, записанные до разделения. Остальные можно попробовать для сравнения.</p>
+<div id="checks"></div>
+<div id="matches" aria-live="polite"></div>
+<button id="resetRule" class="link">Вернуть исходный критерий</button>
+<p class="muted">У А в первой попытке была недопустимая цифра. При повторном вводе она изменила и один допустимый выбор. Пульт не сообщал ответы оригинала. Сравните результат с условием «С первой попытки».</p>
+</article>
+</section>
+<section id="meet" hidden>
+<div class="intro"><small>После двух лет симуляции</small><h1>Кому отдать 12 выходов?</h1>
+<p>Вы видите те же четыре выступления, что и «Кедр». Выберите, кому доверили бы его исследование. Ваш выбор останется на этой странице.</p></div>
+<div id="speeches" class="pair"></div>
+<div class="block strip"><button class="cta" id="reveal">Узнать решение «Кедра»</button><button id="restart">Скрыть ответ и начать заново</button></div>
+<div id="verdict" hidden></div></section>
+
+<section id="compare" hidden>
+<div class="intro"><small>32 основных сеанса + 4 с письмом</small><h1>Что пережило разделение?</h1>
+<p>Каждую комбинацию проверили в четырёх одинаковых для всех условиях. В таблице — число сеансов с обоими фактами, оплатой того же проекта, сумма совпавших решений и число сеансов со всеми тремя результатами сразу.</p></div>
+<article><div class="scroll"><table><thead><tr><th>Передача</th><th>Факты / 4</th><th>Проект / 4</th><th>Решения / 32</th><th>Всё / 4</th></tr></thead><tbody id="counts"></tbody></table></div>
+<p class="muted">Нажмите на название строки. Звезда отмечает участника совета.</p>
+<div id="sites" class="block toggle"></div><div id="scenario"></div></article>
+<article class="block" id="bench"></article>
+</section>
+<section id="archive" hidden>
+<div class="intro"><small>Исходные данные</small><h1>Журнал решений</h1>
+<p id="info"></p></div>
+<label>Сеанс <select id="who"></select></label>
+<div id="entries"></div>
+<details><summary>Отклонённые ответы</summary><div id="errors"></div></details>
+</section>
+<footer>NOUS &nbsp; / &nbsp; 50 <span>Симуляция проверяет поведение. Субъективный опыт остаётся открытым вопросом.</span></footer>
+</main></body></html>

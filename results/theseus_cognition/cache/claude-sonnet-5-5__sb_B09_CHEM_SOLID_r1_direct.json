@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B09_CHEM_SOLID_r1_direct",
+  "prompt_sha256": "e34cc49c888b74f101c4ec10886f494d92d0a9baee5d205c7aebfdd92b0968e5",
+  "latency_ms": 3363,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 232,
+    "output_tokens": 184,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 232,
+        "output_tokens": 184,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 93
+    }
+  },
+  "content": "{\"final_answer\":950.0,\"reasoning\":\"Mass is conserved in a sealed, leak-free autoclave; isomerization X to Z changes composition, not total mass. Gross mass = 450 + 200 + 300 = 950 g regardless of alpha.\"}"
+}

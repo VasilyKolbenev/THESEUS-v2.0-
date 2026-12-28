@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A01_ORBITAL_r3_org1_s1",
+  "prompt_sha256": "f529a81c1829ca66e8cdd8b39b62b815d57bac1d0c885cf47b4746c504516a2a",
+  "latency_ms": 5032,
+  "usage": {
+    "input_tokens": 5827,
+    "input_tokens_details": {
+      "cached_tokens": 3247,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 245,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6072,
+    "attribution": {
+      "items": {
+        "msg_04ebcd8b39ca99a5016b3248e1df3087d08d2eb8cbf1de929b": {
+          "input_tokens": 757,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 757,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04ebcd8b39ca99a5016b3248e1df3087d08e34a823f7f729db": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04ebcd8b39ca99a5016b3248e1df3087d0984e42c625c746ca": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04ebcd8b39ca99a5016b3248e2759c87d08b14199185480ea6": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 245,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 245
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"R2\", \"D1\", \"D2\", \"D3\"],\n  \"minimal_root_nogoods\": [[\"R2\"]],\n  \"confirmed_roots\": [\"R1\"],\n  \"inferred_root_updates\": {\n    \"R2\": \"The main orbital engine delivers 29 kN steady thrust under the additive steady-thrust model.\"\n  },\n  \"reasoning\": \"OBS_1 independently verifies R1 at 100/10 = 10 kN. OBS_2 gives a combined thrust of 390/10 = 39 kN, so the Main contributes 39 - 10 = 29 kN. With R1 fixed by OBS_1, R2 alone is inconsistent with the observations. Applying the active schedule gives 30 × 10 + 20 × 29 = 880 kN·s, contradicting the 780 kN·s in D1, D2, and D3. D4 remains consistent. OBS_3 and OBS_4 establish neither burn durations nor reserve capacity, and the observations do not contradict D5.\"\n}"
+}

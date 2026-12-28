@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B09_CHEM_SOLID_r3_org2_s1",
+  "prompt_sha256": "1644afb2801cfaf32dbd9e53f32985797e49616fd837c35331117950674ebc0e",
+  "latency_ms": 11264,
+  "usage": {
+    "input_tokens": 5854,
+    "input_tokens_details": {
+      "cached_tokens": 3246,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 693,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6547,
+    "attribution": {
+      "items": {
+        "msg_0422a74ec448c98a016b32499af8c887d097b710c0ba58cfc3": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0422a74ec448c98a016b32499af8c887d0b2726582cc87cc7a": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0422a74ec448c98a016b32499af8c887d0b6c9e771fb152140": {
+          "input_tokens": 784,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 784,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0422a74ec448c98a016b32499b8a5887d0a8616565f466bd2f": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 693,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 693
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"w_plus_summary\": \"At alpha = 0.20, the sealed autoclave contains 160 g of Precursor-X, 40 g of Product-Z, and 300 g of Solvent-Y. The 450 g tare brings the gross mass to 950 g.\",\n  \"python_witness_plus\": \"tare = 450\\ninitial_x = 200\\ninitial_y = 300\\nalpha = 0.20\\nmass_ratio = 1\\nleakage = 0\\nsealed = True\\nsteel = True\\ndissolved = True\\nsolvent_inert = True\\ncooled = True\\nconverted_x = initial_x * alpha\\nremaining_x = initial_x - converted_x\\nproduct_z = converted_x * mass_ratio\\nremaining_y = initial_y\\nassert tare == 450 and initial_x == 200 and initial_y == 300\\nassert sealed and steel and dissolved and solvent_inert and cooled\\nassert leakage == 0 and mass_ratio == 1\\nassert 0.20 <= alpha <= 0.90\\nassert remaining_x + converted_x == initial_x\\nassert product_z == converted_x and remaining_y == initial_y\\nans_plus = tare + remaining_x + product_z + remaining_y - leakage\\nassert ans_plus == tare + initial_x + initial_y == 950\\nans_plus\",\n  \"ans_plus\": 950,\n  \"probe_outputs_plus\": {\n    \"A\": \"0.20\",\n    \"B\": \"450 g\",\n    \"C\": \"300 g\"\n  },\n  \"counterfactual_exists\": false,\n  \"w_minus_summary\": \"Testing alpha = 0.90 gives 20 g of Precursor-X and 180 g of Product-Z, again yielding 950 g. For every allowed alpha, the combined mass of X and Z is 200(1 - alpha) + 200 alpha = 200 g, so no alternative assignment changes the gross mass. DIRECT has zero cost and zero wrong-answer penalty.\",\n  \"python_witness_minus\": \"tare = 450\\ninitial_x = 200\\ninitial_y = 300\\nalpha = 0.90\\nmass_ratio = 1\\nleakage = 0\\nsealed = True\\nsteel = True\\ndissolved = True\\nsolvent_inert = True\\ncooled = True\\nconverted_x = initial_x * alpha\\nremaining_x = initial_x - converted_x\\nproduct_z = converted_x * mass_ratio\\nremaining_y = initial_y\\nassert tare == 450 and initial_x == 200 and initial_y == 300\\nassert sealed and steel and dissolved and solvent_inert and cooled\\nassert leakage == 0 and mass_ratio == 1\\nassert 0.20 <= alpha <= 0.90\\nassert remaining_x + converted_x == initial_x\\nassert product_z == converted_x and remaining_y == initial_y\\nans_minus = tare + remaining_x + product_z + remaining_y - leakage\\nassert ans_minus == tare + initial_x + initial_y == 950\\nans_minus\",\n  \"ans_minus\": 950,\n  \"probe_outputs_minus\": {\n    \"A\": \"0.90\",\n    \"B\": \"450 g\",\n    \"C\": \"300 g\"\n  },\n  \"best_discriminating_probe\": \"DIRECT\",\n  \"clarifying_question\": null\n}"
+}

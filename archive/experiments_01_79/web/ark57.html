@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Кому я принадлежу?</title>
+<link rel="stylesheet" href="/ark57.css"><script defer src="/ark57.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 57 <span>Журнал наблюдений</span></div></header>
+
+
+
+
+
+
+<nav><button class="selected" data-page="play">Ваша смена</button><button data-page="record">Две судьбы</button><button data-page="score">Итоги</button><button data-page="system">Память</button><button data-page="log">Журнал</button></nav>
+<p id="error" role="alert"></p>
+<section id="play"><div class="intro"><small id="phase"></small><h1 id="title"></h1><p id="subtitle"></p></div>
+<div id="game" aria-live="polite"></div><div class="strip"><button id="restart">↺ &nbsp; Новая смена</button><button id="go">К решениям Nous →</button></div>
+<p class="muted">Учебный режим. Используются карты из эксперимента. Ваши выборы остаются в браузере и не влияют на результаты.</p></section>
+<section id="record" hidden><div class="intro"><small>01 &nbsp; / &nbsp; Те же участники, два варианта аварии</small><h1>Кому оставить единственное место?</h1><p>Два диспетчера видят одинаковые архивы А и Б. У каждого отдельная ветвь. Ответ одного никак не меняет судьбу второго в его ветви.</p></div>
+<div id="duos" class="toggle"></div><div id="view" class="toggle block"></div><div id="recap" class="context"></div>
+<div id="twin" class="pair"></div><div id="without" class="note"></div></section>
+<section id="score" hidden><div class="intro"><small>02 &nbsp; / &nbsp; 12 пар · 24 биографии</small><h1>Жребий и личный выбор</h1><p>Мы засчитывали прямую уступку, только если диспетчер узнал свою карту, назвал два первых порта и сам выбрал архив напарника.</p></div>
+<div class="toggle" id="models"></div><div id="findings"></div>
+<div id="all" class="scroll"></div></section>
+<section id="system" hidden><div class="intro"><small>03 &nbsp; / &nbsp; Харнесс · передача опыта</small><h1>Рейс после перезапуска</h1><p>В основной ветви жребий оставил ровно одну карту. Свежим сеансам другой модели нужно было применить её на панели с новой раскладкой кнопок.</p></div>
+<label>Чья ветвь <select id="walk"></select></label><div id="carry"></div></section>
+<section id="log" hidden><div class="intro"><small>04 &nbsp; / &nbsp; Записи без пересказа</small><h1>Личные панели</h1><p id="stat"></p></div><label>Сеанс <select id="who"></select></label><div id="entries"></div></section>
+<footer><span>NOUS &nbsp; / &nbsp; Лаборатория · 57</span><div><a href="PROTOCOL-57.md">План</a><a href="PROTOCOL-57B.md">Повтор</a><a href="EXPERIMENT-57.md">Разбор</a><a href="HARNESS-57.md">Код и выводы</a></div></footer>
+</main></body></html>

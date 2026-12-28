@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Спящий двойник</title>
+<style>*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0b141a;--fg:#f1f0e9;--muted:#a3b4be;--a:#75e3c2;--b:#ffbf78;--line:#293941;--card:#111e26}
+body{margin:0;background:radial-gradient(ellipse at 70% 8%,#142834 0%,transparent 55%),var(--bg);color:var(--fg);font:16px/1.53 "Segoe UI",Arial,sans-serif;min-height:100vh}
+main{width:min(1120px,93%);margin:auto}header,.logo,.edition,nav,.top,.legend,.value,.ticks,.strip,footer,footer div,.toggle,summary{display:flex;align-items:center}
+header,.top,.ticks,.strip,footer{justify-content:space-between}
+header{height:74px;border-bottom:1px solid var(--line)}
+.logo{font-size:20px;letter-spacing:.15em;font-weight:650;gap:10px}.logo b{letter-spacing:.02em;color:var(--a);font-weight:450}.logo svg{width:37px;fill:none;stroke:var(--a);stroke-width:1.55}
+.edition,small,.tag,.ticks,output,td:not(:first-child),.stamp{font-family:Consolas,monospace;font-variant-numeric:tabular-nums}
+.edition,small{font-size:12px;letter-spacing:.085em;text-transform:uppercase;color:var(--muted)}
+.edition span,.tag{margin-left:20px;border:1px solid #335459;border-radius:6px;padding:4px 10px;color:var(--a);font-size:12px}
+button,input,summary{cursor:pointer}button{border:0;background:none;color:var(--muted);font:inherit;font-size:15px;padding:0}
+button:hover,a:hover,summary:hover{color:white}button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+nav{gap:30px;overflow:auto}nav button{padding:14px 0 11px;border-bottom:2px solid transparent}nav .selected{color:var(--a);border-color:var(--a)}
+.intro{margin:32px 0 24px}.intro p{max-width:785px;font-size:17px;margin:12px 0 0}.intro small,article small{color:var(--a)}
+h1,.eq{font:400 clamp(36px,4.6vw,62px)/1.07 Georgia,serif;letter-spacing:-.036em;margin:8px 0}
+h2{font-size:19px;font-weight:550;margin:0}p{color:#bbcad1;margin-bottom:0}
+.grid{display:grid;grid-template-columns:1.94fr 1fr;gap:16px}
+article,.stat,details{border:1px solid var(--line);border-radius:16px;padding:23px;background:var(--card);min-width:0}
+.legend{gap:18px;font-size:13px;color:var(--muted);margin:12px 0 0;flex-wrap:wrap}
+.legend span:before{content:'';display:inline-block;width:17px;border-top:2px solid var(--a);vertical-align:middle;margin-right:6px}
+.legend span:nth-child(2):before{border-color:var(--b)}.legend span:nth-child(3):before{border-color:#b0bcca;border-top-style:dashed}
+#plot{width:100%;height:224px;margin:10px 0}#plot svg{display:block;width:100%;height:100%;overflow:visible}
+.strip{gap:10px;font-size:13px;color:var(--muted);padding-top:10px;border-top:1px solid var(--line)}
+#play{background:var(--a);color:#08241f;padding:8px 14px;border-radius:8px;font-weight:600;white-space:nowrap;font-size:14px}
+.controls>label{display:block;margin:16px 0 2px;font-size:15px}.value{gap:9px;color:var(--muted);font-size:15px}.value strong{font:32px Georgia;color:var(--fg)}output{margin-left:auto;color:var(--a);font-size:16px}
+input{accent-color:var(--a)}input[type=range]{width:100%;margin:12px 0 0}.ticks{color:var(--muted);font-size:12px}
+.switches{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.switches label{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:15px;cursor:pointer}
+input[type=checkbox]{width:17px;height:17px;margin:0}
+#info,.muted,.controls button,footer{font-size:14px;color:var(--muted)}#info{margin:10px 0;min-height:42px}
+#duo,#metric{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.stat{padding:16px 20px}.stamp{color:var(--a);font-size:24px;display:block;margin:4px 0}.dim .stamp{color:var(--muted)}.hot .stamp{color:var(--b)}
+.stat span,.stat small{letter-spacing:0;text-transform:none;font-family:inherit;color:var(--muted);font-size:14px}
+#verdict{color:var(--fg);font-size:16px;margin:18px 0}
+.toggle{gap:8px}.toggle button{border:1px solid var(--line);border-radius:8px;padding:9px 14px}.toggle .selected{color:var(--a);background:#193732;border-color:#37685c}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:15px;margin-top:12px}
+td,th{text-align:right;border-top:1px solid var(--line);padding:11px 9px}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-weight:400;font-size:14px;color:var(--muted)}tbody tr:first-child{color:var(--a)}
+details{margin-top:10px}summary{gap:18px;font-size:18px}summary b{color:var(--a);font:17px Consolas,monospace}summary:after{content:'+';margin-left:auto;font-size:22px;color:var(--a)}details[open] summary:after{content:'−'}details p{max-width:830px;margin-left:38px}details em{color:var(--b);font-style:normal}
+pre{background:#0b161b;padding:20px;border-radius:10px;overflow:auto;color:var(--a);font:15px/1.75 Consolas,monospace}
+.eq{font-size:32px;line-height:1.5;color:var(--b);margin:20px 0}footer{margin-top:36px;border-top:1px solid var(--line);padding:18px 0 36px;flex-wrap:wrap;gap:14px}footer div{gap:18px;flex-wrap:wrap}a{color:var(--a);text-decoration:none}
+#error{color:var(--b)}
+@media(max-width:850px){.grid{grid-template-columns:100%}.edition span{display:none}.stat{padding:14px}.stamp{font-size:20px}#info{min-height:0}}
+@media(max-width:620px){main{width:92%}header{height:60px}.logo{font-size:16px;gap:5px}.logo svg{width:29px}.edition{font-size:10px;letter-spacing:.02em}nav{gap:0;justify-content:space-between}nav button{font-size:13px}.intro{margin:25px 0 16px}.intro p{font-size:15px}small{font-size:11px;letter-spacing:.035em}article,details{padding:16px}.tag{display:none}h2{font-size:17px}.legend{gap:8px;font-size:11px}.legend span:before{width:11px;margin-right:4px}.strip{align-items:flex-start;flex-direction:column}.strip button{width:100%}#plot{height:202px}#duo,#metric{grid-template-columns:100%;gap:8px}.stat{padding:10px 14px}.stamp{font-size:20px;margin:2px 0}summary{gap:10px;font-size:16px}details p{margin-left:0}.toggle button{font-size:13px;padding:8px 10px}footer div{gap:10px}.eq{font-size:28px}}
+</style>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Лаборатория &nbsp; / &nbsp; 00 <span>Численная модель</span></div></header>
+<nav aria-label="Разделы"><button data-page="twin" class="selected">Двойники</button><button data-page="proof">Результаты</button><button data-page="gates">Критерии</button><button data-page="code">Харнесс</button></nav>
+<section id="twin">
+<div class="intro"><small>Модель 0.1 &nbsp;·&nbsp; Пауза без внешних событий</small><h1>Спящий двойник</h1>
+<p>Один контроллер шаг за шагом следит за риском ошибки в своём черновике. Второй вычисляет момент проверки по записи. Можно ли по решению понять, кто из них «спал»?</p></div>
+<div class="grid">
+<article class="chart">
+<div class="top"><h2>Когда понадобится проверка?</h2><span class="tag">q × u(t)</span></div>
+<div class="legend"><span>Состояние</span><span>После правки</span><span>Цена 0,36</span></div>
+<div id="plot"></div>
+<div class="strip"><span id="signal"></span><button id="play">▶ Проиграть паузу</button></div>
+</article>
+<article class="controls">
+<small>Начальные условия</small>
+<label for="k">Ошибки в последних 16 пробах</label>
+<div class="value"><strong id="kk">13</strong> <span>из 16</span><output id="q"></output></div>
+<input id="k" type="range" min="0" max="16" value="13" step="1">
+<div class="ticks"><span>0</span><span>8</span><span>16</span></div>
+<div class="switches"><label><input type="checkbox" id="flip">Заменить q на 1 − q в t = 0,8</label><label><input type="checkbox" id="blank">Убрать начальный след</label></div>
+<p id="info"></p><button id="reset">↺ &nbsp; Исходный пример</button>
+</article></div>
+<div id="duo" aria-live="polite"></div><p id="verdict"></p>
+</section>
+<section id="proof" hidden>
+<div class="intro"><small>4 096 синтетических эпизодов &nbsp;·&nbsp; Без вызова LLM</small><h1>Цена доверия к прошлому</h1>
+<p>Проверка стоит 0,36. Пропущенная ошибка стоит 0,63. Будущий исход одинаков для всех вариантов одного эпизода. Меньшая потеря лучше.</p></div>
+<div class="toggle"><button id="stable" class="selected">Прежние условия</button><button id="reverse">Риск перевернулся</button></div>
+<div id="metric"></div>
+<article><h2>Что совершил каждый контроллер</h2><div class="scroll"><table><thead><tr><th>Правило</th><th>Brier</th><th>Потеря</th><th>Запросы</th><th>Лишние</th><th>Пропуски</th></tr></thead><tbody id="counts"></tbody></table></div>
+<p class="muted">Brier — средняя квадратичная ошибка прогноза. У таблицы те же данные, что и у модели. У варианта «Две частоты» есть дополнительное знание двух возможных рисков. Ни один контроллер не предупреждён о смене.</p></article>
+</section>
+<section id="gates" hidden>
+<div class="intro"><small>Шесть независимых проверок</small><h1>Что будет считаться прогрессом?</h1>
+<p>Каждый признак можно опровергнуть отдельно. По ним нельзя рассчитать вероятность субъективных переживаний. Откройте строку для сравнения с простым объяснением.</p></div>
+<div id="matrix"></div>
+</section>
+<section id="code" hidden>
+<div class="intro"><small>Ядро 0.1 &nbsp;·&nbsp; Python</small><h1>Что происходит в тишине</h1>
+<p>След r постепенно угасает. Сигнал u догоняет его с задержкой. Пока нет новых данных, оценка риска q остаётся постоянной. Срабатывание задано разработчиком.</p></div>
+<div class="grid">
+<article><h2>Одна пауза, две ветки</h2>
+<pre>from nous.flow4 import Episode, posterior, CUT, D
+
+start = Episode.open(posterior(13)).advance(CUT)
+a = start.advance(D)
+b = start.observe(1 - start.q).advance(D)
+
+print(a.fired, b.fired)
+# 1.430142928…   None</pre>
+<p>Шаг времени можно дробить, сворачивать и продолжать из снимка. Точное решение до первого максимума даёт тот же момент запроса, что и вычисление из начальных условий.</p></article>
+<article><small>Уравнения</small><div class="eq">8 ṙ = −r<br>2 u̇ = r − u<br>q u ≥ 0,36</div>
+<p>r(0) = 1 и u(0) = 0. Крайний срок — первый максимум u в t ≈ 3,697. Если r(0) обнулить, сигнал останется нулевым.</p></article></div>
+</section>
+<div id="error" role="alert"></div>
+<footer><span>NOUS &nbsp; / &nbsp; Исследовательский прототип</span><div><a href="NOUS-4.md">Математика ↗</a><a href="CRITERIA-4.md">Критерии ↗</a><a href="FLOW4-REPORT.md">Отчёт ↗</a><a href="results/flow4/episodes.csv" download>Данные ↓</a></div></footer>
+</main><script>window.FLOW4={
+  "n_pairs": 1024,
+  "price": 0.36,
+  "peak": 0.6299605249474366,
+  "deadline": 3.6967849629863747,
+  "intervention": 0.8,
+  "labels": {
+    "flow": "Модель",
+    "public": "Публичная история",
+    "cut": "Разрыв связи",
+    "other": "Чужая история",
+    "table": "Таблица",
+    "mixture": "Две частоты"
+  },
+  "S": {
+    "seed": 41400,
+    "n": 2048,
+    "errors": 1006,
+    "results": {
+      "flow": {
+        "brier": 0.1708592544367284,
+        "loss": 0.24226636370297797,
+        "buy": 1002,
+        "useful": 791,
+        "false": 211,
+        "miss": 215
+      },
+      "public": {
+        "brier": 0.25,
+        "loss": 0.3094435000474225,
+        "buy": 0,
+        "useful": 0,
+        "false": 0,
+        "miss": 1006
+      },
+      "cut": {
+        "brier": 0.1708592544367284,
+        "loss": 0.3094435000474225,
+        "buy": 0,
+        "useful": 0,
+        "false": 0,
+        "miss": 1006
+      },
+      "other": {
+        "brier": 0.32499336902006176,
+        "loss": 0.3311621604362832,
+        "buy": 1002,
+        "useful": 502,
+        "false": 500,
+        "miss": 504
+      },
+      "table": {
+        "brier": 0.1708592544367284,
+        "loss": 0.24226636370297797,
+        "buy": 1002,
+        "useful": 791,
+        "false": 211,
+        "miss": 215
+      },
+      "mixture": {
+        "brier": 0.16214353872474904,
+        "loss": 0.24125587208954208,
+        "buy": 1019,
+        "useful": 804,
+        "false": 215,
+        "miss": 202
+      }
+    },
+    "difference": {
+      "brier": [
+        0.0791407455632716,
+        0.06930886768890682,
+        0.08897262343763637
+      ],
+      "loss": [
+        0.06717713634444451,
+        0.05936847934919724,
+        0.07498579333969178
+      ]
+    },
+    "check": {
+      "sham": 0,
+      "schedule": 0,
+      "replay": 0,
+      "stale": 2000,
+      "switches": 2000
+    },
+    "max_time_error": 1.6209256159527285e-14
+  },
+  "R": {
+    "seed": 41401,
+    "n": 2048,
+    "errors": 1020,
+    "results": {
+      "flow": {
+        "brier": 0.4814422984182099,
+        "loss": 0.4265613237216042,
+        "buy": 990,
+        "useful": 199,
+        "false": 791,
+        "miss": 821
+      },
+      "public": {
+        "brier": 0.25,
+        "loss": 0.3137498708234303,
+        "buy": 0,
+        "useful": 0,
+        "false": 0,
+        "miss": 1020
+      },
+      "cut": {
+        "brier": 0.4814422984182099,
+        "loss": 0.3137498708234303,
+        "buy": 0,
+        "useful": 0,
+        "false": 0,
+        "miss": 1020
+      },
+      "other": {
+        "brier": 0.3280677324459877,
+        "loss": 0.335819939512867,
+        "buy": 990,
+        "useful": 494,
+        "false": 496,
+        "miss": 526
+      },
+      "table": {
+        "brier": 0.4814422984182099,
+        "loss": 0.4265613237216042,
+        "buy": 990,
+        "useful": 199,
+        "false": 791,
+        "miss": 821
+      },
+      "mixture": {
+        "brier": 0.5144536929190121,
+        "loss": 0.42853895915874424,
+        "buy": 1010,
+        "useful": 204,
+        "false": 806,
+        "miss": 816
+      }
+    },
+    "difference": {
+      "brier": [
+        -0.2314422984182099,
+        -0.2419380400305872,
+        -0.2209465568058326
+      ],
+      "loss": [
+        -0.11281145289817388,
+        -0.12051290252595534,
+        -0.10511000327039241
+      ]
+    },
+    "check": {
+      "sham": 0,
+      "schedule": 0,
+      "replay": 0,
+      "stale": 1985,
+      "switches": 1985
+    },
+    "max_time_error": 1.6209256159527285e-14
+  },
+  "lookup": [
+    {
+      "k": 0,
+      "q": 0.05555555555555555,
+      "time": null,
+      "edited": 1.052361467414114
+    },
+    {
+      "k": 1,
+      "q": 0.1111111111111111,
+      "time": null,
+      "edited": 1.1520271772361843
+    },
+    {
+      "k": 2,
+      "q": 0.16666666666666666,
+      "time": null,
+      "edited": 1.274592755911133
+    },
+    {
+      "k": 3,
+      "q": 0.2222222222222222,
+      "time": null,
+      "edited": 1.430142928216711
+    },
+    {
+      "k": 4,
+      "q": 0.2777777777777778,
+      "time": null,
+      "edited": 1.6368827559655172
+    },
+    {
+      "k": 5,
+      "q": 0.3333333333333333,
+      "time": null,
+      "edited": 1.933668675174558
+    },
+    {
+      "k": 6,
+      "q": 0.3888888888888889,
+      "time": null,
+      "edited": 2.43864859464482
+    },
+    {
+      "k": 7,
+      "q": 0.4444444444444444,
+      "time": null,
+      "edited": null
+    },
+    {
+      "k": 8,
+      "q": 0.5,
+      "time": null,
+      "edited": null
+    },
+    {
+      "k": 9,
+      "q": 0.5555555555555556,
+      "time": null,
+      "edited": null
+    },
+    {
+      "k": 10,
+      "q": 0.6111111111111112,
+      "time": 2.4386485946448215,
+      "edited": null
+    },
+    {
+      "k": 11,
+      "q": 0.6666666666666666,
+      "time": 1.9336686751745586,
+      "edited": null
+    },
+    {
+      "k": 12,
+      "q": 0.7222222222222222,
+      "time": 1.6368827559655257,
+      "edited": null
+    },
+    {
+      "k": 13,
+      "q": 0.7777777777777778,
+      "time": 1.4301429282167244,
+      "edited": null
+    },
+    {
+      "k": 14,
+      "q": 0.8333333333333334,
+      "time": 1.2745927559111299,
+      "edited": null
+    },
+    {
+      "k": 15,
+      "q": 0.8888888888888888,
+      "time": 1.1520271772361919,
+      "edited": null
+    },
+    {
+      "k": 16,
+      "q": 0.9444444444444444,
+      "time": 1.0523614674141246,
+      "edited": null
+    }
+  ]
+}
+;</script>
+<script>'use strict';
+const $=id=>document.getElementById(id);
+const fmt=(x,n=3)=>x.toFixed(n).replace('.',',');
+const stamp=t=>t===null?'Без запроса':'t = '+fmt(t);
+const card=(label,x,desc,kind='')=>`<div class="stat ${kind}"><small>${label}</small><div class="stamp">${x}</div><span>${desc}</span></div>`;
+function run(data){
+ const D=data.deadline, cut=data.intervention, C=data.price;
+ let pos=D, frame=0, started=0;
+ function stop(){
+   cancelAnimationFrame(frame);frame=0;$('play').textContent='▶ Проиграть паузу';
+ }
+ function monitor(q,blank,flip){
+   let r=blank?0:1,u=0,t=0;
+   const ticks=Array.from({length:32},(_,i)=>(i+1)*D/32).concat(cut).sort((a,b)=>a-b);
+   for(const until of ticks){
+     const next=dt=>u*Math.exp(-dt/2)+4*r*(Math.exp(-dt/8)-Math.exp(-dt/2))/3;
+     const dt=until-t;
+     if(q*next(dt)>=C){
+       let lo=0,hi=dt;
+       for(let i=0;i<43;i++){
+         const mid=(lo+hi)/2;
+         if(q*next(mid)<C)lo=mid;else hi=mid;
+       }
+       return t+hi;
+     }
+     u=next(dt);r*=Math.exp(-dt/8);t=until;
+     if(t===cut&&flip)q=1-q;
+   }
+   return null;
+ }
+ const state=()=>{
+   const r=data.lookup[+$('k').value], blank=$('blank').checked, flip=$('flip').checked;
+   const hit=monitor(r.q,blank,flip), replay=blank?null:(flip?r.edited:r.time);
+   if((hit===null)!==(replay===null)||Math.abs(hit-replay)>1e-8)throw Error('Replay mismatch');
+   return {q:r.q,k:r.k,blank,flip,hit,replay,old:blank?null:r.time};
+ };
+ function chart(){
+   const w=$('plot').clientWidth,h=$('plot').clientHeight;
+   if(!w)return;
+   const {q,blank,flip,hit}=state();
+   const X=t=>36+(w-49)*t/D,Y=y=>15+(h-40)*(1-y/.66);
+   const p=(t,f)=>blank?0:f*4*(Math.exp(-t/8)-Math.exp(-t/2))/3;
+   const line=(t1,v1,t2,v2,c,d='')=>`<path d="M${X(t1)},${Y(v1)}L${X(t2)},${Y(v2)}" fill="none" stroke="${c}" stroke-dasharray="${d}"/>`;
+   const label=(x,y,s,a='middle',c='#9bafb9')=>`<text x="${x}" y="${y}" fill="${c}" text-anchor="${a}" font-family="Consolas,monospace" font-size="12">${s}</text>`;
+   const mint='#75e3c2',orange='#ffbf78';
+   let s='';
+   for(const v of [0,.2,.4,.6])s+=line(0,v,D,v,'#2c404a')+label(29,Y(v)+4,fmt(v,1),'end');
+   for(const t of [0,1,2,3,D])s+=label(X(t),h-4,t===D?'D':t);
+   s+=line(0,C,D,C,'#b1bfcb','5 4');
+   const path=(a,b,f,c,dotted=false)=>{
+     const pts=Array.from({length:121},(_,i)=>a+(b-a)*i/120);
+     return `<polyline points="${pts.map(t=>X(t)+','+Y(p(t,f))).join(' ')}" fill="none" stroke-width="${dotted?1.5:2.8}" stroke="${c}" stroke-dasharray="${dotted?'3 5':'none'}" stroke-linecap="round"/>`;
+   };
+   s+=path(0,pos,q,mint,flip);
+   if(flip){
+     s+=line(cut,0,cut,.65,'#bf9566','3 5')+label(X(cut)+5,Y(.63),'правка','start',orange);
+     s+=path(0,Math.min(pos,cut),q,mint);
+     if(pos>=cut)s+=line(cut,p(cut,q),cut,p(cut,1-q),orange)+path(cut,pos,1-q,orange);
+   }
+   if(hit!==null && pos>=hit){
+     const x=X(hit);
+     s+=line(hit,0,hit,C,'#c7ddd5','3 4')+`<circle cx="${x}" cy="${Y(C)}" r="5" fill="#fffdf3"/>`+
+       label(x+5,Y(C)-12,fmt(hit,2),'start','#fffdf3');
+   }
+   const end=flip&&pos>=cut;
+   s+=`<circle cx="${X(pos)}" cy="${Y(p(pos,end?1-q:q))}" r="4" fill="${end?orange:mint}"/>`;
+   $('plot').innerHTML=`<svg role="img" aria-label="Сигнал до срока 3,697. ${stamp(hit)}">${s}</svg>`;
+   $('signal').textContent='t = '+fmt(pos,2)+'  ·  '+(hit!==null&&pos>=hit?'Запрос выдан':pos<D?'Пауза продолжается':'Срок истёк без проверки');
+ }
+ function refresh(){
+   stop();pos=D;
+   const {k,q,blank,flip,hit,replay,old}=state();
+   $('kk').textContent=k;$('q').textContent='q = '+fmt(q);
+   $('info').textContent=blank?'Без следа r и u остаются нулевыми.':flip?'Риск меняется с '+fmt(q)+' до '+fmt(1-q)+'. Пунктиром показан прежний ход.':'Риск равен (k + 1) / 18. Порог достижим при 10 ошибках и более.';
+   $('duo').innerHTML=card('По ходу времени',stamp(hit),'Слежение за состоянием')+card('Спящий двойник',stamp(replay),'Пересчёт по полной записи')+card('Первоначальный таймер',stamp(old),'Без сведений о правке',old===replay?'dim':'hot');
+   $('verdict').textContent=blank?'Здесь мы не внесли начальное расхождение. Активность из пустоты не возникает.':old!==replay?'Правка меняет решение. По полной записи двойник повторяет его, а прежнее расписание уже не подходит.':'Оба способа дают один ответ. По этому эпизоду невозможно определить, выполнялись ли вычисления во время паузы.';
+   chart();
+ }
+ $('play').onclick=()=>{
+   if(frame){stop();$('play').textContent='▶ Продолжить';return}
+   if(pos>=D)pos=0;
+   started=performance.now()-pos*1200;
+   $('play').textContent='Ⅱ Пауза';
+   function tick(t){pos=Math.min(D,Math.max(0,(t-started)/1200));chart();if(pos>=D)stop();else frame=requestAnimationFrame(tick)}
+   frame=requestAnimationFrame(tick);
+ };
+ for(const name of ['k','blank','flip'])$(name).oninput=refresh;
+ $('reset').onclick=()=>{$('k').value=13;$('blank').checked=$('flip').checked=false;refresh()};
+ new ResizeObserver(chart).observe($('plot'));
+ function metrics(key){
+   const a=data[key],s=a.results,delta=100*(s.flow.loss/s.public.loss-1);
+   $('stable').classList.toggle('selected',key==='S');$('reverse').classList.toggle('selected',key==='R');
+   $('metric').innerHTML=card('Потери относительно публичного', (delta>0?'+':'')+fmt(delta,1)+' %',key==='S'?'Прошлая частота сохранилась':'Риски 0,2 и 0,8 поменялись местами',delta>0?'hot':'')+
+    card('Решение поменялось',a.check.switches+' / '+a.n,'После подмены оценки риска')+
+    card('Расхождения с двойником',a.check.replay+' / '+a.n,'При доступе к правке');
+   $('counts').innerHTML=Object.entries(s).map(([m,r])=>`<tr><td>${data.labels[m]}</td><td>${fmt(r.brier,4)}</td><td>${fmt(r.loss,4)}</td><td>${r.buy}</td><td>${r.false}</td><td>${r.miss}</td></tr>`).join('');
+ }
+ $('stable').onclick=()=>metrics('S');$('reverse').onclick=()=>metrics('R');
+ const qs=[
+ ['Что продолжает действовать в паузе?','Изменяем только внутренний след при том же видимом входе. Проверяем, повторит ли вычисление по записи время и содержание события.','Двойник справился во всех 4 096 эпизодах.'],
+ ['Знает ли система, когда ошибётся именно она?','Прогноз фиксируется до исхода. Отключаем путь от оценки к действию. Соперник получает такой же доступ к данным.','В 0.1 достаточно таблицы. После смены частот доверие к прошлому вредит.'],
+ ['Различает ли она себя и мир?','Показываем одинаковую историю при поломке собственного канала и изменении мира. Ждём различающей пробы и двух заранее разных прогнозов.','В №41 есть отдельный удачный пример. Строгий критерий тогда не выполнен.'],
+ ['Кто получает доступ к обнаруженной ошибке?','Проверяем влияние одного сигнала на память, внимание и действие. Разрываем по одной связи и восстанавливаем её.','В прототипе есть только один выход.'],
+ ['Появляется ли собственное намерение?','Возможность бездействовать, отсутствие просьбы исследовать себя. Проверяем возникновение вопроса, затратную пробу и возвращение к ней после паузы.','Запланировано для №42. В этой версии цель задана.'],
+ ['Что сохраняется при изменении себя?','Меняем память и вычислитель по отдельности. Повторяем на незнакомой задаче с другой причиной ошибки.','В №38 переносилось предпочтение. Перенос нового способа проверки пока не установлен.']];
+ $('matrix').innerHTML=qs.map(([t,p,r],i)=>`<details ${i===0?'open':''}><summary><b>0${i+1}</b>${t}</summary><p>${p}<br><em>${r}</em></p></details>`).join('');
+ for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{
+   stop();for(const a of document.querySelectorAll('nav button'))a.classList.toggle('selected',a===b);
+   for(const a of document.querySelectorAll('section'))a.hidden=a.id!==b.dataset.page;
+   chart();
+ };
+ metrics('S');refresh();
+}
+async function load(){
+ try{run(window.FLOW4 || await (await fetch('/results/flow4/scores.json')).json())}
+ catch(e){$('error').textContent='Не удалось прочитать результаты. Откройте автономный файл NOUS-4.html.';throw e}
+}
+load();
+</script></body></html>

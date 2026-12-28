@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A04_QUORUM_r3_org1_s1",
+  "prompt_sha256": "9643d8cc8be91b9eb961b7369fa99f09243522418bad24967ace74f09df43a20",
+  "latency_ms": 9691,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1273,
+    "output_tokens": 753,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1273,
+        "output_tokens": 753,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 237
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"R2\",\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R1\",\"R2\"]],\"confirmed_roots\":[\"R1\"],\"inferred_root_updates\":{\"R2\":\"Cross-AZ optical round-trip commit takes 27 ms.\"},\"reasoning\":\"OBS_1 gives 5 framings = 20 ms, so framing_ms = 4, confirming R1 and D4 (20 ms) exactly; OBS_3/OBS_4 (TLS cache 97.1%, CPU 29%) carry no constraint on R1/R2/R3 and confirm nothing. OBS_2 gives 2*4 + 2*rtt = 62 ms, so rtt = 27 ms, whereas R1+R2 jointly predict 2*4 + 2*12 = 32 ms; the joint root set {R1,R2} is therefore a nogood. Because R1 is pinned independently by OBS_1, R2 alone is the falsified root, and OBS_2 determines its new value uniquely (27 ms). Consequently D1's 100 ms (10*4+5*12), and the downstream certified 100 ms claims D2 and D3, are contradicted; under the corrected R2 the pipeline would take 10*4 + 5*27 = 175 ms. D5 (R2 OR R3 durability) is a disjunction untouched by latency and durability observations, so it is neither contradicted nor confirmed; R3 is likewise untested and not confirmed.\"}"
+}

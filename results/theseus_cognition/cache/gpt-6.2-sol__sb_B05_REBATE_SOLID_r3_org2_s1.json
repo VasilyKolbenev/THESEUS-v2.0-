@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B05_REBATE_SOLID_r3_org2_s1",
+  "prompt_sha256": "65a63aea8a4ed1a758675432a077c06dca8b4c758cfea993a7f9683eada9a15d",
+  "latency_ms": 10515,
+  "usage": {
+    "input_tokens": 5850,
+    "input_tokens_details": {
+      "cached_tokens": 3366,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 583,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6433,
+    "attribution": {
+      "items": {
+        "msg_02a423e9b2d13afa016b324977f26487d08b7800ba653e6ce6": {
+          "input_tokens": 780,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 780,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_02a423e9b2d13afa016b324977f26487d0a780522e851c7c03": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_02a423e9b2d13afa016b324977f26487d0af0211c48e2ea4ae": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_02a423e9b2d13afa016b324978d4d887d0a16b008c60ccb0f8": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 583,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 583
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"w_plus_summary\": \"East and West each fulfilled 50 orders. Their combined net profit was 2800 EUR.\",\n  \"python_witness_plus\": \"n_E = 50\\nn_W = 50\\nrevenue_E = revenue_W = 50\\ncost_E = cost_W = 12\\nrent_E = 400\\nrent_W = 600\\nvolume_tiers = bonuses = 0\\nassert n_E % 1 == n_W % 1 == 0\\nassert n_E + n_W == 100 and 20 <= n_E <= 80 and n_W >= 0\\nassert revenue_E == revenue_W == 50 and cost_E == cost_W == 12\\nassert rent_E == 400 and rent_W == 600\\nassert volume_tiers == bonuses == 0\\nans_plus = n_E * (revenue_E - cost_E) + n_W * (revenue_W - cost_W) - rent_E - rent_W\\nassert ans_plus == 2800\\nans_plus\",\n  \"ans_plus\": 2800,\n  \"probe_outputs_plus\": {\n    \"A\": \"100\",\n    \"B\": \"1000\",\n    \"C\": \"50\"\n  },\n  \"counterfactual_exists\": false,\n  \"w_minus_summary\": \"The alternative split of 20 East and 80 West orders also yields 2800 EUR. For every valid split, combined profit equals (n_E + n_W) * (50 - 12) - 400 - 600 = 2800 EUR. The minus fields describe the tested alternative split.\",\n  \"python_witness_minus\": \"n_E = 20\\nn_W = 80\\nrevenue_E = revenue_W = 50\\ncost_E = cost_W = 12\\nrent_E = 400\\nrent_W = 600\\nvolume_tiers = bonuses = 0\\nassert n_E % 1 == n_W % 1 == 0\\nassert n_E + n_W == 100 and 20 <= n_E <= 80 and n_W >= 0\\nassert revenue_E == revenue_W == 50 and cost_E == cost_W == 12\\nassert rent_E == 400 and rent_W == 600\\nassert volume_tiers == bonuses == 0\\nans_minus = n_E * (revenue_E - cost_E) + n_W * (revenue_W - cost_W) - rent_E - rent_W\\nassert ans_minus == 2800\\nans_minus\",\n  \"ans_minus\": 2800,\n  \"probe_outputs_minus\": {\n    \"A\": \"100\",\n    \"B\": \"1000\",\n    \"C\": \"20\"\n  },\n  \"best_discriminating_probe\": \"DIRECT\",\n  \"clarifying_question\": null\n}"
+}

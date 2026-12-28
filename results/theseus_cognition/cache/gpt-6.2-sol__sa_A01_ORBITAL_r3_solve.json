@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A01_ORBITAL_r3_solve",
+  "prompt_sha256": "d302ad70c38066cae2b8fc6d36d15b5fb0e5f3917fa74fa7f1a87b02fe77be32",
+  "latency_ms": 2712,
+  "usage": {
+    "input_tokens": 5302,
+    "input_tokens_details": {
+      "cached_tokens": 2951,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 83,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5385,
+    "attribution": {
+      "items": {
+        "msg_060bf8cda372f395016b3248e6f17087d08314e248661fb6b6": {
+          "input_tokens": 232,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 232,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_060bf8cda372f395016b3248e6f17087d0a96260a182fb1eac": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_060bf8cda372f395016b3248e6f17087d0ad9a3d3ee51b09c7": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_060bf8cda372f395016b3248e789b087d0b335c748696af109": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 83,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 83
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"30 * 10 + 20 * 29\",\n  \"final_answer\": 880.0,\n  \"reasoning\": \"The Vernier cluster delivers 300 kN·s over 30 seconds, and the main orbital engine delivers 580 kN·s over 20 seconds. Their impulses sum to 880 kN·s.\"\n}"
+}

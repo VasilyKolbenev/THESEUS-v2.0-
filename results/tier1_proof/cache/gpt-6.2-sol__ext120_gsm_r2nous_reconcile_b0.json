@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_GSM_01\": 68,\n  \"EXT_GSM_02\": 18,\n  \"EXT_GSM_03\": 14,\n  \"EXT_GSM_04\": 75,\n  \"EXT_GSM_05\": 217,\n  \"EXT_GSM_06\": 40,\n  \"EXT_GSM_07\": 27,\n  \"EXT_GSM_08\": 165,\n  \"EXT_GSM_09\": 49,\n  \"EXT_GSM_10\": 42,\n  \"EXT_GSM_11\": 3472,\n  \"EXT_GSM_12\": 11,\n  \"EXT_GSM_13\": 612,\n  \"EXT_GSM_14\": 11,\n  \"EXT_GSM_15\": 66000\n}",
+  "latency_ms": 75388,
+  "usage": {
+    "input_tokens": 7735,
+    "input_tokens_details": {
+      "cached_tokens": 4350,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 252,
+    "output_tokens_details": {
+      "reasoning_tokens": 77
+    },
+    "total_tokens": 7987,
+    "attribution": {
+      "items": {
+        "msg_0f397eb249383530016b30daca47e487d199e8dd227fdf8c32": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f397eb249383530016b30daca47e487d1aadb10179efa596f": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f397eb249383530016b30daca47e487d1bb61e094669d398c": {
+          "input_tokens": 2665,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 2665,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f397eb249383530016b30dacbcc7487d19af61502415e8a9c": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 175,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 175
+            }
+          ]
+        },
+        "rs_0f397eb249383530016b30dacabc1c87d188d7771e02c42953": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 77
+        }
+      }
+    }
+  }
+}

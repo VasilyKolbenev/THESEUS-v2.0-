@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A06_LITHO_r2_solve",
+  "prompt_sha256": "d6e19861fb996f94a23a483cabe11d182a814800e2cb5fe0df8b7fabbc9e7953",
+  "latency_ms": 4112,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 439,
+    "output_tokens": 404,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 439,
+        "output_tokens": 404,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 255
+    }
+  },
+  "content": "{\"python_code\":\"1380.0\",\"final_answer\":1380.0,\"reasoning\":\"The MES Dispatch Card for Fab-7 Lot-Alpha directly states the full recipe runtime is 1380 s. The stepper diagnostic (730 s for 20 passes) is a separate tool measurement, and the cleanroom particle and pellicle logs are qualifiers, not runtime components, so they do not modify the dispatch-card total.\"}"
+}

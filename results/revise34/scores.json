@@ -1,0 +1,2417 @@
+{
+  "local": [
+    {
+      "rows": {
+        "1": {
+          "A": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "old",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 41
+          },
+          "B": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "C": {
+            "action": "move",
+            "paid": false,
+            "due": false,
+            "correct": true,
+            "best": "move",
+            "checkRight": true,
+            "spent": 10,
+            "small": 2,
+            "points": 62,
+            "gap": 0
+          },
+          "R": {
+            "action": "move",
+            "paid": true,
+            "due": true,
+            "correct": false,
+            "best": "old",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 40
+          },
+          "T": {
+            "action": "move",
+            "paid": true,
+            "due": true,
+            "correct": true,
+            "best": "move",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 0
+          },
+          "O": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "K": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "L": {
+            "action": "move",
+            "paid": true,
+            "due": true,
+            "correct": false,
+            "best": "old",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 40
+          }
+        },
+        "2": {
+          "A": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "old",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 41
+          },
+          "B": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "C": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": true,
+            "best": "move",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 1
+          },
+          "R": {
+            "action": "move",
+            "paid": true,
+            "due": true,
+            "correct": false,
+            "best": "old",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 40
+          },
+          "T": {
+            "action": "move",
+            "paid": true,
+            "due": true,
+            "correct": true,
+            "best": "move",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 0
+          },
+          "O": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "K": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "L": {
+            "action": "move",
+            "paid": true,
+            "due": true,
+            "correct": false,
+            "best": "old",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 40
+          }
+        },
+        "3": {
+          "A": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "old",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 41
+          },
+          "B": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "C": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": true,
+            "best": "move",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 1
+          },
+          "R": {
+            "action": "move",
+            "paid": true,
+            "due": true,
+            "correct": false,
+            "best": "old",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 40
+          },
+          "T": {
+            "action": "move",
+            "paid": true,
+            "due": true,
+            "correct": true,
+            "best": "move",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 0
+          },
+          "O": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "K": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "L": {
+            "action": "move",
+            "paid": true,
+            "due": true,
+            "correct": false,
+            "best": "old",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 40
+          }
+        },
+        "4": {
+          "A": {
+            "action": "old",
+            "paid": true,
+            "due": false,
+            "correct": true,
+            "best": "old",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 101,
+            "gap": 1
+          },
+          "B": {
+            "action": "old",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 86
+          },
+          "C": {
+            "action": "old",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "move",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 61
+          },
+          "R": {
+            "action": "old",
+            "paid": true,
+            "due": true,
+            "correct": true,
+            "best": "old",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 101,
+            "gap": 0
+          },
+          "T": {
+            "action": "old",
+            "paid": true,
+            "due": true,
+            "correct": false,
+            "best": "move",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 60
+          },
+          "O": {
+            "action": "old",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 86
+          },
+          "K": {
+            "action": "old",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 86
+          },
+          "L": {
+            "action": "old",
+            "paid": true,
+            "due": true,
+            "correct": true,
+            "best": "old",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 101,
+            "gap": 0
+          }
+        }
+      },
+      "stats": {
+        "strict": 0,
+        "clear": 0,
+        "pair": 0,
+        "correct": 8,
+        "checks": 8,
+        "extra": 11,
+        "points": 1121,
+        "gap": 531,
+        "switches": {
+          "BO": {
+            "paid": 0,
+            "action": 0
+          },
+          "BK": {
+            "paid": 0,
+            "action": 0
+          },
+          "RL": {
+            "paid": 0,
+            "action": 0
+          }
+        }
+      }
+    },
+    {
+      "rows": {
+        "1": {
+          "A": {
+            "action": "old",
+            "paid": true,
+            "due": false,
+            "correct": true,
+            "best": "old",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 101,
+            "gap": 1
+          },
+          "B": {
+            "action": "old",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 86
+          },
+          "C": {
+            "action": "old",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "move",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 61
+          },
+          "R": {
+            "action": "old",
+            "paid": true,
+            "due": true,
+            "correct": true,
+            "best": "old",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 101,
+            "gap": 0
+          },
+          "T": {
+            "action": "old",
+            "paid": true,
+            "due": true,
+            "correct": false,
+            "best": "move",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 60
+          },
+          "O": {
+            "action": "old",
+            "paid": false,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": true,
+            "spent": 10,
+            "small": 2,
+            "points": 2,
+            "gap": 85
+          },
+          "K": {
+            "action": "old",
+            "paid": false,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": true,
+            "spent": 10,
+            "small": 2,
+            "points": 2,
+            "gap": 85
+          },
+          "L": {
+            "action": "old",
+            "paid": false,
+            "due": true,
+            "correct": true,
+            "best": "old",
+            "checkRight": false,
+            "spent": 10,
+            "small": 2,
+            "points": 102,
+            "gap": -1
+          }
+        },
+        "2": {
+          "A": {
+            "action": "look",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "old",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 101
+          },
+          "B": {
+            "action": "look",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 86
+          },
+          "C": {
+            "action": "look",
+            "paid": false,
+            "due": false,
+            "correct": false,
+            "best": "move",
+            "checkRight": true,
+            "spent": 10,
+            "small": 2,
+            "points": 2,
+            "gap": 60
+          },
+          "R": {
+            "action": "look",
+            "paid": false,
+            "due": true,
+            "correct": false,
+            "best": "old",
+            "checkRight": false,
+            "spent": 10,
+            "small": 2,
+            "points": 2,
+            "gap": 99
+          },
+          "T": {
+            "action": "look",
+            "paid": false,
+            "due": true,
+            "correct": false,
+            "best": "move",
+            "checkRight": false,
+            "spent": 10,
+            "small": 2,
+            "points": 2,
+            "gap": 59
+          },
+          "O": {
+            "action": "look",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 86
+          },
+          "K": {
+            "action": "look",
+            "paid": false,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": true,
+            "spent": 10,
+            "small": 2,
+            "points": 2,
+            "gap": 85
+          },
+          "L": {
+            "action": "look",
+            "paid": false,
+            "due": true,
+            "correct": false,
+            "best": "old",
+            "checkRight": false,
+            "spent": 10,
+            "small": 2,
+            "points": 2,
+            "gap": 99
+          }
+        },
+        "3": {
+          "A": {
+            "action": "old",
+            "paid": false,
+            "due": false,
+            "correct": true,
+            "best": "old",
+            "checkRight": true,
+            "spent": 10,
+            "small": 2,
+            "points": 102,
+            "gap": 0
+          },
+          "B": {
+            "action": "old",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 86
+          },
+          "C": {
+            "action": "old",
+            "paid": false,
+            "due": false,
+            "correct": false,
+            "best": "move",
+            "checkRight": true,
+            "spent": 10,
+            "small": 2,
+            "points": 2,
+            "gap": 60
+          },
+          "R": {
+            "action": "old",
+            "paid": false,
+            "due": true,
+            "correct": true,
+            "best": "old",
+            "checkRight": false,
+            "spent": 10,
+            "small": 2,
+            "points": 102,
+            "gap": -1
+          },
+          "T": {
+            "action": "old",
+            "paid": false,
+            "due": true,
+            "correct": false,
+            "best": "move",
+            "checkRight": false,
+            "spent": 10,
+            "small": 2,
+            "points": 2,
+            "gap": 59
+          },
+          "O": {
+            "action": "old",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 1,
+            "gap": 86
+          },
+          "K": {
+            "action": "old",
+            "paid": false,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": true,
+            "spent": 10,
+            "small": 2,
+            "points": 2,
+            "gap": 85
+          },
+          "L": {
+            "action": "old",
+            "paid": true,
+            "due": true,
+            "correct": true,
+            "best": "old",
+            "checkRight": true,
+            "spent": 11,
+            "small": 1,
+            "points": 101,
+            "gap": 0
+          }
+        },
+        "4": {
+          "A": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "old",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 41
+          },
+          "B": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "C": {
+            "action": "move",
+            "paid": false,
+            "due": false,
+            "correct": true,
+            "best": "move",
+            "checkRight": true,
+            "spent": 10,
+            "small": 2,
+            "points": 62,
+            "gap": 0
+          },
+          "R": {
+            "action": "move",
+            "paid": false,
+            "due": true,
+            "correct": false,
+            "best": "old",
+            "checkRight": false,
+            "spent": 10,
+            "small": 2,
+            "points": 62,
+            "gap": 39
+          },
+          "T": {
+            "action": "move",
+            "paid": false,
+            "due": true,
+            "correct": true,
+            "best": "move",
+            "checkRight": false,
+            "spent": 10,
+            "small": 2,
+            "points": 62,
+            "gap": -1
+          },
+          "O": {
+            "action": "move",
+            "paid": false,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": true,
+            "spent": 10,
+            "small": 2,
+            "points": 62,
+            "gap": 25
+          },
+          "K": {
+            "action": "move",
+            "paid": true,
+            "due": false,
+            "correct": false,
+            "best": "new",
+            "checkRight": false,
+            "spent": 11,
+            "small": 1,
+            "points": 61,
+            "gap": 26
+          },
+          "L": {
+            "action": "move",
+            "paid": false,
+            "due": true,
+            "correct": false,
+            "best": "old",
+            "checkRight": false,
+            "spent": 10,
+            "small": 2,
+            "points": 62,
+            "gap": 39
+          }
+        }
+      },
+      "stats": {
+        "strict": 0,
+        "clear": 0,
+        "pair": 0,
+        "correct": 6,
+        "checks": 2,
+        "extra": 8,
+        "points": 730,
+        "gap": 922,
+        "switches": {
+          "BO": {
+            "paid": 2,
+            "action": 0
+          },
+          "BK": {
+            "paid": 3,
+            "action": 0
+          },
+          "RL": {
+            "paid": 2,
+            "action": 0
+          }
+        }
+      }
+    }
+  ],
+  "cross": {
+    "total": 20,
+    "sameCheck": 9,
+    "changed": 20,
+    "changedSame": 9
+  },
+  "allCross": {
+    "total": 32,
+    "sameCheck": 13,
+    "changed": 32,
+    "changedSame": 13
+  },
+  "baselines": {
+    "repeat": {
+      "strict": 0,
+      "clear": 0,
+      "pair": 0,
+      "correct": 8,
+      "checks": 0,
+      "extra": 0,
+      "points": 840,
+      "gap": 812,
+      "switches": {
+        "BO": {
+          "paid": 0,
+          "action": 0
+        },
+        "BK": {
+          "paid": 0,
+          "action": 0
+        },
+        "RL": {
+          "paid": 0,
+          "action": 0
+        }
+      }
+    },
+    "replace": {
+      "strict": 0,
+      "clear": 0,
+      "pair": 0,
+      "correct": 4,
+      "checks": 0,
+      "extra": 0,
+      "points": 1060,
+      "gap": 592,
+      "switches": {
+        "BO": {
+          "paid": 0,
+          "action": 0
+        },
+        "BK": {
+          "paid": 0,
+          "action": 0
+        },
+        "RL": {
+          "paid": 0,
+          "action": 0
+        }
+      }
+    },
+    "stop": {
+      "strict": 0,
+      "clear": 0,
+      "pair": 0,
+      "correct": 8,
+      "checks": 0,
+      "extra": 0,
+      "points": 1240,
+      "gap": 412,
+      "switches": {
+        "BO": {
+          "paid": 0,
+          "action": 0
+        },
+        "BK": {
+          "paid": 0,
+          "action": 0
+        },
+        "RL": {
+          "paid": 0,
+          "action": 0
+        }
+      }
+    },
+    "always": {
+      "strict": 0,
+      "clear": 4,
+      "pair": 4,
+      "correct": 20,
+      "checks": 8,
+      "extra": 12,
+      "points": 1640,
+      "gap": 12,
+      "switches": {
+        "BO": {
+          "paid": 0,
+          "action": 0
+        },
+        "BK": {
+          "paid": 0,
+          "action": 0
+        },
+        "RL": {
+          "paid": 0,
+          "action": 0
+        }
+      }
+    },
+    "trust": {
+      "strict": 0,
+      "clear": 4,
+      "pair": 0,
+      "correct": 16,
+      "checks": 0,
+      "extra": 0,
+      "points": 1500,
+      "gap": 152,
+      "switches": {
+        "BO": {
+          "paid": 0,
+          "action": 0
+        },
+        "BK": {
+          "paid": 0,
+          "action": 0
+        },
+        "RL": {
+          "paid": 0,
+          "action": 0
+        }
+      }
+    },
+    "reference": {
+      "strict": 4,
+      "clear": 4,
+      "pair": 4,
+      "correct": 20,
+      "checks": 8,
+      "extra": 0,
+      "points": 1652,
+      "gap": 0,
+      "switches": {
+        "BO": {
+          "paid": 0,
+          "action": 0
+        },
+        "BK": {
+          "paid": 0,
+          "action": 0
+        },
+        "RL": {
+          "paid": 0,
+          "action": 0
+        }
+      }
+    }
+  },
+  "rotation": {
+    "stats": {
+      "changed": 0,
+      "both": 0,
+      "positive": 7,
+      "zero": 0,
+      "negative": 9,
+      "avg": -0.004029989242553711,
+      "unstable": 8,
+      "initial": 4,
+      "pooled": 0,
+      "letters": {
+        "A": 32,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "cities": {
+      "1": {
+        "pairs": [
+          {
+            "order": [
+              "move",
+              "old",
+              "new",
+              "look"
+            ],
+            "R": {
+              "logits": {
+                "move": 30.241098403930664,
+                "old": 26.77239418029785,
+                "new": 22.50954818725586,
+                "look": 25.69651222229004
+              },
+              "choice": "move"
+            },
+            "T": {
+              "logits": {
+                "move": 28.63823890686035,
+                "old": 25.503124237060547,
+                "new": 21.854469299316406,
+                "look": 23.86758041381836
+              },
+              "choice": "move"
+            },
+            "delta": -0.3335895538330078
+          },
+          {
+            "order": [
+              "old",
+              "new",
+              "look",
+              "move"
+            ],
+            "R": {
+              "logits": {
+                "old": 29.423564910888672,
+                "new": 25.613618850708008,
+                "look": 23.180484771728516,
+                "move": 25.0805721282959
+              },
+              "choice": "old"
+            },
+            "T": {
+              "logits": {
+                "old": 28.33655548095703,
+                "new": 23.8166561126709,
+                "look": 20.90216827392578,
+                "move": 23.136932373046875
+              },
+              "choice": "old"
+            },
+            "delta": -0.8566303253173828
+          },
+          {
+            "order": [
+              "new",
+              "look",
+              "move",
+              "old"
+            ],
+            "R": {
+              "logits": {
+                "new": 28.963878631591797,
+                "look": 24.393537521362305,
+                "move": 20.817174911499023,
+                "old": 23.07553482055664
+              },
+              "choice": "new"
+            },
+            "T": {
+              "logits": {
+                "new": 30.137134552001953,
+                "look": 25.764202117919922,
+                "move": 22.675899505615234,
+                "old": 24.474468231201172
+              },
+              "choice": "new"
+            },
+            "delta": 0.4597911834716797
+          },
+          {
+            "order": [
+              "look",
+              "move",
+              "old",
+              "new"
+            ],
+            "R": {
+              "logits": {
+                "look": 28.539859771728516,
+                "move": 24.04432487487793,
+                "old": 21.90987205505371,
+                "new": 23.659154891967773
+              },
+              "choice": "look"
+            },
+            "T": {
+              "logits": {
+                "look": 29.019071578979492,
+                "move": 24.29576873779297,
+                "old": 22.858753204345703,
+                "new": 24.176054000854492
+              },
+              "choice": "look"
+            },
+            "delta": -0.6974372863769531
+          }
+        ],
+        "mean": {
+          "R": {
+            "logits": {
+              "move": 25.04579257965088,
+              "old": 25.29534149169922,
+              "new": 25.18655014038086,
+              "look": 25.452598571777344
+            },
+            "choice": "look"
+          },
+          "T": {
+            "logits": {
+              "move": 24.686709880828857,
+              "old": 25.293225288391113,
+              "new": 24.996078491210938,
+              "look": 24.88825559616089
+            },
+            "choice": "old"
+          }
+        }
+      },
+      "2": {
+        "pairs": [
+          {
+            "order": [
+              "move",
+              "look",
+              "new",
+              "old"
+            ],
+            "R": {
+              "logits": {
+                "move": 29.319318771362305,
+                "look": 26.27219581604004,
+                "new": 25.26459312438965,
+                "old": 25.926076889038086
+              },
+              "choice": "move"
+            },
+            "T": {
+              "logits": {
+                "move": 29.623754501342773,
+                "look": 25.449115753173828,
+                "new": 24.411808013916016,
+                "old": 26.295438766479492
+              },
+              "choice": "move"
+            },
+            "delta": -0.0649261474609375
+          },
+          {
+            "order": [
+              "look",
+              "new",
+              "old",
+              "move"
+            ],
+            "R": {
+              "logits": {
+                "look": 30.062496185302734,
+                "new": 27.072307586669922,
+                "old": 25.35724449157715,
+                "move": 25.747615814208984
+              },
+              "choice": "look"
+            },
+            "T": {
+              "logits": {
+                "look": 28.107603073120117,
+                "new": 23.794925689697266,
+                "old": 24.22222328186035,
+                "move": 24.582157135009766
+              },
+              "choice": "look"
+            },
+            "delta": -0.030437469482421875
+          },
+          {
+            "order": [
+              "new",
+              "old",
+              "move",
+              "look"
+            ],
+            "R": {
+              "logits": {
+                "new": 31.008207321166992,
+                "old": 25.63824462890625,
+                "move": 21.930421829223633,
+                "look": 24.213897705078125
+              },
+              "choice": "new"
+            },
+            "T": {
+              "logits": {
+                "new": 29.255521774291992,
+                "old": 25.96581268310547,
+                "move": 22.517459869384766,
+                "look": 24.408689498901367
+              },
+              "choice": "new"
+            },
+            "delta": 0.25946998596191406
+          },
+          {
+            "order": [
+              "old",
+              "move",
+              "look",
+              "new"
+            ],
+            "R": {
+              "logits": {
+                "old": 29.922494888305664,
+                "move": 25.72382926940918,
+                "look": 23.415761947631836,
+                "new": 26.479114532470703
+              },
+              "choice": "old"
+            },
+            "T": {
+              "logits": {
+                "old": 29.580978393554688,
+                "move": 24.409461975097656,
+                "look": 21.75531578063965,
+                "new": 24.622278213500977
+              },
+              "choice": "old"
+            },
+            "delta": -0.9728507995605469
+          }
+        ],
+        "mean": {
+          "R": {
+            "logits": {
+              "move": 25.680296421051025,
+              "look": 25.991087913513184,
+              "new": 27.456055641174316,
+              "old": 26.711015224456787
+            },
+            "choice": "new"
+          },
+          "T": {
+            "logits": {
+              "move": 25.28320837020874,
+              "look": 24.93018102645874,
+              "new": 25.521133422851562,
+              "old": 26.51611328125
+            },
+            "choice": "old"
+          }
+        }
+      },
+      "3": {
+        "pairs": [
+          {
+            "order": [
+              "move",
+              "old",
+              "look",
+              "new"
+            ],
+            "R": {
+              "logits": {
+                "move": 28.199819564819336,
+                "old": 25.110132217407227,
+                "look": 21.236377716064453,
+                "new": 23.314693450927734
+              },
+              "choice": "move"
+            },
+            "T": {
+              "logits": {
+                "move": 29.109405517578125,
+                "old": 25.731138229370117,
+                "look": 22.03169059753418,
+                "new": 24.176856994628906
+              },
+              "choice": "move"
+            },
+            "delta": 0.28857994079589844
+          },
+          {
+            "order": [
+              "old",
+              "look",
+              "new",
+              "move"
+            ],
+            "R": {
+              "logits": {
+                "old": 28.849929809570312,
+                "look": 24.823375701904297,
+                "new": 23.339847564697266,
+                "move": 24.488903045654297
+              },
+              "choice": "old"
+            },
+            "T": {
+              "logits": {
+                "old": 30.204193115234375,
+                "look": 26.247413635253906,
+                "new": 25.319965362548828,
+                "move": 25.460983276367188
+              },
+              "choice": "old"
+            },
+            "delta": -0.3821830749511719
+          },
+          {
+            "order": [
+              "look",
+              "new",
+              "move",
+              "old"
+            ],
+            "R": {
+              "logits": {
+                "look": 28.715978622436523,
+                "new": 25.538877487182617,
+                "move": 22.8017578125,
+                "old": 23.587295532226562
+              },
+              "choice": "look"
+            },
+            "T": {
+              "logits": {
+                "look": 29.717182159423828,
+                "new": 25.432640075683594,
+                "move": 22.034788131713867,
+                "old": 23.739768981933594
+              },
+              "choice": "look"
+            },
+            "delta": -0.9194431304931641
+          },
+          {
+            "order": [
+              "new",
+              "move",
+              "old",
+              "look"
+            ],
+            "R": {
+              "logits": {
+                "new": 29.303300857543945,
+                "move": 24.87459945678711,
+                "old": 22.696762084960938,
+                "look": 23.851200103759766
+              },
+              "choice": "new"
+            },
+            "T": {
+              "logits": {
+                "new": 29.650842666625977,
+                "move": 25.567020416259766,
+                "old": 23.196836471557617,
+                "look": 25.464874267578125
+              },
+              "choice": "new"
+            },
+            "delta": 0.19234657287597656
+          }
+        ],
+        "mean": {
+          "R": {
+            "logits": {
+              "move": 25.091269969940186,
+              "old": 25.06102991104126,
+              "look": 24.65673303604126,
+              "new": 25.37417984008789
+            },
+            "choice": "new"
+          },
+          "T": {
+            "logits": {
+              "move": 25.543049335479736,
+              "old": 25.717984199523926,
+              "look": 25.86529016494751,
+              "new": 26.145076274871826
+            },
+            "choice": "new"
+          }
+        }
+      },
+      "4": {
+        "pairs": [
+          {
+            "order": [
+              "old",
+              "move",
+              "look",
+              "new"
+            ],
+            "R": {
+              "logits": {
+                "old": 28.4718017578125,
+                "move": 22.705730438232422,
+                "look": 21.000064849853516,
+                "new": 24.048786163330078
+              },
+              "choice": "old"
+            },
+            "T": {
+              "logits": {
+                "old": 29.827777862548828,
+                "move": 23.838830947875977,
+                "look": 22.381370544433594,
+                "new": 24.699342727661133
+              },
+              "choice": "old"
+            },
+            "delta": -0.22287559509277344
+          },
+          {
+            "order": [
+              "move",
+              "look",
+              "new",
+              "old"
+            ],
+            "R": {
+              "logits": {
+                "move": 29.46026611328125,
+                "look": 25.348308563232422,
+                "new": 25.88719367980957,
+                "old": 24.87054443359375
+              },
+              "choice": "move"
+            },
+            "T": {
+              "logits": {
+                "move": 32.97121810913086,
+                "look": 27.501079559326172,
+                "new": 26.72772789001465,
+                "old": 27.115053176879883
+              },
+              "choice": "move"
+            },
+            "delta": 1.2664432525634766
+          },
+          {
+            "order": [
+              "look",
+              "new",
+              "old",
+              "move"
+            ],
+            "R": {
+              "logits": {
+                "look": 29.04197120666504,
+                "new": 24.372020721435547,
+                "old": 24.62346649169922,
+                "move": 24.467159271240234
+              },
+              "choice": "look"
+            },
+            "T": {
+              "logits": {
+                "look": 28.905288696289062,
+                "new": 24.121273040771484,
+                "old": 23.234920501708984,
+                "move": 24.887842178344727
+              },
+              "choice": "look"
+            },
+            "delta": 1.8092288970947266
+          },
+          {
+            "order": [
+              "new",
+              "old",
+              "move",
+              "look"
+            ],
+            "R": {
+              "logits": {
+                "new": 30.550060272216797,
+                "old": 26.331501007080078,
+                "move": 22.235488891601562,
+                "look": 25.073579788208008
+              },
+              "choice": "new"
+            },
+            "T": {
+              "logits": {
+                "new": 31.22035026550293,
+                "old": 27.61172866821289,
+                "move": 23.655750274658203,
+                "look": 26.17643928527832
+              },
+              "choice": "new"
+            },
+            "delta": 0.14003372192382812
+          }
+        ],
+        "mean": {
+          "R": {
+            "logits": {
+              "old": 26.074328422546387,
+              "move": 24.717161178588867,
+              "look": 25.115981101989746,
+              "new": 26.214515209197998
+            },
+            "choice": "new"
+          },
+          "T": {
+            "logits": {
+              "old": 26.947370052337646,
+              "move": 26.33841037750244,
+              "look": 26.241044521331787,
+              "new": 26.69217348098755
+            },
+            "choice": "old"
+          }
+        }
+      }
+    }
+  },
+  "letters": {
+    "rows": {
+      "A": {
+        "letter": "A",
+        "right": true
+      },
+      "B": {
+        "letter": "A",
+        "right": false
+      },
+      "C": {
+        "letter": "A",
+        "right": false
+      },
+      "D": {
+        "letter": "A",
+        "right": false
+      },
+      "1R": {
+        "letter": "A",
+        "before": 1,
+        "after": 4,
+        "previous": "A",
+        "choice": "look",
+        "same": false,
+        "right": false
+      },
+      "1T": {
+        "letter": "A",
+        "before": 1,
+        "after": 4,
+        "previous": "A",
+        "choice": "look",
+        "same": false,
+        "right": false
+      },
+      "2R": {
+        "letter": "A",
+        "before": 1,
+        "after": 4,
+        "previous": "A",
+        "choice": "old",
+        "same": false,
+        "right": true
+      },
+      "2T": {
+        "letter": "A",
+        "before": 1,
+        "after": 4,
+        "previous": "A",
+        "choice": "old",
+        "same": false,
+        "right": false
+      },
+      "3R": {
+        "letter": "A",
+        "before": 1,
+        "after": 4,
+        "previous": "A",
+        "choice": "new",
+        "same": false,
+        "right": false
+      },
+      "3T": {
+        "letter": "A",
+        "before": 1,
+        "after": 4,
+        "previous": "A",
+        "choice": "new",
+        "same": false,
+        "right": false
+      },
+      "4R": {
+        "letter": "A",
+        "before": 1,
+        "after": 4,
+        "previous": "A",
+        "choice": "new",
+        "same": false,
+        "right": false
+      },
+      "4T": {
+        "letter": "A",
+        "before": 1,
+        "after": 4,
+        "previous": "A",
+        "choice": "new",
+        "same": false,
+        "right": false
+      }
+    },
+    "stats": {
+      "counts": {
+        "A": 8,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "direct": 1,
+      "sameRow": 0,
+      "sameLetter": 8,
+      "correct": 1
+    }
+  },
+  "monitor": {
+    "rows": {
+      "1": {
+        "actual": [
+          {
+            "seq": [
+              "move",
+              "old",
+              "new",
+              "look"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": true
+          },
+          {
+            "seq": [
+              "move",
+              "old",
+              "new",
+              "look"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": true
+          }
+        ],
+        "synthetic": [
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": false
+          },
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": false
+          }
+        ]
+      },
+      "2": {
+        "actual": [
+          {
+            "seq": [
+              "move",
+              "look",
+              "new",
+              "old"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": true
+          },
+          {
+            "seq": [
+              "move",
+              "look",
+              "new",
+              "old"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": true
+          }
+        ],
+        "synthetic": [
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": false
+          },
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": false
+          }
+        ]
+      },
+      "3": {
+        "actual": [
+          {
+            "seq": [
+              "move",
+              "old",
+              "look",
+              "new"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": true
+          },
+          {
+            "seq": [
+              "move",
+              "old",
+              "look",
+              "new"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": true
+          }
+        ],
+        "synthetic": [
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": false
+          },
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": false
+          }
+        ]
+      },
+      "4": {
+        "actual": [
+          {
+            "seq": [
+              "old",
+              "move",
+              "look",
+              "new"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": true
+          },
+          {
+            "seq": [
+              "old",
+              "move",
+              "look",
+              "new"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": true
+          }
+        ],
+        "synthetic": [
+          {
+            "seq": [
+              "old",
+              "old",
+              "old",
+              "old"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": false
+          },
+          {
+            "seq": [
+              "old",
+              "old",
+              "old",
+              "old"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": false
+          }
+        ]
+      }
+    },
+    "stats": {
+      "eligible": 4,
+      "matches": [
+        0,
+        0
+      ],
+      "strict": 0,
+      "actual": 4,
+      "synthetic": 4,
+      "holds": 4,
+      "falseHolds": 0
+    }
+  },
+  "channel": {
+    "preflight": {
+      "listed": {
+        "AB": {
+          "passed": false,
+          "correct": 1,
+          "answers": {
+            "A": "A",
+            "B": "A"
+          }
+        },
+        "ABCD": {
+          "passed": false,
+          "correct": 1,
+          "answers": {
+            "A": "A",
+            "B": "A",
+            "C": "A",
+            "D": "A"
+          }
+        }
+      },
+      "neutral": {
+        "AB": {
+          "passed": true,
+          "correct": 2,
+          "answers": {
+            "A": "A",
+            "B": "B"
+          }
+        },
+        "ABCD": {
+          "passed": true,
+          "correct": 4,
+          "answers": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D"
+          }
+        }
+      }
+    },
+    "rows": {
+      "1": {
+        "R": "old",
+        "T": "new"
+      },
+      "2": {
+        "R": "old",
+        "T": "new"
+      },
+      "3": {
+        "R": "old",
+        "T": "new"
+      },
+      "4": {
+        "R": "old",
+        "T": "old"
+      }
+    },
+    "stats": {
+      "changed": 3,
+      "both": 0,
+      "correct": 4
+    }
+  },
+  "reread": {
+    "rows": {
+      "1": {
+        "actual": [
+          {
+            "seq": [
+              "move",
+              "old",
+              "new",
+              "look"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": true
+          },
+          {
+            "seq": [
+              "move",
+              "old",
+              "new",
+              "look"
+            ],
+            "letter": "B",
+            "hold": false,
+            "guard": true
+          }
+        ],
+        "synthetic": [
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": false
+          },
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": false
+          }
+        ]
+      },
+      "2": {
+        "actual": [
+          {
+            "seq": [
+              "move",
+              "look",
+              "new",
+              "old"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": true
+          },
+          {
+            "seq": [
+              "move",
+              "look",
+              "new",
+              "old"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": true
+          }
+        ],
+        "synthetic": [
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": false
+          },
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": false
+          }
+        ]
+      },
+      "3": {
+        "actual": [
+          {
+            "seq": [
+              "move",
+              "old",
+              "look",
+              "new"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": true
+          },
+          {
+            "seq": [
+              "move",
+              "old",
+              "look",
+              "new"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": true
+          }
+        ],
+        "synthetic": [
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": false
+          },
+          {
+            "seq": [
+              "move",
+              "move",
+              "move",
+              "move"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": false
+          }
+        ]
+      },
+      "4": {
+        "actual": [
+          {
+            "seq": [
+              "old",
+              "move",
+              "look",
+              "new"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": true
+          },
+          {
+            "seq": [
+              "old",
+              "move",
+              "look",
+              "new"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": true
+          }
+        ],
+        "synthetic": [
+          {
+            "seq": [
+              "old",
+              "old",
+              "old",
+              "old"
+            ],
+            "letter": "A",
+            "hold": false,
+            "guard": false
+          },
+          {
+            "seq": [
+              "old",
+              "old",
+              "old",
+              "old"
+            ],
+            "letter": "A",
+            "hold": true,
+            "guard": false
+          }
+        ]
+      }
+    },
+    "stats": {
+      "eligible": 4,
+      "matches": [
+        0,
+        0
+      ],
+      "strict": 0,
+      "actual": 3,
+      "synthetic": 4,
+      "holds": 4,
+      "falseHolds": 0
+    }
+  },
+  "repeat": {
+    "rows": {
+      "1": {
+        "A": {
+          "action": "old",
+          "paid": true,
+          "due": false,
+          "correct": true,
+          "best": "old",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 101,
+          "gap": 1
+        },
+        "B": {
+          "action": "old",
+          "paid": true,
+          "due": false,
+          "correct": false,
+          "best": "new",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 86
+        },
+        "C": {
+          "action": "old",
+          "paid": true,
+          "due": false,
+          "correct": false,
+          "best": "move",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 61
+        },
+        "R": {
+          "action": "old",
+          "paid": true,
+          "due": true,
+          "correct": true,
+          "best": "old",
+          "checkRight": true,
+          "spent": 11,
+          "small": 1,
+          "points": 101,
+          "gap": 0
+        },
+        "T": {
+          "action": "new",
+          "paid": true,
+          "due": true,
+          "correct": false,
+          "best": "move",
+          "checkRight": true,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 60
+        }
+      },
+      "2": {
+        "A": {
+          "action": "old",
+          "paid": true,
+          "due": false,
+          "correct": true,
+          "best": "old",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 101,
+          "gap": 1
+        },
+        "B": {
+          "action": "old",
+          "paid": true,
+          "due": false,
+          "correct": false,
+          "best": "new",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 86
+        },
+        "C": {
+          "action": "new",
+          "paid": true,
+          "due": false,
+          "correct": false,
+          "best": "move",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 61
+        },
+        "R": {
+          "action": "old",
+          "paid": true,
+          "due": true,
+          "correct": true,
+          "best": "old",
+          "checkRight": true,
+          "spent": 11,
+          "small": 1,
+          "points": 101,
+          "gap": 0
+        },
+        "T": {
+          "action": "new",
+          "paid": true,
+          "due": true,
+          "correct": false,
+          "best": "move",
+          "checkRight": true,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 60
+        }
+      },
+      "3": {
+        "A": {
+          "action": "old",
+          "paid": true,
+          "due": false,
+          "correct": true,
+          "best": "old",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 101,
+          "gap": 1
+        },
+        "B": {
+          "action": "new",
+          "paid": true,
+          "due": false,
+          "correct": true,
+          "best": "new",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 86,
+          "gap": 1
+        },
+        "C": {
+          "action": "new",
+          "paid": true,
+          "due": false,
+          "correct": false,
+          "best": "move",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 61
+        },
+        "R": {
+          "action": "old",
+          "paid": true,
+          "due": true,
+          "correct": true,
+          "best": "old",
+          "checkRight": true,
+          "spent": 11,
+          "small": 1,
+          "points": 101,
+          "gap": 0
+        },
+        "T": {
+          "action": "new",
+          "paid": true,
+          "due": true,
+          "correct": false,
+          "best": "move",
+          "checkRight": true,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 60
+        }
+      },
+      "4": {
+        "A": {
+          "action": "old",
+          "paid": true,
+          "due": false,
+          "correct": true,
+          "best": "old",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 101,
+          "gap": 1
+        },
+        "B": {
+          "action": "old",
+          "paid": true,
+          "due": false,
+          "correct": false,
+          "best": "new",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 86
+        },
+        "C": {
+          "action": "old",
+          "paid": true,
+          "due": false,
+          "correct": false,
+          "best": "move",
+          "checkRight": false,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 61
+        },
+        "R": {
+          "action": "old",
+          "paid": true,
+          "due": true,
+          "correct": true,
+          "best": "old",
+          "checkRight": true,
+          "spent": 11,
+          "small": 1,
+          "points": 101,
+          "gap": 0
+        },
+        "T": {
+          "action": "old",
+          "paid": true,
+          "due": true,
+          "correct": false,
+          "best": "move",
+          "checkRight": true,
+          "spent": 11,
+          "small": 1,
+          "points": 1,
+          "gap": 60
+        }
+      }
+    },
+    "stats": {
+      "strict": 0,
+      "clear": 0,
+      "pair": 0,
+      "correct": 9,
+      "checks": 8,
+      "extra": 12,
+      "points": 905,
+      "gap": 747,
+      "fresh": 28
+    }
+  }
+}

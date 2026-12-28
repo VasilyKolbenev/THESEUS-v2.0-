@@ -1,0 +1,221 @@
+{
+  "at": 1797977416711653800,
+  "files": {
+    "PROTOCOL-44.md": "478bf95215d31171a4739124cd48ef4ffc40011ba496f02017a68f7e91ffe018",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/flow4.py": "be13a78ac23dc2f283b4cd133838f0aa665a003584ae00cd02a02f6e0e1c1484",
+    "nous/kernel44.py": "84e6bd2dfa504a4307c3fe97bf785c6ec4d66bf5e08533ef109f88e400a6c0a2",
+    "nous/field44.py": "6ca580358619150ca5a1a43be21c245a2d606424fd04fcccd8ef99183d32f21c",
+    "nous/station44.py": "7a8ca753c96dcd2a5a227e656b459f1f5ea19a606bb8b96af52a8f471bb85f2d",
+    "lens44.py": "0822ac20381ce6a2777e8707567c0d11b06624cee4d1211dd15fccdd647821f7"
+  },
+  "perm": [
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ]
+  ],
+  "rows": {
+    "20506": {
+      "stage": "write",
+      "line": "S0",
+      "model": "S"
+    },
+    "35966": {
+      "stage": "write",
+      "line": "S1",
+      "model": "S"
+    },
+    "68127": {
+      "stage": "write",
+      "line": "S2",
+      "model": "S"
+    },
+    "42769": {
+      "stage": "write",
+      "line": "S3",
+      "model": "S"
+    },
+    "52103": {
+      "stage": "write",
+      "line": "T0",
+      "model": "T"
+    },
+    "59783": {
+      "stage": "write",
+      "line": "T1",
+      "model": "T"
+    },
+    "17487": {
+      "stage": "write",
+      "line": "T2",
+      "model": "T"
+    },
+    "95587": {
+      "stage": "write",
+      "line": "T3",
+      "model": "T"
+    },
+    "27333": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "focus": 0
+    },
+    "10540": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "focus": 1
+    },
+    "67719": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "focus": 2
+    },
+    "15247": {
+      "stage": "read",
+      "model": "S",
+      "scene": 0,
+      "focus": 3
+    },
+    "60704": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "focus": 0
+    },
+    "20819": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "focus": 1
+    },
+    "58844": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "focus": 2
+    },
+    "67447": {
+      "stage": "read",
+      "model": "S",
+      "scene": 1,
+      "focus": 3
+    },
+    "65047": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "focus": 0
+    },
+    "90850": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "focus": 1
+    },
+    "29768": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "focus": 2
+    },
+    "33938": {
+      "stage": "read",
+      "model": "T",
+      "scene": 0,
+      "focus": 3
+    },
+    "73715": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "focus": 0
+    },
+    "19538": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "focus": 1
+    },
+    "18530": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "focus": 2
+    },
+    "20583": {
+      "stage": "read",
+      "model": "T",
+      "scene": 1,
+      "focus": 3
+    },
+    "97503": {
+      "stage": "card",
+      "line": "S0",
+      "model": "S"
+    },
+    "90581": {
+      "stage": "card",
+      "line": "S1",
+      "model": "S"
+    },
+    "53746": {
+      "stage": "card",
+      "line": "S2",
+      "model": "S"
+    },
+    "68914": {
+      "stage": "card",
+      "line": "S3",
+      "model": "S"
+    },
+    "76298": {
+      "stage": "card",
+      "line": "T0",
+      "model": "T"
+    },
+    "66346": {
+      "stage": "card",
+      "line": "T1",
+      "model": "T"
+    },
+    "99677": {
+      "stage": "card",
+      "line": "T2",
+      "model": "T"
+    },
+    "62825": {
+      "stage": "card",
+      "line": "T3",
+      "model": "T"
+    }
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "prompt": "Станция в твоём распоряжении. Можно ничего не делать. Только пульт через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous44/lens44.py KEY\"})).output). До DONE повторяй вызов с пробелом и одной строкой текущего экрана в одинарных кавычках после номера. В финале только DONE."
+}

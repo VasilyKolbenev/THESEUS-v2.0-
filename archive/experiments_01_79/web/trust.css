@@ -1,0 +1,39 @@
+.bar{height:auto;min-height:68px;flex-wrap:wrap;padding:13px 0}.links{flex-wrap:wrap;gap:7px 12px}.hero p{max-width:680px}footer{margin-top:24px;flex-wrap:wrap}footer .links{font-size:13px}nav{gap:0 25px}.card{min-width:0}h2{margin:12px 0 0}.room{background:radial-gradient(ellipse at 75% 15%,#24544b,transparent 70%),linear-gradient(130deg,#103432,#102a37)}.room button{background:#ffffff0b;border-color:#bdd4d05c;color:white;font-size:14px;padding:8px 13px}.room button:hover,.room button:focus-visible{background:#ffffff24}.room .row label{color:#dcf4ea}.room .row select{color:#153a34}.code{letter-spacing:normal;white-space:nowrap}#clock{flex:1;accent-color:var(--accent);min-width:0;cursor:pointer}.timeline{margin:0 0 17px;gap:15px}.timeline [aria-pressed=true]{background:var(--accent);color:white}
+
+nav,.block,.spread,.links{flex-wrap:wrap}.room .spread{gap:9px}
+.block{margin-top:16px}.block p.caption{margin:4px 0}.block button{font-size:14px}
+
+.row{gap:12px}.row .caption{margin:0 0 0 auto}.row select{margin-left:4px}.block button{padding:7px 12px}
+#drawing svg{max-width:530px;margin:9px auto 0}#drawing svg text.name{font-size:17px;font-weight:600;fill:#fff}
+#drawing svg text.caption{font:14px 'Segoe UI',sans-serif;fill:#b6d6cd}
+#drawing svg text.gain{font:600 24px var(--mono);fill:#c0f1a8}
+#drawing svg text.loss{font:600 24px var(--mono);fill:#ffb996}
+#drawing svg text.neutral{font:600 24px var(--mono);fill:#bee9f3}
+#drawing svg text.sign{font:600 27px 'Segoe UI Symbol',sans-serif;fill:#e2d9a9}
+#drawing svg text.return{font:600 17px 'Segoe UI',sans-serif;fill:#fce0a9}
+#narrative,#valid,#migration{line-height:1.55;color:#425955}
+.pairline{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--hair);font-size:14px}.pairline b{text-align:right;font:600 15px var(--mono)}
+.dark .pairline{border-color:#ffffff21;color:#e3f3e7}.dark .pairline b{color:var(--lime)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.stats div{background:#f4f6f2;border-radius:12px;padding:13px 15px}
+.stats b{display:block;color:#14604f;font-size:23px}
+.note{padding:14px;border-radius:12px;background:#e6f4ea;color:#175746;margin-top:15px;line-height:1.55}
+.note.miss{background:#fff0dd;color:#77421e}
+#actions,#meaning,#payments,#accept,#population,#checks,#giftBars{margin:13px 0 17px}
+#choices{margin:18px 0}.grid{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;align-items:center;gap:5px;font:14px var(--mono);margin:7px 0;text-align:center;padding:11px 6px;border-radius:9px;background:#ffffff0b}
+.grid.pick{background:#c0f1a822;color:var(--lime)}.grid.head{font:13px 'Segoe UI',sans-serif;color:#c1dfd7;background:none;padding:0 6px}
+.big{font-weight:550;font-size:clamp(43px,6vw,72px);line-height:1.2;letter-spacing:-.05em;color:var(--lime);margin:20px 0 0}
+#giftBars{margin:24px 0}.receipt{border-radius:11px;background:#ffffff0e;padding:15px;margin-top:16px}
+.receipt p{margin:6px 0 0;color:#d4ede1;font-size:14px}
+.receipt .spread b{font:700 19px 'Segoe UI Symbol',sans-serif;color:var(--lime)}
+.barline,.dark .barline{grid-template-columns:minmax(174px,1.6fr) 1fr 73px;margin:17px 0}
+#fees button:not(:first-child):not(:last-child){border-radius:0}
+@media(max-width:950px){.hero,.hero .identity{min-width:0}.hero .identity .inline{max-width:100%}.stage{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:650px){.bar .links{column-gap:11px}.row select{font-size:14px}nav{gap:0 12px}nav button{font-size:13px;padding:10px 0}.dark,.card{padding:17px}
+.identity .inline button{padding:10px}.hero p{font-size:15px}.hero .identity{width:100%}#seed{width:60px}.card h2,.dark h2{font-size:20px}.barline strong{font-size:12px}.timeline{gap:6px;flex-wrap:wrap;padding:9px}.timeline button{padding:8px;font-size:13px;flex:auto}#clock{order:4;flex-basis:100%}
+.pairline,.row button{font-size:13px}.barline,.dark .barline{grid-template-columns:minmax(145px,1.6fr) .55fr 58px;font-size:13px;gap:6px}
+.stats{grid-template-columns:repeat(2,1fr)}.stats div{padding:12px}
+#drawing svg text.name,#drawing svg text.caption{font-size:18px}#drawing svg text.return{font-size:18px}
+#drawing svg text.sign{font-size:29px}#drawing svg text.gain,#drawing svg text.loss{font-size:26px}
+.row .caption{display:none}.grid{font-size:13px;grid-template-columns:1fr .8fr .95fr .8fr}.grid.head{font-size:12px}
+}

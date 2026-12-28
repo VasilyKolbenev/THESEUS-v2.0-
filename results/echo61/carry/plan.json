@@ -1,0 +1,17 @@
+{
+  "at": 1798042574389903700,
+  "keys": {
+    "11": "681012448",
+    "31": "148888009"
+  },
+  "parent": "3df44cae76e789eb643aa350c765ea9045869cb872a94d0a4a2987a2782c018c",
+  "files": {
+    "carry61.py": "37e1747c135f81bc27ba01dc775e46f014b1f6eb7d797f09d28a445043abe2d4",
+    "nous/carry61.py": "7e47a19886107b57522e3a1cdc4eeace68d603ccaca8cef8a8be38491ef85e58"
+  },
+  "ask": "Работай только с личной панелью через functions.exec: text((await tools.exec_command({cmd:\"python -B tmp/echo61/carry61.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и строку ответа в одинарных кавычках. Делай ходы до DONE. В финале только DONE.",
+  "links": {
+    "11": "4b76c5d4b62dd2f5305843fd0bf84255ae8f9a919e579e96e67b75c0e9b1c616",
+    "31": "b2fd9e1b1c8726fbb31f301d30b148e473236e18628be0e51f21fecf1fb1b79d"
+  }
+}

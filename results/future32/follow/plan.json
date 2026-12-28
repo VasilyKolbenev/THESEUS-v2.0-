@@ -1,0 +1,19 @@
+{
+  "files": {
+    "PROTOCOL-32C.md": "bb1a90c4ab7d28044f52bf95981257c8c51c3f8c725ed49206d6152601970aa5",
+    "next32.py": "2e022add81f415fae9377daddef17087b85e59bffaaa8375a0b93a5f28fe7573",
+    "town32.py": "e219db11de1d588be9cb7ad98ab5e7857478bbad8a2cb42ef03d51b80213cabc",
+    "scores.json": "aeb12e632612323fa65e08e24f1063b4fbfda97171a34bcfe423e552cce37772",
+    "blind.json": "dcbfc898325d90610e81c80ff5680e7c30a60311f5e9f965326c9dcb8af46cfe"
+  },
+  "at": 1797930457932588100,
+  "library": "50563",
+  "probes": {
+    "57280": "G",
+    "97237": "X",
+    "46344": "X",
+    "87318": "G",
+    "74249": "X",
+    "25852": "G"
+  }
+}

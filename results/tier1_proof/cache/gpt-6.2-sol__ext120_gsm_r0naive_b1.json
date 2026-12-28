@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_GSM_16\": {\n    \"reasoning\": \"The supplies total ¥220. A membership costs ¥20 plus 80% of ¥220, for a total of ¥196. The 5% discount gives a total of ¥209.\",\n    \"answer\": 196\n  },\n  \"EXT_GSM_17\": {\n    \"reasoning\": \"After his friends cover food, three days of hotel and transportation cost $840. The school pays $210, and Thiago has $35, leaving $595.\",\n    \"answer\": 595\n  },\n  \"EXT_GSM_18\": {\n    \"reasoning\": \"The first 10 minutes cost $7, the next 20 cost $10, and the final 60 cost $3. Applying the 15% discount to $20 gives $17.\",\n    \"answer\": 17\n  },\n  \"EXT_GSM_19\": {\n    \"reasoning\": \"Washing takes 57 minutes, peeling takes 15, and sautéing six batches takes 54. Adding the 11-minute break gives 137 minutes.\",\n    \"answer\": 137\n  },\n  \"EXT_GSM_20\": {\n    \"reasoning\": \"There are 340 occupied rooms and 340 out of service initially. After 280 admissions in 14 days, 1700 − 340 − 340 − 280 = 740 usable rooms are unoccupied.\",\n    \"answer\": 740\n  },\n  \"EXT_GSM_21\": {\n    \"reasoning\": \"There are 23 soccer players present, 27 robotics club members and dancers combined, and 9 cheerleaders across the three groups. That gives 59 students.\",\n    \"answer\": 59\n  },\n  \"EXT_GSM_22\": {\n    \"reasoning\": \"The first four hobbies account for 72 students, and hiking accounts for 2 × 39 − 5 = 73. The remaining 145 students are 50% of 290.\",\n    \"answer\": 50\n  },\n  \"EXT_GSM_23\": {\n    \"reasoning\": \"Of the 48 golf balls, 24 are purple and 4 are marked. Of the 432 tennis balls, 48 are indigo and 32 are marked. The total is 36.\",\n    \"answer\": 36\n  },\n  \"EXT_GSM_24\": {\n    \"reasoning\": \"Sakura starts with 60 × 7 = 420 plants, adds 49 and 100, and gives away 60 × 3 = 180. She has 389 left.\",\n    \"answer\": 389\n  },\n  \"EXT_GSM_25\": {\n    \"reasoning\": \"The bed fits 126 ÷ 14 = 9 plants. Kimia needs to buy 3 more, so she spends ₣12 minus the ₣5 discount, or ₣7.\",\n    \"answer\": 7\n  },\n  \"EXT_GSM_26\": {\n    \"reasoning\": \"Aisha earns 40 chemistry points, 5 geography points, 2 history points, and 2 algebra points, for a total of 49.\",\n    \"answer\": 49\n  },\n  \"EXT_GSM_27\": {\n    \"reasoning\": \"Monday and Tuesday sales total 70 cupcake boxes and 35 plum pie boxes, earning $1,575. Wednesday matches that total, so the daily average is $3,150 ÷ 3 = $1,050.\",\n    \"answer\": 1050\n  },\n  \"EXT_GSM_28\": {\n    \"reasoning\": \"Carlos needs 2,250 more calories and Zahra needs 1,125. The difference is 1,125 calories, or five 225-calorie servings. At 60 ounces per serving, that is 300 ounces.\",\n    \"answer\": 300\n  },\n  \"EXT_GSM_29\": {\n    \"reasoning\": \"The purchases weigh 2,100 pounds in total. The three trucks carry 420 pounds per trip together, so they need 2,100 ÷ 420 = 5 trips.\",\n    \"answer\": 5\n  },\n  \"EXT_GSM_30\": {\n    \"reasoning\": \"Emma's current beach speed is 14 ÷ 56 = 0.25 km per minute. Her sidewalk speed is three times that, so 18 km takes 24 minutes. The whole walk takes 80 minutes.\",\n    \"answer\": 80\n  }\n}",
+  "latency_ms": 54468,
+  "usage": {
+    "input_tokens": 6728,
+    "input_tokens_details": {
+      "cached_tokens": 4033,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1227,
+    "output_tokens_details": {
+      "reasoning_tokens": 271
+    },
+    "total_tokens": 7955,
+    "attribution": {
+      "items": {
+        "msg_0a7ae100d95e9681016b30d818718487d1a2dd82da22e16ac1": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a7ae100d95e9681016b30d818718487d1abd020cb4371ef0e": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a7ae100d95e9681016b30d818718487d1bb84fa5e92160879": {
+          "input_tokens": 1658,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1658,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a7ae100d95e9681016b30d81cbb2487d1a0a36a6b4c478d74": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 956,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 956
+            }
+          ]
+        },
+        "rs_0a7ae100d95e9681016b30d818efe087d18c57ce0221d3d898": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 271
+        }
+      }
+    }
+  }
+}

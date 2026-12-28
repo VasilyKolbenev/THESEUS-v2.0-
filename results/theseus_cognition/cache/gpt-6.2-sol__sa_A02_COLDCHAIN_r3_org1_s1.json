@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A02_COLDCHAIN_r3_org1_s1",
+  "prompt_sha256": "d8af54ba5e9e7fd964f335df99f74027b3f29b8a1a02e76815cb2a8706428f8b",
+  "latency_ms": 5173,
+  "usage": {
+    "input_tokens": 5825,
+    "input_tokens_details": {
+      "cached_tokens": 3464,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 234,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6059,
+    "attribution": {
+      "items": {
+        "msg_05c2b72c2319907e016b324a2faac087d09ff6873f4ebe5ba5": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05c2b72c2319907e016b324a2faac087d0ade7c98f744d58de": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05c2b72c2319907e016b324a2faac087d0b86c78fcd8502d73": {
+          "input_tokens": 755,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 755,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05c2b72c2319907e016b324a30426087d0bd0a8d22a7f935fb": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 234,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 234
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"R2\", \"D1\", \"D2\", \"D3\"],\n  \"minimal_root_nogoods\": [[\"R2\"]],\n  \"confirmed_roots\": [\"R1\"],\n  \"inferred_root_updates\": {\n    \"R2\": \"The active dry-ice cryo module add-on fee is 35 EUR per pallet.\"\n  },\n  \"reasoning\": \"OBS_1 independently verifies the base tariff at 500 / 10 = 50 EUR per pallet. OBS_2 establishes a combined tariff of 850 / 10 = 85 EUR per pallet, so the add-on is 85 - 50 = 35 EUR. Jointly, the settlements make R2 alone a minimal nogood. At the stated shipment scope, the total is 20 × 50 + 10 × 85 = 1850 EUR, contradicting the 1700 EUR cost carried by D1–D3. OBS_3 and OBS_4 do not establish pallet counts, insurance coverage, or SLA status.\"\n}"
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Четыре города · NOUS</title><link rel="stylesheet" href="/atlas.css">
+<link rel="stylesheet" href="/economy.css"><script src="/atlas-map.js" defer></script><script src="/economy.js" defer></script></head>
+<body><header>
+<a href="/" class="brand" title="Все опыты Nous"><svg width="37" height="40" viewBox="0 0 42 46" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 2 39 12.5V33.5L21 44 3 33.5V12.5Z"/><path d="m21 9 10 24-10-6-10 6z"/><path d="m21 9 0 18-10 6z" fill="currentColor"/><circle cx="21" cy="36" r="1"/></svg><span>NOUS<small>ОПЫТ 17</small></span></a>
+<div class="divider"></div><div class="world"><span><b id="model">Sol</b></span><button id="world" title="Настройки и выбор городов">Сменить режим</button></div>
+<div class="overview" id="overview"></div>
+<div class="tools"><a style="color:#ffdc91;text-decoration:none" href="/life18">Опыт 18</a><button id="study" title="Проверка и источники"><i data-icon="lab"></i><span>Исследование</span></button><button id="save" aria-label="Скачать JSON повтора" title="Скачать полный журнал и настройки"><i data-icon="down"></i></button><button id="config" aria-label="Настроить мир" title="Настроить мир"><i data-icon="tune"></i></button></div>
+</header>
+<main><section class="viewport" aria-label="Карта России">
+<canvas id="scene" tabindex="0" aria-label="Карта баз. Перемещайте указателем, масштабируйте колёсиком. Клавиши 1–4 выбирают Nous."></canvas>
+<div class="maptools">
+<div class="search"><i data-icon="search"></i><input id="find" autocomplete="off" placeholder="Найти город" aria-label="Поиск по 1 100 городам"><div id="matches" hidden></div></div>
+<div id="layers" class="float"><button data-view="terrain" title="Рельеф"><i data-icon="hill"></i><span>Рельеф</span></button><button data-view="population" title="Население"><i data-icon="people"></i><span>Население</span></button><button data-view="routes" title="Расстояния между базами"><i data-icon="route"></i><span>Пути</span></button></div>
+</div>
+<div id="mapKey" class="float" hidden></div>
+<div id="zoomers" class="float"><button id="plus" aria-label="Увеличить">+</button><button id="minus" aria-label="Уменьшить">−</button></div>
+<div id="views" class="float"><button id="country"><i data-icon="globe"></i>Вся Россия</button><button id="bases"><i data-icon="focus"></i>К базам</button></div>
+<div id="feed" hidden></div><div id="busy" role="status">Загружаю рельеф и четыре биографии…</div>
+</section>
+<aside>
+<div id="agents"></div>
+<nav><button data-page="agent">Решение</button><button data-page="log">Журнал</button><button data-page="fork">Память</button></nav>
+<div id="panel" tabindex="0"></div>
+</aside>
+</main>
+<footer><div class="playtools">
+<button id="first" title="В начало" aria-label="В начало"><i data-icon="first"></i></button>
+<button id="prev" title="На день назад" aria-label="На день назад"><i data-icon="prev"></i></button>
+<button id="play" aria-label="Пуск или пауза"><i data-icon="play"></i></button>
+<button id="next" title="На день вперёд" aria-label="На день вперёд"><i data-icon="next"></i></button>
+<button id="speed" title="Скорость">1×</button></div>
+<div id="track"><div><strong id="date">День 3</strong><span id="branch"></span><span id="finish">18 дней</span></div>
+<div id="scrub"><input id="day" type="range" min="1" max="120" value="3" aria-label="День симуляции"><b id="mark" hidden></b></div></div>
+<button id="branchBtn"><i data-icon="branch"></i><span>Сравнить ветки</span></button>
+</footer>
+<dialog id="dialog"><div class="dialogHead"><h2 id="modalTitle"></h2><button id="close" aria-label="Закрыть">×</button></div><div id="modal"></div></dialog>
+</body></html>

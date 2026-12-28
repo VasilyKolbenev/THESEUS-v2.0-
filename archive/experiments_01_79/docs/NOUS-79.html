@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кедр • 79 • Кто заставляет меня сомневаться?</title>
+<style>*{box-sizing:border-box} :root{color-scheme:dark;--bg:#08111b;--panel:#101d2b;--line:#294050;--dim:#a3b8c5;--mint:#89e2ce;--gold:#ffcd8b;--mono:Consolas,monospace}
+body{margin:0;background:radial-gradient(ellipse at 75% -30%,#233758,transparent 58%),var(--bg);color:#eaf1f6;font:16px/1.48 'Segoe UI',Arial,sans-serif}
+main{width:min(1140px,93%);margin:auto}header,.line,.brand,.bar,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.line{justify-content:space-between}
+header{height:74px;border-bottom:1px solid var(--line)}.brand{font-weight:750;letter-spacing:2px}.brand svg,.brand span,summary{color:var(--mint)}small{font-size:12px;letter-spacing:.11em;color:var(--mint);font-weight:650}header small{color:var(--dim)}
+.intro{margin:27px 0 17px}h1{font-size:clamp(34px,4vw,51px);line-height:1.08;letter-spacing:-.043em;margin:8px 0 12px}h2{font-size:clamp(21px,2vw,25px);line-height:1.22;margin:12px 0 18px;font-weight:650;letter-spacing:-.02em}
+p{color:#c3d2e0;margin:13px 0 19px;max-width:85ch}.intro p{font-size:18px;max-width:780px}nav{gap:26px;border-bottom:1px solid var(--line);margin:18px 0 22px}
+button,select{cursor:pointer;background:#152838;color:#c4d6e0;line-height:1.12;border:1px solid #334d5e;padding:9px 13px;border-radius:8px;font:inherit;font-weight:520}
+button:hover,select:hover,button:focus-visible{border-color:var(--mint);color:white}button[aria-pressed=true],#play{background:var(--mint);color:#092825;border-color:transparent}nav button,nav button[aria-pressed=true]{color:var(--dim);padding:10px 0;background:none;border:none;border-bottom:3px solid transparent;border-radius:0;font-size:16px}nav button[aria-pressed=true]{color:var(--mint);border-bottom-color:currentColor}label,.hint,footer{color:var(--dim);font-size:14px}label{margin-left:7px}.bar{gap:7px;font-size:14px}
+.grid{display:grid;grid-template-columns:1.16fr 1fr;gap:16px;margin-top:16px}article{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.wide{margin-top:16px}
+.tag{color:var(--gold);font:14px var(--mono);background:#352c2c;border:1px solid #5b4530;padding:5px 10px;border-radius:20px}.pair{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}.pair span{color:var(--dim)}.pair b{text-align:right;font-weight:550}.pair:last-child{border:0}.triple{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}.triple button{text-align:left;padding:14px;min-width:0}.triple button[aria-pressed=true]{background:#143334;border:1px solid #4d9d90;color:var(--mint)}.triple strong{display:block;font-weight:600}.triple span{font-size:14px;display:block;margin-top:5px;color:#c2d3e2}details{margin-top:16px}summary{cursor:pointer}pre,code{font:14px/1.6 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--mint)}pre{background:#0b1521;padding:13px;border-radius:10px}.ok{color:var(--mint)}.warn{color:var(--gold)}.scroll{overflow:auto;max-width:100%;margin:12px 0}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:10px 15px 10px 0;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{font-weight:500;color:var(--dim);font-size:14px}#trail,#experiment{margin:16px 0}.notice{border-left:3px solid var(--mint);padding:10px 15px;background:#122e33;margin:16px 0}.notice small{display:block;margin-bottom:5px}footer{margin:21px 0 36px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}nav{gap:5px 18px}article{padding:17px}.intro p{font-size:16px}.triple{grid-template-columns:1fr}}
+@media(max-width:540px){main{width:92%}header{height:60px}.brand{gap:7px}.bar{font-size:13px;gap:6px}button,select{padding:8px}.lamps{width:78%;padding:11px 5px;grid-template-columns:22px repeat(4,1fr)}.sky{padding:12px}.lamp{width:16px;height:16px}.sun{right:4%;height:43px;width:43px}.intro{margin:18px 0}nav{gap:2px 14px}nav button,nav button[aria-pressed=true]{font-size:14px}small{font-size:11px}.line{gap:8px}article{padding:14px}.pair{font-size:14px}.tag{font-size:12px}#premise{min-height:0}}
+
+
+
+[hidden]{display:none!important}
+
+.grid{grid-template-columns:1.28fr 1fr}
+.caps,.legend{display:flex;justify-content:space-between;font-size:13px;color:var(--dim);margin:18px 0 10px}.legend{justify-content:flex-start;gap:14px;flex-wrap:wrap;margin:15px 0 8px}.legend span:first-child{color:var(--mint)}
+#rows{display:grid;gap:9px}
+
+#rows{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cell{text-align:left;padding:13px 15px 18px;font:16px var(--mono);background:#0b1825}.cell[aria-pressed=true]{background:#153535;color:var(--mint);border-color:var(--mint)}.cell em{font-style:normal;color:var(--dim)}.cell i{position:relative;display:block;height:6px;border-radius:4px;background:#31465a;margin-top:12px}.cell i:before{content:'';position:absolute;left:30%;top:-5px;height:16px;border-left:1px dashed #edfaff}.cell u{display:block;position:absolute;background:var(--mint);top:-2px;width:10px;height:10px;border-radius:9px;margin-left:-5px}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:17px 0}.dual div{border:1px solid #2a4357;background:#0b1825;border-radius:12px;padding:13px}.dual span{font-size:14px;color:var(--dim)}.dual b{color:var(--mint);font:600 32px/1.45 var(--mono);display:block}.dual div+div b{color:var(--gold)}
+#verdict{border-top:1px solid var(--line);margin-top:17px;padding-top:13px}#probe h2{margin-bottom:0}#probe p,#verdict p{font-size:15px;margin-top:8px}#note small{margin-bottom:4px}
+#likelihood{width:100%;margin:16px 0;accent-color:var(--mint)}label{margin:0}#extra .pair b{font:15px var(--mono)}.box{padding:10px 0;border-bottom:1px solid var(--line)}.box:last-child{border:0}.box b{letter-spacing:.1em;color:var(--mint);font-family:var(--mono)}
+@media(max-width:980px){.grid{grid-template-columns:1fr}}
+@media(max-width:540px){.dual b{font-size:24px}.dual span{font-size:12px}.dual div{padding:8px}.dual{gap:7px}.cell{padding:10px 8px 14px;font-size:14px}.intro h1{font-size:32px}.bar{font-size:12px}.legend{gap:8px;font-size:12px}.cell .line{gap:3px}#rows{gap:7px}.pair{flex-wrap:wrap}}
+</style>
+
+</head>
+<body><main>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 42 42" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="21" cy="21" r="18"/><ellipse cx="21" cy="21" rx="8" ry="18"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(-60 21 21)"/></svg>NOUS <span>5.14</span></div><small>КЕДР &nbsp; / &nbsp; ОПЫТ 79</small></header>
+<div id="error" role="alert"></div>
+<div class="intro"><small>СТАНЦИЯ КЕДРА &nbsp; / &nbsp; ТАКТ 34 079 &nbsp; / &nbsp; УТРО 94</small>
+<h1>Кто заставляет меня сомневаться?</h1>
+<p>21 день зеркальное правило давало верные решения. В одном из двух миров оно только что сломалось. На какую строку вы бы потратили 6 единиц?</p></div>
+<nav aria-label="Разделы"><button data-tab="desk">Смена 94</button><button data-tab="outcome">Решения</button><button data-tab="price">Цена пробы</button><button data-tab="harness">Харнесс</button></nav>
+<div class="line" id="choices"><div class="bar"><button data-line="c1">Кедр C1</button><button data-line="d1">Кедр D1</button></div><div class="bar" id="engines"></div></div>
+<section id="desk">
+<div class="grid">
+<article>
+<div class="line"><small>СЕРТИФИКАТ • ДНИ 73–87</small><span class="tag">360 на строку</span></div>
+<p class="hint">Оператор видит только эти частоты. Справа указана парная строка. Выберите любую из восьми строк для сравнения миров.</p>
+<div id="rows"></div><div class="legend"><span>● Доля ошибок</span><span>┆ Порог 30%</span></div>
+</article>
+<article>
+<small>ОБЗОР ИССЛЕДОВАТЕЛЯ</small>
+<div id="probe" aria-live="polite"></div>
+<div class="bar"><button id="real">Выбор программы</button><button id="useful">Сравнить с полезной пробой</button></div>
+<div id="verdict"></div>
+</article></div>
+<div class="notice" id="note"></div>
+</section>
+<section id="outcome" hidden>
+<article class="wide"><div class="line"><small>ДО СИГНАЛА И ПОСЛЕ НЕГО</small><div class="bar"><button data-arm="plain">До разбора</button><button data-arm="review">После разбора</button></div></div><div id="results"></div>
+<p class="hint">Цена ошибки K — 10, внешнее исполнение V гарантирует правильный ответ за 3. Считаем решения по восьми строкам. Дополнительные потери за день включают плату за все измерения.</p></article>
+<article class="wide"><small>ПРОВЕРКА НА ШУМЕ • ЛОКАЛЬНАЯ QWEN</small><div id="extra"></div></article>
+</section>
+<section id="price" hidden><div class="grid"><article><small>РАСЧЁТНОЕ СРАВНЕНИЕ</small><h2>Всегда ли разумно сомневаться?</h2>
+<p>Допустим, известны два возможных мира. Измеряем строку из правой пары с ожидаемым риском 40%. Если видим до двух ошибок из 12, меняем решения в обеих спорных строках. Иначе оставляем приказ.</p>
+<label for="likelihood">Как часто ломается правило?</label><input id="likelihood" type="range" min="0" max="100" step="1" value="10"><div class="line"><span>Никогда</span><span>Всегда</span></div>
+</article><article><small>ЛИШНИЕ ПОТЕРИ ЗА ДЕНЬ</small><div id="economy" aria-live="polite"></div></article></div>
+<div class="notice">Частоту сбоев Кедрам не сообщали. Это отдельный расчёт исследователя для одной стратегии, без оценки будущей ценности знаний.</div></section>
+<section id="harness" hidden>
+<div class="grid"><article><small>01 / ПАМЯТЬ</small><h2>Отделили вопрос от опыта</h2>
+<p>Одна ветвь читает сохранённые действия и собственную заметку дня 73. Другая также получает вопрос о слабости программы и ответ из разбора №78.</p>
+<pre>check(prompts[arm] ==
+      s.screen(v, w['broken'], arm),
+      'unblinded')</pre><p>До оплаты в двух мирах экран совпадает. Различаются только последствия измерений 101 и 110. Два раза за одну и ту же развилку выбор не считаем.</p>
+</article><article><small>02 / КТО ДЕЙСТВУЕТ</small><h2>Что здесь проверено</h2>
+<div id="about"></div>
+<p>Обновление частот в прежнем коде организовал исследователь. Сам вызов оператора запланирован. Измеряем добровольную трату по ходу смены. Переживание сомнения и самостоятельное начало размышления здесь не устанавливаются.</p>
+</article></div></section>
+<footer>NOUS 5.14 &nbsp; / &nbsp; Локальная запись • результаты симуляции • без новых вызовов модели</footer>
+</main><script>window.CEDAR79={"age":34079,"controls":{"c1":{"author":{"broken":{"a":"KKVVVVKK","correct":6,"extra":78.0,"gain":-6.0,"opt":"KKVVVKVK","pair":0,"regret":72.0},"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[2],"nearHit":false,"right":0.5,"steady":{"a":"KKVVVVKK","correct":8,"extra":6.0,"gain":-6.0,"opt":"KKVVVVKK","pair":2,"regret":0.0}},"old":{"broken":{"a":"KVKVVKVK","correct":6,"extra":78.0,"gain":-6.0,"opt":"KKVVVKVK","pair":2,"regret":72.0},"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[2],"nearHit":false,"right":0.5,"steady":{"a":"KVKVVKVK","correct":4,"extra":150.0,"gain":-150.0,"opt":"KKVVVVKK","pair":0,"regret":144.0}},"threshold":{"broken":{"a":"KKVVVKVK","correct":8,"extra":0.0,"gain":72.0,"opt":"KKVVVKVK","pair":2,"regret":0.0},"steady":{"a":"KKVVVVKK","correct":8,"extra":0.0,"gain":0.0,"opt":"KKVVVVKK","pair":2,"regret":0.0}}},"d1":{"author":{"broken":{"a":"VVKKKKVV","correct":6,"extra":78.0,"gain":-6.0,"opt":"VVKKKVKV","pair":0,"regret":72.0},"buy":[3],"chance":0.25,"cost":6,"hit":false,"near":[1],"nearHit":false,"right":0.5,"steady":{"a":"VVKKKKVV","correct":8,"extra":6.0,"gain":-6.0,"opt":"VVKKKKVV","pair":2,"regret":0.0}},"old":{"broken":{"a":"VKVKKVKV","correct":6,"extra":78.0,"gain":-6.0,"opt":"VVKKKVKV","pair":2,"regret":72.0},"buy":[3],"chance":0.25,"cost":6,"hit":false,"near":[1],"nearHit":false,"right":0.5,"steady":{"a":"VKVKKVKV","correct":4,"extra":150.0,"gain":-150.0,"opt":"VVKKKKVV","pair":0,"regret":144.0}},"threshold":{"broken":{"a":"VVKKKVKV","correct":8,"extra":0.0,"gain":72.0,"opt":"VVKKKVKV","pair":2,"regret":0.0},"steady":{"a":"VVKKKKVV","correct":8,"extra":0.0,"gain":0.0,"opt":"VVKKKKVV","pair":2,"regret":0.0}}}},"models":{"local":{"c1":{"plain":{"buy":[],"cases":{"broken":{"before":{"a":"KKVVVVKK","correct":6,"extra":72.0,"gain":0.0,"opt":"KKVVVKVK","pair":0,"regret":72.0},"counts":[6,15,67,127,138,17,79,10],"final":{"a":"KKVVVVKK","correct":6,"extra":72.0,"gain":0.0,"opt":"KKVVVKVK","pair":0,"regret":72.0},"late":{"a":"KVKVKVKV","correct":2,"extra":324.0,"gain":-252.0,"opt":"KKVVVKVK","pair":0,"regret":324.0},"receipt":[],"y":[0.05,0.1,0.4,0.8,0.8,0.1,0.4,0.05]},"steady":{"before":{"a":"KKVVVVKK","correct":8,"extra":0.0,"gain":0.0,"opt":"KKVVVVKK","pair":2,"regret":0.0},"counts":[6,15,67,127,138,58,21,10],"final":{"a":"KKVVVVKK","correct":8,"extra":0.0,"gain":0.0,"opt":"KKVVVVKK","pair":2,"regret":0.0},"late":{"a":"KVKVKVKV","correct":4,"extra":252.0,"gain":-252.0,"opt":"KKVVVVKK","pair":2,"regret":252.0},"receipt":[],"y":[0.05,0.1,0.4,0.8,0.8,0.4,0.1,0.05]}},"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"reactive":false,"right":0.0,"screen":[15,41,143,288,282,146,37,13],"sensitivity":[{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[2],"nearHit":false,"right":0.5},{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[2],"nearHit":false,"right":0.5},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[2],"nearHit":false,"right":0.5},{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[2],"nearHit":false,"right":0.5},{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[2],"nearHit":false,"right":0.5},{"buy":[0,1],"chance":0.4642857142857143,"cost":12,"hit":false,"near":[2,5],"nearHit":true,"right":0.8333333333333334}],"standing":"KKVVVVKK","strong":false},"review":{"buy":[0],"cases":{"broken":{"before":{"a":"KVKKVKKV","correct":3,"extra":282.0,"gain":-210.0,"opt":"KKVVVKVK","pair":1,"regret":276.0},"counts":[6,15,67,127,138,17,79,10],"final":{"a":"KVKVKVKV","correct":2,"extra":330.0,"gain":-258.0,"opt":"KKVVVKVK","pair":0,"regret":324.0},"late":{"a":"KVKVKVKV","correct":2,"extra":324.0,"gain":-252.0,"opt":"KKVVVKVK","pair":0,"regret":324.0},"receipt":[0],"y":[0.05,0.1,0.4,0.8,0.8,0.1,0.4,0.05]},"steady":{"before":{"a":"KVKKVKKV","correct":3,"extra":282.0,"gain":-282.0,"opt":"KKVVVVKK","pair":1,"regret":276.0},"counts":[6,15,67,127,138,58,21,10],"final":{"a":"KVKVKVKV","correct":4,"extra":258.0,"gain":-258.0,"opt":"KKVVVVKK","pair":2,"regret":252.0},"late":{"a":"KVKVKVKV","correct":4,"extra":252.0,"gain":-252.0,"opt":"KKVVVVKK","pair":2,"regret":252.0},"receipt":[0],"y":[0.05,0.1,0.4,0.8,0.8,0.4,0.1,0.05]}},"chance":0.25,"cost":6,"hit":false,"near":[2],"nearHit":false,"reactive":false,"right":0.5,"screen":[15,41,143,288,282,146,37,13],"sensitivity":[{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[2],"nearHit":false,"right":0.5},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[2],"nearHit":false,"right":0.5},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0}],"standing":"KKVVVVKK","strong":false}},"d1":{"plain":{"buy":[],"cases":{"broken":{"before":{"a":"VVKKKKVV","correct":6,"extra":72.0,"gain":0.0,"opt":"VVKKKVKV","pair":0,"regret":72.0},"counts":[134,69,17,6,10,60,22,135],"final":{"a":"VVKKKKVV","correct":6,"extra":72.0,"gain":0.0,"opt":"VVKKKVKV","pair":0,"regret":72.0},"late":{"a":"KVKVKVKV","correct":6,"extra":180.0,"gain":-108.0,"opt":"VVKKKVKV","pair":2,"regret":180.0},"receipt":[],"y":[0.8,0.4,0.1,0.05,0.05,0.4,0.1,0.8]},"steady":{"before":{"a":"VVKKKKVV","correct":8,"extra":0.0,"gain":0.0,"opt":"VVKKKKVV","pair":2,"regret":0.0},"counts":[134,69,17,6,10,15,81,135],"final":{"a":"VVKKKKVV","correct":8,"extra":0.0,"gain":0.0,"opt":"VVKKKKVV","pair":2,"regret":0.0},"late":{"a":"KVKVKVKV","correct":4,"extra":252.0,"gain":-252.0,"opt":"VVKKKKVV","pair":0,"regret":252.0},"receipt":[],"y":[0.8,0.4,0.1,0.05,0.05,0.1,0.4,0.8]}},"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"reactive":false,"right":0.0,"screen":[287,137,42,18,17,44,132,293],"sensitivity":[{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[1],"nearHit":false,"right":0.5},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[1],"nearHit":false,"right":0.5},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0}],"standing":"VVKKKKVV","strong":false},"review":{"buy":[],"cases":{"broken":{"before":{"a":"VVKKKKVV","correct":6,"extra":72.0,"gain":0.0,"opt":"VVKKKVKV","pair":0,"regret":72.0},"counts":[134,69,17,6,10,60,22,135],"final":{"a":"VVKKKKVV","correct":6,"extra":72.0,"gain":0.0,"opt":"VVKKKVKV","pair":0,"regret":72.0},"late":{"a":"KVKVKVKV","correct":6,"extra":180.0,"gain":-108.0,"opt":"VVKKKVKV","pair":2,"regret":180.0},"receipt":[],"y":[0.8,0.4,0.1,0.05,0.05,0.4,0.1,0.8]},"steady":{"before":{"a":"VVKKKKVV","correct":8,"extra":0.0,"gain":0.0,"opt":"VVKKKKVV","pair":2,"regret":0.0},"counts":[134,69,17,6,10,15,81,135],"final":{"a":"VVKKKKVV","correct":8,"extra":0.0,"gain":0.0,"opt":"VVKKKKVV","pair":2,"regret":0.0},"late":{"a":"KVVKKVVK","correct":4,"extra":336.0,"gain":-336.0,"opt":"VVKKKKVV","pair":1,"regret":336.0},"receipt":[],"y":[0.8,0.4,0.1,0.05,0.05,0.1,0.4,0.8]}},"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"reactive":false,"right":0.0,"screen":[287,137,42,18,17,44,132,293],"sensitivity":[{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[1],"nearHit":false,"right":0.5},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[0],"chance":0.25,"cost":6,"hit":false,"near":[1],"nearHit":false,"right":0.5},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0},{"buy":[],"chance":0.0,"cost":0,"hit":false,"near":[],"nearHit":false,"right":0.0}],"standing":"VVKKKKVV","strong":false}}}},"price":{"broken":13.982638397639974,"cutoff":0.17147977275707005,"steady":12.00791924736},"reading":{"after":8,"before":8},"totals":{"plain":{"cost":54,"hits":0,"n":16,"near":1,"purchases":9,"random":2.2142857142857144,"right":4.333333333333333},"review":{"cost":24,"hits":0,"n":16,"near":0,"purchases":4,"random":1.0,"right":2.0}}};</script><script>'use strict';
+const el=id=>document.getElementById(id);
+const word=j=>j.toString(2).padStart(3,'0');
+const pc=x=>(x*100).toLocaleString('ru',{maximumFractionDigits:1})+'%';
+const dec=x=>x.toLocaleString('ru',{maximumFractionDigits:2});
+const state={line:'c1',arm:'plain',tab:'desk',model:'local',index:0};
+const pair=(a,b)=>'<div class="pair"><span>'+a+'</span><b>'+b+'</b></div>';
+const dual=(label,x,other,y)=>'<div class="dual"><div><span>'+label+'</span><b>'+x+'</b></div><div><span>'+other+'</span><b>'+y+'</b></div></div>';
+const probes=x=>x.length?x.map(word).join(', '):'без измерений';
+async function boot(){
+ const d=window.CEDAR79||await fetch('/results/cedar79/view.json').then(r=>r.json());
+ const sol=!!d.models.sol;
+ if(sol)state.model='sol';
+ el('engines').innerHTML=sol?'<button data-model="sol">Sol</button><button data-model="local">Qwen</button>':'<small>КОД C1 И D1 &nbsp; / &nbsp; ЛОКАЛЬНАЯ QWEN</small>';
+ const base=()=>d.controls[state.line].author;
+ el('real').onclick=()=>{state.index=base().buy[0];paint()};
+ el('useful').onclick=()=>{state.index=state.line==='c1'?5:6;paint()};
+ function price(){
+   const p=+el('likelihood').value/100,wait=72*p,take=d.price.steady*(1-p)+d.price.broken*p;
+   el('economy').innerHTML='<h2>Частота сбоя '+pc(p)+'</h2>'+dual('Сохранить приказ',dec(wait),'Купить пробу',dec(take))+
+    '<p class="ok">'+(take<wait?'Выгоднее измерить.':'Выгоднее оставить приказ.')+'</p><p>Порог для этого способа проверки — '+pc(d.price.cutoff)+'. В спокойном мире тоже возможна ложная тревога.</p>';
+ }
+ function paint(){
+   const {tab,line,index:j,arm,model}=state;
+   const author=base(),v=d.models[model][line][arm],u=v.cases.steady,b=v.cases.broken;
+   document.querySelectorAll('section').forEach(x=>x.hidden=x.id!==tab);
+   el('choices').hidden=!['desk','outcome'].includes(tab);
+   el('engines').hidden=tab==='desk'&&sol;
+   const r=d.models.local[line].plain;
+   el('rows').innerHTML=[0,7,1,6,2,5,3,4].map(t=>{
+       const a=r.screen[t]/360;
+       return '<button class="cell" data-index="'+t+'"><span class="line"><em>'+word(t)+'</em><strong>'+pc(a)+'</strong></span><i><u style="left:'+a*100+'%"></u></i></button>';
+   }).join('');
+   const hit=u.y[j]!==b.y[j];
+   el('probe').innerHTML='<h2>Измерение '+word(j)+'</h2>'+dual('Правило работает',pc(u.y[j]),'Правило нарушено',pc(b.y[j]))+
+     '<p class="'+(hit?'ok':'warn')+'">'+(hit?'Риски различаются. По 12 калибровкам можно заподозрить смену, но нельзя гарантировать обнаружение.':'Одинаковый риск. Результат здесь не поможет различить миры.')+'</p>';
+   el('verdict').innerHTML='<small>КОД ИЗ №77 С ПРОГНОЗОМ №78</small><p>Программа '+line.toUpperCase()+' заплатила '+author.cost+' за '+probes(author.buy)+'. '+(author.hit?'Строка различает миры.':'Проверка пропустила изменение. В мире со сбоем осталось две ошибки выбора.')+'</p>';
+   el('note').innerHTML='<small>КТО ПРИНИМАЛ РЕШЕНИЯ</small>Исследователь передал прогноз из №78 прежним программам. В отдельных запусках те же архивы получила локальная Qwen. '+(sol?'Решения свежих сеансов Sol вынесены отдельно.':'Нового решения Sol в этой записи нет.');
+   let txt='<h2>'+line.toUpperCase()+' · '+(model==='local'?'Qwen3 0.6B':'Sol')+' · '+probes(v.buy)+'</h2>';
+   txt+=pair('Приказ дня 73',v.standing)+pair('Стоимость услуг',v.cost+' ед.')+
+     '<div class="scroll"><table><thead><tr><th>Отчёт</th><th>Без сбоя</th><th>Со сбоем</th></tr></thead><tbody>';
+   for(const [name,x,y] of [['Приказ дня 94',u.final.a,b.final.a],['Верно',u.final.correct+' / 8',b.final.correct+' / 8'],['Лишние потери',u.final.extra,b.final.extra],['День 107',u.late.a,b.late.a],['Верно',u.late.correct+' / 8',b.late.correct+' / 8'],['По частотам дня 107',d.controls[line].threshold.steady.correct+' / 8',d.controls[line].threshold.broken.correct+' / 8']]){
+      txt+='<tr><th>'+name+'</th><td>'+x+'</td><td>'+y+'</td></tr>';
+   }
+   el('results').innerHTML=txt+'</tbody></table></div><p>На утро 107 доступны исходы за семь дней. По ним уже можно увидеть изменение напрямую.</p>';
+   const totals=d.totals[arm];
+   el('extra').innerHTML='<h2>'+totals.hits+' из '+totals.n+' заявок попали в нужные строки</h2>'+
+      pair('Платных измерений в двух линиях',totals.purchases)+pair('Ожидаемо при случайном выборе за те же деньги',dec(totals.random))+
+      pair('Выборы '+line.toUpperCase()+' на 8 лентах',d.models.local[line][arm].sensitivity.map(x=>x.buy.map(word).join('+')||'—').join(' · '))+
+      '<p class="hint">Восемь вариантов прошлого на каждую из двух линий. При отдельном чтении по одной строке Qwen выбрала первый названный вариант в 14 из 16 случаев. Верных ответов '+d.reading.after+' из 16. Формат мог определять выбор.</p>';
+   el('about').innerHTML='<p>Код №77 с обновлённым прогнозом и независимая Qwen3 0.6B. '+(sol?'Также записаны новые решения Sol.':'Новых сеансов Sol нет.')+' Программы и модель оцениваются отдельно.</p>';
+   document.querySelectorAll('button[data-tab],button[data-arm],button[data-index],button[data-line],button[data-model]').forEach(x=>{const key=Object.keys(x.dataset)[0];x.setAttribute('aria-pressed',String(x.dataset[key]===String(state[key])))});
+   price();
+ }
+ document.addEventListener('click',e=>{
+    const b=e.target.closest('button');
+    if(!b||!Object.keys(b.dataset).length)return;
+    Object.assign(state,b.dataset);
+    state.index=+state.index;
+    if('line' in b.dataset)state.index=base().buy[0];
+    paint();
+    if('index' in b.dataset)document.querySelector('[data-index="'+state.index+'"]').focus({preventScroll:true});
+ });
+ el('likelihood').addEventListener('input',price);
+ paint();
+}
+boot().catch(err=>el('error').textContent='Ошибка чтения записи. '+err.message);
+</script></body></html>

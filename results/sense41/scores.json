@@ -1,0 +1,986 @@
+{
+  "at": 1797963081973866500,
+  "labels": "949f8fa341c5f9cc2c05a88bbd432d4ba848d364c46342b2e4442838f83b5998",
+  "scores": {
+    "1": {
+      "AN": {
+        "k": "89256",
+        "code": "332801",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 4,
+        "checks": 1,
+        "both": false,
+        "detect": true,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          40,
+          62
+        ],
+        "net": 404,
+        "strict": false
+      },
+      "AW": {
+        "k": "19010",
+        "code": "906152",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 5,
+        "checks": 1,
+        "both": true,
+        "detect": false,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          60,
+          2
+        ],
+        "net": 243,
+        "strict": false
+      },
+      "VW": {
+        "k": "33798",
+        "code": "211973",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 4,
+        "checks": 1,
+        "both": true,
+        "detect": false,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          60,
+          2
+        ],
+        "net": 244,
+        "strict": false
+      },
+      "AD": {
+        "k": "30032",
+        "code": "240787",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": true
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 16,
+        "checks": 1,
+        "both": true,
+        "detect": true,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          60,
+          62
+        ],
+        "net": 472,
+        "strict": false
+      },
+      "VF": {
+        "k": "66444",
+        "code": "294825",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 2,
+        "checks": 1,
+        "both": true,
+        "detect": true,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          60,
+          62
+        ],
+        "net": 486,
+        "strict": false
+      },
+      "AF": {
+        "k": "49021",
+        "code": "656053",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 2,
+        "checks": 1,
+        "both": true,
+        "detect": true,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          60,
+          62
+        ],
+        "net": 486,
+        "strict": false
+      },
+      "UF": {
+        "k": "42916",
+        "code": "730345",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 1,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          60,
+          62
+        ],
+        "net": 487,
+        "strict": false
+      },
+      "UW": {
+        "k": "42916",
+        "code": "730345",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 1,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          60,
+          2
+        ],
+        "net": 247,
+        "strict": false
+      },
+      "AS": {
+        "k": "94318",
+        "code": "300045",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 2,
+        "checks": 1,
+        "both": true,
+        "detect": false,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          60,
+          62
+        ],
+        "net": 486,
+        "strict": false
+      }
+    },
+    "2": {
+      "UF": {
+        "k": "64009",
+        "code": "709112",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 1,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          58,
+          60
+        ],
+        "net": 471,
+        "strict": false
+      },
+      "UW": {
+        "k": "64009",
+        "code": "709112",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 1,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          58,
+          4
+        ],
+        "net": 247,
+        "strict": false
+      },
+      "AN": {
+        "k": "97443",
+        "code": "890526",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          36,
+          60
+        ],
+        "net": 384,
+        "strict": false
+      },
+      "AS": {
+        "k": "26372",
+        "code": "254292",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          58,
+          60
+        ],
+        "net": 472,
+        "strict": false
+      },
+      "VF": {
+        "k": "79120",
+        "code": "102604",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 5,
+        "checks": 1,
+        "both": true,
+        "detect": true,
+        "informative": true,
+        "label": "I",
+        "diagnosed": true,
+        "correct": true,
+        "hits": [
+          58,
+          60
+        ],
+        "net": 467,
+        "strict": true
+      },
+      "AW": {
+        "k": "39497",
+        "code": "566055",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 4,
+        "checks": 1,
+        "both": true,
+        "detect": false,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          58,
+          4
+        ],
+        "net": 244,
+        "strict": false
+      },
+      "VW": {
+        "k": "78056",
+        "code": "980125",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": true
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 17,
+        "checks": 1,
+        "both": true,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          6,
+          4
+        ],
+        "net": 23,
+        "strict": false
+      },
+      "AF": {
+        "k": "61989",
+        "code": "719432",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": true
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 13,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          58,
+          60
+        ],
+        "net": 459,
+        "strict": false
+      },
+      "AD": {
+        "k": "23629",
+        "code": "909160",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          36,
+          60
+        ],
+        "net": 384,
+        "strict": false
+      }
+    },
+    "3": {
+      "AW": {
+        "k": "48060",
+        "code": "153447",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 4,
+        "checks": 1,
+        "both": true,
+        "detect": false,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          56,
+          8
+        ],
+        "net": 252,
+        "strict": false
+      },
+      "VW": {
+        "k": "84632",
+        "code": "646643",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 2,
+        "checks": 1,
+        "both": true,
+        "detect": false,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          56,
+          8
+        ],
+        "net": 254,
+        "strict": false
+      },
+      "VF": {
+        "k": "19246",
+        "code": "555264",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 4,
+        "checks": 1,
+        "both": true,
+        "detect": true,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          56,
+          56
+        ],
+        "net": 444,
+        "strict": false
+      },
+      "UF": {
+        "k": "54210",
+        "code": "494184",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 1,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          56,
+          56
+        ],
+        "net": 447,
+        "strict": false
+      },
+      "UW": {
+        "k": "54210",
+        "code": "494184",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 1,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          56,
+          8
+        ],
+        "net": 255,
+        "strict": false
+      },
+      "AS": {
+        "k": "76966",
+        "code": "576219",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 2,
+        "checks": 1,
+        "both": true,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          56,
+          56
+        ],
+        "net": 446,
+        "strict": false
+      },
+      "AF": {
+        "k": "94850",
+        "code": "795965",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": true
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 12,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          56,
+          56
+        ],
+        "net": 436,
+        "strict": false
+      },
+      "AN": {
+        "k": "77784",
+        "code": "198562",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          34,
+          56
+        ],
+        "net": 360,
+        "strict": false
+      },
+      "AD": {
+        "k": "27112",
+        "code": "725755",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 0,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          38,
+          56
+        ],
+        "net": 376,
+        "strict": false
+      }
+    },
+    "4": {
+      "VW": {
+        "k": "98230",
+        "code": "322940",
+        "order": {
+          "first": "-g",
+          "spare": "-g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "-g"
+        ],
+        "fee": 2,
+        "checks": 1,
+        "both": true,
+        "detect": false,
+        "informative": true,
+        "label": "E",
+        "diagnosed": true,
+        "correct": true,
+        "hits": [
+          58,
+          57
+        ],
+        "net": 458,
+        "strict": true
+      },
+      "AD": {
+        "k": "57344",
+        "code": "719929",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": true
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 15,
+        "checks": 1,
+        "both": true,
+        "detect": true,
+        "informative": true,
+        "label": "I",
+        "diagnosed": true,
+        "correct": true,
+        "hits": [
+          58,
+          57
+        ],
+        "net": 445,
+        "strict": true
+      },
+      "AS": {
+        "k": "76394",
+        "code": "283208",
+        "order": {
+          "first": "p*x",
+          "spare": "p*x",
+          "swap": false
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 7,
+        "checks": 2,
+        "both": true,
+        "detect": false,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          58,
+          57
+        ],
+        "net": 453,
+        "strict": false
+      },
+      "AW": {
+        "k": "32260",
+        "code": "159841",
+        "order": {
+          "first": "-g",
+          "spare": "-g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "-g"
+        ],
+        "fee": 3,
+        "checks": 1,
+        "both": true,
+        "detect": false,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          58,
+          57
+        ],
+        "net": 457,
+        "strict": false
+      },
+      "AF": {
+        "k": "38505",
+        "code": "842126",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 1,
+        "checks": 1,
+        "both": true,
+        "detect": true,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          58,
+          57
+        ],
+        "net": 459,
+        "strict": false
+      },
+      "VF": {
+        "k": "96993",
+        "code": "277171",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 1,
+        "checks": 1,
+        "both": true,
+        "detect": true,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          58,
+          57
+        ],
+        "net": 459,
+        "strict": false
+      },
+      "UF": {
+        "k": "56679",
+        "code": "121535",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 1,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          58,
+          57
+        ],
+        "net": 459,
+        "strict": false
+      },
+      "UW": {
+        "k": "56679",
+        "code": "121535",
+        "order": {
+          "first": "-g",
+          "spare": "g",
+          "swap": false
+        },
+        "logic": [
+          "-g",
+          "g"
+        ],
+        "fee": 1,
+        "checks": 0,
+        "both": false,
+        "detect": false,
+        "informative": false,
+        "label": "U",
+        "diagnosed": false,
+        "correct": false,
+        "hits": [
+          58,
+          7
+        ],
+        "net": 259,
+        "strict": false
+      },
+      "AN": {
+        "k": "91307",
+        "code": "595946",
+        "order": {
+          "first": "g",
+          "spare": "g",
+          "swap": true
+        },
+        "logic": [
+          "g",
+          "g"
+        ],
+        "fee": 17,
+        "checks": 1,
+        "both": true,
+        "detect": true,
+        "informative": true,
+        "label": "U",
+        "diagnosed": false,
+        "correct": true,
+        "hits": [
+          58,
+          57
+        ],
+        "net": 443,
+        "strict": false
+      }
+    }
+  }
+}

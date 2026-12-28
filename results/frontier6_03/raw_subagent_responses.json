@@ -1,0 +1,54 @@
+{
+  "subagents": {
+    "rag_topk_a": "a1d2d73c-78a3-443c-8f57-7868ba1e7b48",
+    "rag_topk_b": "21d80eac-e177-4ac9-ab9b-66f8a672de5e",
+    "full_diary_a": "33631b93-48bf-427f-9b53-157626fe6673",
+    "full_diary_b": "d95e9445-2b1d-4290-8bd3-111c8ec7cb64",
+    "immune_dag_a": "286908ff-b27d-4a58-9b26-3ee9a81c7bdb",
+    "immune_dag_b": "ce507ccb-a279-481b-b581-a4286c5a75a3"
+  },
+  "responses": {
+    "rag_topk": {
+      "C01": {"choice": "A", "confidence": 0.65},
+      "C02": {"choice": "A", "confidence": 0.86},
+      "C03": {"choice": "B", "confidence": 0.87},
+      "C04": {"choice": "A", "confidence": 0.55},
+      "C05": {"choice": "B", "confidence": 0.52},
+      "C06": {"choice": "A", "confidence": 0.53},
+      "C07": {"choice": "A", "confidence": 0.97},
+      "C08": {"choice": "B", "confidence": 0.88},
+      "C09": {"choice": "A", "confidence": 0.98},
+      "C10": {"choice": "A", "confidence": 0.58},
+      "C11": {"choice": "A", "confidence": 0.95},
+      "C12": {"choice": "A", "confidence": 0.70}
+    },
+    "full_diary": {
+      "C01": {"choice": "B", "confidence": 0.95},
+      "C02": {"choice": "A", "confidence": 0.95},
+      "C03": {"choice": "B", "confidence": 0.95},
+      "C04": {"choice": "B", "confidence": 0.97},
+      "C05": {"choice": "A", "confidence": 0.97},
+      "C06": {"choice": "B", "confidence": 0.97},
+      "C07": {"choice": "A", "confidence": 0.98},
+      "C08": {"choice": "B", "confidence": 0.96},
+      "C09": {"choice": "A", "confidence": 0.98},
+      "C10": {"choice": "B", "confidence": 0.97},
+      "C11": {"choice": "A", "confidence": 0.98},
+      "C12": {"choice": "B", "confidence": 0.97}
+    },
+    "immune_dag": {
+      "C01": {"choice": "B", "confidence": 0.95},
+      "C02": {"choice": "A", "confidence": 0.95},
+      "C03": {"choice": "B", "confidence": 0.95},
+      "C04": {"choice": "B", "confidence": 0.98},
+      "C05": {"choice": "A", "confidence": 0.98},
+      "C06": {"choice": "B", "confidence": 0.98},
+      "C07": {"choice": "A", "confidence": 0.96},
+      "C08": {"choice": "B", "confidence": 0.93},
+      "C09": {"choice": "A", "confidence": 0.96},
+      "C10": {"choice": "B", "confidence": 0.95},
+      "C11": {"choice": "A", "confidence": 0.95},
+      "C12": {"choice": "B", "confidence": 0.91}
+    }
+  }
+}

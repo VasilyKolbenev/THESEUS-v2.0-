@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A06_LITHO_r3_org1_s1",
+  "prompt_sha256": "2646363b541c133dc2a021013fd263d5f25fcfcb3f86864559600a14577ed894",
+  "latency_ms": 4711,
+  "usage": {
+    "input_tokens": 5809,
+    "input_tokens_details": {
+      "cached_tokens": 3478,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 223,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6032,
+    "attribution": {
+      "items": {
+        "msg_0df7b498c0eb194a016b324911f9a087d0ae06d3d577333501": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0df7b498c0eb194a016b324911f9a087d0b1edc63d6dcb3256": {
+          "input_tokens": 739,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 739,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0df7b498c0eb194a016b324911f9a087d0bf37f70599c27d19": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0df7b498c0eb194a016b3249127df887d0ac025e0d195f97e0": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 223,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 223
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"R2\", \"D1\", \"D2\", \"D3\"],\n  \"minimal_root_nogoods\": [[\"R2\"]],\n  \"confirmed_roots\": [\"R1\"],\n  \"inferred_root_updates\": {\n    \"R2\": \"The EUV resist exposure scan takes 55 seconds per wafer.\"\n  },\n  \"reasoning\": \"OBS_1 independently fixes alignment at 90/5 = 18 seconds per pass and confirms D4. With alignment fixed, OBS_2 gives (730 - 10*18)/10 = 55 seconds per EUV scan, so R2 alone is inconsistent with the combined observations. Under the active S1 recipe, the updated timings give 30*18 + 20*55 = 1640 seconds, contradicting the 1380-second claim in D1, D2, and D3. OBS_3 and OBS_4 provide no independent check of S1, R3, or D5.\"\n}"
+}

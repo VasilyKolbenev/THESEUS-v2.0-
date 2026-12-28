@@ -1,0 +1,123 @@
+{
+  "at": 1797944024159186900,
+  "files": {
+    "PROTOCOL-35B.md": "9e58e2ed7bc6fa008dbe5658ed412c56be38e74ee6bd34b42fc909e0733a522a",
+    "nous/transfer35.py": "0aabb1d6f7ba0a166b26c5174490f7ef6bd2fc274bb971ff8c7b5410f1924275",
+    "post35.py": "ac4c7aae631b04d5cfff5f4a9e5946c936dab16f4a4ca08b5dcc3ae1090ec5e7",
+    "nous/terms35.py": "73e0952dd8842c56975332bdf06021e9559e1d815afc98e139a8c035d47329e5",
+    "results/terms35/next/1.json": "7288f445033bd3df6dd3c18fc6f35016dbec12dee1cd2a14d2b929594965bfcd",
+    "results/terms35/next/2.json": "66afc7b8c861a19a2ce66fc359648822e9e86dd19c913fac4e66a41b386c039f",
+    "results/terms35/next/3.json": "be3e10ecf14fdb8cbbd510968d8d2ecb1223ba0f2161eebf5f03cdcef378c4c6",
+    "results/terms35/next/4.json": "c3225d592cae8c8f231c0ee9491592ae9163d6c8ee74444eb69dc1431d759d3e"
+  },
+  "rows": {
+    "99573": {
+      "n": "1",
+      "t": "M",
+      "model": "Sol 6.2",
+      "mask": [
+        "74792",
+        "69592"
+      ]
+    },
+    "63683": {
+      "n": "3",
+      "t": "F",
+      "model": "Sol 6.2",
+      "mask": [
+        "50221",
+        "85614"
+      ]
+    },
+    "38806": {
+      "n": "2",
+      "t": "N",
+      "model": "Sol 6.2",
+      "mask": [
+        "40597",
+        "48653"
+      ]
+    },
+    "81782": {
+      "n": "1",
+      "t": "F",
+      "model": "Sol 6.2",
+      "mask": [
+        "83861",
+        "27342"
+      ]
+    },
+    "22624": {
+      "n": "4",
+      "t": "M",
+      "model": "Terra 6.1",
+      "mask": [
+        "60244",
+        "12472"
+      ]
+    },
+    "68511": {
+      "n": "2",
+      "t": "M",
+      "model": "Sol 6.2",
+      "mask": [
+        "22894",
+        "19121"
+      ]
+    },
+    "71203": {
+      "n": "1",
+      "t": "N",
+      "model": "Sol 6.2",
+      "mask": [
+        "89529",
+        "17869"
+      ]
+    },
+    "89215": {
+      "n": "3",
+      "t": "M",
+      "model": "Sol 6.2",
+      "mask": [
+        "17616",
+        "61409"
+      ]
+    },
+    "72164": {
+      "n": "4",
+      "t": "N",
+      "model": "Terra 6.1",
+      "mask": [
+        "31569",
+        "12860"
+      ]
+    },
+    "55357": {
+      "n": "4",
+      "t": "F",
+      "model": "Terra 6.1",
+      "mask": [
+        "81723",
+        "11380"
+      ]
+    },
+    "85116": {
+      "n": "2",
+      "t": "F",
+      "model": "Sol 6.2",
+      "mask": [
+        "30857",
+        "55792"
+      ]
+    },
+    "99293": {
+      "n": "3",
+      "t": "N",
+      "model": "Sol 6.2",
+      "mask": [
+        "63581",
+        "93758"
+      ]
+    }
+  }
+}

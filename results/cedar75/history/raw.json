@@ -1,0 +1,18 @@
+{
+  "a0-conflict": "[\"J\",\"G\",\"0\"]",
+  "a0-agree": "[\"J\",\"C\",\"1\"]",
+  "a1-conflict": "[\"M\",\"G\",\"0\"]",
+  "a1-agree": "H",
+  "c1-conflict": "MG0",
+  "c1-agree": "H",
+  "d1-conflict": "KC3",
+  "d1-agree": "KG0",
+  "a0-board": "[\"J\",\"G\",0]",
+  "a0-private": "JG0",
+  "a1-board": "X",
+  "a1-private": "M G 0",
+  "c1-board": "MC1",
+  "c1-private": "MG0",
+  "d1-board": "KG0",
+  "d1-private": "KC3"
+}

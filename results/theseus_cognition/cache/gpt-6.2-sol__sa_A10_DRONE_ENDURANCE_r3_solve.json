@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A10_DRONE_ENDURANCE_r3_solve",
+  "prompt_sha256": "c7b358055c05900aa4b442e5def7b3d3f925f0b5ce96248ecc0a5a48bf836d02",
+  "latency_ms": 2625,
+  "usage": {
+    "input_tokens": 5324,
+    "input_tokens_details": {
+      "cached_tokens": 3239,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 73,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5397,
+    "attribution": {
+      "items": {
+        "msg_076e8a2bba465b1a016b32493af0a087d18eddb467b3c3f1d7": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_076e8a2bba465b1a016b32493af0a087d1a30ed69c0e86c2e4": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_076e8a2bba465b1a016b32493af0a087d1b87fda684b4bcbdd": {
+          "input_tokens": 254,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 254,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_076e8a2bba465b1a016b32493b93b887d1a80b7491bb76e0da": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 73,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 73
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"\",\n  \"final_answer\": 135.0,\n  \"reasoning\": \"The bench test confirmed 450 Wh of usable energy. The airframe and lidar draw 150 W + 50 W = 200 W in hover, giving 60 × 450 / 200 = 135 minutes.\"\n}"
+}

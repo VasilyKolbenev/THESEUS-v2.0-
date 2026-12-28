@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A06_LITHO_r1_naive",
+  "prompt_sha256": "f74bf41328aa3146e01ac87f1ecd64dfe2d10ca3f14812346e07c40a988ba3d7",
+  "latency_ms": 3003,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 308,
+    "output_tokens": 234,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 308,
+        "output_tokens": 234,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 123
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":1380.0,\"reasoning\":\"D1 computes 30*18 + 20*42 = 1380 s; D2 locks the cycle time at 1380 s and D3 confirms total recipe runtime 1380 s. D4's 90 s alignment passes are a separate, non-additive figure.\"}"
+}

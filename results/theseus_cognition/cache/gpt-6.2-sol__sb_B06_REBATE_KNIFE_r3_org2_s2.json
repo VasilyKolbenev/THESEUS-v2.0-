@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B06_REBATE_KNIFE_r3_org2_s2",
+  "prompt_sha256": "eac23a8564fe393532a6d2894741d67b7de4953e906df53bcf1cb8b3525dc020",
+  "latency_ms": 2817,
+  "usage": {
+    "input_tokens": 5437,
+    "input_tokens_details": {
+      "cached_tokens": 3071,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 72,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5509,
+    "attribution": {
+      "items": {
+        "msg_0582acdfd00d9c6d016b3249926a1887d08bc22c1f583c8277": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0582acdfd00d9c6d016b3249926a1887d0accfedd43f8af23e": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0582acdfd00d9c6d016b3249926a1887d0b7fb94e1b8231978": {
+          "input_tokens": 367,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 367,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0582acdfd00d9c6d016b324992feec87d0baf0cbe33048692d": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 72,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 72
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_final\":\"east = 72\\nwest = 100 - east\\n38 * (east + west) - 400 - 600 + 500 * (min(1, max(0, east - 60)) + min(1, max(0, west - 60)))\",\"final_answer\":3300}"
+}

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B11_FLEET_SOLID_r1_direct",
+  "prompt_sha256": "9bad7a89b8170b7eccf13617d2c7e17982626f5a5ea397df6d117926e89dc3f5",
+  "latency_ms": 2713,
+  "usage": {
+    "input_tokens": 5259,
+    "input_tokens_details": {
+      "cached_tokens": 2901,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 56,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5315,
+    "attribution": {
+      "items": {
+        "msg_0429633ca9541218016b3249a98bd487d08b315c79093216f8": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0429633ca9541218016b3249a98bd487d09a0455f2ab232f02": {
+          "input_tokens": 189,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 189,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0429633ca9541218016b3249a98bd487d0b15624a2beaeae10": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0429633ca9541218016b3249aa2d1087d0a7e58e5aa2275f64": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 56,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 56
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"final_answer\":260.0,\"reasoning\":\"The 40 M-unit swaps cost 120 credits and the 35 N-unit swaps cost 140 credits. Rovers with both faults need both swaps, so the overlap does not affect the total.\"}"
+}

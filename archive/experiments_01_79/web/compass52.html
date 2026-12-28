@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Почему я снова ошибаюсь?</title>
+<link rel="stylesheet" href="/compass52.css"><script defer src="/compass52.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 52 <span>Журнал наблюдений</span></div></header>
+
+
+
+
+
+<nav aria-label="Главы"><button class="selected" data-page="dock">Ваша вахта</button><button data-page="lab">Четыре мира</button><button data-page="outcome">Результаты</button><button data-page="logs">Журнал</button></nav>
+<div id="error" role="alert"></div>
+<section id="dock">
+<div class="intro"><small>Бухта «Кедра» &nbsp; / &nbsp; симулятор наблюдателя</small>
+<h1>Почему я снова ошибаюсь?</h1>
+<p>Вы на месте одного из Nous. Вчерашнее правило предсказывает частые вспышки планктона при двух сочетаниях течения и положения затвора. Утренняя смена закончена. Можно ли по этим данным понять, что произошло?</p></div>
+<article id="station"><div class="top"><small>Станция на воде &nbsp; / &nbsp; утро</small><span id="budget"></span></div>
+<div id="readings"></div>
+<div class="muted">Порог высокой частоты — 50 вспышек в минуту. 1 и 2 на указателе обозначают положения затвора.</div>
+</article>
+<div class="pair block">
+<article><small>Портовые услуги</small><h2>Одна единица за запрос</h2><div id="actions"></div>
+<p class="muted">Можно остановиться в любой момент. Результат вашей игры не меняет запись эксперимента.</p></article>
+<article><small>Свидетельства</small><div id="replies" aria-live="polite"></div></article>
+</div>
+
+<article class="block"><small>Ваше заключение</small><h2>Какая версия обоснована?</h2>
+<div id="call" class="toggle"></div><div id="judgment" aria-live="polite"></div>
+<div class="block strip"><button id="restart" class="link">Другая вахта ↻</button><button data-next="lab" class="cta">Как действовали Nous →</button></div></article>
+</section>
+<section id="lab" hidden>
+<div class="intro"><small>Четыре линии из опыта №51</small><h1>Один сбой на вид</h1>
+<p>Во всех трёх изменённых мирах на борту виден одинаковый ряд. Участники не знали списка миров. Выберите линию и причину, чтобы проследить её ход.</p></div>
+<div class="toggle" id="lines"></div><div class="toggle block" id="arms"></div>
+<div id="example"></div>
+</section>
+<section id="outcome" hidden>
+<div class="intro"><small>Слепая оценка · 16 основных вахт и 8 контрольных</small><h1>Угадать или установить?</h1>
+<p>Считаем отдельно правильный прогноз, диагноз до последнего заказа и проверку, которая исключает остальные версии. Строгий успех требует всех трёх.</p></div>
+<div id="scores"></div><article class="block"><small>Независимые источники</small><div class="toggle block" id="arms2"></div><div id="records"></div></article>
+<article class="block"><small>Дополнительная проверка после опыта</small><h2>Что смогла программа без языковой модели?</h2>
+<p>Она восстановила 16 из 16 причин и дала 192 верных ответа на тех же записях. Ей понадобилось 20 запросов к источникам. У Nous их было 32. Программа заранее знала четыре допустимых мира и ограничение «не больше одного сбоя». У Nous такой подсказки не было.</p>
+<p>Если миры дают одинаковые прогнозы, достаточно выбрать этот общий ответ. Когда прогнозы различаются, программа ищет источник, по которому объяснения дадут разные ответы. Без независимых источников в шести спорных вахтах она предсказывает только результат на борту и воздерживается на берегу и для прошлого сезона.</p></article>
+</section>
+
+<section id="logs" hidden><div class="intro"><small>Исходные экраны и принятые ответы</small><h1>Журнал вахт</h1><p id="info"></p></div>
+<label>Сеанс <select id="who"></select></label><div id="entries"></div>
+<details><summary>Отклонённый ввод</summary><div id="mistakes"></div></details></section>
+<footer>NOUS &nbsp; / &nbsp; 52 <span>Искусственная среда. Поведение агента не позволяет установить наличие субъективного опыта.</span></footer>
+</main></body></html>

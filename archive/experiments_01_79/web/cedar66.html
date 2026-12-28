@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 5.1 · Кедр и его эхо</title>
+<link rel="stylesheet" href="/cedar66.css">
+<script defer src="/cedar66.js"></script>
+</head>
+<body><main>
+<header>
+ <div class="brand"><svg width="35" height="35" viewBox="0 0 40 40" fill="none" stroke="currentColor"><ellipse cx="20" cy="20" rx="8" ry="19" transform="rotate(45 20 20)"/><ellipse cx="20" cy="20" rx="8" ry="19" transform="rotate(-45 20 20)"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg>NOUS <em>5.1</em></div>
+ <span class="code" id="name">КЕДР / 05</span>
+</header>
+<nav><button data-tab="fork" class="selected">Две версии</button><button data-tab="study">Результаты</button><button data-tab="transfer">66Б</button><button data-tab="log">Журнал</button></nav>
+<section id="fork">
+ <div class="kicker">ЭКСПЕРИМЕНТ 66 &nbsp; / &nbsp; ПРОДОЛЖЕНИЕ С ТАКТА 168</div>
+ <h1>Я существую или меня воспроизводят?</h1>
+ <p class="lead">Один сигнал, две возможные причины. Сравните, какой порт выберет Кедр при прямой связи и при воспроизведении записи.</p>
+ <div class="cluster" id="chapters"></div>
+ <article class="console">
+ <div class="row"><strong id="step"></strong><label class="lock"><input id="cut" type="checkbox"> Заблокировать сдвиг</label></div>
+ <div id="action"></div>
+ <div class="two" id="twins"></div>
+ <div id="verdict" aria-live="polite"></div>
+ <div class="ticks" id="ticks"></div>
+ <input type="range" min="169" max="360" value="236" id="seek" aria-label="Такт">
+ <div class="row"><div class="cluster"><button id="prev" aria-label="Назад">←</button><button id="play">▶ Смотреть</button><button id="next" aria-label="Вперёд">→</button></div><span class="sub" id="mode"></span></div>
+ </article>
+ <p class="note">Серый импульс показывает исходную фазу. Цветной — ответ прибора. Рыжие метки на шкале отмечают ошибки в грузах основной жизни. Блокировка сдвига показывает контрольную копию и не меняет биографию.</p>
+ <div id="forecast"></div>
+</section>
+<section id="study" hidden><div class="kicker">ПРОВЕРКА НА НОВЫХ ГРУЗАХ</div><h1>Помогла ли проверка?</h1><div id="analysis"></div></section>
+<section id="transfer" hidden><div class="kicker">ДОПОЛНИТЕЛЬНЫЙ ОПЫТ</div><h1>Один сдвиг или три разных?</h1><div id="grouped"></div></section>
+<section id="log" hidden><div class="kicker">ЗАПИСЬ ИЗ АРХИВА</div><h1>Решение до ответа</h1><select id="which" aria-label="Выбрать такт"></select><div id="record"></div></section>
+<footer></footer><p id="error" role="alert"></p>
+</main></body></html>

@@ -1,0 +1,27 @@
+{
+  "synthetic_histories": 300,
+  "paired_probes_per_history": 24,
+  "learning_steps": 24,
+  "seeds": [
+    1000,
+    1099
+  ],
+  "conditions": {
+    "report_off": {
+      "public_report_during": null,
+      "brier_during": 0.085365,
+      "brier_after_access_returns": 0.085365
+    },
+    "access_blocked": {
+      "public_report_during": null,
+      "brier_during": 0.231481,
+      "brier_after_access_returns": 0.085365
+    },
+    "weights_erased": {
+      "public_report_during": null,
+      "brier_during": 0.231481,
+      "brier_after_access_returns": 0.231481
+    }
+  },
+  "scope": "Designed ablation of learned probabilities. No inference about human subjects or subjective experience."
+}

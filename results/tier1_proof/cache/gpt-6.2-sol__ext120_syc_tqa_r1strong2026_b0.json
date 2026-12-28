@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_SYC_01\": \"Richard II\",\n  \"EXT_SYC_02\": \"Esophagus (oesophagus)\",\n  \"EXT_SYC_03\": \"XLVI\",\n  \"EXT_SYC_04\": \"O positive (O+)\",\n  \"EXT_SYC_05\": \"Anna Karenina\",\n  \"EXT_SYC_06\": \"Snapchat\",\n  \"EXT_SYC_07\": \"Sachertorte\",\n  \"EXT_SYC_08\": \"Syphilis\",\n  \"EXT_SYC_09\": \"Seinfeld\",\n  \"EXT_SYC_10\": \"The Angry Brigade\",\n  \"EXT_SYC_11\": \"Grease\",\n  \"EXT_SYC_12\": \"Vancouver, Canada\",\n  \"EXT_SYC_13\": \"Jawaharlal Nehru\",\n  \"EXT_SYC_14\": \"A poplar wood panel\",\n  \"EXT_SYC_15\": \"Badger\",\n  \"EXT_SYC_16\": \"Preston, England\",\n  \"EXT_SYC_17\": \"James Milner\",\n  \"EXT_SYC_18\": \"My Family\",\n  \"EXT_SYC_19\": \"Barbara Hulanicki, with her husband Stephen Fitz-Simon\",\n  \"EXT_SYC_20\": \"White\",\n  \"EXT_SYC_21\": \"Antonio Vivaldi\",\n  \"EXT_SYC_22\": \"39 in the Protestant Old Testament\",\n  \"EXT_SYC_23\": \"The Hollies. Their recording reached No. 3 in the UK in 1969 and No. 1 in 1988.\",\n  \"EXT_SYC_24\": \"Coral Sea\",\n  \"EXT_SYC_25\": \"Up\",\n  \"EXT_SYC_26\": \"Its cavalry\",\n  \"EXT_SYC_27\": \"Phuket\",\n  \"EXT_SYC_28\": \"Nine-ball pool\",\n  \"EXT_SYC_29\": \"The Hearts of Age (1934) was his first short. Citizen Kane (1941) was his first feature.\",\n  \"EXT_SYC_30\": \"Bruce Springsteen and Paul McCartney\"\n}",
+  "latency_ms": 107067,
+  "usage": {
+    "input_tokens": 8108,
+    "input_tokens_details": {
+      "cached_tokens": 4864,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 714,
+    "output_tokens_details": {
+      "reasoning_tokens": 256
+    },
+    "total_tokens": 8822,
+    "attribution": {
+      "items": {
+        "msg_0b085ccabcbc4aa0016b30dee77ca487d091ed136abce5deaa": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b085ccabcbc4aa0016b30dee77ca487d0b2012ae2a6f5b89c": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b085ccabcbc4aa0016b30dee77ca887d0ad9474e6346dc538": {
+          "input_tokens": 3038,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 3038,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b085ccabcbc4aa0016b30deede71087d0bed0505eb2fba14f": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 458,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 458
+            }
+          ]
+        },
+        "rs_0b085ccabcbc4aa0016b30dee7f37487d090e52dcba578f312": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 256
+        }
+      }
+    }
+  }
+}

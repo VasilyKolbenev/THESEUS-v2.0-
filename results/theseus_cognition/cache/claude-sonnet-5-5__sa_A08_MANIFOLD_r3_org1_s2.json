@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A08_MANIFOLD_r3_org1_s2",
+  "prompt_sha256": "d4a04918fe070763d6fde0ac9a9724649035fb4e0ec62bdf7ac0cd5d2ddf4c2c",
+  "latency_ms": 8998,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1083,
+    "output_tokens": 1229,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1083,
+        "output_tokens": 1229,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 812
+    }
+  },
+  "content": "{\"confirmed_roots\":[\"R1\"],\"falsified_roots\":[\"R2\"],\"updated_root_claims\":{\"R2\":\"Each active methanol scrubber train diverts 22 kg/s from Manifold-4.\"},\"reasoning\":\"Probe on R1 returned 90 kg/s, identical to the asserted value, so R1 is confirmed unchanged. OBS_1 was taken in single-scrubber mode, where net = feed - 1*scrubber_diversion = 68 kg/s; with feed fixed at 90 kg/s this forces scrubber_diversion = 90 - 68 = 22 kg/s, so R2's 15 kg/s is falsified and must be restated as 22 kg/s (cross-check: 90 - 2*22 = 46 kg/s, and R2+R1 remain jointly consistent with the 68 kg/s observation, whereas 90 - 15 = 75 kg/s contradicts it). R3 (200 bar) is untouched by the probe and by OBS_1/OBS_2/OBS_3, so it is neither confirmed nor falsified and stays a live belief. Downstream, D1/D2/D3 are invalidated and recompute to 46 kg/s; D4 and D5 are unaffected.\"}"
+}

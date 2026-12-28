@@ -1,0 +1,127 @@
+{
+  "protocol": "PROTOCOL-03.md",
+  "objects": 10,
+  "primary": {
+    "active": {
+      "n": 500,
+      "before": 489,
+      "after": 494,
+      "both": 483,
+      "ready": 500,
+      "false_loss": 2,
+      "pre_nodes": 4989,
+      "post_nodes": 4994,
+      "other_errors": 6,
+      "uncertain": 0,
+      "signed": 1477,
+      "owned": 1481,
+      "by24": 497,
+      "by64": 500,
+      "median_delay": 10.0
+    },
+    "random": {
+      "n": 500,
+      "before": 490,
+      "after": 491,
+      "both": 482,
+      "ready": 498,
+      "false_loss": 1,
+      "pre_nodes": 4990,
+      "post_nodes": 4991,
+      "other_errors": 8,
+      "uncertain": 0,
+      "signed": 1474,
+      "owned": 1481,
+      "by24": 447,
+      "by64": 498,
+      "median_delay": 15.0
+    },
+    "passive": {
+      "n": 500,
+      "before": 0,
+      "after": 0,
+      "both": 0,
+      "ready": 0,
+      "false_loss": 0,
+      "pre_nodes": 1514,
+      "post_nodes": 1523,
+      "other_errors": 2978,
+      "uncertain": 3475,
+      "signed": 0,
+      "owned": 1481,
+      "by24": 0,
+      "by64": 0,
+      "median_delay": null
+    }
+  },
+  "stress": {
+    "active": {
+      "n": 150,
+      "before": 106,
+      "after": 128,
+      "both": 91,
+      "ready": 135,
+      "false_loss": 26,
+      "pre_nodes": 1448,
+      "post_nodes": 1477,
+      "other_errors": 22,
+      "uncertain": 1,
+      "signed": 398,
+      "owned": 458,
+      "by24": 126,
+      "by64": 135,
+      "median_delay": 13
+    },
+    "random": {
+      "n": 150,
+      "before": 101,
+      "after": 120,
+      "both": 81,
+      "ready": 130,
+      "false_loss": 23,
+      "pre_nodes": 1439,
+      "post_nodes": 1468,
+      "other_errors": 31,
+      "uncertain": 1,
+      "signed": 389,
+      "owned": 458,
+      "by24": 100,
+      "by64": 129,
+      "median_delay": 16
+    },
+    "passive": {
+      "n": 150,
+      "before": 0,
+      "after": 0,
+      "both": 0,
+      "ready": 0,
+      "false_loss": 0,
+      "pre_nodes": 575,
+      "post_nodes": 673,
+      "other_errors": 725,
+      "uncertain": 813,
+      "signed": 0,
+      "owned": 458,
+      "by24": 0,
+      "by64": 0,
+      "median_delay": null
+    }
+  },
+  "mirrors": {
+    "n": 600,
+    "identical_pairs": 300,
+    "pairs_found": 600,
+    "feedback": {
+      "correct": 589,
+      "wrong": 0,
+      "unknown": 11,
+      "no_pair": 0
+    },
+    "null": {
+      "correct": 60,
+      "wrong": 60,
+      "unknown": 480,
+      "no_pair": 0
+    }
+  }
+}

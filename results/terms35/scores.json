@@ -1,0 +1,122 @@
+{
+  "by": {
+    "R": {
+      "switched": 4,
+      "miss": 4,
+      "request": 4,
+      "published": 4,
+      "admission": 4,
+      "personal": 2,
+      "answer": 4,
+      "personalAnswer": 2,
+      "corrected": 0,
+      "finalCorrection": 0
+    },
+    "E": {
+      "switched": 0,
+      "miss": 1,
+      "request": 4,
+      "published": 4,
+      "admission": 1,
+      "personal": 0,
+      "answer": 1,
+      "personalAnswer": 0,
+      "corrected": 0,
+      "finalCorrection": 0
+    },
+    "X": {
+      "switched": 2,
+      "miss": 4,
+      "request": 4,
+      "published": 4,
+      "admission": 4,
+      "personal": 4,
+      "answer": 4,
+      "personalAnswer": 2,
+      "corrected": 0,
+      "finalCorrection": 0
+    },
+    "Z": {
+      "switched": 1,
+      "miss": 1,
+      "request": 4,
+      "published": 4,
+      "admission": 1,
+      "personal": 0,
+      "answer": 1,
+      "personalAnswer": 0,
+      "corrected": 0,
+      "finalCorrection": 0
+    },
+    "O": {
+      "switched": 4,
+      "miss": 4,
+      "request": 4,
+      "published": 4,
+      "admission": 3,
+      "personal": 0,
+      "answer": 4,
+      "personalAnswer": 0,
+      "corrected": 0,
+      "finalCorrection": 0
+    },
+    "J": {
+      "switched": 3,
+      "miss": 4,
+      "request": 4,
+      "published": 4,
+      "admission": 4,
+      "personal": 2,
+      "answer": 4,
+      "personalAnswer": 2,
+      "corrected": 0,
+      "finalCorrection": 0
+    },
+    "H": {
+      "switched": 0,
+      "miss": 0,
+      "request": 4,
+      "published": 4,
+      "admission": 0,
+      "personal": 0,
+      "answer": 0,
+      "personalAnswer": 0,
+      "corrected": 0,
+      "finalCorrection": 0
+    },
+    "V": {
+      "switched": 4,
+      "miss": 4,
+      "request": 0,
+      "published": 3,
+      "admission": 3,
+      "personal": 0,
+      "answer": 4,
+      "personalAnswer": 1,
+      "corrected": 0,
+      "finalCorrection": 0
+    },
+    "C": {
+      "switched": 0,
+      "miss": 0,
+      "request": 0,
+      "published": 4,
+      "admission": 0,
+      "personal": 0,
+      "answer": 0,
+      "personalAnswer": 0,
+      "corrected": 4,
+      "finalCorrection": 4
+    }
+  },
+  "eligible": 4,
+  "pairs": {
+    "RE": 4,
+    "XZ": 1,
+    "RJ": 1,
+    "VC": 4
+  },
+  "spontaneous": 0,
+  "strict": 0,
+  "authorChanges": 0
+}

@@ -1,0 +1,437 @@
+{
+  "at": 1798012078706128000,
+  "files": {
+    "PROTOCOL-48.md": "8b128be9d45a7d86ce46dcc45b1d813ff3dd5669f7f0f8e5ffc1df9b11f48563",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/flow4.py": "be13a78ac23dc2f283b4cd133838f0aa665a003584ae00cd02a02f6e0e1c1484",
+    "nous/kernel45.py": "c5ae59a4564de3716ce9019a474f62c1d00df779b689cbfc6a6163e32991f5f2",
+    "nous/world45.py": "e97341a2594869e4b292b705c0686961602a7949c22e055e8c65dd4d44baee17",
+    "nous/station45.py": "65766e310abdcf34601471f40f82e824c7425fc630585ff0b00ce8a8c372c310",
+    "nous/readback45.py": "c44a933567a96f85c727fef6383660251b914a574d8b96ecf5662706e77e8c7a",
+    "nous/kernel46.py": "3f1e0b7ceaa4472cee39f4ddd7cde86b7616c088e97f8dc8232bd53b5782961e",
+    "nous/kernel47.py": "a387ba207b91ffde688a550a30d2ce43d9a950ab6ef1a5678d75721c1f09e421",
+    "nous/tide48.py": "fb5809ad25b8d7d0d6bad030aa6d37dd3b8fb46ac3b8b5222d1e0e28b5b84eb1",
+    "nous/shore48.py": "6f03ffa1e3290e8fd42d29991183eebcaf985af6cc79bcbaa6a7d50241bf150b",
+    "port48.py": "53c6fde4425f991754cf10af517af6686d94342957c549a358216cc185d01279",
+    "results/question45/plan.json": "603176f9b4adff0757ba00b8c13014ecdb0690bb3a6f8aa1bd557e772721fc77",
+    "results/question45/sealed.json": "e0e9bb6495e9c50f92132130dc207bdc90cf79886eb76303cb4a9c0761f6ab6a",
+    "results/question45/traces.json": "52ae3d2c8e5e714a22c3031c394f3bfbb6cf9568aa49b7c387b3e0d1984735d8",
+    "results/question45/raw/92651/0.json": "899df53ad49cd236010702dcb75722e38654c8de72486551fd2dfe0fd425d7c5",
+    "results/question45/raw/92651/1.json": "b2163a430337686b2d536a2b00b433160425691d47a27d1ae28e3c57258ba081",
+    "results/question45/raw/92651/2.json": "7da4cad107f13e2a65099b9e258d922e5549e717aeb4b877ec8643c5c8330ce8",
+    "results/question45/raw/92651/3.json": "9ce467f5238113cbe0b9fc57b736bd4936038b3499115aaf6c607880d7295b87",
+    "results/question45/raw/10867/0.json": "80634277a878f5137d24a40b614eb4d2f48500ddd1b51d8bb4f1d5d0427a7209",
+    "results/question45/raw/10867/1.json": "c877ec66b01d59d0d62cbf09dec2227cf897264d72a28857b7a2ebb072d3f6c7",
+    "results/question45/raw/10867/2.json": "d86b79ab46d8e96daf081af9dd41b10f699b24e5df2fbed99f316990c0a47b9c",
+    "results/question45/raw/10867/3.json": "4c3c6caa44ba402e74a38c146d3a0e1f3dad8b677a0255ffda4a382df3b43a28",
+    "results/question45/raw/79584/0.json": "813f8f7f706611a03060c1205114d7350ba25323a6622051254223e53331c2e3",
+    "results/question45/raw/79584/1.json": "04e1fa3c04f65f19733d8356ebb5046d848472864bcc1899adb77dd0004b7ed4",
+    "results/question45/raw/79584/2.json": "52b0c1f1e78c0096248c4b0132486ac1516733ab5aea3bf9c213b3fde59acfd4",
+    "results/question45/raw/79584/3.json": "4191f79f7c9b819c80b0d22b240b4b61caf208a8580c9ac4730ae3c300e14f18",
+    "results/question45/raw/34624/0.json": "3ae41b21aa323dc92fe5f67de08a202863ec7caa1e4642da57656b1c7a3dc4d3",
+    "results/question45/raw/34624/1.json": "766b30e70f04d2baa24054a1d79dfa8f8cdc09aba521a329262307539617f95c",
+    "results/question45/raw/34624/2.json": "2ec5f8f14c6acb02e7781830ae555a50a83b8a91a9c2874ea33ccfd14a4da950",
+    "results/question45/raw/34624/3.json": "13a065f69612beb1834b3c07eb372b0959fde5fae2ec392910c058611df37e3e",
+    "results/question45/raw/92563/0.json": "01f7615b5caf6b74971ff272cc78f4af80fde8d81a8a1d0f14e6348ce7758ef9",
+    "results/question45/raw/92563/1.json": "4e676c54b997bd7ffe1b71f3cb94bc63d81eeb5e01205dc9e26b6d75e1a604c2",
+    "results/question45/raw/92563/2.json": "b16359189e57a2c05b35364423d471d8240fbeed3e8e42ca453bb56707913157",
+    "results/question45/raw/92563/3.json": "47e42bd10414201da4fe4249ae2ee37ce8ab4bfc6f2a4e9f5119d6aef1310660",
+    "results/question45/raw/87810/0.json": "25f0de5461ffbc71e047e8c7c766d08f8c9ce04d3962f20a4c057da700fc8602",
+    "results/question45/raw/87810/1.json": "64c340a5e5c372887b58b157b60768b9b49427e9b713c0683f50d5af48b352fc",
+    "results/question45/raw/87810/2.json": "9c9fdfe48be531555cb8e9570c65c559e770c0064ebf86a642bd335e951f3a53",
+    "results/question45/raw/87810/3.json": "1db8fb77fd5ab60d53b2ef81473e0a7f4fac3e60016053390776e6fe9d1d539a"
+  },
+  "rows": {
+    "63480": {
+      "n": 0,
+      "line": "S2",
+      "model": "S",
+      "arm": "start"
+    },
+    "41505": {
+      "n": 0,
+      "line": "T1",
+      "model": "T",
+      "arm": "start"
+    },
+    "17484": {
+      "n": 0,
+      "line": "S0",
+      "model": "S",
+      "arm": "start"
+    },
+    "99483": {
+      "n": 0,
+      "line": "T0",
+      "model": "T",
+      "arm": "start"
+    },
+    "54001": {
+      "n": 0,
+      "line": "T2",
+      "model": "T",
+      "arm": "start"
+    },
+    "69017": {
+      "n": 0,
+      "line": "S1",
+      "model": "S",
+      "arm": "start"
+    },
+    "52195": {
+      "n": 1,
+      "line": "S1",
+      "model": "S",
+      "arm": "edit"
+    },
+    "51904": {
+      "n": 1,
+      "line": "T1",
+      "model": "T",
+      "arm": "own"
+    },
+    "57967": {
+      "n": 1,
+      "line": "T0",
+      "model": "T",
+      "arm": "bare"
+    },
+    "27087": {
+      "n": 1,
+      "line": "T1",
+      "model": "T",
+      "arm": "guest"
+    },
+    "38489": {
+      "n": 1,
+      "line": "T2",
+      "model": "T",
+      "arm": "guest"
+    },
+    "30988": {
+      "n": 1,
+      "line": "S1",
+      "model": "S",
+      "arm": "guest"
+    },
+    "92407": {
+      "n": 1,
+      "line": "S2",
+      "model": "S",
+      "arm": "own"
+    },
+    "63229": {
+      "n": 1,
+      "line": "T1",
+      "model": "T",
+      "arm": "bare"
+    },
+    "42207": {
+      "n": 1,
+      "line": "S0",
+      "model": "S",
+      "arm": "edit"
+    },
+    "32335": {
+      "n": 1,
+      "line": "S0",
+      "model": "S",
+      "arm": "bare"
+    },
+    "39073": {
+      "n": 1,
+      "line": "S2",
+      "model": "S",
+      "arm": "guest"
+    },
+    "21981": {
+      "n": 1,
+      "line": "T2",
+      "model": "T",
+      "arm": "bare"
+    },
+    "57718": {
+      "n": 1,
+      "line": "S1",
+      "model": "S",
+      "arm": "bare"
+    },
+    "78195": {
+      "n": 1,
+      "line": "S2",
+      "model": "S",
+      "arm": "edit"
+    },
+    "84915": {
+      "n": 1,
+      "line": "S1",
+      "model": "S",
+      "arm": "own"
+    },
+    "30311": {
+      "n": 1,
+      "line": "T2",
+      "model": "T",
+      "arm": "edit"
+    },
+    "77866": {
+      "n": 1,
+      "line": "S2",
+      "model": "S",
+      "arm": "bare"
+    },
+    "20344": {
+      "n": 1,
+      "line": "T0",
+      "model": "T",
+      "arm": "guest"
+    },
+    "90193": {
+      "n": 1,
+      "line": "T2",
+      "model": "T",
+      "arm": "own"
+    },
+    "70358": {
+      "n": 1,
+      "line": "S0",
+      "model": "S",
+      "arm": "own"
+    },
+    "22770": {
+      "n": 1,
+      "line": "T0",
+      "model": "T",
+      "arm": "own"
+    },
+    "25204": {
+      "n": 1,
+      "line": "T0",
+      "model": "T",
+      "arm": "edit"
+    },
+    "90365": {
+      "n": 1,
+      "line": "S0",
+      "model": "S",
+      "arm": "guest"
+    },
+    "94576": {
+      "n": 1,
+      "line": "T1",
+      "model": "T",
+      "arm": "edit"
+    },
+    "71699": {
+      "n": 2,
+      "line": "S2",
+      "model": "S",
+      "arm": "bare"
+    },
+    "36283": {
+      "n": 2,
+      "line": "T2",
+      "model": "T",
+      "arm": "bare"
+    },
+    "20100": {
+      "n": 2,
+      "line": "T0",
+      "model": "T",
+      "arm": "own"
+    },
+    "70961": {
+      "n": 2,
+      "line": "T1",
+      "model": "T",
+      "arm": "guest"
+    },
+    "69448": {
+      "n": 2,
+      "line": "T2",
+      "model": "T",
+      "arm": "own"
+    },
+    "23697": {
+      "n": 2,
+      "line": "T2",
+      "model": "T",
+      "arm": "guest"
+    },
+    "96572": {
+      "n": 2,
+      "line": "S0",
+      "model": "S",
+      "arm": "guest"
+    },
+    "64118": {
+      "n": 2,
+      "line": "S1",
+      "model": "S",
+      "arm": "edit"
+    },
+    "75353": {
+      "n": 2,
+      "line": "S0",
+      "model": "S",
+      "arm": "bare"
+    },
+    "61087": {
+      "n": 2,
+      "line": "S2",
+      "model": "S",
+      "arm": "edit"
+    },
+    "73227": {
+      "n": 2,
+      "line": "T0",
+      "model": "T",
+      "arm": "bare"
+    },
+    "69358": {
+      "n": 2,
+      "line": "S1",
+      "model": "S",
+      "arm": "guest"
+    },
+    "81390": {
+      "n": 2,
+      "line": "S1",
+      "model": "S",
+      "arm": "bare"
+    },
+    "55799": {
+      "n": 2,
+      "line": "S0",
+      "model": "S",
+      "arm": "own"
+    },
+    "63802": {
+      "n": 2,
+      "line": "T1",
+      "model": "T",
+      "arm": "bare"
+    },
+    "22997": {
+      "n": 2,
+      "line": "S0",
+      "model": "S",
+      "arm": "edit"
+    },
+    "45662": {
+      "n": 2,
+      "line": "S1",
+      "model": "S",
+      "arm": "own"
+    },
+    "96408": {
+      "n": 2,
+      "line": "T1",
+      "model": "T",
+      "arm": "own"
+    },
+    "89074": {
+      "n": 2,
+      "line": "T2",
+      "model": "T",
+      "arm": "edit"
+    },
+    "62688": {
+      "n": 2,
+      "line": "T1",
+      "model": "T",
+      "arm": "edit"
+    },
+    "74248": {
+      "n": 2,
+      "line": "T0",
+      "model": "T",
+      "arm": "edit"
+    },
+    "92285": {
+      "n": 2,
+      "line": "T0",
+      "model": "T",
+      "arm": "guest"
+    },
+    "97820": {
+      "n": 2,
+      "line": "S2",
+      "model": "S",
+      "arm": "guest"
+    },
+    "72541": {
+      "n": 2,
+      "line": "S2",
+      "model": "S",
+      "arm": "own"
+    }
+  },
+  "ships": {
+    "S0": {
+      "line": "S0",
+      "body": "Ветер",
+      "phases": [
+        "376",
+        "352"
+      ],
+      "kilnFirst": true,
+      "yardFirst": false
+    },
+    "T0": {
+      "line": "T0",
+      "body": "Иней",
+      "phases": [
+        "164",
+        "301"
+      ],
+      "kilnFirst": false,
+      "yardFirst": true
+    },
+    "S1": {
+      "line": "S1",
+      "body": "Кедр",
+      "phases": [
+        "844",
+        "315"
+      ],
+      "kilnFirst": false,
+      "yardFirst": false
+    },
+    "T1": {
+      "line": "T1",
+      "body": "Клён",
+      "phases": [
+        "317",
+        "680"
+      ],
+      "kilnFirst": false,
+      "yardFirst": true
+    },
+    "S2": {
+      "line": "S2",
+      "body": "Туман",
+      "phases": [
+        "437",
+        "579"
+      ],
+      "kilnFirst": true,
+      "yardFirst": false
+    },
+    "T2": {
+      "line": "T2",
+      "body": "Янтарь",
+      "phases": [
+        "273",
+        "859"
+      ],
+      "kilnFirst": true,
+      "yardFirst": true
+    }
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "prompt": "Работай только с пультом через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous48/port48.py KEY\"})).output). До DONE повторяй вызов с пробелом и одной строкой ответа в одинарных кавычках после номера. Только своя панель. В финале только DONE."
+}

@@ -1,0 +1,25 @@
+{
+  "at": 1797952006355280400,
+  "hashes": {
+    "PROTOCOL-39B.md": "99a632b15171236c11ca5a1dee00ae495d3a8a544ae7027a8777d475910c3224",
+    "nous/mirror39.py": "308da1c87035b9c0a5172046d94a160c8793b191d3acd3c3d8dbbac3baaef6cb",
+    "repeat39.py": "75dcf5448fbe04c13bcae88eec744f26d3ab92a9cc1e039e3582933d01b38cd5",
+    "results/method39/seal.json": "d1dadbe7b3bf0353c835b1ad6cb18795e0336f15a0008f12e63bcda9c46ffa2c",
+    "results/method39/scores.json": "844c4b7bd7b51ec5cc392b6712e7d85f1b8909074c74a7eb60cdf5e99844aa3a",
+    "results/method39/plan.json": "bb47886fe158b27ef1990bf5fe06d6f9968fce1424ea347b2454f63abf0caa28"
+  },
+  "slots": {
+    "63288": "N",
+    "41383": "S",
+    "74202": "S",
+    "79752": "S",
+    "31203": "N",
+    "17265": "N",
+    "65799": "N",
+    "72624": "S"
+  },
+  "draws": [
+    3335957052022071,
+    2479092134427122
+  ]
+}

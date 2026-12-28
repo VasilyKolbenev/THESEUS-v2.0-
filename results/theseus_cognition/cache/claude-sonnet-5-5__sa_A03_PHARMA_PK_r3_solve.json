@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A03_PHARMA_PK_r3_solve",
+  "prompt_sha256": "9e878793dea5d0ab9837052e59824e4c08c26e1e8aa5c3bed7e1686e87f2e0aa",
+  "latency_ms": 4042,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 390,
+    "output_tokens": 436,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 390,
+        "output_tokens": 436,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 350
+    }
+  },
+  "content": "{\"python_code\":\"100+8*25\",\"final_answer\":300.0,\"reasoning\":\"Bolus 100 mg plus 8 h drip at 25 mg/h (8*25 = 200 mg) gives 100 + 200 = 300 mg total.\"}"
+}

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B11_FLEET_SOLID_r2_step1",
+  "prompt_sha256": "1fda6f88ebca0938d42cf8d755a29e66aa31183317e428a42db343aa5be68e73",
+  "latency_ms": 2863,
+  "usage": {
+    "input_tokens": 5491,
+    "input_tokens_details": {
+      "cached_tokens": 3258,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 94,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5585,
+    "attribution": {
+      "items": {
+        "msg_08bc231cc43cdf65016b3249ac186487d281d6adbacbb6732c": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_08bc231cc43cdf65016b3249ac186487d28599665ba9933c0f": {
+          "input_tokens": 421,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 421,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_08bc231cc43cdf65016b3249ac186487d2886b115756a34c60": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_08bc231cc43cdf65016b3249aca24487d299d635705b013b6c": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 94,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 94
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"action\": \"DIRECT\",\n  \"probe\": \"\",\n  \"confidence\": 1.0,\n  \"python_code\": \"40 * 3 + 35 * 4\",\n  \"final_answer\": 260.0,\n  \"reasoning\": \"Each rover with both faults needs both swaps, so the overlap does not affect the total. The M swaps cost 120 credits and the N swaps cost 140 credits.\"\n}"
+}

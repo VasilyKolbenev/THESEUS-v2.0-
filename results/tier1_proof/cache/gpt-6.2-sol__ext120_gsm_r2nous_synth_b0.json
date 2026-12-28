@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_GSM_01\": \"sugar = 51\\nwater = 5\\nmilk = 7\\ncream = 2 * sugar\\nans = 220 * sugar / (sugar + water + milk + cream)\\nassert ans == 68\",\n  \"EXT_GSM_02\": \"hidden = 9 * 12 - 3\\nliam = 5\\nyusuf = 2 * liam\\npavel = yusuf - 4\\ndaphne = pavel // 2\\njames = 4 * 12 + yusuf + liam\\nans = hidden - (liam + yusuf + pavel + daphne + james)\\nassert ans == 18\",\n  \"EXT_GSM_03\": \"ravi = 47 - 8\\npavel = ravi + 22\\nleilani = ravi - 10\\nans = (ravi + pavel + leilani) / 3 - leilani\\nassert ans == 14\",\n  \"EXT_GSM_04\": \"girls = 24\\nboys = girls // 3\\nans = 100 * girls / (girls + boys)\\nassert ans == 75\",\n  \"EXT_GSM_05\": \"price = 15 * 120 // 100\\npounds = 7 * 2\\ndiscounted = 10\\nans = price * discounted * 80 // 100 + price * (pounds - discounted) + 1\\nassert ans == 217\",\n  \"EXT_GSM_06\": \"green = 9\\nwhite = 2 * green\\ntotal = 45\\npink = total - green - white\\nans = 100 * pink / total\\nassert ans == 40\",\n  \"EXT_GSM_07\": \"diego = 21\\npriya = 2 * diego - 5\\nqasim = diego - 9\\nmia = qasim + 10\\nans = (diego + priya + qasim + mia) / 4 + 4\\nassert ans == 27\",\n  \"EXT_GSM_08\": \"giant = 9\\nsmall = 14\\nmedium = 12\\ntiny = 47 - giant - small - medium\\nans = 337 - (14 * giant + small / 2 + 3 * medium + tiny / 4)\\nassert ans == 165\",\n  \"EXT_GSM_09\": \"blocks = 33\\nanimals = 5\\nfigures = 2 * (blocks + animals)\\ncrayons = 12\\nstickers = 9 * 13\\nrings = 28\\nans = 320 - (blocks + animals + figures + crayons + stickers + rings)\\nassert ans == 49\",\n  \"EXT_GSM_10\": \"emails = 32\\nneed = emails * 75 // 100\\nusual = need // 2 - 2\\novertime = usual * 120 // 100\\nans = 3 * usual + overtime\\nassert ans == 42\",\n  \"EXT_GSM_11\": \"months = 24\\napricots = 20 * (28 * 4 // 2) * (months // 6)\\ngrapes = 12 * 14 * (months // 4)\\nans = apricots - grapes\\nassert ans == 3472\",\n  \"EXT_GSM_12\": \"loaf = 10\\nmuffin = loaf / 8\\nans = 2 * loaf - 8 * muffin * 90 / 100\\nassert ans == 11\",\n  \"EXT_GSM_13\": \"wednesday = 67\\nthursday = 176\\nfriday = 5 * wednesday\\nsubtotal = wednesday + thursday + friday\\nsaturday = subtotal // 2\\nboxes = (subtotal + saturday) // 17\\nans = 12 * boxes\\nassert ans == 612\",\n  \"EXT_GSM_14\": \"graduates = 600\\navailable = 7500 - graduates - 250 - 50\\nans = available // graduates\\nassert ans == 11\",\n  \"EXT_GSM_15\": \"budget = 410000\\nprice = 500000 * 80 // 100\\nbrokerage = price * 7 // 100\\ntransfer = price * 12 // 100\\nans = price + brokerage + transfer - budget\\nassert ans == 66000\"\n}",
+  "latency_ms": 43886,
+  "usage": {
+    "input_tokens": 6561,
+    "input_tokens_details": {
+      "cached_tokens": 3712,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1225,
+    "output_tokens_details": {
+      "reasoning_tokens": 277
+    },
+    "total_tokens": 7786,
+    "attribution": {
+      "items": {
+        "msg_06da7616591b6d2f016b30d8af355887d084992dad27238269": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06da7616591b6d2f016b30d8af355887d0aa559d214e7e412f": {
+          "input_tokens": 1491,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1491,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06da7616591b6d2f016b30d8af355887d0acfb617ae087cb1c": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06da7616591b6d2f016b30d8b40ce087d0b2732d40c3e7e895": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 948,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 948
+            }
+          ]
+        },
+        "rs_06da7616591b6d2f016b30d8afab8887d086c6e4791ad23aaf": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 277
+        }
+      }
+    }
+  }
+}

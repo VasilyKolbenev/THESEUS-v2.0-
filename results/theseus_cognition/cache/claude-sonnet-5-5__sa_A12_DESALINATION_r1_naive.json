@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A12_DESALINATION_r1_naive",
+  "prompt_sha256": "452ce06ad580c40f945e2cf503f3cedd9c334ed02a5066d14d06dd25ef9a52a5",
+  "latency_ms": 2905,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 372,
+    "output_tokens": 241,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 372,
+        "output_tokens": 241,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 99
+    }
+  },
+  "content": "{\"python_code\": \"feed_m3h = 200\\nrecovery_fraction = 0.45\\nbrine = feed_m3h * (1 - recovery_fraction)\\nprint(brine)\", \"final_answer\": 110.0, \"reasoning\": \"Per S1, brine discharge = feed * (1 - recovery) = 200 * (1 - 0.45) = 110 m3/h, matching D1/D2/D3.\"}"
+}

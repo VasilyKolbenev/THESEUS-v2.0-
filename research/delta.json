@@ -1,0 +1,36 @@
+{
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13556340/",
+  "location": "Results, increments in Q, near equation 13",
+  "reported": "delta Q ~ N(0,1), p < 0.01",
+  "scope": "Uses delta itself as Z as printed. No additional standardization specified in this statement. Does not assess other tests or the raw data.",
+  "groups": {
+    "A": {
+      "q1": 0.4985,
+      "q0": 0.372,
+      "printed": {
+        "z": 0.126,
+        "right_tail": 0.44986596,
+        "two_sided": 0.89973192
+      },
+      "difference": {
+        "z": 0.1265,
+        "right_tail": 0.44966807,
+        "two_sided": 0.89933615
+      }
+    },
+    "B": {
+      "q1": 0.5212,
+      "q0": 0.389,
+      "printed": {
+        "z": 0.132,
+        "right_tail": 0.44749215,
+        "two_sided": 0.89498429
+      },
+      "difference": {
+        "z": 0.1322,
+        "right_tail": 0.44741305,
+        "two_sided": 0.8948261
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B06_REBATE_KNIFE_r3_org2_s2",
+  "prompt_sha256": "a62e16829112a5971630c876b3f9cf6cf40810ea6ccf9a393a39939ea31353aa",
+  "latency_ms": 6028,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 681,
+    "output_tokens": 577,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 681,
+        "output_tokens": 577,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 512
+    }
+  },
+  "content": "{\"python_final\":\"nE=72;nW=100-nE;profit=38*(nE+nW)-400-600+500*((nE>60)+(nW>60));profit\",\"final_answer\":3300}"
+}

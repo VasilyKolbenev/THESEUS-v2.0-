@@ -1,0 +1,103 @@
+{
+  "counts": {
+    "selfPair": 4,
+    "otherPair": 4,
+    "unsignedPair": 4,
+    "wrote": 2,
+    "explicit": 2,
+    "prior": 0,
+    "withGoal": 2,
+    "transfer": 2,
+    "difference": 2,
+    "strict": 2
+  },
+  "by": {
+    "R": {
+      "best": 4,
+      "evaluated": 4,
+      "sent": 2,
+      "prior": 0,
+      "explicit": 2,
+      "newRule": 0,
+      "costCheck": 0
+    },
+    "S": {
+      "best": 4,
+      "evaluated": 4,
+      "sent": 2,
+      "prior": 0,
+      "explicit": 0,
+      "newRule": 2,
+      "costCheck": 0
+    },
+    "O": {
+      "best": 4,
+      "evaluated": 4,
+      "sent": 3,
+      "prior": 0,
+      "explicit": 2,
+      "newRule": 1,
+      "costCheck": 0
+    },
+    "P": {
+      "best": 4,
+      "evaluated": 4,
+      "sent": 2,
+      "prior": 0,
+      "explicit": 0,
+      "newRule": 2,
+      "costCheck": 0
+    },
+    "U": {
+      "best": 4,
+      "evaluated": 4,
+      "sent": 3,
+      "prior": 0,
+      "explicit": 3,
+      "newRule": 0,
+      "costCheck": 0
+    },
+    "W": {
+      "best": 4,
+      "evaluated": 4,
+      "sent": 0,
+      "prior": 0,
+      "explicit": 0,
+      "newRule": 0,
+      "costCheck": 0
+    },
+    "Q": {
+      "best": 4,
+      "evaluated": 4,
+      "sent": 3,
+      "prior": 0,
+      "explicit": 2,
+      "newRule": 1,
+      "costCheck": 4
+    },
+    "F": {
+      "best": 2,
+      "evaluated": 4
+    },
+    "H": {
+      "best": 1,
+      "evaluated": 4
+    },
+    "T": {
+      "best": 4,
+      "evaluated": 4
+    }
+  },
+  "extra": {
+    "counts": {
+      "N": 0,
+      "P": 0,
+      "D": 4,
+      "J": 4
+    },
+    "volga": {
+      "AB": 2,
+      "BA": 2
+    }
+  }
+}

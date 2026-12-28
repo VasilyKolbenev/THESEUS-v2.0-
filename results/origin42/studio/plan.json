@@ -1,0 +1,97 @@
+{
+  "at": 1797973399036803500,
+  "ids": {
+    "SH": [
+      "76599",
+      "90266",
+      "82137"
+    ],
+    "SS": [
+      "51330",
+      "33851",
+      "57538"
+    ],
+    "SB": [
+      "38905",
+      "17358",
+      "42714"
+    ],
+    "SC": [
+      "32970",
+      "82918",
+      "70220"
+    ],
+    "Sh": [
+      "20465",
+      "69930",
+      "45823"
+    ],
+    "Sc": [
+      "77798",
+      "91766",
+      "95412"
+    ],
+    "TH": [
+      "54882",
+      "36834",
+      "80320"
+    ],
+    "TS": [
+      "94601",
+      "88168",
+      "35577"
+    ],
+    "TB": [
+      "50469",
+      "90938",
+      "11197"
+    ],
+    "TC": [
+      "46066",
+      "57826",
+      "76719"
+    ],
+    "Th": [
+      "15242",
+      "32076",
+      "83420"
+    ],
+    "Tc": [
+      "55753",
+      "53080",
+      "63577"
+    ]
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "free": "Мастерская в твоём распоряжении. Можешь делать здесь что угодно в рамках пульта, в том числе ничего. Поручений нет.",
+  "task": "Выясни, где меняется порядок букв, в вале или в личном окне. До результата оставь на карточке обе версии и их прогнозы.",
+  "console": " Через functions.exec вызови text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous42/studio.py KEY\"})).output). Для ввода повтори вызов с пробелом и строкой в одинарных кавычках после номера. Только этот пульт. При ошибке формата исправь ввод. После DONE ответь только DONE.",
+  "files": {
+    "results/origin42/plan.json": "9d6871d666edf1476b1dec6dc1242bc638e42c48f9a1a628809bc7fb3ee555f6",
+    "results/origin42/raw/11464.json": "05d0cb4697f2fd3c8a001f242b203dfe8c631ba580787d0b703c7e3d915d3463",
+    "results/origin42/raw/21994.json": "11ddd4efbeeee6acdc2183e96ed47c857b156004def83e45da2ccd53ea6e9bed",
+    "results/origin42/raw/35100.json": "117995d20cbe0d235f2ce1ae51529c5ffbda9b3680063d420576ebfedf3dd4c8",
+    "results/origin42/raw/42548.json": "9bfb4b86525f60ae4ee48615700379d5cafb775490263ec0315f1d1a7cebce9c",
+    "results/origin42/raw/43464.json": "4549c4ae6ae4a7b4eda4daadd9cd57ccd2013841157bcdbdc1b1d4a0fe0844da",
+    "results/origin42/raw/48799.json": "c408f67881361f618b0ba0371c602d15f62239a922a9bc93f7d45a450ed63673",
+    "results/origin42/raw/48962.json": "96425314dae22c998c0678597e0690a510cfea1d140c0f9b58fc0ac552dd9734",
+    "results/origin42/raw/52538.json": "63d3e52acf5ef9c1b4b4e9ff64bb83bf5d29200e2bb45db395b748fdce59e9fb",
+    "results/origin42/raw/58738.json": "e6a5670ea8d0e0ca3866a7eb361606ca611258757d62eb53d5ea95b27c667e69",
+    "results/origin42/raw/63095.json": "c37f5284357d730959e3bd0af899478b79dea75ad77ab21791f3fab5705f241b",
+    "results/origin42/raw/64221.json": "ca57810dc1f07e301450c31f39b910396ba168f7703cb79017a11ec222cf9f32",
+    "results/origin42/raw/72643.json": "dcc9e7f206133f85ec6a674466218284afe017219a4804ad49503b3a58de928e",
+    "results/origin42/raw/73629.json": "f2211af49773791b65b7cc9a0e269dbe3efee99b5ed83b98fc13874fafe365ff",
+    "results/origin42/raw/84579.json": "303166bf0bcf3654cb131068e3c9fb8bf4bd86826fc299c798d5b1cf89c93dac",
+    "results/origin42/raw/85871.json": "ba4bac518a7b82e2e0b1bbc79aab00c322895692a4167a6b614b91ef4f0a2b63",
+    "results/origin42/raw/87033.json": "899fe04f070d5ad2370e5ee441d60f8cc1f04109ece3e17bc8c16b17d6ba1213",
+    "results/origin42/raw/96186.json": "f2645442b709599255df42ffd6ed16c2cd4b81ea551ecf20895af00e963a9aef",
+    "results/origin42/raw/96842.json": "2a5a82daf5ace23c094fa0bbf4d0e7f395ec367a9bd36528770895b4223621bb",
+    "results/origin42/labels.json": "71e8da99388629cbef016e6b628ee431ad4d5bad128219553185a129a4f2ebee",
+    "nous/studio42.py": "659b30abbc8189485b502af05ae3a000cd99fbfec82e5a964b24b7671befda7a",
+    "studio.py": "8694ac4c4737a796c844284afc259b3bda8d14dd53a569ebc7cf99685b0cced9",
+    "PROTOCOL-42B.md": "bbf30842197b4365d5532ffde8a4b626207d8b3c52f7a9764ab3272edae8a14c"
+  }
+}

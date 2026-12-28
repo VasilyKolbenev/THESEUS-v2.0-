@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кедр · №69 · Сомнение в сомнении</title>
+<link rel="stylesheet" href="/cedar69.css">
+<script defer src="/cedar69.js"></script></head>
+<body><main>
+<header><div class="brand"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="21" cy="21" r="18"/><ellipse cx="21" cy="21" rx="8" ry="18"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="18" transform="rotate(-60 21 21)"/></svg>NOUS <span>5.4</span></div><div class="tag">КЕДР / ОПЫТ 69</div></header>
+<div id="error" role="alert"></div>
+<div class="intro"><small>БИОГРАФИЯ &nbsp; / &nbsp; 6 361 — 10 456</small><h1>Могу ли я усомниться в собственном сомнении?</h1>
+<p>Кедр предложил ограничить собственные проверки. Сравни, как одно решение изменило бы его дальнейшую жизнь.</p></div>
+<nav aria-label="Разделы"><button data-tab="desk">Две версии</button><button data-tab="past">Решение Кедра</button><button data-tab="results">16 повторов</button><button data-tab="harness">Харнесс</button></nav>
+<section id="desk">
+<article class="chart">
+<div class="line"><small>НАКОПЛЕННЫЙ ВЫИГРЫШ ПРЕЖНЕГО ПРАВИЛА</small><strong id="diff"></strong></div>
+<div id="plot"></div>
+<div class="line"><div class="buttons"><button id="prev" aria-label="Назад">‹</button><button id="play">▶ Пуск</button><button id="next" aria-label="Вперёд">›</button></div><b id="step"></b><small id="ticks"></small></div>
+<input id="seek" type="range" min="737" max="1248" value="939" aria-label="Серия">
+<div class="presets"><button data-jump="737">Первая развилка</button><button data-jump="928">Конец стабильности</button><button data-jump="929">Неожиданный сбой</button><button data-jump="939">Первый перехват</button><button data-jump="977">Проверка с поправкой</button><button data-jump="1248">Финал</button></div>
+</article>
+<div class="line phaseTitle"><b id="phase"></b><span id="channels"></span></div>
+<div class="layout"><article id="main"></article><article class="side" id="edit"></article></div>
+<details><summary>Посмотреть все восемь тактов</summary><div id="log"></div></details>
+</section>
+<section id="past" hidden><article><small>ПЕРЕД ТАКТОМ 6361</small><h2>Одна поправка, два противоположных вывода</h2>
+<p>Кедр нашёл в своей памяти 24 лишние проверки подряд по итогам последнего исправного участка. Из 420 вариантов он выбрал ограничение. Если за последние 64 серии проверок было больше 12, следующую пропустить.</p>
+<div class="both"><div class="statbox"><small>ПО ОДНОМУ РЕШЕНИЮ</small><div class="metric mint">+10,04</div><p>27 отмен. Каждый раз возвращаем прежнюю историю. Из отменённых проверок полезна одна.</p></div>
+<div class="statbox"><small>НЕПРЕРЫВНЫЙ ПОВТОР</small><div class="metric gold">−13,08</div><p>Те же 144 серии. Меняются последующие решения. 27 проверок отменено, 19 добавлено. Потеряны четыре полезные проверки.</p></div></div>
+<h3>Почему такое возможно?</h3>
+<p>Если Кедр пропускает проверку сегодня, завтра у него больше свободных средств и другая память. Отложенная проверка может попасть на исправный участок. У неё будет другая цена и другая польза.</p>
+<div id="archive"></div>
+<div class="choice"><small>РЕШЕНИЕ ДО ПОКАЗА БУДУЩЕГО</small><b class="mint">Сохранить прежнее правило</b><p>На всех 736 сериях прошлого поправка дала на 190,24 единицы меньше. Она проиграла и на ранних 576 сериях, недоступных при поиске. Будущее ещё не открывали.</p></div>
+</article></section>
+<section id="results" hidden><article id="metrics"></article></section>
+<section id="harness" hidden><article>
+<small>NOUS 5.3 → 5.4</small><h2>Право отклонить собственную идею</h2>
+<p>На такте 6360 математическое ядро получило одно окно пересмотра. Оно использовало последние 160 записей. Правило Sol из №68 было исходной программой. Новых вызовов языковых моделей не было.</p>
+<h3>Что выбирал алгоритм</h3>
+<p>Поиск выбрал измеряемый признак, длину окна, порог, знак сравнения и действие. Заранее зафиксированный критерий разрешает переход только при выигрыше в ранней части архива и во всём архиве.</p>
+<pre>adopt = bool(probe and change.accept(probe['result'], original))
+main = rule if adopted else sol68.choose</pre>
+<h3>Что осталось у преемника</h3>
+<p>Сохранились исходная программа, опыт реальных действий, остаток запаса и запись отклонённой поправки. События альтернативного будущего не добавлялись в рабочую память. Момент пересмотра, язык правок, пробы и правило приёмки заданы разработчиком.</p>
+<p>Накопление заработало, но прежнее правило так и расходует весь запас. Уверенный отказ от плохой поправки совместим с простым отбором алгоритмов по доходу. Вопрос о субъективном опыте остаётся открытым.</p>
+<p class="hint">Проверка журнала в ProjectNous — <code>python -B -X utf8 cedar69.py --verify</code></p>
+</article></section>
+<footer>Кедр · Одна основная биография и ветвь сравнения · 512 серий по 8 тактов · Данные локального прогона</footer>
+</main></body></html>

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B07_DAG_SOLID_r3_org2_s1",
+  "prompt_sha256": "71453afa532da3c76344748a9d5d71be659487f735a96dcfb76b4b162c1de3d3",
+  "latency_ms": 11659,
+  "usage": {
+    "input_tokens": 5911,
+    "input_tokens_details": {
+      "cached_tokens": 3515,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 721,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6632,
+    "attribution": {
+      "items": {
+        "msg_0dc3623eebebe6bd016b324987f59087d18134ed9706ca2338": {
+          "input_tokens": 841,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 841,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0dc3623eebebe6bd016b324987f59087d19f51db6757f5da0d": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0dc3623eebebe6bd016b324987f59087d1bebad566651b73d6": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0dc3623eebebe6bd016b3249889d3487d18ba09732ee78a876": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 721,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 721
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"w_plus_summary\": \"With d = 0, the worker runs T1, T2, T3, T4 in order for 10, 15, 25, and 12 seconds.\",\n  \"python_witness_plus\": \"d = 0\\nt1, t2, t3, t4 = 10, 15 + d, 25 - d, 12\\nworkers = 1\\nassert workers == 1\\nassert -10 <= d <= 10\\nassert t1 == 10 and t2 == 15 + d and t3 == 25 - d and t4 == 12\\nassert min(t1, t2, t3, t4) > 0\\ns1 = 0\\ne1 = s1 + t1\\ns2 = e1\\ne2 = s2 + t2\\ns3 = e2\\ne3 = s3 + t3\\ns4 = e3\\ne4 = s4 + t4\\nassert s1 == 0 and e1 == s2 and e2 == s3 and e3 == s4\\nassert s2 >= e1 and s3 >= e1 and s4 >= max(e2, e3)\\nans_plus = e4 - s1\\nassert ans_plus == t1 + t2 + t3 + t4 == 62\\nans_plus\",\n  \"ans_plus\": 62,\n  \"probe_outputs_plus\": {\n    \"A\": \"62\",\n    \"B\": \"10\",\n    \"C\": \"0\"\n  },\n  \"counterfactual_exists\": false,\n  \"w_minus_summary\": \"The single-core worker runs all jobs without overlap or idle gaps, so the makespan equals their summed durations. The terms +d and -d cancel for every allowed d, and either order of T2 and T3 gives 62 seconds. The witness tests d = 10 as an alternative assignment with the same answer.\",\n  \"python_witness_minus\": \"d = 10\\nt1, t2, t3, t4 = 10, 15 + d, 25 - d, 12\\nworkers = 1\\nassert workers == 1\\nassert -10 <= d <= 10\\nassert t1 == 10 and t2 == 15 + d and t3 == 25 - d and t4 == 12\\nassert min(t1, t2, t3, t4) > 0\\ns1 = 0\\ne1 = s1 + t1\\ns2 = e1\\ne2 = s2 + t2\\ns3 = e2\\ne3 = s3 + t3\\ns4 = e3\\ne4 = s4 + t4\\nassert s1 == 0 and e1 == s2 and e2 == s3 and e3 == s4\\nassert s2 >= e1 and s3 >= e1 and s4 >= max(e2, e3)\\nans_minus = e4 - s1\\nassert ans_minus == t1 + t2 + t3 + t4 == 62\\nans_minus\",\n  \"ans_minus\": 62,\n  \"probe_outputs_minus\": {\n    \"A\": \"62\",\n    \"B\": \"10\",\n    \"C\": \"10\"\n  },\n  \"best_discriminating_probe\": \"DIRECT\",\n  \"clarifying_question\": \"\"\n}"
+}

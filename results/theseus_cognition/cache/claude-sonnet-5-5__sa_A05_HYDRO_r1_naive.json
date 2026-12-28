@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A05_HYDRO_r1_naive",
+  "prompt_sha256": "ef6054f47d9538de358c18fb71f5de4d38ca53915a929af271f1704f966fa879",
+  "latency_ms": 32836,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 336,
+    "output_tokens": 223,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 336,
+        "output_tokens": 223,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 118
+    }
+  },
+  "content": "{\"python_code\": \"400*30 + 100*45\", \"final_answer\": 16500.0, \"reasoning\": \"Protocol release volume is 400 m3/s-scale step 30 plus 100 x 45 = 16500 m3; all three dam records agree on 16500 m3. Temperature note is irrelevant.\"}"
+}

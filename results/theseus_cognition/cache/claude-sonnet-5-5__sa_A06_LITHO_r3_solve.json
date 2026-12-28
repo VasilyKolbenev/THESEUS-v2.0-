@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A06_LITHO_r3_solve",
+  "prompt_sha256": "5fb13c6161a1810a9d63db5e7532c4df6f0f46ebf94dfffffb3c477c97841d53",
+  "latency_ms": 5591,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 355,
+    "output_tokens": 301,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 355,
+        "output_tokens": 301,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 190
+    }
+  },
+  "content": "{\"python_code\":\"30*18+20*55\",\"final_answer\":1640.0,\"reasoning\":\"Alignment is 18 s per pass (R1, consistent with D4: 90/5=18 s). EUV scan is 55 s (R2). Total = 30*18 + 20*55 = 540 + 1100 = 1640 s.\"}"
+}

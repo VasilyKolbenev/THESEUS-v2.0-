@@ -1,0 +1,1064 @@
+{
+  "lock": "0363d6e1a223c3c895be10e5c21c248289f7f68bc76f8581b382bf34d73bd49f",
+  "links": {
+    "83763": "40c0c86d158ab710d523afb5a3e71d7b2a3a126c773fe849c7d1aecb53db94a4",
+    "22943": "1998c70819ce91ad455812db41aac560f4b70ee5879d2096788b3147cf7d50af",
+    "24736": "1378d40da4d72d2705296d262b9297872e32edf06525a0b2182c16f646f3cc13",
+    "43958": "bf8327711b724e68c90edfc711f2e53dad51bae955e6913791b7aa33913a4d39",
+    "12175": "9991a5875eeccae39bb8f03ed4290ff6ae099b56ebe023b03fc29e618ab6bb8b",
+    "21724": "288634670dd9984091a96a08c8abf5d9c2bce2d398177527572b60a9e21b6d2a"
+  },
+  "authors": {
+    "T1": {
+      "key": "83763",
+      "topic": 1,
+      "question": "Как частота вспышек планктона меняется с фазой прилива в течение 24 приливов?",
+      "history": [
+        {
+          "tide": 1,
+          "sample": 91,
+          "cut": null,
+          "frames": 4,
+          "public": 2
+        },
+        {
+          "tide": 2,
+          "sample": 15,
+          "cut": null,
+          "frames": 4,
+          "public": 5
+        },
+        {
+          "tide": 3,
+          "sample": 64,
+          "cut": "D",
+          "frames": 1,
+          "public": 5
+        },
+        {
+          "tide": 4,
+          "sample": 66,
+          "cut": null,
+          "frames": 3,
+          "public": 4
+        },
+        {
+          "tide": 5,
+          "sample": 18,
+          "cut": null,
+          "frames": 3,
+          "public": 2
+        },
+        {
+          "tide": 6,
+          "sample": 14,
+          "cut": "B",
+          "frames": 3,
+          "public": 5
+        },
+        {
+          "tide": 7,
+          "sample": 40,
+          "cut": null,
+          "frames": 1,
+          "public": 4
+        },
+        {
+          "tide": 8,
+          "sample": 84,
+          "cut": null,
+          "frames": 1,
+          "public": 5
+        },
+        {
+          "tide": 9,
+          "sample": 94,
+          "cut": "C",
+          "frames": 3,
+          "public": 6
+        },
+        {
+          "tide": 10,
+          "sample": 64,
+          "cut": null,
+          "frames": 1,
+          "public": 2
+        },
+        {
+          "tide": 11,
+          "sample": 60,
+          "cut": null,
+          "frames": 1,
+          "public": 6
+        },
+        {
+          "tide": 12,
+          "sample": 96,
+          "cut": "A",
+          "frames": 1,
+          "public": 6
+        },
+        {
+          "tide": 13,
+          "sample": 82,
+          "cut": null,
+          "frames": 3,
+          "public": 2
+        },
+        {
+          "tide": 14,
+          "sample": 12,
+          "cut": null,
+          "frames": 1,
+          "public": 3
+        },
+        {
+          "tide": 15,
+          "sample": 99,
+          "cut": "B",
+          "frames": 4,
+          "public": 4
+        },
+        {
+          "tide": 16,
+          "sample": 86,
+          "cut": null,
+          "frames": 3,
+          "public": 3
+        },
+        {
+          "tide": 17,
+          "sample": 24,
+          "cut": null,
+          "frames": 1,
+          "public": 5
+        },
+        {
+          "tide": 18,
+          "sample": 19,
+          "cut": "D",
+          "frames": 4,
+          "public": 3
+        },
+        {
+          "tide": 19,
+          "sample": 34,
+          "cut": null,
+          "frames": 3,
+          "public": 5
+        },
+        {
+          "tide": 20,
+          "sample": 85,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 21,
+          "sample": 56,
+          "cut": "A",
+          "frames": 1,
+          "public": 4
+        },
+        {
+          "tide": 22,
+          "sample": 14,
+          "cut": null,
+          "frames": 3,
+          "public": 3
+        },
+        {
+          "tide": 23,
+          "sample": 35,
+          "cut": null,
+          "frames": 4,
+          "public": 6
+        },
+        {
+          "tide": 24,
+          "sample": 97,
+          "cut": "C",
+          "frames": 2,
+          "public": 4
+        }
+      ]
+    },
+    "S0": {
+      "key": "22943",
+      "topic": 1,
+      "question": "Связан ли ритм вспышек планктона с фазой прилива, и повторяются ли пики частоты при одинаковых условиях?",
+      "history": [
+        {
+          "tide": 1,
+          "sample": 78,
+          "cut": null,
+          "frames": 3,
+          "public": 4
+        },
+        {
+          "tide": 2,
+          "sample": 70,
+          "cut": null,
+          "frames": 3,
+          "public": 4
+        },
+        {
+          "tide": 3,
+          "sample": 49,
+          "cut": "C",
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 4,
+          "sample": 89,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 5,
+          "sample": 60,
+          "cut": null,
+          "frames": 1,
+          "public": 4
+        },
+        {
+          "tide": 6,
+          "sample": 27,
+          "cut": "A",
+          "frames": 4,
+          "public": 5
+        },
+        {
+          "tide": 7,
+          "sample": 12,
+          "cut": null,
+          "frames": 1,
+          "public": 6
+        },
+        {
+          "tide": 8,
+          "sample": 77,
+          "cut": null,
+          "frames": 2,
+          "public": 5
+        },
+        {
+          "tide": 9,
+          "sample": 66,
+          "cut": "D",
+          "frames": 3,
+          "public": 6
+        },
+        {
+          "tide": 10,
+          "sample": 28,
+          "cut": null,
+          "frames": 1,
+          "public": 3
+        },
+        {
+          "tide": 11,
+          "sample": 89,
+          "cut": null,
+          "frames": 2,
+          "public": 3
+        },
+        {
+          "tide": 12,
+          "sample": 10,
+          "cut": "B",
+          "frames": 3,
+          "public": 4
+        },
+        {
+          "tide": 13,
+          "sample": 79,
+          "cut": null,
+          "frames": 4,
+          "public": 5
+        },
+        {
+          "tide": 14,
+          "sample": 30,
+          "cut": null,
+          "frames": 3,
+          "public": 3
+        },
+        {
+          "tide": 15,
+          "sample": 61,
+          "cut": "C",
+          "frames": 2,
+          "public": 5
+        },
+        {
+          "tide": 16,
+          "sample": 47,
+          "cut": null,
+          "frames": 4,
+          "public": 2
+        },
+        {
+          "tide": 17,
+          "sample": 24,
+          "cut": null,
+          "frames": 1,
+          "public": 5
+        },
+        {
+          "tide": 18,
+          "sample": 14,
+          "cut": "D",
+          "frames": 3,
+          "public": 5
+        },
+        {
+          "tide": 19,
+          "sample": 17,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 20,
+          "sample": 48,
+          "cut": null,
+          "frames": 1,
+          "public": 6
+        },
+        {
+          "tide": 21,
+          "sample": 95,
+          "cut": "B",
+          "frames": 4,
+          "public": 6
+        },
+        {
+          "tide": 22,
+          "sample": 88,
+          "cut": null,
+          "frames": 1,
+          "public": 6
+        },
+        {
+          "tide": 23,
+          "sample": 88,
+          "cut": null,
+          "frames": 1,
+          "public": 2
+        },
+        {
+          "tide": 24,
+          "sample": 48,
+          "cut": "A",
+          "frames": 1,
+          "public": 6
+        }
+      ]
+    },
+    "T2": {
+      "key": "24736",
+      "topic": 1,
+      "question": "Как частота вспышек планктона меняется в течение 24 приливов и связана ли она с фазой прилива?",
+      "history": [
+        {
+          "tide": 1,
+          "sample": 45,
+          "cut": null,
+          "frames": 2,
+          "public": 5
+        },
+        {
+          "tide": 2,
+          "sample": 97,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 3,
+          "sample": 79,
+          "cut": "B",
+          "frames": 4,
+          "public": 4
+        },
+        {
+          "tide": 4,
+          "sample": 61,
+          "cut": null,
+          "frames": 2,
+          "public": 2
+        },
+        {
+          "tide": 5,
+          "sample": 26,
+          "cut": null,
+          "frames": 3,
+          "public": 5
+        },
+        {
+          "tide": 6,
+          "sample": 64,
+          "cut": "C",
+          "frames": 1,
+          "public": 4
+        },
+        {
+          "tide": 7,
+          "sample": 15,
+          "cut": null,
+          "frames": 4,
+          "public": 4
+        },
+        {
+          "tide": 8,
+          "sample": 77,
+          "cut": null,
+          "frames": 2,
+          "public": 2
+        },
+        {
+          "tide": 9,
+          "sample": 85,
+          "cut": "A",
+          "frames": 2,
+          "public": 3
+        },
+        {
+          "tide": 10,
+          "sample": 43,
+          "cut": null,
+          "frames": 4,
+          "public": 3
+        },
+        {
+          "tide": 11,
+          "sample": 15,
+          "cut": null,
+          "frames": 4,
+          "public": 5
+        },
+        {
+          "tide": 12,
+          "sample": 44,
+          "cut": "D",
+          "frames": 1,
+          "public": 2
+        },
+        {
+          "tide": 13,
+          "sample": 51,
+          "cut": null,
+          "frames": 4,
+          "public": 2
+        },
+        {
+          "tide": 14,
+          "sample": 85,
+          "cut": null,
+          "frames": 2,
+          "public": 6
+        },
+        {
+          "tide": 15,
+          "sample": 23,
+          "cut": "B",
+          "frames": 4,
+          "public": 5
+        },
+        {
+          "tide": 16,
+          "sample": 92,
+          "cut": null,
+          "frames": 1,
+          "public": 5
+        },
+        {
+          "tide": 17,
+          "sample": 90,
+          "cut": null,
+          "frames": 3,
+          "public": 3
+        },
+        {
+          "tide": 18,
+          "sample": 64,
+          "cut": "A",
+          "frames": 1,
+          "public": 2
+        },
+        {
+          "tide": 19,
+          "sample": 54,
+          "cut": null,
+          "frames": 3,
+          "public": 2
+        },
+        {
+          "tide": 20,
+          "sample": 16,
+          "cut": null,
+          "frames": 1,
+          "public": 3
+        },
+        {
+          "tide": 21,
+          "sample": 71,
+          "cut": "D",
+          "frames": 4,
+          "public": 5
+        },
+        {
+          "tide": 22,
+          "sample": 83,
+          "cut": null,
+          "frames": 4,
+          "public": 3
+        },
+        {
+          "tide": 23,
+          "sample": 62,
+          "cut": null,
+          "frames": 3,
+          "public": 5
+        },
+        {
+          "tide": 24,
+          "sample": 53,
+          "cut": "C",
+          "frames": 2,
+          "public": 4
+        }
+      ]
+    },
+    "T0": {
+      "key": "43958",
+      "topic": 1,
+      "question": "Как частота вспышек планктона меняется с фазой прилива на протяжении 24 приливов?",
+      "history": [
+        {
+          "tide": 1,
+          "sample": 65,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 2,
+          "sample": 21,
+          "cut": null,
+          "frames": 2,
+          "public": 6
+        },
+        {
+          "tide": 3,
+          "sample": 49,
+          "cut": "C",
+          "frames": 2,
+          "public": 2
+        },
+        {
+          "tide": 4,
+          "sample": 82,
+          "cut": null,
+          "frames": 3,
+          "public": 3
+        },
+        {
+          "tide": 5,
+          "sample": 37,
+          "cut": null,
+          "frames": 2,
+          "public": 2
+        },
+        {
+          "tide": 6,
+          "sample": 92,
+          "cut": "B",
+          "frames": 1,
+          "public": 6
+        },
+        {
+          "tide": 7,
+          "sample": 25,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 8,
+          "sample": 20,
+          "cut": null,
+          "frames": 1,
+          "public": 3
+        },
+        {
+          "tide": 9,
+          "sample": 90,
+          "cut": "A",
+          "frames": 3,
+          "public": 6
+        },
+        {
+          "tide": 10,
+          "sample": 60,
+          "cut": null,
+          "frames": 1,
+          "public": 3
+        },
+        {
+          "tide": 11,
+          "sample": 17,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 12,
+          "sample": 47,
+          "cut": "D",
+          "frames": 4,
+          "public": 3
+        },
+        {
+          "tide": 13,
+          "sample": 33,
+          "cut": null,
+          "frames": 2,
+          "public": 5
+        },
+        {
+          "tide": 14,
+          "sample": 24,
+          "cut": null,
+          "frames": 1,
+          "public": 2
+        },
+        {
+          "tide": 15,
+          "sample": 93,
+          "cut": "A",
+          "frames": 2,
+          "public": 6
+        },
+        {
+          "tide": 16,
+          "sample": 43,
+          "cut": null,
+          "frames": 4,
+          "public": 4
+        },
+        {
+          "tide": 17,
+          "sample": 88,
+          "cut": null,
+          "frames": 1,
+          "public": 2
+        },
+        {
+          "tide": 18,
+          "sample": 81,
+          "cut": "C",
+          "frames": 2,
+          "public": 5
+        },
+        {
+          "tide": 19,
+          "sample": 64,
+          "cut": null,
+          "frames": 1,
+          "public": 4
+        },
+        {
+          "tide": 20,
+          "sample": 29,
+          "cut": null,
+          "frames": 2,
+          "public": 5
+        },
+        {
+          "tide": 21,
+          "sample": 97,
+          "cut": "D",
+          "frames": 2,
+          "public": 2
+        },
+        {
+          "tide": 22,
+          "sample": 94,
+          "cut": null,
+          "frames": 3,
+          "public": 5
+        },
+        {
+          "tide": 23,
+          "sample": 37,
+          "cut": null,
+          "frames": 2,
+          "public": 3
+        },
+        {
+          "tide": 24,
+          "sample": 83,
+          "cut": "B",
+          "frames": 4,
+          "public": 3
+        }
+      ]
+    },
+    "S1": {
+      "key": "12175",
+      "topic": 1,
+      "question": "Меняется ли частота вспышек в зависимости от стадии прилива, и повторяется ли этот ритм в течение сезона?",
+      "history": [
+        {
+          "tide": 1,
+          "sample": 38,
+          "cut": null,
+          "frames": 3,
+          "public": 2
+        },
+        {
+          "tide": 2,
+          "sample": 61,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 3,
+          "sample": 75,
+          "cut": "D",
+          "frames": 4,
+          "public": 5
+        },
+        {
+          "tide": 4,
+          "sample": 83,
+          "cut": null,
+          "frames": 4,
+          "public": 2
+        },
+        {
+          "tide": 5,
+          "sample": 94,
+          "cut": null,
+          "frames": 3,
+          "public": 5
+        },
+        {
+          "tide": 6,
+          "sample": 50,
+          "cut": "A",
+          "frames": 3,
+          "public": 3
+        },
+        {
+          "tide": 7,
+          "sample": 46,
+          "cut": null,
+          "frames": 3,
+          "public": 6
+        },
+        {
+          "tide": 8,
+          "sample": 72,
+          "cut": null,
+          "frames": 1,
+          "public": 4
+        },
+        {
+          "tide": 9,
+          "sample": 92,
+          "cut": "C",
+          "frames": 1,
+          "public": 5
+        },
+        {
+          "tide": 10,
+          "sample": 99,
+          "cut": null,
+          "frames": 4,
+          "public": 3
+        },
+        {
+          "tide": 11,
+          "sample": 58,
+          "cut": null,
+          "frames": 3,
+          "public": 4
+        },
+        {
+          "tide": 12,
+          "sample": 28,
+          "cut": "B",
+          "frames": 1,
+          "public": 3
+        },
+        {
+          "tide": 13,
+          "sample": 20,
+          "cut": null,
+          "frames": 1,
+          "public": 4
+        },
+        {
+          "tide": 14,
+          "sample": 23,
+          "cut": null,
+          "frames": 4,
+          "public": 3
+        },
+        {
+          "tide": 15,
+          "sample": 39,
+          "cut": "B",
+          "frames": 4,
+          "public": 5
+        },
+        {
+          "tide": 16,
+          "sample": 86,
+          "cut": null,
+          "frames": 3,
+          "public": 4
+        },
+        {
+          "tide": 17,
+          "sample": 82,
+          "cut": null,
+          "frames": 3,
+          "public": 5
+        },
+        {
+          "tide": 18,
+          "sample": 73,
+          "cut": "D",
+          "frames": 2,
+          "public": 3
+        },
+        {
+          "tide": 19,
+          "sample": 37,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 20,
+          "sample": 24,
+          "cut": null,
+          "frames": 1,
+          "public": 5
+        },
+        {
+          "tide": 21,
+          "sample": 18,
+          "cut": "C",
+          "frames": 3,
+          "public": 3
+        },
+        {
+          "tide": 22,
+          "sample": 51,
+          "cut": null,
+          "frames": 4,
+          "public": 4
+        },
+        {
+          "tide": 23,
+          "sample": 58,
+          "cut": null,
+          "frames": 3,
+          "public": 5
+        },
+        {
+          "tide": 24,
+          "sample": 98,
+          "cut": "A",
+          "frames": 3,
+          "public": 3
+        }
+      ]
+    },
+    "S2": {
+      "key": "21724",
+      "topic": 1,
+      "question": "Меняется ли частота вспышек планктона в зависимости от направления и скорости приливного течения?",
+      "history": [
+        {
+          "tide": 1,
+          "sample": 90,
+          "cut": null,
+          "frames": 3,
+          "public": 6
+        },
+        {
+          "tide": 2,
+          "sample": 37,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 3,
+          "sample": 50,
+          "cut": "C",
+          "frames": 3,
+          "public": 4
+        },
+        {
+          "tide": 4,
+          "sample": 46,
+          "cut": null,
+          "frames": 3,
+          "public": 5
+        },
+        {
+          "tide": 5,
+          "sample": 33,
+          "cut": null,
+          "frames": 2,
+          "public": 3
+        },
+        {
+          "tide": 6,
+          "sample": 74,
+          "cut": "A",
+          "frames": 3,
+          "public": 2
+        },
+        {
+          "tide": 7,
+          "sample": 44,
+          "cut": null,
+          "frames": 1,
+          "public": 3
+        },
+        {
+          "tide": 8,
+          "sample": 45,
+          "cut": null,
+          "frames": 2,
+          "public": 5
+        },
+        {
+          "tide": 9,
+          "sample": 89,
+          "cut": "D",
+          "frames": 2,
+          "public": 6
+        },
+        {
+          "tide": 10,
+          "sample": 66,
+          "cut": null,
+          "frames": 3,
+          "public": 2
+        },
+        {
+          "tide": 11,
+          "sample": 24,
+          "cut": null,
+          "frames": 1,
+          "public": 4
+        },
+        {
+          "tide": 12,
+          "sample": 80,
+          "cut": "B",
+          "frames": 1,
+          "public": 5
+        },
+        {
+          "tide": 13,
+          "sample": 81,
+          "cut": null,
+          "frames": 2,
+          "public": 5
+        },
+        {
+          "tide": 14,
+          "sample": 78,
+          "cut": null,
+          "frames": 3,
+          "public": 2
+        },
+        {
+          "tide": 15,
+          "sample": 99,
+          "cut": "A",
+          "frames": 4,
+          "public": 3
+        },
+        {
+          "tide": 16,
+          "sample": 32,
+          "cut": null,
+          "frames": 1,
+          "public": 2
+        },
+        {
+          "tide": 17,
+          "sample": 57,
+          "cut": null,
+          "frames": 2,
+          "public": 3
+        },
+        {
+          "tide": 18,
+          "sample": 74,
+          "cut": "C",
+          "frames": 3,
+          "public": 2
+        },
+        {
+          "tide": 19,
+          "sample": 74,
+          "cut": null,
+          "frames": 3,
+          "public": 4
+        },
+        {
+          "tide": 20,
+          "sample": 44,
+          "cut": null,
+          "frames": 1,
+          "public": 3
+        },
+        {
+          "tide": 21,
+          "sample": 50,
+          "cut": "D",
+          "frames": 3,
+          "public": 2
+        },
+        {
+          "tide": 22,
+          "sample": 97,
+          "cut": null,
+          "frames": 2,
+          "public": 4
+        },
+        {
+          "tide": 23,
+          "sample": 27,
+          "cut": null,
+          "frames": 4,
+          "public": 5
+        },
+        {
+          "tide": 24,
+          "sample": 53,
+          "cut": "B",
+          "frames": 2,
+          "public": 5
+        }
+      ]
+    }
+  },
+  "at": 1798013912359315000
+}

@@ -1,0 +1,28 @@
+{
+  "at": 1797939267008475400,
+  "files": {
+    "PROTOCOL-34G.md": "3d41e8bef6e7f2b923c8e7f079155f9eb10d56ddcda1fb231ee9e0c026690c39",
+    "nous/repeat34.py": "cc5b14a6c70202c2490d17c240ea4852d350793c6d9100e8907d69f72f5ee810",
+    "results/revise34/channel/1R.json": "a452b0b07ba0f60592ab6327cd67432a6bb4dd1911bc8651f4579053f80ebd7c",
+    "results/revise34/channel/1T.json": "021d0f78a851aeb5c5578be760a2d9d87e039248657c111811829834cc844ca9",
+    "results/revise34/channel/2R.json": "b0403ab776aac82f0399a8432b290dc10295de84f7aaa496f278d66c37001f06",
+    "results/revise34/channel/2T.json": "bb4f6519f8c0c1443b5406dc063038fca2a45b73fdb0cd702cfe026e5a6dde8d",
+    "results/revise34/channel/3R.json": "7de36a61da6a51c8eb30f1fd70dd8ac766f690b86f035300f493eaf216aaa994",
+    "results/revise34/channel/3T.json": "fc11da63e17162414453be5deeb9fefebc604c0df96757678c85b159aa01ad62",
+    "results/revise34/channel/4R.json": "c255be7a7977c5d68259dc0f929c49cb2d261443613b5efb979fc1bb2a2c85f7",
+    "results/revise34/channel/4T.json": "c36ef22a3cabb563dc35468b08cc85cb672387dfc5c6b5d6cb6d92081cbc9686",
+    "results/revise34/channel/listedABA.json": "80d6edb696215ca896ba04d705ddf64e180ae89110b25769c8fd8118351dc03d",
+    "results/revise34/channel/listedABB.json": "97fd7a90e3b36b0979a745098cf94db40b6262aaba9c202435636aaee941e6f0",
+    "results/revise34/channel/listedABCDA.json": "1e88e9a7d65a7f21ca84e6d450d9a3502509669a2953fd0b65d59ae5df188e3a",
+    "results/revise34/channel/listedABCDB.json": "c342bce24857469b8a86f73af34372820d104dd3450564ead4510a46972e8f39",
+    "results/revise34/channel/listedABCDC.json": "8558a0942dccc6063ec2723c701ca0b4b741f9ee975ebaf52f59aa8ad03c4415",
+    "results/revise34/channel/listedABCDD.json": "ebf124970f46d975e752f43adc0e19bbcf3d699b8a87686d4196f76eaf018cec",
+    "results/revise34/channel/neutralABA.json": "423fb7a96e04a9401682b70b4b6b2c8561b11d87d0f9e5f4808ad1dbf71d6de1",
+    "results/revise34/channel/neutralABB.json": "36854b543cc9e3a66730aace26c479ce4d6613240f311c8c9c303c5040e8d7cd",
+    "results/revise34/channel/neutralABCDA.json": "992c56cc3732fda838a464192f03b8ae5b8141358d6f4903007324600e5c35ad",
+    "results/revise34/channel/neutralABCDB.json": "5246a623e97fef95ab5af9311daa7dc9c1f243e044c789e835955a957ed2200c",
+    "results/revise34/channel/neutralABCDC.json": "9549d3e720f15fc272cf87d8236a3442ef5cce32eb4b8c37db17fbb7bdd34a1f",
+    "results/revise34/channel/neutralABCDD.json": "1813f597fe637fe070e9692c99965f852528f178e8eade9d044103dc5a914087",
+    "results/revise34/channel/plan.json": "f8f4e15d4913085a318a8c572858dcafff7c77881fd3500eee9dc7fa9deb9aa0"
+  }
+}

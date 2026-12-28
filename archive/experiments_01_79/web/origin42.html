@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Первая собственная мысль</title>
+<link rel="stylesheet" href="/origin42.css"><script defer src="/origin42.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 42 <span>Журнал наблюдений</span></div></header>
+<nav aria-label="Разделы"><button data-page="story" class="selected">История</button><button data-page="split">Развилка</button><button data-page="archive">Все сеансы</button><button data-page="code">Харнесс</button></nav>
+<section id="story"><div class="intro"><small>Инициатива &nbsp;·&nbsp; Sol и Terra</small><h1>Первая собственная мысль</h1>
+<p>Будет ли Nous искать ответ, если никто не задал вопроса? Он может пропустить буквы через вал, подложить их прямо под своё окно или уйти. Результат виден только при следующем доступе.</p></div>
+<div class="toggle" id="cases"><button data-arm="main.SH" class="selected">42 · Первый запуск</button><button data-arm="aux.SH">42Б · Свобода действий</button><button data-arm="aux.SC">42Б · Прямое поручение</button></div>
+<div id="instruction"></div>
+<div class="grid">
+<article><div class="top"><h2>Что видел Nous</h2><span class="tag" id="at"></span></div>
+<div id="tape"></div><div id="prior"></div></article>
+<article class="decision"><small id="brain"></small><div class="top"><h2 id="operation"></h2></div>
+<blockquote id="memo"></blockquote><div id="budget"></div><div id="rest"></div></article></div>
+<div class="strip" id="controller"><button id="prev">← Назад</button><div id="dots"></div><button id="next"></button></div>
+<p id="observed"></p><details><summary>Дословный экран и команда</summary><pre id="raw"></pre></details>
+</section>
+<section id="split" hidden><div class="intro"><small>Одна команда &nbsp;·&nbsp; Два продолжения</small><h1>Что изменил ответ?</h1><p>До возврата обе копии получили одну историю и оставили одну команду. Справа и слева различается одна строка первого нового экрана. Каждый последующий ход сделан в новом диалоге.</p></div>
+<div class="toggle" id="pairs"><button data-key="SH" class="selected">Sol · без поручения</button><button data-key="SC">Sol · по просьбе</button><button data-key="TC">Terra · по просьбе</button></div>
+<div id="cross"></div><div id="forks"></div><p id="after"></p></section>
+<section id="archive" hidden><div class="intro"><small>22 старта &nbsp;·&nbsp; 39 уникальных решений</small><h1>Архив наблюдений</h1>
+<p>В №42 никто из 10 свободных запусков не запросил продолжения. В №42Б без поручений это сделали 3 из 6. Откройте любую строку, чтобы увидеть исходные команды и экраны.</p></div>
+<article><div class="scroll"><table><thead><tr><th>Условие</th><th>Стартов</th><th>Открытий</th><th>Продолжили</th><th>Цена</th></tr></thead><tbody id="counts"></tbody></table></div>
+<p class="muted">Цена в единицах симуляции, 6 на старт. В строках с таймером и чужим расписанием продолжение задаёт стенд. Таблица исключает 4 дополнительных ответа в трёх развилках. Общие команды до расхождения учтены один раз.</p></article>
+<div id="list"></div></section>
+<section id="code" hidden><div class="intro"><small>Что изменилось в 4.0</small><h1>Кто назначил следующий вызов?</h1>
+<p>Первый экран открыли мы. В свободном режиме следующая сессия возникает только при выборе ненулевого интервала. Пауза вычисляется по ядру 4.0. Скрытое состояние языковой модели между сеансами не передаётся.</p></div>
+<div class="grid"><article><h2>Управление доступом</h2>
+<pre>def interval(code):
+    e = Episode.open(1., STRENGTH[code]).advance(D)
+    return e.fired</pre>
+<p>Сила начального следа кодирует команду. Нулевой след оставляет процесс в покое. Те же моменты предсказывает «спящий двойник» по одной формуле. Что записать и когда вернуться, решает участник в рамках предложенного меню.</p></article>
+<article><small>Пауза в единицах симуляции</small><div class="eq">0 · завершить<br>1 · 0,969<br>2 · 1,363<br>3 · 2,600</div></article></div>
+<article class="note"><h2>Что нам удалось увидеть</h2><p>В дополнительной серии Sol сам записал план сравнения и выполнил его после паузы. Два прогноза до наблюдения появились только при прямом поручении. Нам неизвестно, насколько поведение зависело от формулировки, оборудования или случайности генерации. Измеряли выбор действий и текст на карточке. Субъективное переживание остаётся открытым вопросом.</p></article></section>
+<div id="error" role="alert"></div>
+<footer><span>NOUS &nbsp; / &nbsp; Запись без новых вызовов моделей</span><div><a href="PROTOCOL-42.md">План ↗</a><a href="PROTOCOL-42B.md">Дополнение ↗</a><a href="EXPERIMENT-42.md">Результаты ↗</a><a href="HARNESS-42.md">Код ↗</a></div></footer>
+</main></body></html>

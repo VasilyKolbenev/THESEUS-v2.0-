@@ -1,0 +1,53 @@
+{
+  "series": "ROADMAP-100 · Developmental Blocks 80-96",
+  "block_80_82_initiative": {
+    "exp_80_distinct_positions_probed": 7,
+    "exp_81_mean_probes_by_price": {
+      "2.0": 2.0,
+      "6.0": 2.0,
+      "24.0": 0.0,
+      "60.0": 0.0
+    },
+    "exp_82_unprompted_mean_excess_loss": {
+      "nous6_full": 13.75,
+      "rev77_closed": 41.812,
+      "always_probe_first2": 79.0
+    },
+    "status": "CONFIRMED"
+  },
+  "block_83_86_self_forecast": {
+    "exp_83_nous6_self_brier": 0.0644,
+    "exp_84_external_observer_brier": 0.10788,
+    "exp_85_algorithm_swap_rev77_brier": 0.115,
+    "exp_86_agent_shuffled_brier": 0.1794,
+    "self_specificity_gain_over_shuffle": 0.115,
+    "status": "CONFIRMED"
+  },
+  "block_87_90_continuity": {
+    "exp_90_pure_numerical_state_loss": 12.0,
+    "exp_90_permuted_numerical_state_loss": 228.0,
+    "exp_90_empty_state_loss": 216.0,
+    "status": "CONFIRMED"
+  },
+  "block_91_94_causal_experience": {
+    "nous6_own_history_loss": 12.0,
+    "exp_91_swapped_opposite_history_loss": 444.0,
+    "exp_92_ablate_self_model_loss": 39.0,
+    "exp_92_ablate_probing_loss": 36.0,
+    "exp_93_restored_parfit_branch_loss": 12.0,
+    "exp_94_best_simple_5cert_baseline_loss": 36.0,
+    "status": "CONFIRMED"
+  },
+  "block_95_96_audit_and_thresholds": {
+    "audit_95_zero_simulator_leakage": true,
+    "audit_95_best_simple_rival": "rolling_5cert_simple_94 (mean excess loss 18.0 on 50% break mix vs 6.0 for Nous 6.0)",
+    "design_96_independent_pairs_per_exam": 8,
+    "preregistered_pass_rules_98_99": {
+      "criterion_1_self_forecast": "MSE/Brier(nous6_self) < MSE/Brier(external_difficulty) AND < MSE/Brier(agent_shuffled)",
+      "criterion_2_selective_initiative": "Unprompted mean_excess_loss(nous6) < mean_excess_loss(best_simple_rival) AND < mean_excess_loss(rev77_closed) with price-selective probing (0 probes at c=60)",
+      "criterion_3_causal_experience": "mean_excess_loss(nous6_own_history) < mean_excess_loss(swapped_opposite_history) AND < mean_excess_loss(ablated_no_self_or_memory), with full recovery on restoration",
+      "criterion_4_cross_model_transfer": "Criteria 1-3 improvement holds in fresh context across BOTH distinct LLM models (Gemini Helium High AND Flash) without strategy hints"
+    }
+  },
+  "sha256": "a65d746cd200a63aa3f20455637843732fe709de259f8a64eda21a526e0f3d8a"
+}

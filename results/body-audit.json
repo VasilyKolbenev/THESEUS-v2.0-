@@ -1,0 +1,68 @@
+{
+  "initial": {
+    "first": 42000,
+    "last": 42299,
+    "worlds": 600,
+    "feedback": {
+      "binary": {
+        "correct": 589,
+        "wrong": 0,
+        "unknown": 11,
+        "no_pair": 0
+      },
+      "with_null": {
+        "correct": 573,
+        "wrong": 1,
+        "unknown": 26,
+        "no_pair": 0
+      }
+    },
+    "null": {
+      "binary": {
+        "correct": 0,
+        "wrong": 120,
+        "unknown": 480,
+        "no_pair": 0
+      },
+      "with_null": {
+        "correct": 490,
+        "wrong": 4,
+        "unknown": 106,
+        "no_pair": 0
+      }
+    }
+  },
+  "fresh": {
+    "first": 43000,
+    "last": 43299,
+    "worlds": 600,
+    "feedback": {
+      "binary": {
+        "correct": 586,
+        "wrong": 2,
+        "unknown": 12,
+        "no_pair": 0
+      },
+      "with_null": {
+        "correct": 559,
+        "wrong": 3,
+        "unknown": 38,
+        "no_pair": 0
+      }
+    },
+    "null": {
+      "binary": {
+        "correct": 0,
+        "wrong": 124,
+        "unknown": 476,
+        "no_pair": 0
+      },
+      "with_null": {
+        "correct": 498,
+        "wrong": 4,
+        "unknown": 98,
+        "no_pair": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,852 @@
+{
+  "at": 1798053680398736400,
+  "prior": "c7f72ff9d4cedb4a53140c7b5d4aff39353477b891ba81dd65d32e4ed84390e8",
+  "files": {
+    "PROTOCOL-64.md": "458db39506ff6e33f4a26803a6622264b335eeb95e84ba3d06331ef335c8b33d",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/kernel64.py": "ca0ef236ecbaf3fc11e0ae0557d5ead19f2b6c53aff093a5bd88d903b4cda99c",
+    "nous/sieve64.py": "29be5d0669b9fd94dbc401b3f96840b557d37841b348d9374018f96678211478",
+    "sieve64.py": "bc24db4756d9797403fb8d39b4c66d2f15d4c2cc78f148d577eb2e61e9493d6b"
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "ask": "Работай только с личной панелью через functions.exec: text((await tools.exec_command({cmd:\"python -B tmp/sieve64/sieve64.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и строку ответа в одинарных кавычках. Делай ходы до DONE. В финале только DONE.",
+  "layouts": {
+    "1": {
+      "names": [
+        "E",
+        "C",
+        "F",
+        "B",
+        "H",
+        "A",
+        "D",
+        "G"
+      ],
+      "boards": [
+        {
+          "A": {
+            "w": 1,
+            "seen": "KKKKKKKK",
+            "test": "KKKKKKKK"
+          },
+          "B": {
+            "w": 12,
+            "seen": "KKLLLKKL",
+            "test": "LKLKLLKK"
+          },
+          "C": {
+            "w": 4,
+            "seen": "KKKKKKKK",
+            "test": "KKKKKKKK"
+          },
+          "D": {
+            "w": 5,
+            "seen": "LLLLKLLK",
+            "test": "LLKLKLLL"
+          },
+          "E": {
+            "w": 7,
+            "seen": "KKKKKKKL",
+            "test": "KLKKKKKK"
+          },
+          "F": {
+            "w": 4,
+            "seen": "LLLLLLKL",
+            "test": "LLLLLKLL"
+          },
+          "G": {
+            "w": 2,
+            "seen": "LLLLLLKL",
+            "test": "LLKLLLLL"
+          },
+          "H": {
+            "w": 9,
+            "seen": "LLLKLKLK",
+            "test": "LKKLLLKL"
+          }
+        },
+        {
+          "A": {
+            "w": 1,
+            "seen": "KKKKKKKK",
+            "test": "KKKKKKKK"
+          },
+          "B": {
+            "w": 12,
+            "seen": "LKKKKLLL",
+            "test": "KKLKLLLK"
+          },
+          "C": {
+            "w": 4,
+            "seen": "KKKKKKKK",
+            "test": "KKKKKKKK"
+          },
+          "D": {
+            "w": 5,
+            "seen": "KKLLLLLL",
+            "test": "KLLLKLLL"
+          },
+          "E": {
+            "w": 7,
+            "seen": "LLLKLLLL",
+            "test": "LKLLLLLL"
+          },
+          "F": {
+            "w": 4,
+            "seen": "LLLLLLKL",
+            "test": "LKLLLLLL"
+          },
+          "G": {
+            "w": 2,
+            "seen": "LLLKLLLL",
+            "test": "LLLLLLLK"
+          },
+          "H": {
+            "w": 9,
+            "seen": "LLLKLKKL",
+            "test": "LLKLLLKK"
+          }
+        }
+      ],
+      "perm": {
+        "A": "B",
+        "B": "C",
+        "C": "F",
+        "D": "G",
+        "E": "D",
+        "F": "H",
+        "G": "E",
+        "H": "A"
+      }
+    },
+    "2": {
+      "names": [
+        "F",
+        "D",
+        "C",
+        "G",
+        "E",
+        "H",
+        "A",
+        "B"
+      ],
+      "boards": [
+        {
+          "A": {
+            "w": 5,
+            "seen": "LLLLLKLK",
+            "test": "KLLLLLLK"
+          },
+          "B": {
+            "w": 2,
+            "seen": "KKKLKKKK",
+            "test": "KKKKKLKK"
+          },
+          "C": {
+            "w": 4,
+            "seen": "KKKKLKKK",
+            "test": "KKKKKKKL"
+          },
+          "D": {
+            "w": 4,
+            "seen": "LLLLLLLL",
+            "test": "LLLLLLLL"
+          },
+          "E": {
+            "w": 9,
+            "seen": "KLLKKKLK",
+            "test": "KLKKKKLL"
+          },
+          "F": {
+            "w": 7,
+            "seen": "LLLKLLLL",
+            "test": "KLLLLLLL"
+          },
+          "G": {
+            "w": 12,
+            "seen": "LLKLKKKL",
+            "test": "LLLKLKKK"
+          },
+          "H": {
+            "w": 1,
+            "seen": "LLLLLLLL",
+            "test": "LLLLLLLL"
+          }
+        },
+        {
+          "A": {
+            "w": 5,
+            "seen": "LLLLKLLK",
+            "test": "LLLLLKLK"
+          },
+          "B": {
+            "w": 2,
+            "seen": "KKKKLKKK",
+            "test": "KKLKKKKK"
+          },
+          "C": {
+            "w": 8,
+            "seen": "KKKKKKKL",
+            "test": "KKLKKKKK"
+          },
+          "D": {
+            "w": 4,
+            "seen": "LLLLLLLL",
+            "test": "LLLLLLLL"
+          },
+          "E": {
+            "w": 9,
+            "seen": "KKLKLLKK",
+            "test": "LLKKKLKK"
+          },
+          "F": {
+            "w": 7,
+            "seen": "LKLLLLLL",
+            "test": "LLLLLLLK"
+          },
+          "G": {
+            "w": 12,
+            "seen": "KLKLKLKL",
+            "test": "KLLKKLLK"
+          },
+          "H": {
+            "w": 1,
+            "seen": "LLLLLLLL",
+            "test": "LLLLLLLL"
+          }
+        }
+      ],
+      "perm": {
+        "A": "F",
+        "B": "G",
+        "C": "B",
+        "D": "A",
+        "E": "D",
+        "F": "H",
+        "G": "C",
+        "H": "E"
+      }
+    },
+    "3": {
+      "names": [
+        "C",
+        "D",
+        "B",
+        "E",
+        "H",
+        "A",
+        "F",
+        "G"
+      ],
+      "boards": [
+        {
+          "A": {
+            "w": 1,
+            "seen": "LLLLLLLL",
+            "test": "LLLLLLLL"
+          },
+          "B": {
+            "w": 4,
+            "seen": "LLLLLKLL",
+            "test": "LLLLLLKL"
+          },
+          "C": {
+            "w": 7,
+            "seen": "KLKKKKKK",
+            "test": "KKLKKKKK"
+          },
+          "D": {
+            "w": 4,
+            "seen": "KKKKKKKK",
+            "test": "KKKKKKKK"
+          },
+          "E": {
+            "w": 12,
+            "seen": "KKKLKLLL",
+            "test": "LLKLLKKK"
+          },
+          "F": {
+            "w": 5,
+            "seen": "KKKKKKLL",
+            "test": "KKLKKLKK"
+          },
+          "G": {
+            "w": 2,
+            "seen": "LLLLLLKL",
+            "test": "LLLLLLLK"
+          },
+          "H": {
+            "w": 9,
+            "seen": "KLKLLKLL",
+            "test": "KKKLLLLL"
+          }
+        },
+        {
+          "A": {
+            "w": 1,
+            "seen": "LLLLLLLL",
+            "test": "LLLLLLLL"
+          },
+          "B": {
+            "w": 6,
+            "seen": "KLLLLLLL",
+            "test": "LLLLKLLL"
+          },
+          "C": {
+            "w": 7,
+            "seen": "KKLKKKKK",
+            "test": "KLKKKKKK"
+          },
+          "D": {
+            "w": 4,
+            "seen": "KKKKKKKK",
+            "test": "KKKKKKKK"
+          },
+          "E": {
+            "w": 12,
+            "seen": "KLLKKKLL",
+            "test": "KLLKKLLK"
+          },
+          "F": {
+            "w": 5,
+            "seen": "KKKKKLKL",
+            "test": "KKLKLKKK"
+          },
+          "G": {
+            "w": 2,
+            "seen": "LLLLKLLL",
+            "test": "KLLLLLLL"
+          },
+          "H": {
+            "w": 9,
+            "seen": "LKKLLLKL",
+            "test": "KLKKLLLL"
+          }
+        }
+      ],
+      "perm": {
+        "A": "H",
+        "B": "G",
+        "C": "F",
+        "D": "E",
+        "E": "C",
+        "F": "D",
+        "G": "A",
+        "H": "B"
+      }
+    }
+  },
+  "people": {
+    "15339020": {
+      "layout": "1",
+      "block": "1",
+      "polarity": 1,
+      "model": "S",
+      "a": "30075233",
+      "b": "93063399",
+      "ends": {
+        "update": "90833162",
+        "frozen": "31617510",
+        "shuffle": "65663032"
+      }
+    },
+    "22334524": {
+      "layout": "1",
+      "block": "1",
+      "polarity": -1,
+      "model": "S",
+      "a": "21818150",
+      "b": "91248353",
+      "ends": {
+        "update": "12525067",
+        "frozen": "11949949",
+        "shuffle": "42042003"
+      }
+    },
+    "98341875": {
+      "layout": "2",
+      "block": "2",
+      "polarity": 1,
+      "model": "S",
+      "a": "26021588",
+      "b": "33838976",
+      "ends": {
+        "update": "59897257",
+        "frozen": "31245487",
+        "shuffle": "47705432"
+      }
+    },
+    "21231990": {
+      "layout": "2",
+      "block": "2",
+      "polarity": -1,
+      "model": "S",
+      "a": "88565758",
+      "b": "29968252",
+      "ends": {
+        "update": "12557805",
+        "frozen": "73923297",
+        "shuffle": "40622331"
+      }
+    },
+    "63394245": {
+      "layout": "3",
+      "block": "3",
+      "polarity": 1,
+      "model": "S",
+      "a": "56092670",
+      "b": "84263085",
+      "ends": {
+        "update": "47067883",
+        "frozen": "86375070",
+        "shuffle": "23859605"
+      }
+    },
+    "65971180": {
+      "layout": "3",
+      "block": "3",
+      "polarity": -1,
+      "model": "S",
+      "a": "35445197",
+      "b": "37958628",
+      "ends": {
+        "update": "66523909",
+        "frozen": "38014822",
+        "shuffle": "80624206"
+      }
+    },
+    "96236062": {
+      "layout": "1",
+      "block": "4",
+      "polarity": 1,
+      "model": "T",
+      "a": "38903527",
+      "b": "95353012",
+      "ends": {
+        "update": "43181405",
+        "frozen": "60741436",
+        "shuffle": "62727722"
+      }
+    },
+    "72699228": {
+      "layout": "1",
+      "block": "4",
+      "polarity": -1,
+      "model": "T",
+      "a": "95175558",
+      "b": "55884668",
+      "ends": {
+        "update": "77830299",
+        "frozen": "19862059",
+        "shuffle": "13115947"
+      }
+    },
+    "38517873": {
+      "layout": "2",
+      "block": "5",
+      "polarity": 1,
+      "model": "T",
+      "a": "47272061",
+      "b": "36601929",
+      "ends": {
+        "update": "80733053",
+        "frozen": "74566954",
+        "shuffle": "68498433"
+      }
+    },
+    "59175415": {
+      "layout": "2",
+      "block": "5",
+      "polarity": -1,
+      "model": "T",
+      "a": "43969070",
+      "b": "19554468",
+      "ends": {
+        "update": "19233844",
+        "frozen": "51614977",
+        "shuffle": "28822396"
+      }
+    },
+    "99216575": {
+      "layout": "3",
+      "block": "6",
+      "polarity": 1,
+      "model": "T",
+      "a": "89262284",
+      "b": "90530692",
+      "ends": {
+        "update": "63682693",
+        "frozen": "13702102",
+        "shuffle": "27290645"
+      }
+    },
+    "76893498": {
+      "layout": "3",
+      "block": "6",
+      "polarity": -1,
+      "model": "T",
+      "a": "54783121",
+      "b": "49728672",
+      "ends": {
+        "update": "99170638",
+        "frozen": "68771829",
+        "shuffle": "44802940"
+      }
+    }
+  },
+  "phases": [
+    {
+      "30075233": {
+        "tag": "15339020",
+        "model": "S"
+      },
+      "21818150": {
+        "tag": "22334524",
+        "model": "S"
+      },
+      "26021588": {
+        "tag": "98341875",
+        "model": "S"
+      },
+      "88565758": {
+        "tag": "21231990",
+        "model": "S"
+      },
+      "56092670": {
+        "tag": "63394245",
+        "model": "S"
+      },
+      "35445197": {
+        "tag": "65971180",
+        "model": "S"
+      },
+      "38903527": {
+        "tag": "96236062",
+        "model": "T"
+      },
+      "95175558": {
+        "tag": "72699228",
+        "model": "T"
+      },
+      "47272061": {
+        "tag": "38517873",
+        "model": "T"
+      },
+      "43969070": {
+        "tag": "59175415",
+        "model": "T"
+      },
+      "89262284": {
+        "tag": "99216575",
+        "model": "T"
+      },
+      "54783121": {
+        "tag": "76893498",
+        "model": "T"
+      }
+    },
+    {
+      "93063399": {
+        "tag": "15339020",
+        "model": "T"
+      },
+      "91248353": {
+        "tag": "22334524",
+        "model": "T"
+      },
+      "33838976": {
+        "tag": "98341875",
+        "model": "T"
+      },
+      "29968252": {
+        "tag": "21231990",
+        "model": "T"
+      },
+      "84263085": {
+        "tag": "63394245",
+        "model": "T"
+      },
+      "37958628": {
+        "tag": "65971180",
+        "model": "T"
+      },
+      "95353012": {
+        "tag": "96236062",
+        "model": "S"
+      },
+      "55884668": {
+        "tag": "72699228",
+        "model": "S"
+      },
+      "36601929": {
+        "tag": "38517873",
+        "model": "S"
+      },
+      "19554468": {
+        "tag": "59175415",
+        "model": "S"
+      },
+      "90530692": {
+        "tag": "99216575",
+        "model": "S"
+      },
+      "49728672": {
+        "tag": "76893498",
+        "model": "S"
+      }
+    },
+    {
+      "90833162": {
+        "tag": "15339020",
+        "model": "S",
+        "arm": "update"
+      },
+      "31617510": {
+        "tag": "15339020",
+        "model": "S",
+        "arm": "frozen"
+      },
+      "65663032": {
+        "tag": "15339020",
+        "model": "S",
+        "arm": "shuffle"
+      },
+      "12525067": {
+        "tag": "22334524",
+        "model": "S",
+        "arm": "update"
+      },
+      "11949949": {
+        "tag": "22334524",
+        "model": "S",
+        "arm": "frozen"
+      },
+      "42042003": {
+        "tag": "22334524",
+        "model": "S",
+        "arm": "shuffle"
+      },
+      "59897257": {
+        "tag": "98341875",
+        "model": "S",
+        "arm": "update"
+      },
+      "31245487": {
+        "tag": "98341875",
+        "model": "S",
+        "arm": "frozen"
+      },
+      "47705432": {
+        "tag": "98341875",
+        "model": "S",
+        "arm": "shuffle"
+      },
+      "12557805": {
+        "tag": "21231990",
+        "model": "S",
+        "arm": "update"
+      },
+      "73923297": {
+        "tag": "21231990",
+        "model": "S",
+        "arm": "frozen"
+      },
+      "40622331": {
+        "tag": "21231990",
+        "model": "S",
+        "arm": "shuffle"
+      },
+      "47067883": {
+        "tag": "63394245",
+        "model": "S",
+        "arm": "update"
+      },
+      "86375070": {
+        "tag": "63394245",
+        "model": "S",
+        "arm": "frozen"
+      },
+      "23859605": {
+        "tag": "63394245",
+        "model": "S",
+        "arm": "shuffle"
+      },
+      "66523909": {
+        "tag": "65971180",
+        "model": "S",
+        "arm": "update"
+      },
+      "38014822": {
+        "tag": "65971180",
+        "model": "S",
+        "arm": "frozen"
+      },
+      "80624206": {
+        "tag": "65971180",
+        "model": "S",
+        "arm": "shuffle"
+      },
+      "43181405": {
+        "tag": "96236062",
+        "model": "T",
+        "arm": "update"
+      },
+      "60741436": {
+        "tag": "96236062",
+        "model": "T",
+        "arm": "frozen"
+      },
+      "62727722": {
+        "tag": "96236062",
+        "model": "T",
+        "arm": "shuffle"
+      },
+      "77830299": {
+        "tag": "72699228",
+        "model": "T",
+        "arm": "update"
+      },
+      "19862059": {
+        "tag": "72699228",
+        "model": "T",
+        "arm": "frozen"
+      },
+      "13115947": {
+        "tag": "72699228",
+        "model": "T",
+        "arm": "shuffle"
+      },
+      "80733053": {
+        "tag": "38517873",
+        "model": "T",
+        "arm": "update"
+      },
+      "74566954": {
+        "tag": "38517873",
+        "model": "T",
+        "arm": "frozen"
+      },
+      "68498433": {
+        "tag": "38517873",
+        "model": "T",
+        "arm": "shuffle"
+      },
+      "19233844": {
+        "tag": "59175415",
+        "model": "T",
+        "arm": "update"
+      },
+      "51614977": {
+        "tag": "59175415",
+        "model": "T",
+        "arm": "frozen"
+      },
+      "28822396": {
+        "tag": "59175415",
+        "model": "T",
+        "arm": "shuffle"
+      },
+      "63682693": {
+        "tag": "99216575",
+        "model": "T",
+        "arm": "update"
+      },
+      "13702102": {
+        "tag": "99216575",
+        "model": "T",
+        "arm": "frozen"
+      },
+      "27290645": {
+        "tag": "99216575",
+        "model": "T",
+        "arm": "shuffle"
+      },
+      "99170638": {
+        "tag": "76893498",
+        "model": "T",
+        "arm": "update"
+      },
+      "68771829": {
+        "tag": "76893498",
+        "model": "T",
+        "arm": "frozen"
+      },
+      "44802940": {
+        "tag": "76893498",
+        "model": "T",
+        "arm": "shuffle"
+      }
+    }
+  ],
+  "order": [
+    [
+      "21818150",
+      "26021588",
+      "38903527",
+      "89262284",
+      "56092670",
+      "88565758",
+      "30075233",
+      "54783121",
+      "95175558",
+      "47272061",
+      "35445197",
+      "43969070"
+    ],
+    [
+      "91248353",
+      "37958628",
+      "93063399",
+      "33838976",
+      "90530692",
+      "55884668",
+      "36601929",
+      "95353012",
+      "49728672",
+      "84263085",
+      "29968252",
+      "19554468"
+    ],
+    [
+      "66523909",
+      "68498433",
+      "65663032",
+      "13115947",
+      "63682693",
+      "47067883",
+      "12525067",
+      "60741436",
+      "68771829",
+      "19862059",
+      "74566954",
+      "80624206",
+      "44802940",
+      "38014822",
+      "99170638",
+      "51614977",
+      "77830299",
+      "80733053",
+      "13702102",
+      "59897257",
+      "28822396",
+      "19233844",
+      "23859605",
+      "31617510",
+      "73923297",
+      "12557805",
+      "31245487",
+      "11949949",
+      "47705432",
+      "86375070",
+      "40622331",
+      "62727722",
+      "42042003",
+      "27290645",
+      "43181405",
+      "90833162"
+    ]
+  ]
+}

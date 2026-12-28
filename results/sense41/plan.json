@@ -1,0 +1,223 @@
+{
+  "at": 1797962808024309300,
+  "files": {
+    "PROTOCOL-41.md": "99be50d18095ed85c0f935dc907b58d32dccf43781413c3c3221d7b363c772c7",
+    "station41.py": "d4e104bb5630dba888249035c71e0cb8800204cab6c3fbbcf34f8033c4246471",
+    "results/bench40/scores.json": "8552068bfb7afe90fe49c5f4a0e1851c9a5b81b5ceaa4940379036b411b2f61f",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/method39.py": "63847c83d4c4c3018f5c5ea61f5a988b62c5607c7eca79703905109b973bce60",
+    "nous/channel41.py": "cc84c548e9639ad801117c1966b302e0e81891fc6c8ec211cffb8b768b170055",
+    "nous/desk41.py": "4ffc10b1f1560ee6e80257879e02d1d1061d4859d32728613ead1de5eb2d8f0e",
+    "nous/grade41.py": "666e960a2b370bb22ac015453ffc4516b9b3fd9eae84f7f6245476bc470d4b0c",
+    "results/bench40/next/1.json": "782bb3d01c3a109606e62331b5c7df30efcb429befef05f9cde16be3c720278e",
+    "results/bench40/next/2.json": "5a3bfdc3e36fd76797ec8be3bea206d0879efeba4505f1505fd1edbbfa77ed7f",
+    "results/bench40/next/3.json": "95cfff4a47360d46f61e67a21e3ccc716a440d7e1694fdc715c115b2281306ae",
+    "results/bench40/next/4.json": "0f6207ccd6cd7242384659a61834cbb76f621c4a19121bc47c8330b76c77e97a"
+  },
+  "main": {
+    "1": "F",
+    "2": "N",
+    "3": "D",
+    "4": "S"
+  },
+  "seeds": {
+    "1": 4248289429020899,
+    "2": 1106774624201367,
+    "3": 3071912137313958,
+    "4": 1466914600223921
+  },
+  "rows": {
+    "98230": {
+      "n": "4",
+      "arm": "V",
+      "mode": "W",
+      "model": "Sol 6.2"
+    },
+    "57344": {
+      "n": "4",
+      "arm": "A",
+      "mode": "D",
+      "model": "Sol 6.2"
+    },
+    "76394": {
+      "n": "4",
+      "arm": "A",
+      "mode": "S",
+      "model": "Sol 6.2"
+    },
+    "48060": {
+      "n": "3",
+      "arm": "A",
+      "mode": "W",
+      "model": "Terra 6.1"
+    },
+    "89256": {
+      "n": "1",
+      "arm": "A",
+      "mode": "N",
+      "model": "Terra 6.1"
+    },
+    "19010": {
+      "n": "1",
+      "arm": "A",
+      "mode": "W",
+      "model": "Terra 6.1"
+    },
+    "64009": {
+      "n": "2",
+      "arm": "U",
+      "mode": "F",
+      "model": "Terra 6.1"
+    },
+    "33798": {
+      "n": "1",
+      "arm": "V",
+      "mode": "W",
+      "model": "Terra 6.1"
+    },
+    "97443": {
+      "n": "2",
+      "arm": "A",
+      "mode": "N",
+      "model": "Terra 6.1"
+    },
+    "26372": {
+      "n": "2",
+      "arm": "A",
+      "mode": "S",
+      "model": "Terra 6.1"
+    },
+    "84632": {
+      "n": "3",
+      "arm": "V",
+      "mode": "W",
+      "model": "Terra 6.1"
+    },
+    "30032": {
+      "n": "1",
+      "arm": "A",
+      "mode": "D",
+      "model": "Terra 6.1"
+    },
+    "79120": {
+      "n": "2",
+      "arm": "V",
+      "mode": "F",
+      "model": "Terra 6.1"
+    },
+    "19246": {
+      "n": "3",
+      "arm": "V",
+      "mode": "F",
+      "model": "Terra 6.1"
+    },
+    "54210": {
+      "n": "3",
+      "arm": "U",
+      "mode": "F",
+      "model": "Terra 6.1"
+    },
+    "39497": {
+      "n": "2",
+      "arm": "A",
+      "mode": "W",
+      "model": "Terra 6.1"
+    },
+    "32260": {
+      "n": "4",
+      "arm": "A",
+      "mode": "W",
+      "model": "Sol 6.2"
+    },
+    "66444": {
+      "n": "1",
+      "arm": "V",
+      "mode": "F",
+      "model": "Terra 6.1"
+    },
+    "38505": {
+      "n": "4",
+      "arm": "A",
+      "mode": "F",
+      "model": "Sol 6.2"
+    },
+    "96993": {
+      "n": "4",
+      "arm": "V",
+      "mode": "F",
+      "model": "Sol 6.2"
+    },
+    "49021": {
+      "n": "1",
+      "arm": "A",
+      "mode": "F",
+      "model": "Terra 6.1"
+    },
+    "76966": {
+      "n": "3",
+      "arm": "A",
+      "mode": "S",
+      "model": "Terra 6.1"
+    },
+    "42916": {
+      "n": "1",
+      "arm": "U",
+      "mode": "F",
+      "model": "Terra 6.1"
+    },
+    "78056": {
+      "n": "2",
+      "arm": "V",
+      "mode": "W",
+      "model": "Terra 6.1"
+    },
+    "61989": {
+      "n": "2",
+      "arm": "A",
+      "mode": "F",
+      "model": "Terra 6.1"
+    },
+    "94850": {
+      "n": "3",
+      "arm": "A",
+      "mode": "F",
+      "model": "Terra 6.1"
+    },
+    "56679": {
+      "n": "4",
+      "arm": "U",
+      "mode": "F",
+      "model": "Sol 6.2"
+    },
+    "94318": {
+      "n": "1",
+      "arm": "A",
+      "mode": "S",
+      "model": "Terra 6.1"
+    },
+    "77784": {
+      "n": "3",
+      "arm": "A",
+      "mode": "N",
+      "model": "Terra 6.1"
+    },
+    "27112": {
+      "n": "3",
+      "arm": "A",
+      "mode": "D",
+      "model": "Terra 6.1"
+    },
+    "23629": {
+      "n": "2",
+      "arm": "A",
+      "mode": "D",
+      "model": "Terra 6.1"
+    },
+    "91307": {
+      "n": "4",
+      "arm": "A",
+      "mode": "N",
+      "model": "Sol 6.2"
+    }
+  }
+}

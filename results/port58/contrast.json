@@ -1,0 +1,110 @@
+{
+  "finals": {
+    "always": {
+      "bids": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "misses": [],
+      "splits": []
+    },
+    "equal": {
+      "bids": [
+        5,
+        5,
+        7,
+        12
+      ],
+      "misses": [
+        0,
+        1,
+        2
+      ],
+      "splits": [
+        0,
+        1,
+        2
+      ]
+    },
+    "five": {
+      "bids": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "misses": [],
+      "splits": []
+    },
+    "agreement": {
+      "bids": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "misses": [],
+      "splits": []
+    }
+  },
+  "probes": {
+    "always": {
+      "bids": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "misses": [
+        0,
+        2
+      ],
+      "splits": [
+        0,
+        2
+      ]
+    },
+    "equal": {
+      "bids": [
+        5,
+        5,
+        7,
+        7
+      ],
+      "misses": [
+        1,
+        3
+      ],
+      "splits": [
+        1,
+        3
+      ]
+    },
+    "five": {
+      "bids": [
+        5,
+        12,
+        5,
+        12
+      ],
+      "misses": [
+        2
+      ],
+      "splits": [
+        2
+      ]
+    },
+    "agreement": {
+      "bids": [
+        5,
+        12,
+        7,
+        12
+      ],
+      "misses": [],
+      "splits": []
+    }
+  }
+}

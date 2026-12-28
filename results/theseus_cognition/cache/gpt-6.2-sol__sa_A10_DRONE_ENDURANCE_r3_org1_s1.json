@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A10_DRONE_ENDURANCE_r3_org1_s1",
+  "prompt_sha256": "fb2b736c3d68f8be289c42fd2d9058748dfe8bc6400520bf8df96db5df3ed482",
+  "latency_ms": 3922,
+  "usage": {
+    "input_tokens": 5803,
+    "input_tokens_details": {
+      "cached_tokens": 3415,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 168,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5971,
+    "attribution": {
+      "items": {
+        "msg_0a602b1e2bf96dec016b324932e10487d08720348eca190904": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a602b1e2bf96dec016b324932e10487d09822a8750b16f5d2": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a602b1e2bf96dec016b324932e10487d0a05d51b065559ab0": {
+          "input_tokens": 733,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 733,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a602b1e2bf96dec016b324934821887d0815d2df7bef810ec": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 168,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 168
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"D1\", \"D2\", \"D3\"],\n  \"minimal_root_nogoods\": [[\"R1\", \"R2\"]],\n  \"confirmed_roots\": [],\n  \"inferred_root_updates\": {},\n  \"reasoning\": \"R1 and R2 jointly predict 240 minutes unloaded, while OBS_1 measures 180 minutes and fixes only the capacity-to-hover-power ratio. Under S1, adding 50 W gives 180 × hover_W / (hover_W + 50) minutes, strictly below 180 for positive hover power. This contradicts the loaded endurance in D1, D2, and D3. The GPS lock and clean optical window independently verify none of the root claims.\"\n}"
+}

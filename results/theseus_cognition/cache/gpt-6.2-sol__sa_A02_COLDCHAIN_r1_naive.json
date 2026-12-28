@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A02_COLDCHAIN_r1_naive",
+  "prompt_sha256": "dd3ab4fa57d6aaa3d909e90bd7cfbece77bc349e3bc947d608938ee344f3e7d1",
+  "latency_ms": 98094,
+  "usage": {
+    "input_tokens": 5264,
+    "input_tokens_details": {
+      "cached_tokens": 3128,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 40,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5304,
+    "attribution": {
+      "items": {
+        "msg_006c7c38df2aa0c1016b324a25230487d08bf06cf2453dc82c": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_006c7c38df2aa0c1016b324a25230487d0aed2a541adb9b7df": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_006c7c38df2aa0c1016b324a25230487d0bec96bcc1048e449": {
+          "input_tokens": 194,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 194,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_006c7c38df2aa0c1016b324a29009487d0aa675ad46f1cfcea": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 40,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 40
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":1700.0,\"reasoning\":\"The executive budget card lists the total shipment cost as 1700 EUR, matching the approved quote.\"}"
+}

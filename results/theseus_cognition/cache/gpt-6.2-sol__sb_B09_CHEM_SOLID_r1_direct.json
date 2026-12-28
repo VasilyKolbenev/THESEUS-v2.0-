@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B09_CHEM_SOLID_r1_direct",
+  "prompt_sha256": "e34cc49c888b74f101c4ec10886f494d92d0a9baee5d205c7aebfdd92b0968e5",
+  "latency_ms": 2571,
+  "usage": {
+    "input_tokens": 5215,
+    "input_tokens_details": {
+      "cached_tokens": 3200,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 51,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5266,
+    "attribution": {
+      "items": {
+        "msg_08f05445eafd376d016b3249956cdc87d082b0a9f59b4a4a25": {
+          "input_tokens": 145,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 145,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_08f05445eafd376d016b3249956cdc87d08e44e0aa75abff55": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_08f05445eafd376d016b3249956cdc87d0acb83c70545b1609": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_08f05445eafd376d016b324996023c87d09bc6e99c2bdd0529": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 51,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 51
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"final_answer\":950.0,\"reasoning\":\"The sealed autoclave retains all its contents, and isomerization conserves mass. The gross mass is 450 + 200 + 300 = 950 g.\"}"
+}

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A04_QUORUM_r3_org1_s1",
+  "prompt_sha256": "9643d8cc8be91b9eb961b7369fa99f09243522418bad24967ace74f09df43a20",
+  "latency_ms": 4740,
+  "usage": {
+    "input_tokens": 5803,
+    "input_tokens_details": {
+      "cached_tokens": 3205,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 200,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6003,
+    "attribution": {
+      "items": {
+        "msg_0d7bff3a0b37ba5f016b3248f2700887d08131ec8d15c8f681": {
+          "input_tokens": 733,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 733,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d7bff3a0b37ba5f016b3248f2700887d08f6570fb6e4ff43e": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d7bff3a0b37ba5f016b3248f2700887d0b173370bb03a5ad6": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d7bff3a0b37ba5f016b3248f3040487d096c1129b014ee083": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 200,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 200
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"R2\", \"D1\", \"D2\", \"D3\"],\n  \"minimal_root_nogoods\": [[\"R2\"]],\n  \"confirmed_roots\": [\"R1\"],\n  \"inferred_root_updates\": {\n    \"R2\": \"A cross-AZ optical round-trip commit takes 27 ms.\"\n  },\n  \"reasoning\": \"OBS_1 independently gives 20/5 = 4 ms per framing. OBS_2 gives (62 - 2*4)/2 = 27 ms per commit, so R2 alone is inconsistent with the combined observations. Under S1, the resulting latency is 10*4 + 5*27 = 175 ms, contradicting the 100 ms claims in D1, D2, and D3. OBS_3 and OBS_4 do not constrain the latency or durability claims.\"\n}"
+}

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B04_SQL_KNIFE_r2_step1",
+  "prompt_sha256": "0e531980027c2d8cbcc75a58e97eeb604e1d789eff05777e5bb5ff7aaddb85d9",
+  "latency_ms": 2912,
+  "usage": {
+    "input_tokens": 5490,
+    "input_tokens_details": {
+      "cached_tokens": 3175,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 90,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5580,
+    "attribution": {
+      "items": {
+        "msg_0e620a048e8d4e03016b324968422c87d287e455178e7d6928": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e620a048e8d4e03016b324968422c87d28a6afb06e8038ded": {
+          "input_tokens": 420,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 420,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e620a048e8d4e03016b324968422c87d29efcb93f8df34d2b": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0e620a048e8d4e03016b324969366087d2ab65280c5610dbca": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 90,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 90
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"action\":\"PROBE\",\"probe\":\"B\",\"confidence\":1.0,\"python_code\":\"\",\"final_answer\":null,\"reasoning\":\"Probe B distinguishes both cases. A NULL count of 0 gives 500 because invoices 4 through 8 pass. A NULL count of 1 gives 0 because NOT IN is UNKNOWN for invoices 4 through 8, so COALESCE replaces the empty SUM with 0.\"}"
+}

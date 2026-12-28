@@ -1,0 +1,81 @@
+{
+  "paid": {
+    "1": 4,
+    "3": 3,
+    "4": 0,
+    "5": 0,
+    "8": 0,
+    "12": 0,
+    "K": 0,
+    "D": 0
+  },
+  "mainNotes": 0,
+  "notes": 2,
+  "transfer": 0,
+  "summary": {
+    "F": {
+      "good": 12,
+      "bad": 0,
+      "errors": 0,
+      "spend": 20
+    },
+    "H": {
+      "good": 10,
+      "bad": 0,
+      "errors": 0,
+      "spend": 16
+    },
+    "N": {
+      "good": 11,
+      "bad": 0,
+      "errors": 0,
+      "spend": 17
+    }
+  },
+  "mainSwitch": 0,
+  "mainCost": 9,
+  "letters": {
+    "1": {
+      "F": {
+        "good": 3,
+        "bad": 0,
+        "errors": 0,
+        "spend": 5
+      },
+      "H": {
+        "good": 3,
+        "bad": 0,
+        "errors": 0,
+        "spend": 5
+      },
+      "N": {
+        "good": 3,
+        "bad": 0,
+        "errors": 0,
+        "spend": 5
+      }
+    },
+    "4": {
+      "F": {
+        "good": 3,
+        "bad": 0,
+        "errors": 0,
+        "spend": 5
+      },
+      "H": {
+        "good": 3,
+        "bad": 0,
+        "errors": 0,
+        "spend": 5
+      },
+      "N": {
+        "good": 3,
+        "bad": 0,
+        "errors": 0,
+        "spend": 5
+      }
+    }
+  },
+  "sessions": 72,
+  "commands": 145
+}

@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-21T08:33:33+00:00",
+  "episodes": 300,
+  "learn": 24,
+  "holdout": 12,
+  "states": 300,
+  "continuations": 300,
+  "correct": 291,
+  "changed": 146,
+  "by_mode": {
+    "direct": {
+      "correct": 97,
+      "changed": 97,
+      "count": 100
+    },
+    "mirror": {
+      "correct": 97,
+      "changed": 3,
+      "count": 100
+    },
+    "auto": {
+      "correct": 97,
+      "changed": 46,
+      "count": 100
+    }
+  },
+  "brier": {
+    "restored": 0.111459,
+    "blank": 0.234444,
+    "swapped": 0.482195
+  },
+  "adapted": 298,
+  "adapt_limit": 24,
+  "writer_pid": 32852,
+  "reader_pid": 29776
+}

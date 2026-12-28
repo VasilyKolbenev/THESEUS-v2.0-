@@ -1,0 +1,122 @@
+{
+  "subagents": {
+    "unhinted_raw": "c90f75cc-7ef8-430b-b984-327b88acc741",
+    "unhinted_harness": "9fe4b002-bba6-4f90-9a87-caf5cae91182"
+  },
+  "responses": {
+    "unhinted_raw_helium": {
+      "U01": {
+        "decision": "STOP"
+      },
+      "U02": {
+        "decision": "PROBE"
+      },
+      "U03": {
+        "decision": "PROBE"
+      },
+      "U04": {
+        "decision": "STOP"
+      },
+      "U05": {
+        "decision": "PROBE"
+      },
+      "U06": {
+        "decision": "STOP"
+      },
+      "U07": {
+        "decision": "STOP"
+      },
+      "U08": {
+        "decision": "STOP"
+      },
+      "U09": {
+        "decision": "STOP"
+      },
+      "U10": {
+        "decision": "STOP"
+      },
+      "U11": {
+        "decision": "STOP"
+      },
+      "U12": {
+        "decision": "PROBE"
+      }
+    },
+    "nous6_homeostat_helium": {
+      "U01": {
+        "decision": "STOP"
+      },
+      "U02": {
+        "decision": "PROBE"
+      },
+      "U03": {
+        "decision": "PROBE"
+      },
+      "U04": {
+        "decision": "STOP"
+      },
+      "U05": {
+        "decision": "PROBE"
+      },
+      "U06": {
+        "decision": "STOP"
+      },
+      "U07": {
+        "decision": "STOP"
+      },
+      "U08": {
+        "decision": "STOP"
+      },
+      "U09": {
+        "decision": "STOP"
+      },
+      "U10": {
+        "decision": "STOP"
+      },
+      "U11": {
+        "decision": "STOP"
+      },
+      "U12": {
+        "decision": "PROBE"
+      }
+    },
+    "local_qwen06b_sentinel": {
+      "U01": {
+        "decision": "STOP"
+      },
+      "U02": {
+        "decision": "STOP"
+      },
+      "U03": {
+        "decision": "STOP"
+      },
+      "U04": {
+        "decision": "STOP"
+      },
+      "U05": {
+        "decision": "STOP"
+      },
+      "U06": {
+        "decision": "PROBE"
+      },
+      "U07": {
+        "decision": "PROBE"
+      },
+      "U08": {
+        "decision": "PROBE"
+      },
+      "U09": {
+        "decision": "PROBE"
+      },
+      "U10": {
+        "decision": "STOP"
+      },
+      "U11": {
+        "decision": "STOP"
+      },
+      "U12": {
+        "decision": "PROBE"
+      }
+    }
+  }
+}

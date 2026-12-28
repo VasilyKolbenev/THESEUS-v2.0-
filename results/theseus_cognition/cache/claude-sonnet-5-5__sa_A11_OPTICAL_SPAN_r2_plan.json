@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A11_OPTICAL_SPAN_r2_plan",
+  "prompt_sha256": "701524d2e1320239e8a2e6eeb84c45e333ef3786e83201249999e3dc2028aa9f",
+  "latency_ms": 3883,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 487,
+    "output_tokens": 250,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 487,
+        "output_tokens": 250,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 109
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"Both independent records agree: the Transport Engineering sign-off and the NOC Acceptance Card for the Link-9 Passive Two-Span Loopback Test specify received optical power of -30 dBm. The two rack-log observations (intake air 20 C, dual PSU rails nominal) are environmental/health context and do not bear on the optical power measurement. No probe needed.\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A09_COMPILER_CI_r2_solve",
+  "prompt_sha256": "06cec5711a2cdcb7cc948fb3cdd89fb60d61aac596808b35e93a4449c7e7fa31",
+  "latency_ms": 4298,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 478,
+    "output_tokens": 464,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 478,
+        "output_tokens": 464,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 261
+    }
+  },
+  "content": "{\"python_code\":\"certified_runtime_ms = 450\\nsla_expected_ms = 450\\nper_module_syntax_ms = 40\\nbuild_ms = certified_runtime_ms\\nbuild_ms\",\"final_answer\":450.0,\"reasoning\":\"The incremental PR gate's certified runtime (D2) and SLA expected build duration (D3) both give 450 ms, and runner health observations show no degradation. The 40 ms figure is only a per-module frontend syntax-check timer, not a whole-build figure, and no module count is given, so it cannot replace the 450 ms build estimate.\"}"
+}

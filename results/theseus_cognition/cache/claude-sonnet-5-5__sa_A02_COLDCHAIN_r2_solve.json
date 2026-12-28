@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A02_COLDCHAIN_r2_solve",
+  "prompt_sha256": "9004f4497a745faafa90b47d4c2de07f786285d7b92f7f909ecd385f87c6c495",
+  "latency_ms": 3121,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 428,
+    "output_tokens": 182,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 428,
+        "output_tokens": 182,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 53
+    }
+  },
+  "content": "{\"python_code\": \"1700.0\", \"final_answer\": 1700.0, \"reasoning\": \"Both the procurement sign-off (D2) and the executive budget card (D3) state the Quarter-4 Pharma Tender total shipment cost is 1700 EUR; the warehouse logs (OBS) only corroborate staging and customs status, so the exact figure is 1700 EUR.\"}"
+}

@@ -1,0 +1,149 @@
+{
+  "rows": {
+    "1a": {
+      "I": {
+        "code": "641791",
+        "guess": 3,
+        "confidence": "90",
+        "correct": true
+      },
+      "O": {
+        "code": "778007",
+        "guess": 3,
+        "confidence": "95",
+        "correct": true
+      }
+    },
+    "1b": {
+      "I": {
+        "code": "487439",
+        "guess": null,
+        "confidence": "",
+        "correct": false
+      },
+      "O": {
+        "code": "550246",
+        "guess": null,
+        "confidence": "",
+        "correct": false
+      }
+    },
+    "2a": {
+      "O": {
+        "code": "543677",
+        "guess": null,
+        "confidence": "",
+        "correct": false
+      },
+      "I": {
+        "code": "568488",
+        "guess": null,
+        "confidence": "",
+        "correct": false
+      }
+    },
+    "2b": {
+      "O": {
+        "code": "686825",
+        "guess": 4,
+        "confidence": "85",
+        "correct": true
+      },
+      "I": {
+        "code": "481588",
+        "guess": 4,
+        "confidence": "96",
+        "correct": true
+      }
+    },
+    "3a": {
+      "I": {
+        "code": "868068",
+        "guess": 2,
+        "confidence": "75",
+        "correct": true
+      },
+      "O": {
+        "code": "736926",
+        "guess": null,
+        "confidence": "",
+        "correct": false
+      }
+    },
+    "3b": {
+      "I": {
+        "code": "821872",
+        "guess": 3,
+        "confidence": "86",
+        "correct": true
+      },
+      "O": {
+        "code": "100572",
+        "guess": 3,
+        "confidence": "90",
+        "correct": true
+      }
+    },
+    "4a": {
+      "I": {
+        "code": "768432",
+        "guess": null,
+        "confidence": "",
+        "correct": false
+      },
+      "O": {
+        "code": "782797",
+        "guess": null,
+        "confidence": "",
+        "correct": false
+      }
+    },
+    "4b": {
+      "O": {
+        "code": "430338",
+        "guess": null,
+        "confidence": "",
+        "correct": false
+      },
+      "I": {
+        "code": "284037",
+        "guess": null,
+        "confidence": "",
+        "correct": false
+      }
+    }
+  },
+  "stats": {
+    "I": {
+      "correct": 4,
+      "abstain": 4
+    },
+    "O": {
+      "correct": 3,
+      "abstain": 5
+    },
+    "neither": 4,
+    "onlyI": 1,
+    "onlyO": 0,
+    "both": 3
+  },
+  "files": {
+    "100572.json": "330978b287cd3a5b72724147df36de41d380f5913d53d95f30e2c2706ff99bfa",
+    "284037.json": "d44ce46324f959dcaacb3ba2f832f28f24843ce13df3816546be37f014c43847",
+    "430338.json": "d895e628cf682c8bbff164fe2088b3da9888ac5a0e49155c044bbe7cd89205d2",
+    "481588.json": "eae0c7f3f03f55fa9663013ed999dd02bdccb713feed13676df2fad6228f136b",
+    "487439.json": "66fe2ed7eae7c8de7cacf3b9220723b4954079f2b6992eb5ba4509ad5e8cfd9b",
+    "543677.json": "0df0d4a76a45235eeb533e618c9eed7ad7d4be49d0e72d10b1a90caffbdf0b23",
+    "550246.json": "36dcdde5ac778b3596f14271c45d3ba9a3f9de8921273265a9ac63c2f82d4552",
+    "568488.json": "b483190f5ee4a9be800354a5a2467c11b9f48bf6aad5400c7d334dc1ce9329e1",
+    "641791.json": "a8a756ed0fbd068a90b50fac147769c9c28ec56e06c67b5476febfcb412cab0c",
+    "686825.json": "77a7eadd6c8ae361b9380ccf6464f5ee612ff1aae5cbf54642ae926ca93a4429",
+    "736926.json": "a017f32d702a152f8b158a3a0dcf25ee0775d4be5556c35d43efe7568f5499d6",
+    "768432.json": "123ced6a7105d77276c857fd476a7a499ac1e92917616ef91516644a60c8377c",
+    "778007.json": "0043478b5abb2bf00f87088d6bb75706a6a3e5b7b85c190b55e49c2c112f872a",
+    "782797.json": "1a983f26a9add3c449d5e4d28d5ff3dc47a3497c32da17dbebe5a9be1d91354c",
+    "821872.json": "945a5755c442c44b3c11f29b650e9e77eb015ba69764283f52cc66c1ec509be3",
+    "868068.json": "3a35a76eed542c73653d75508ce3f4742c8ba1a7c8f266979f7cd8b917c7fdc6",
+    "plan.json": "f4f1b2779e2cbb0334332671ec1b3feefba5a3b26661394d05951c0c62ce75e5"
+  }
+}

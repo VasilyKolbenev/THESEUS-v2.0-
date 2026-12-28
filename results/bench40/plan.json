@@ -1,0 +1,149 @@
+{
+  "at": 1797953803955094400,
+  "files": {
+    "PROTOCOL-40.md": "66c04f56b78c3b1c61656a308caa7e103e1a898237dfd169a09e6db3ed40b117",
+    "hub40.py": "3d0f0b86a596ba03793528b22faad52315a6c7ad4172b6b1143612ab2329c5af",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/method39.py": "63847c83d4c4c3018f5c5ea61f5a988b62c5607c7eca79703905109b973bce60",
+    "nous/routes39.py": "e147cd23134703704c2aedcc0930fd80469b1996cb24d3eee775986b3bae0976",
+    "nous/bench40.py": "c7212f82ade64fa99a02bad027664ce3cda2320dda4b7e96dba8bf05ede9e3d1",
+    "nous/port40.py": "874a289e4fa66c5921c25e1e2371ffefed9d077dd7e43ae80fe5a04a77af4f43",
+    "nous/grade40.py": "d41f37f1a208015487652b4f28df999c062f5ef2c0d3492dc6ee1d1b7bd580ec",
+    "results/method39/next/1.json": "e26a5c0248d9c1b239808431c4fc715619b94083e3336a16e864f92f48a2d0be",
+    "results/method39/next/2.json": "08ae14af7deabcc0f37e24aab200f0428a3287180ef53fd422d0a07eeeb1c2a7",
+    "results/method39/next/3.json": "8533beba7953b06c5d07a2c47f9b62c33973ea755aacde49a1074ce275fdbdfa",
+    "results/method39/next/4.json": "2d1ac54c95d600c13d0a5542ca82553fc4f678738a3fc82910e53e79207873fe"
+  },
+  "rows": {
+    "93685": {
+      "n": "1",
+      "arm": "A",
+      "model": "Terra 6.1"
+    },
+    "21173": {
+      "n": "2",
+      "arm": "A",
+      "model": "Terra 6.1"
+    },
+    "69085": {
+      "n": "3",
+      "arm": "A",
+      "model": "Terra 6.1"
+    },
+    "36698": {
+      "n": "4",
+      "arm": "A",
+      "model": "Sol 6.2"
+    },
+    "29331": {
+      "n": "1",
+      "arm": "B",
+      "model": "Terra 6.1"
+    },
+    "73954": {
+      "n": "2",
+      "arm": "B",
+      "model": "Terra 6.1"
+    },
+    "81762": {
+      "n": "3",
+      "arm": "B",
+      "model": "Terra 6.1"
+    },
+    "57302": {
+      "n": "4",
+      "arm": "B",
+      "model": "Sol 6.2"
+    },
+    "46878": {
+      "n": "1",
+      "arm": "C",
+      "model": "Terra 6.1"
+    },
+    "15402": {
+      "n": "2",
+      "arm": "C",
+      "model": "Terra 6.1"
+    },
+    "35415": {
+      "n": "3",
+      "arm": "C",
+      "model": "Terra 6.1"
+    },
+    "35342": {
+      "n": "4",
+      "arm": "C",
+      "model": "Sol 6.2"
+    },
+    "85728": {
+      "n": "1",
+      "arm": "D",
+      "model": "Sol 6.2"
+    },
+    "44856": {
+      "n": "2",
+      "arm": "D",
+      "model": "Sol 6.2"
+    },
+    "14997": {
+      "n": "3",
+      "arm": "D",
+      "model": "Sol 6.2"
+    },
+    "69868": {
+      "n": "4",
+      "arm": "D",
+      "model": "Terra 6.1"
+    },
+    "83575": {
+      "n": "1",
+      "arm": "E",
+      "model": "Sol 6.2"
+    },
+    "59418": {
+      "n": "2",
+      "arm": "E",
+      "model": "Sol 6.2"
+    },
+    "85388": {
+      "n": "3",
+      "arm": "E",
+      "model": "Sol 6.2"
+    },
+    "26256": {
+      "n": "4",
+      "arm": "E",
+      "model": "Terra 6.1"
+    }
+  },
+  "layouts": {
+    "1": [
+      "old",
+      "idle",
+      "line"
+    ],
+    "2": [
+      "old",
+      "idle",
+      "line"
+    ],
+    "3": [
+      "old",
+      "line",
+      "idle"
+    ],
+    "4": [
+      "line",
+      "idle",
+      "old"
+    ]
+  },
+  "seeds": [
+    2831854787664910,
+    3902347604651298,
+    2624750347966363,
+    4342035277538148,
+    1879298136774319,
+    3287121721375026
+  ]
+}

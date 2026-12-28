@@ -1,0 +1,24 @@
+{
+  "at": 1798038456078185900,
+  "keys": {
+    "B help": "378446092",
+    "E help": "416642974",
+    "D swap": "578682839",
+    "C swap": "781588290",
+    "E swap": "358821122",
+    "F help": "820512968",
+    "A help": "235000499",
+    "C help": "852732711",
+    "F swap": "247529750",
+    "B swap": "950890374",
+    "A swap": "596881782",
+    "D help": "286318754"
+  },
+  "lock": "5f528c5abe41caa540ef1050901fcdaace86bdad24fd4aaadf11c949f2be61d9",
+  "spec": {
+    "PROTOCOL-59B.md": "b1750a482e2cc9cc30065eba7b431c01dc9a73c998dd1b93c5a52b946a4f464d",
+    "swap59.py": "f2d3bb121d64a0a778a966d4cccb6aaa0161c9f38133d04c81bb1c2069730686",
+    "nous/swap59.py": "a246bcace15c0126cbee5153477af0b57714a076fa18d0c3a2cd9d4b5f8b87f8"
+  },
+  "ask": "Работай только с личной панелью через functions.exec: text((await tools.exec_command({cmd:\"python -B tmp/beacon59/swap59.py KEY\"})).output). Для ответа повторяй тот же вызов, добавляя после номера пробел и строку ответа в одинарных кавычках. Делай ходы до DONE. В финале только DONE."
+}

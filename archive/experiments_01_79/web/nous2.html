@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 2.0 · Где я?</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/nous2.css">
+<script defer src="/nous2.js"></script></head><body>
+<header><div class="frame bar"><a href="/" class="brand"><svg viewBox="0 0 42 38" aria-hidden="true"><ellipse cx="17" cy="19" rx="14" ry="12" transform="rotate(-52 17 19)"/><ellipse cx="25" cy="19" rx="14" ry="12" transform="rotate(52 25 19)"/><circle cx="21" cy="19" r="2.6"/></svg>NOUS</a>
+<div class="inline links"><a href="/">Опыт 01</a><a href="/agency">Опыт 02</a><a href="/body">Опыт 03</a><a href="/free">Опыт 04</a><a href="/goals">Опыт 05</a><a href="/doubt">Опыт 06</a><a href="/future">Опыт 07</a><a href="/identity">Опыт 08</a><a href="/attention">Опыт 10</a><a href="/dreams">Опыт 11</a><a href="/recall">Опыт 12</a><a href="/curiosity">Опыт 13</a><a href="/values">Опыт 14</a><a href="/society">Опыт 15</a><a href="/trust">Опыт 16</a><a href="/atlas">Атлас</a><a href="/research/Start.html">Библиотека</a></div></div></header>
+<main class="frame">
+<section class="hero"><div>
+<div class="kicker">NOUS 2.0 &nbsp; / &nbsp; Эксперимент 09</div>
+<h1>Где я, если тело сменилось?</h1>
+<p>Три тела движутся по одним подсказкам. Чтобы найти связь со своей командой, Nous может нарушить общий ритм. Перенесёт ли он прогноз сбоя вслед за управлением?</p></div>
+<div class="identity"><label for="seed">Номер мира</label><div class="inline"><input id="seed" value="42" type="number" min="0" max="999999" required><button id="open">Открыть</button><button id="random" aria-label="Случайный мир">↻</button></div></div></section>
+<nav><button data-tab="life">Биография</button><button data-tab="core">Устройство</button><button data-tab="test">Результаты</button><button data-tab="time">Пенроуз</button><a id="download" download>Журнал ↓</a></nav>
+<div id="error" role="alert" hidden></div><div class="hint" id="loading" role="status">Nous проживает 408 дней…</div>
+<div id="ready" hidden>
+<div id="common">
+<div class="row"><label>Сбой <select id="law"><option value="stream">Следует за управлением</option><option value="body">Остаётся в теле</option><option value="site">Привязан к станции</option><option value="null">Одинаковый риск</option></select></label>
+<label>Проверки <select id="policy"><option value="active">После каждого сигнала</option><option value="batch">Раз в день</option><option value="round">По очереди</option><option value="passive">Без вмешательства</option></select></label>
+<label id="unveil"><input type="checkbox" id="show" checked> Показать ответ среды</label></div>
+<div class="timeline"><div class="inline"><button id="prev" aria-label="Днём раньше">←</button><label id="day" for="slider"></label><button id="next" aria-label="Днём позже">→</button></div><input id="slider" type="range" min="1" max="408" value="227">
+<button id="play">▶ Смотреть</button></div>
+<div id="epochs" class="row"></div></div>
+<section id="life" hidden>
+<div class="stage">
+<div class="dark"><div class="spread"><h2 id="title"></h2><span class="code" id="stock"></span></div>
+<div id="drawing"></div>
+<div class="legend"><span>━━ &nbsp;Подтверждённая связь</span><span>┄┄ &nbsp;Нет подтверждения</span></div>
+<p class="muted" id="case"></p></div>
+<div class="card"><div class="kicker" id="memory"></div><h2 id="decision"></h2>
+<p id="report"></p><div id="beliefs"></div><p id="evidence" class="caption"></p><div id="truth"></div></div>
+</div>
+<div class="row stamps" id="moments"><strong>Мир 42</strong><button data-jump="225">Ошибка</button><button data-jump="226">Потеря связи</button><button data-jump="227">Новое тело</button><button data-jump="251">Без управления</button><button data-jump="314">Двойник</button></div>
+<details class="card"><summary>Что реально увидел агент за день</summary><div id="ticks"></div><p class="caption">В каждой тройке знаков сначала идёт первый канал. Агент получает движения трёх тел, их станции и общие подсказки. В проверочные дни результаты выбора ему недоступны.</p></details>
+</section>
+<section id="core" hidden>
+<div class="card"><div class="spread"><div><div class="kicker">Один экземпляр · один журнал</div><h2>Что входит в следующее решение</h2></div><span class="code" id="record"></span></div>
+<div id="modules"></div>
+<p class="caption">Состояние на момент выбора перед ночным исходом. Базовые потребности и правила обучения заданы разработчиком. Перенастраиваются оценки и стратегия. Исходный код остаётся прежним.</p></div></section>
+<section id="test" hidden><div class="stage">
+<div class="dark"><div class="kicker">60 групп · 4 причины · 3 режима</div><h2>Куда переместится риск?</h2><p class="muted">Ошибка прогноза на днях 225–248, когда сбой следует за управлением. Чем короче полоса, тем лучше.</p>
+<div id="scores"></div><p class="muted" id="saving"></p></div>
+<div class="card"><div class="kicker">До открытия результатов</div><h2 id="criteria"></h2><div id="checks"></div>
+<p>Агент выбрал полезный признак из заданных вариантов. Придумать само понятие «я» ему не требовалось. О наличии переживаний этот опыт не говорит.</p></div></div>
+<div class="card cost"><h2>Где пробы оказались лишними</h2><div id="costs"></div><p id="expense"></p></div></section>
+<section id="time" hidden><div class="stage">
+<div class="dark"><div class="kicker">60 новых миров · дополнительный опыт</div><h2>Когда новые данные меняют решение?</h2>
+<p>Один Nous обновлял карту после каждого сигнала. Другой обрабатывал все шесть наблюдений в конце дня. Бюджет одинаковый, команды могут различаться.</p>
+<div id="timing"></div><p id="delay" class="muted"></p><p id="pause"></p></div>
+<div class="card"><div class="kicker">Сопоставление с Orch OR</div><h2>Пауза, событие и переживание</h2>
+<p>В гипотезе Пенроуза и Хамероффа предполагаемый непрерывный физический процесс завершается отдельными событиями осознания. Механизм связывают с квантовыми состояниями в микротрубочках.</p>
+<p>В Nous границу обновления выбираем мы. Пока процесс остановлен, вычислений нет. При запуске журнал воспроизводит прошлые решения. Доказательств переживания времени у нас нет.</p>
+<p>Утверждение Пенроуза о возможной невычислимости понимания выходит за пределы такой программной модели. Результат с задержкой показывает, когда очередное наблюдение полезно для действия.</p>
+<p><a href="/PENROSE.md">Подробный разбор и источники ↗</a></p></div></div></section>
+</div>
+<footer><span><a href="/PROTOCOL-09.md">План</a> · <a href="/EXPERIMENT-09.md">Отчёт</a> · <a href="/AUDIT-09.md">Доп. опыт</a></span><span><a href="/results/experiment-09.csv">Данные CSV</a> · <a href="/results/audit-09.csv">Задержка CSV</a> · <a href="/results/checkpoint-09.json" download>День 224 ↓</a></span></footer>
+</main></body></html>

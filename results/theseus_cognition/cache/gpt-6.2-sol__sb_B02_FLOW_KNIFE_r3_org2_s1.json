@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B02_FLOW_KNIFE_r3_org2_s1",
+  "prompt_sha256": "3404446a9cb61f0e2f3dca0781a5356bd91efe3bcf8be1054d713e0a052a13fb",
+  "latency_ms": 9347,
+  "usage": {
+    "input_tokens": 5886,
+    "input_tokens_details": {
+      "cached_tokens": 3574,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 552,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6438,
+    "attribution": {
+      "items": {
+        "msg_0ab848deed61c84a016b3249597d9887d0a69554e735b4d4f0": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0ab848deed61c84a016b3249597d9887d0ae8244783d59c91d": {
+          "input_tokens": 816,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 816,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0ab848deed61c84a016b3249597d9887d0b9a30388d0a846be": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0ab848deed61c84a016b32495a08d487d08a5b99897601d343": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 552,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 552
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"w_plus_summary\": \"At theta = 0 L/min, North and South receive 50 and 70 L/min and absorb 200 and 328 kW, respectively. The total is 528 kW.\",\n  \"python_witness_plus\": \"theta = 0\\nf_N = 50 + theta\\nf_S = 70 - theta\\nbias = 48\\nQ_N = min(220, 4 * f_N)\\nQ_S = 4 * f_S + bias\\nans_plus = Q_N + Q_S\\nassert -20 <= theta <= 20\\nassert f_N == 50 + theta\\nassert f_S == 70 - theta\\nassert f_N + f_S == 120\\nassert Q_N == min(220, 4 * f_N)\\nassert bias == 48\\nassert Q_S == 4 * f_S + 48\\nassert ans_plus == 528\\nans_plus\",\n  \"ans_plus\": 528,\n  \"probe_outputs_plus\": {\n    \"A\": \"120 L/min\",\n    \"B\": \"0 L/min\",\n    \"C\": \"48 kW\"\n  },\n  \"counterfactual_exists\": true,\n  \"w_minus_summary\": \"At theta = 10 L/min, both branches receive 60 L/min. North reaches its 220 kW cap and South absorbs 288 kW, for a total of 508 kW. In general, the total is 528 - max(0, 4 * theta - 20) kW, so measuring theta determines the total.\",\n  \"python_witness_minus\": \"theta = 10\\nf_N = 50 + theta\\nf_S = 70 - theta\\nbias = 48\\nQ_N = min(220, 4 * f_N)\\nQ_S = 4 * f_S + bias\\nans_minus = Q_N + Q_S\\nassert -20 <= theta <= 20\\nassert f_N == 50 + theta\\nassert f_S == 70 - theta\\nassert f_N + f_S == 120\\nassert Q_N == min(220, 4 * f_N)\\nassert bias == 48\\nassert Q_S == 4 * f_S + 48\\nassert ans_minus == 508\\nassert ans_minus != 528\\nans_minus\",\n  \"ans_minus\": 508,\n  \"probe_outputs_minus\": {\n    \"A\": \"120 L/min\",\n    \"B\": \"10 L/min\",\n    \"C\": \"48 kW\"\n  },\n  \"best_discriminating_probe\": \"B\",\n  \"clarifying_question\": null\n}"
+}

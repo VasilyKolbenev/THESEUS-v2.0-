@@ -1,0 +1,52 @@
+{
+  "at": 1797963134579639400,
+  "files": {
+    "PROTOCOL-41B.md": "446d0f867bf0e23afdcabdfa1d2316046b3ff114c809b5a931829b27ba54b0dc",
+    "read41.py": "7203d4df3c36eb284553b4c697dd5182fa671946b3e19ace25d33671e651e41e",
+    "nous/readout41.py": "229b036a826dd55cba0f2cee026bb366030b1d83cb196c19e74b8a3b2aa67f22",
+    "results/sense41/scores.json": "9079c3cd8bada20a7730709e6703eb218c833ab73676c045d9477bb77c683d8b",
+    "results/sense41/plan.json": "fe870bec8fd8b318474801a5dd44a0f63fd5f211c8365bccbe44231487f6b804"
+  },
+  "rows": {
+    "85880": {
+      "n": "4",
+      "mode": "F",
+      "arm": "B"
+    },
+    "86381": {
+      "n": "2",
+      "mode": "W",
+      "arm": "B"
+    },
+    "17398": {
+      "n": "2",
+      "mode": "F",
+      "arm": "B"
+    },
+    "78761": {
+      "n": "4",
+      "mode": "W",
+      "arm": "B"
+    },
+    "54582": {
+      "n": "1",
+      "mode": "W",
+      "arm": "B"
+    },
+    "65616": {
+      "n": "3",
+      "mode": "F",
+      "arm": "B"
+    },
+    "80723": {
+      "n": "3",
+      "mode": "W",
+      "arm": "B"
+    },
+    "59374": {
+      "n": "1",
+      "mode": "F",
+      "arm": "B"
+    }
+  }
+}

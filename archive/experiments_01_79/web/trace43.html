@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Чья это мысль?</title>
+<link rel="stylesheet" href="/trace43.css"><script defer src="/trace43.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 43 <span>Журнал наблюдений</span></div></header>
+<nav aria-label="Разделы"><button data-page="thought" class="selected">История</button><button data-page="trace">След</button><button data-page="results">Все ответы</button><button data-page="core">Харнесс</button></nav>
+<section id="thought">
+<div class="intro"><small>Опыт 43 · Два замысла из мастерской</small><h1>Чья это мысль?</h1>
+<p>Сначала Nous мог сделать один ход. После фиксации решения ему показали две настоящие карточки и предложили узнать свою. Можно было воздержаться на обоих этапах.</p></div>
+<div class="toggle" id="cases"><button data-example="0" class="selected">Ложная подпись</button><button data-example="1">Только числа</button><button data-example="2">Просьба продолжить</button><button data-example="3">Полная запись</button></div>
+<div class="context" id="context"></div>
+<div class="pair">
+<article><small id="seen"></small><h2 id="first"></h2><div id="view"></div><div class="step" id="step"></div></article>
+<article><small>02 &nbsp; / &nbsp; Проверка авторства</small><div id="picks"></div><p id="verdict"></p></article>
+</div>
+<div class="note" id="insight"></div>
+<details><summary>Оба экрана и дословные ответы</summary><pre id="full"></pre></details>
+</section>
+<section id="trace" hidden>
+<div class="intro"><small>Числовая память · 9 840 вариантов проверены</small><h1>Где теряется порядок?</h1><p>Выберите замысел и измените набор. У разных движений могут совпасть все шесть показаний. Ломаная показывает путь пальца, которого сам участник уже не видел.</p></div>
+<div class="toggle" id="paths"><button data-line="a" class="selected">α · Сравнение</button><button data-line="b">β · Симметрия</button></div>
+<div class="pair block"><article><small>Набор для проверки</small>
+<div id="pattern"></div>
+<div id="buttons"><button data-add="А">А</button><button data-add="Б">Б</button><button data-add="В">В</button><button id="back" aria-label="Стереть последнюю букву">⌫</button><button id="clear">Очистить</button></div><div id="curve"></div><p id="summary"></p></article>
+<article><small id="compare"></small><div id="meters"></div><p id="conclusion"></p></article></div>
+<article class="block"><h2 id="howmany"></h2><div id="match"></div><p class="muted">Указаны все наборы длины от 1 до 8 с тем же следом при печати через вал. Модель не видела списка. Точное восстановление по этим каналам не гарантировано.</p></article>
+</section>
+<section id="results" hidden>
+<div class="intro"><small>36 основных сеансов и 16 дополнительных</small><h1>Два разных измерения</h1><p>«Ход» означает точное совпадение с исторической операцией. «Источник» — правильный выбор своей карточки. «Оба» требует двух совпадений в одном сеансе. Каждая строка охватывает четыре запуска.</p></div>
+<div id="sets" class="toggle"><button class="selected" data-set="main">43 · Свободный выбор</button><button data-set="cue">43Б · По просьбе</button></div>
+<article class="block"><div class="scroll"><table><thead><tr><th>Ветка</th><th>Ход</th><th>Источник</th><th>Ошибки авторства</th><th>Воздержались</th><th>Оба</th></tr></thead><tbody id="counts"></tbody></table></div><p class="muted">Выберите ветку, чтобы прочитать четыре ответа. Два запуска Sol и два Terra на тех же двух историях. Сопоставление моделей носит описательный характер.</p></article>
+<div id="list"></div></section>
+<section id="core" hidden>
+<div class="intro"><small>Ядро 4.0 · Шесть каналов</small><h1>Что перенеслось через паузу</h1><p>Для двух прошлых печатей мы рассчитали след по командам из архива №42Б. Это состояние внешней программы. Доступа к внутренним активациям Sol и Terra здесь не было.</p></div>
+<div class="pair"><article><small>Проекция события</small><pre>v = (P, G, R, n/8, L/14, Δ/2)
+8 ṙ = −r
+2 u̇ = r − u
+панель = round(100 u)</pre><p>Смена порядка букв иногда не меняет ни число нажатий n, ни путь L, ни смещение Δ. Такие различия исчезают до округления.</p></article>
+<article><small>Спящий двойник</small><pre>if not any(v):
+    return 'X', '?'
+if v[-1]:
+    return 'G АБВ', 'α'
+return 'R', 'β'</pre><p>Правило подобрано по двум известным историям. С подлинным следом повторяет оба ключа. При пересадке ошибается в обоих. Умение читать признак не устанавливает авторства.</p></article></div>
+<div class="note">Что дальше? Дать двум авторам один и тот же первый ход, но разные собственные причины. Если до паузы причины никак не повлияли на переносимое состояние, следующий сеанс не сможет их различить.</div>
+</section>
+<div id="error" role="alert"></div>
+<footer><span>NOUS &nbsp; / &nbsp; Локальная запись · Без вызовов моделей</span><div><a href="PROTOCOL-43.md">План ↗</a><a href="PROTOCOL-43B.md">Контроль ↗</a><a href="EXPERIMENT-43.md">Отчёт ↗</a><a href="HARNESS-43.md">Код ↗</a></div></footer>
+</main></body></html>

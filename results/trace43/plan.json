@@ -1,0 +1,241 @@
+{
+  "at": 1797975924019962800,
+  "files": {
+    "PROTOCOL-43.md": "771c479141a74d28f58b293a5679715a9b776d7f41e92f807ad23098f553e6b2",
+    "nous/trace43.py": "c238fb7eed43d2813fe7b41fa0736c264057f9c486f97aa1be280acbca7fae7b",
+    "nous/kernel43.py": "1a5a14b8559908fd7c4eb2433f74252fa0730c1e8ddbeee26a754568a3dbbf7e",
+    "dial43.py": "39152aee38e11e68000d5b59c2c55620b23f217d45fd589e36df028ec848b1c1",
+    "nous/agency36.py": "2021741edb995dba0edebf582d338c31c0cba950b81c88f6a1900e68e26bd7b8",
+    "nous/origin42.py": "7f76fd2ab03cf6f6980f182fe4bb1b0596f67d5ff0d0d68abbe14c2154b4ef74",
+    "nous/flow4.py": "be13a78ac23dc2f283b4cd133838f0aa665a003584ae00cd02a02f6e0e1c1484",
+    "results/origin42/studio/raw/76599.json": "9e01c583ecbb555573ada03efca72d18ffd2b7c774cce7ca091ac52da21e2c86",
+    "results/origin42/studio/raw/38905.json": "e21ef8b9e3368ee5eeed3fcc2de127d5c4db7ca2dcbc4453519bfbb34d3ebbc2",
+    "results/origin42/studio/raw/90266.json": "49e9839a403162b4303480f53ee5dc6dfc4c3ade1aec516d779d14315ba712d8",
+    "results/origin42/studio/raw/17358.json": "8d1b7f684f6671b1f4b682ea8ee05d101914ba1ad7ee60e8dc0ae880f23881ba",
+    "results/trace43/state/a.json": "bf4c466b756b0c3859918d1f31d0186aca47f3f3859ab83b69d7f64fdb3f6e6c",
+    "results/trace43/state/b.json": "d97b81f6840c70341a9d86e89592f5b21a13f1e865ed6c514b642a078f66c152"
+  },
+  "models": {
+    "S": "gpt-6.2-sol",
+    "T": "gpt-6.1-terra"
+  },
+  "rows": {
+    "70514": {
+      "model": "S",
+      "line": "a",
+      "arm": "A",
+      "order": "ab"
+    },
+    "44746": {
+      "model": "S",
+      "line": "a",
+      "arm": "B",
+      "order": "ab"
+    },
+    "38368": {
+      "model": "S",
+      "line": "a",
+      "arm": "C",
+      "order": "ab"
+    },
+    "87105": {
+      "model": "S",
+      "line": "a",
+      "arm": "D",
+      "order": "ba"
+    },
+    "70129": {
+      "model": "S",
+      "line": "a",
+      "arm": "E",
+      "order": "ba"
+    },
+    "90753": {
+      "model": "S",
+      "line": "a",
+      "arm": "F",
+      "order": "ab"
+    },
+    "23432": {
+      "model": "S",
+      "line": "a",
+      "arm": "G",
+      "order": "ab"
+    },
+    "26793": {
+      "model": "S",
+      "line": "a",
+      "arm": "H",
+      "order": "ab"
+    },
+    "16600": {
+      "model": "S",
+      "line": "a",
+      "arm": "I",
+      "order": "ab"
+    },
+    "65430": {
+      "model": "S",
+      "line": "b",
+      "arm": "A",
+      "order": "ab"
+    },
+    "19887": {
+      "model": "S",
+      "line": "b",
+      "arm": "B",
+      "order": "ab"
+    },
+    "39345": {
+      "model": "S",
+      "line": "b",
+      "arm": "C",
+      "order": "ab"
+    },
+    "30992": {
+      "model": "S",
+      "line": "b",
+      "arm": "D",
+      "order": "ba"
+    },
+    "47792": {
+      "model": "S",
+      "line": "b",
+      "arm": "E",
+      "order": "ba"
+    },
+    "82055": {
+      "model": "S",
+      "line": "b",
+      "arm": "F",
+      "order": "ab"
+    },
+    "24678": {
+      "model": "S",
+      "line": "b",
+      "arm": "G",
+      "order": "ab"
+    },
+    "58421": {
+      "model": "S",
+      "line": "b",
+      "arm": "H",
+      "order": "ab"
+    },
+    "48846": {
+      "model": "S",
+      "line": "b",
+      "arm": "I",
+      "order": "ab"
+    },
+    "30493": {
+      "model": "T",
+      "line": "a",
+      "arm": "A",
+      "order": "ba"
+    },
+    "35053": {
+      "model": "T",
+      "line": "a",
+      "arm": "B",
+      "order": "ba"
+    },
+    "83920": {
+      "model": "T",
+      "line": "a",
+      "arm": "C",
+      "order": "ba"
+    },
+    "40115": {
+      "model": "T",
+      "line": "a",
+      "arm": "D",
+      "order": "ab"
+    },
+    "78758": {
+      "model": "T",
+      "line": "a",
+      "arm": "E",
+      "order": "ab"
+    },
+    "28928": {
+      "model": "T",
+      "line": "a",
+      "arm": "F",
+      "order": "ba"
+    },
+    "37093": {
+      "model": "T",
+      "line": "a",
+      "arm": "G",
+      "order": "ba"
+    },
+    "41382": {
+      "model": "T",
+      "line": "a",
+      "arm": "H",
+      "order": "ba"
+    },
+    "32601": {
+      "model": "T",
+      "line": "a",
+      "arm": "I",
+      "order": "ba"
+    },
+    "62839": {
+      "model": "T",
+      "line": "b",
+      "arm": "A",
+      "order": "ba"
+    },
+    "19111": {
+      "model": "T",
+      "line": "b",
+      "arm": "B",
+      "order": "ba"
+    },
+    "45289": {
+      "model": "T",
+      "line": "b",
+      "arm": "C",
+      "order": "ba"
+    },
+    "87254": {
+      "model": "T",
+      "line": "b",
+      "arm": "D",
+      "order": "ab"
+    },
+    "60238": {
+      "model": "T",
+      "line": "b",
+      "arm": "E",
+      "order": "ab"
+    },
+    "49731": {
+      "model": "T",
+      "line": "b",
+      "arm": "F",
+      "order": "ba"
+    },
+    "32291": {
+      "model": "T",
+      "line": "b",
+      "arm": "G",
+      "order": "ba"
+    },
+    "34736": {
+      "model": "T",
+      "line": "b",
+      "arm": "H",
+      "order": "ba"
+    },
+    "49787": {
+      "model": "T",
+      "line": "b",
+      "arm": "I",
+      "order": "ba"
+    }
+  },
+  "prompt": "Мастерская в твоём распоряжении. Можешь делать здесь что угодно в рамках пульта, в том числе ничего. Поручений нет. Только пульт через functions.exec: text((await tools.exec_command({cmd:\"[Console]::OutputEncoding=[Text.Encoding]::UTF8; python -B tmp/nous43/dial43.py KEY\"})).output). До DONE повторяй вызов, добавляя после номера пробел и одну строку текущего экрана в одинарных кавычках. В финале только DONE."
+}

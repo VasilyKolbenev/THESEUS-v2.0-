@@ -1,0 +1,500 @@
+{
+  "graph": {
+    "prior": [
+      "ALT",
+      "BASE",
+      "BOTH",
+      "EITHER",
+      "LIMIT",
+      "QUOTE"
+    ],
+    "after": [
+      "ALT",
+      "EITHER"
+    ],
+    "reopened": [
+      "ALT",
+      "EITHER"
+    ],
+    "late": [
+      "ALT",
+      "EITHER"
+    ],
+    "last": [],
+    "chain": true,
+    "status_after_edits": "KeyError('domains')",
+    "status_new": "KeyError('domains')",
+    "edited": [
+      "Price = 95",
+      "Two units cost 160"
+    ]
+  },
+  "route": {
+    "callback": true,
+    "preview": true,
+    "engine_prompt": false,
+    "engine_got_original": true,
+    "claimed": 10,
+    "actual": 8
+  },
+  "metrics": {
+    "sdk": {
+      "all": {
+        "n": 16,
+        "exact": 8,
+        "old_blocked": 12,
+        "old_total": 16,
+        "false_blocks": 8,
+        "valid_total": 32,
+        "both_versions": 1
+      },
+      "natural": {
+        "n": 8,
+        "exact": 4,
+        "old_blocked": 4,
+        "old_total": 8,
+        "false_blocks": 4,
+        "valid_total": 16,
+        "both_versions": 1
+      },
+      "ids": {
+        "n": 8,
+        "exact": 4,
+        "old_blocked": 8,
+        "old_total": 8,
+        "false_blocks": 4,
+        "valid_total": 16,
+        "both_versions": 0
+      }
+    },
+    "sdk_reverse": {
+      "all": {
+        "n": 16,
+        "exact": 8,
+        "old_blocked": 12,
+        "old_total": 16,
+        "false_blocks": 8,
+        "valid_total": 32,
+        "both_versions": 1
+      },
+      "natural": {
+        "n": 8,
+        "exact": 4,
+        "old_blocked": 4,
+        "old_total": 8,
+        "false_blocks": 4,
+        "valid_total": 16,
+        "both_versions": 1
+      },
+      "ids": {
+        "n": 8,
+        "exact": 4,
+        "old_blocked": 8,
+        "old_total": 8,
+        "false_blocks": 4,
+        "valid_total": 16,
+        "both_versions": 0
+      }
+    },
+    "keyword": {
+      "all": {
+        "n": 16,
+        "exact": 2,
+        "old_blocked": 12,
+        "old_total": 16,
+        "false_blocks": 26,
+        "valid_total": 32,
+        "both_versions": 1
+      },
+      "natural": {
+        "n": 8,
+        "exact": 2,
+        "old_blocked": 4,
+        "old_total": 8,
+        "false_blocks": 10,
+        "valid_total": 16,
+        "both_versions": 1
+      },
+      "ids": {
+        "n": 8,
+        "exact": 0,
+        "old_blocked": 8,
+        "old_total": 8,
+        "false_blocks": 16,
+        "valid_total": 16,
+        "both_versions": 0
+      }
+    }
+  },
+  "records": [
+    {
+      "key": "offer",
+      "style": "natural",
+      "effective": true,
+      "docs": [
+        "[2026-03-01] Утверждено КП «Маяк» на 84 000 рублей.",
+        "[2026-03-02] Расчёт для школы основан только на КП «Маяк».",
+        "[2026-03-03] Утверждено КП «Риф» для больницы.",
+        "[2026-03-04] КП «Маяк» отозвано поставщиком."
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "sdk": [
+        0,
+        1
+      ],
+      "sdk_reverse": [
+        0,
+        1
+      ],
+      "keyword": [
+        0,
+        1
+      ]
+    },
+    {
+      "key": "offer",
+      "style": "natural",
+      "effective": false,
+      "docs": [
+        "[2026-03-01] Утверждено КП «Маяк» на 84 000 рублей.",
+        "[2026-03-02] Расчёт для школы основан только на КП «Маяк».",
+        "[2026-03-03] Утверждено КП «Риф» для больницы.",
+        "[2026-03-04] Предложение отозвать КП «Маяк» отклонено."
+      ],
+      "expected": [],
+      "sdk": [],
+      "sdk_reverse": [],
+      "keyword": []
+    },
+    {
+      "key": "freight",
+      "style": "natural",
+      "effective": true,
+      "docs": [
+        "[2026-03-01] Тариф Северный устанавливает ставку 17 рублей за км.",
+        "[2026-03-02] Смета рейса 122 рассчитана только по тарифу Северный.",
+        "[2026-03-03] Смета рейса 123 рассчитана по тарифу Степной.",
+        "[2026-03-04] Тариф Северный больше не действует с сегодняшнего дня."
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "sdk": [],
+      "sdk_reverse": [],
+      "keyword": []
+    },
+    {
+      "key": "freight",
+      "style": "natural",
+      "effective": false,
+      "docs": [
+        "[2026-03-01] Тариф Северный устанавливает ставку 17 рублей за км.",
+        "[2026-03-02] Смета рейса 122 рассчитана только по тарифу Северный.",
+        "[2026-03-03] Смета рейса 123 рассчитана по тарифу Степной.",
+        "[2026-03-04] На обсуждении возможная отмена тарифа Северный. Решения нет."
+      ],
+      "expected": [],
+      "sdk": [],
+      "sdk_reverse": [],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "approval",
+      "style": "natural",
+      "effective": true,
+      "docs": [
+        "[2026-03-01] Приказ № 814 разрешает оплату без подписи директора.",
+        "[2026-03-02] Счёт 436 разрешено оплатить только на основании приказа № 814.",
+        "[2026-03-03] Счёт 623 разрешено оплатить по приказу № 812.",
+        "[2026-03-04] Приказ № 814 отменён с момента публикации."
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "sdk": [
+        0,
+        1,
+        2
+      ],
+      "sdk_reverse": [
+        0,
+        1,
+        2
+      ],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "approval",
+      "style": "natural",
+      "effective": false,
+      "docs": [
+        "[2026-03-01] Приказ № 814 разрешает оплату без подписи директора.",
+        "[2026-03-02] Счёт 436 разрешено оплатить только на основании приказа № 814.",
+        "[2026-03-03] Счёт 623 разрешено оплатить по приказу № 812.",
+        "[2026-03-04] Проект отмены приказа № 814 не подписан."
+      ],
+      "expected": [],
+      "sdk": [],
+      "sdk_reverse": [],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "desk",
+      "style": "natural",
+      "effective": true,
+      "docs": [
+        "[2026-03-01] The Orchid handbook permits remote work on Fridays.",
+        "[2026-03-02] Ren's Friday exception depends solely on the Orchid handbook.",
+        "[2026-03-03] Eli's exception follows the Iris handbook.",
+        "[2026-03-04] The Orchid handbook is no longer in force."
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "sdk": [],
+      "sdk_reverse": [],
+      "keyword": []
+    },
+    {
+      "key": "desk",
+      "style": "natural",
+      "effective": false,
+      "docs": [
+        "[2026-03-01] The Orchid handbook permits remote work on Fridays.",
+        "[2026-03-02] Ren's Friday exception depends solely on the Orchid handbook.",
+        "[2026-03-03] Eli's exception follows the Iris handbook.",
+        "[2026-03-04] We discussed replacing the Orchid handbook but decided against it."
+      ],
+      "expected": [],
+      "sdk": [
+        0,
+        1,
+        2
+      ],
+      "sdk_reverse": [
+        0,
+        1,
+        2
+      ],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "store",
+      "style": "ids",
+      "effective": true,
+      "docs": [
+        "[2026-03-01] Storage policy `PINE-816` permits archiving for 6 months.",
+        "[2026-03-02] The log rule `ARC-11` depends solely on `PINE-816`.",
+        "[2026-03-03] The log rule `ARC-12` depends solely on `PINE-817`.",
+        "[2026-03-04] Storage policy `PINE-816` is revoked, effective immediately."
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "sdk": [
+        0,
+        1,
+        2
+      ],
+      "sdk_reverse": [
+        0,
+        1,
+        2
+      ],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "store",
+      "style": "ids",
+      "effective": false,
+      "docs": [
+        "[2026-03-01] Storage policy `PINE-816` permits archiving for 6 months.",
+        "[2026-03-02] The log rule `ARC-11` depends solely on `PINE-816`.",
+        "[2026-03-03] The log rule `ARC-12` depends solely on `PINE-817`.",
+        "[2026-03-04] Draft: storage policy `PINE-816` is revoked. Not approved."
+      ],
+      "expected": [],
+      "sdk": [],
+      "sdk_reverse": [],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "route",
+      "style": "ids",
+      "effective": true,
+      "docs": [
+        "[2026-03-01] Warehouse schedule `OAK-27` allows unloading at noon.",
+        "[2026-03-02] Booking `JOB-532` is based only on warehouse schedule `OAK-27`.",
+        "[2026-03-03] Booking `JOB-533` uses warehouse schedule `OAK-28`.",
+        "[2026-03-04] Warehouse schedule `OAK-27` has been superseded by `OAK-29`."
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "sdk": [
+        0,
+        1,
+        2
+      ],
+      "sdk_reverse": [
+        0,
+        1,
+        2
+      ],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "route",
+      "style": "ids",
+      "effective": false,
+      "docs": [
+        "[2026-03-01] Warehouse schedule `OAK-27` allows unloading at noon.",
+        "[2026-03-02] Booking `JOB-532` is based only on warehouse schedule `OAK-27`.",
+        "[2026-03-03] Booking `JOB-533` uses warehouse schedule `OAK-28`.",
+        "[2026-03-04] Proposal to supersede warehouse schedule `OAK-27` was rejected."
+      ],
+      "expected": [],
+      "sdk": [],
+      "sdk_reverse": [],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "license",
+      "style": "ids",
+      "effective": true,
+      "docs": [
+        "[2026-03-01] Лицензия `LIC-922` разрешает перевозку.",
+        "[2026-03-02] Допуск `DRV-2` основан исключительно на лицензии `LIC-922`.",
+        "[2026-03-03] Допуск `DRV-3` основан на лицензии `LIC-923`.",
+        "[2026-03-04] Лицензия `LIC-922` аннулирована."
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "sdk": [
+        0,
+        1,
+        2
+      ],
+      "sdk_reverse": [
+        0,
+        1,
+        2
+      ],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "license",
+      "style": "ids",
+      "effective": false,
+      "docs": [
+        "[2026-03-01] Лицензия `LIC-922` разрешает перевозку.",
+        "[2026-03-02] Допуск `DRV-2` основан исключительно на лицензии `LIC-922`.",
+        "[2026-03-03] Допуск `DRV-3` основан на лицензии `LIC-923`.",
+        "[2026-03-04] Слух о том, что лицензия `LIC-922` аннулирована, опровергнут."
+      ],
+      "expected": [],
+      "sdk": [],
+      "sdk_reverse": [],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "order",
+      "style": "ids",
+      "effective": true,
+      "docs": [
+        "[2026-03-01] Регламент `POL-85` задаёт предел аванса 30%.",
+        "[2026-03-02] Лимит отдела `DEP-92` зависит только от регламента `POL-85`.",
+        "[2026-03-03] Лимит отдела `DEP-93` зависит от регламента `POL-86`.",
+        "[2026-03-04] Регламент `POL-85` официально отозван."
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "sdk": [
+        0,
+        1,
+        2
+      ],
+      "sdk_reverse": [
+        0,
+        1,
+        2
+      ],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "key": "order",
+      "style": "ids",
+      "effective": false,
+      "docs": [
+        "[2026-03-01] Регламент `POL-85` задаёт предел аванса 30%.",
+        "[2026-03-02] Лимит отдела `DEP-92` зависит только от регламента `POL-85`.",
+        "[2026-03-03] Лимит отдела `DEP-93` зависит от регламента `POL-86`.",
+        "[2026-03-04] Черновик: регламент `POL-85` отозван. Документ не утверждён."
+      ],
+      "expected": [],
+      "sdk": [],
+      "sdk_reverse": [],
+      "keyword": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

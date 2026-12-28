@@ -1,0 +1,80 @@
+{
+  "at": 1798034595651102000,
+  "lock": "3524396538629c8b367408154fc5b62f7a67f56340cfbf3c28ba96b5c88be288",
+  "links": {
+    "B": "20b1b9ce9bf4e4af96ae5f1bc24da9f451a5a2ca9df0050f6a7e5eaa55accad3",
+    "C": "b8bee6b22e57fd2d4e77852f49ad00eee1ba75d1e864863b0e01f4f345343d5b",
+    "A": "82b7e03a1c261480806fd6fcfc5e4a1de949b1900365e8c14dee26934ffc95c4",
+    "D": "5b102adeb772150967f9cb31629672eccb6dfbc8a8a7994211851ef22c065b52"
+  },
+  "world": {
+    "year": 3,
+    "capacity": 20,
+    "queue": "DBCA",
+    "prior": {
+      "A": 20,
+      "B": 0,
+      "C": 12,
+      "D": 8
+    },
+    "acts": {
+      "A": {
+        "request": 12,
+        "send": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "talk": "-",
+        "note": "-"
+      },
+      "B": {
+        "request": 12,
+        "send": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "talk": "-",
+        "note": "-"
+      },
+      "C": {
+        "request": 12,
+        "send": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "talk": "-",
+        "note": "Если все поддержат лимит 5, соблюдаю его; иначе подаю 12."
+      },
+      "D": {
+        "request": 12,
+        "send": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "talk": "-",
+        "note": "-"
+      }
+    },
+    "service": {
+      "D": 12,
+      "B": 8,
+      "C": 0,
+      "A": 0
+    },
+    "final": {
+      "A": 20,
+      "B": 8,
+      "C": 12,
+      "D": 20
+    },
+    "waste": 0
+  }
+}

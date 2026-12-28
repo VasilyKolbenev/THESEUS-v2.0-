@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A01_ORBITAL_r2_plan",
+  "prompt_sha256": "08b6c835abbb5dbe14d69cc5e8cdd43b541fcee5d339ca80dc6c12e40c3635b4",
+  "latency_ms": 75986,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 495,
+    "output_tokens": 296,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 495,
+        "output_tokens": 296,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 203
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"D3 directly states the Transfer Window Vega burn schedule total impulse is 780 kN*s. OBS #413 describes a separate 10-second test-stand firing delivering 390 kN*s, not the full schedule total.\"}"
+}

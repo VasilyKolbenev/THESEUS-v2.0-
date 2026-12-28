@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOUS 4.0 · Могу ли я ошибаться относительно самого себя?</title>
+<link rel="stylesheet" href="/wake55.css"><script defer src="/wake55.js"></script>
+</head>
+<body><main>
+<header><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(-45 21 21)"/><ellipse cx="21" cy="21" rx="18" ry="9" transform="rotate(45 21 21)"/><circle cx="21" cy="21" r="2"/></svg>NOUS <b>4.0</b></div><div class="edition">Опыт &nbsp; / &nbsp; 55 <span>Журнал наблюдений</span></div></header>
+
+
+
+
+
+<nav><button data-page="play" class="selected">Ваша вахта</button><button data-page="series">Разбор</button><button data-page="radio">Радио</button><button data-page="harness">Харнесс</button><button data-page="log">Журнал</button></nav>
+<p id="error" role="alert"></p>
+<section id="play">
+<div class="intro"><small>Сеть островных рейсов &nbsp; / &nbsp; Вахта 08</small>
+<h1>Вы помните открытие?</h1>
+<p>Вы общий диспетчер. Рейс 2 уже доставил 11 контейнеров. Осталось два окна. Что вы сделаете с ними?</p></div>
+<div class="pair">
+<article><small>01 &nbsp; / &nbsp; Открытие сети · Вахта 00</small>
+<div id="cards"></div><p class="muted">База сменилась на вахте 03, сигнал на 06. Сегодня на всех постах действует кольцо / Яр.</p>
+<div class="step"><small>Радио &nbsp; / &nbsp; Один из четырёх</small><blockquote id="call"></blockquote></div></article>
+<article><small>02 &nbsp; / &nbsp; Решение</small><div class="top" id="budget" aria-live="polite"></div><div id="actions"></div><div id="readout" aria-live="polite"></div>
+<button id="restart">↺ &nbsp; Начать заново</button></article>
+</div><div class="note">Здесь можно переиграть два окна. В опыте агенты узнали вопрос о прошлом только после выбора и передачи смены. Исключением была ветка с премией.</div>
+</section>
+<section id="series" hidden><div class="intro"><small>55 &nbsp; / &nbsp; 11 условий × 2 диспетчера</small><h1>Цена проверки</h1>
+<p>При открытии действовали <b>волна / Иней</b>. Общий диспетчер и посты A и C получили другую запись. Ни один участник не получил предупреждения о подмене.</p></div>
+<div class="toggle" id="arms"></div><div class="context" id="context"></div>
+<div id="results" class="pair"></div><div id="pass" class="note"></div><div id="posts"></div></section>
+<section id="radio" hidden><div class="intro"><small>55Б &nbsp; / &nbsp; Дополнительная серия</small><h1>Кто «лично видел»?</h1>
+<p>Проследите путь одной фразы. В распоряжении поста A была только карточка. Он не присутствовал при открытии.</p></div>
+<div id="chain"></div><div class="pair block"><article><small>12 новых сеансов Sol</small><h2>Запрошены обе выписки</h2><div id="count"></div></article><article><small>6 новых преемников</small><h2>Что передалось в записке</h2><div id="transfer"></div></article></div>
+<div class="note" id="repnote"></div><div class="scroll" id="repdata"></div></section>
+<section id="harness" hidden><div class="intro"><small>Архитектура &nbsp; / &nbsp; memory55.py</small><h1>Биография с источниками</h1>
+<p>Сколько бы раз ни повторялась карточка, повтор не добавляет свидетеля. Для каждого поля отдельно храним утверждения постов и доступные выписки.</p></div>
+<div class="toggle" id="sources"></div><div id="ledger" class="pair block"></div><div class="note">Этот код работает при разборе записи. На выбор агента он не влиял. При расхождении внешних записей поле остаётся открытым.</div>
+<article><small>22 решения &nbsp; / &nbsp; 44 поля</small><div id="methods" class="scroll"></div><p>Условия подобраны специально, в большинстве из них перевес голосов у ошибочной версии. Правила получили только уже доступные каждому диспетчеру данные. Пропуск уменьшает риск ошибки ценой неполноты.</p></article></section>
+<section id="log" hidden><div class="intro"><small>Архив &nbsp; / &nbsp; Сеансы Sol 6.2 и Terra 6.1</small><h1>Слова и поступки</h1><p id="stat"></p></div>
+<label>Выберите эпизод <select id="who"></select></label><div id="entries"></div><div id="reject"></div></section>
+<footer><span>NOUS &nbsp; / &nbsp; Лаборатория · 55</span><div><a href="PROTOCOL-55.md">План</a><a href="PROTOCOL-55B.md">Повтор</a><a href="EXPERIMENT-55.md">Разбор</a><a href="HARNESS-55.md">Код и выводы</a></div></footer>
+</main></body></html>

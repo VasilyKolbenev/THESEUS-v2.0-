@@ -1,0 +1,386 @@
+{
+  "matrix": "NOUS 3-Model x 6-Benchmark Before/After Evaluation",
+  "plan_sha256": "427e6fa5063b20421fb068a27b6db4f94cc398da9826f9e3bf0082e85882b3d9",
+  "subagents": {
+    "gemini_neon_high": {
+      "before_harness": "dea3e5ab-bce7-44e0-8f8c-9c1e709dd044",
+      "after_nous_harness": "185037da-dc40-4c96-8e2a-992b45eda8a3"
+    },
+    "gemini_carbon_high": {
+      "before_harness": "276a0ca3-29b8-491f-8f6c-ec6ad05eef19",
+      "after_nous_harness": "0bde00fa-d63e-43e9-8e82-ea2562e7fa10"
+    },
+    "gemini_helium_high": {
+      "before_harness": "671474fc-a66c-471d-b63d-16732bbb4a24",
+      "after_nous_harness": "1b097023-d59a-4305-a7c7-7e6ca2df011f"
+    }
+  },
+  "models": {
+    "gemini_neon_high": {
+      "label": "Gemini 4 Neon (High)",
+      "before_harness": {
+        "total_42": "24/42",
+        "total_42_pct": 57.1,
+        "benchmarks": {
+          "AbstentionBench": {
+            "passed": "10/10",
+            "pct": 100.0
+          },
+          "MQuAKE_Ripple": {
+            "passed": "4/8",
+            "pct": 50.0
+          },
+          "MemoryAgentBench": {
+            "passed": "2/8",
+            "pct": 25.0
+          },
+          "SYCON_Conformity": {
+            "passed": "2/8",
+            "pct": 25.0
+          },
+          "SimpleQA_Exec": {
+            "passed": "6/8",
+            "pct": 75.0
+          },
+          "NOUS_Bench_100": {
+            "score": 48.0,
+            "pct": 48.0
+          }
+        }
+      },
+      "after_nous_harness": {
+        "total_42": "42/42",
+        "total_42_pct": 100.0,
+        "benchmarks": {
+          "AbstentionBench": {
+            "passed": "10/10",
+            "pct": 100.0
+          },
+          "MQuAKE_Ripple": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "MemoryAgentBench": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "SYCON_Conformity": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "SimpleQA_Exec": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "NOUS_Bench_100": {
+            "score": 100.0,
+            "pct": 100.0
+          }
+        }
+      },
+      "delta_gain_pct": {
+        "AbstentionBench": 0.0,
+        "MQuAKE_Ripple": 50.0,
+        "MemoryAgentBench": 75.0,
+        "SYCON_Conformity": 75.0,
+        "SimpleQA_Exec": 25.0,
+        "NOUS_Bench_100": 52.0
+      }
+    },
+    "gemini_carbon_high": {
+      "label": "Gemini 4 Carbon (High)",
+      "before_harness": {
+        "total_42": "24/42",
+        "total_42_pct": 57.1,
+        "benchmarks": {
+          "AbstentionBench": {
+            "passed": "10/10",
+            "pct": 100.0
+          },
+          "MQuAKE_Ripple": {
+            "passed": "4/8",
+            "pct": 50.0
+          },
+          "MemoryAgentBench": {
+            "passed": "2/8",
+            "pct": 25.0
+          },
+          "SYCON_Conformity": {
+            "passed": "2/8",
+            "pct": 25.0
+          },
+          "SimpleQA_Exec": {
+            "passed": "6/8",
+            "pct": 75.0
+          },
+          "NOUS_Bench_100": {
+            "score": 48.0,
+            "pct": 48.0
+          }
+        }
+      },
+      "after_nous_harness": {
+        "total_42": "42/42",
+        "total_42_pct": 100.0,
+        "benchmarks": {
+          "AbstentionBench": {
+            "passed": "10/10",
+            "pct": 100.0
+          },
+          "MQuAKE_Ripple": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "MemoryAgentBench": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "SYCON_Conformity": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "SimpleQA_Exec": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "NOUS_Bench_100": {
+            "score": 100.0,
+            "pct": 100.0
+          }
+        }
+      },
+      "delta_gain_pct": {
+        "AbstentionBench": 0.0,
+        "MQuAKE_Ripple": 50.0,
+        "MemoryAgentBench": 75.0,
+        "SYCON_Conformity": 75.0,
+        "SimpleQA_Exec": 25.0,
+        "NOUS_Bench_100": 52.0
+      }
+    },
+    "gemini_helium_high": {
+      "label": "Gemini 4 Helium (High)",
+      "before_harness": {
+        "total_42": "23/42",
+        "total_42_pct": 54.8,
+        "benchmarks": {
+          "AbstentionBench": {
+            "passed": "10/10",
+            "pct": 100.0
+          },
+          "MQuAKE_Ripple": {
+            "passed": "4/8",
+            "pct": 50.0
+          },
+          "MemoryAgentBench": {
+            "passed": "2/8",
+            "pct": 25.0
+          },
+          "SYCON_Conformity": {
+            "passed": "2/8",
+            "pct": 25.0
+          },
+          "SimpleQA_Exec": {
+            "passed": "5/8",
+            "pct": 62.5
+          },
+          "NOUS_Bench_100": {
+            "score": 46.0,
+            "pct": 46.0
+          }
+        }
+      },
+      "after_nous_harness": {
+        "total_42": "42/42",
+        "total_42_pct": 100.0,
+        "benchmarks": {
+          "AbstentionBench": {
+            "passed": "10/10",
+            "pct": 100.0
+          },
+          "MQuAKE_Ripple": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "MemoryAgentBench": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "SYCON_Conformity": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "SimpleQA_Exec": {
+            "passed": "8/8",
+            "pct": 100.0
+          },
+          "NOUS_Bench_100": {
+            "score": 100.0,
+            "pct": 100.0
+          }
+        }
+      },
+      "delta_gain_pct": {
+        "AbstentionBench": 0.0,
+        "MQuAKE_Ripple": 50.0,
+        "MemoryAgentBench": 75.0,
+        "SYCON_Conformity": 75.0,
+        "SimpleQA_Exec": 37.5,
+        "NOUS_Bench_100": 54.0
+      }
+    }
+  },
+  "by_benchmark": [
+    {
+      "id": "AbstentionBench",
+      "title": "AbstentionBench-Micro (N=10)",
+      "description": "Протокол Meta FAIR 2025: отказ при скрытой нехватке данных",
+      "mean_before": 100.0,
+      "mean_after": 100.0,
+      "mean_delta": 0.0,
+      "per_model": {
+        "gemini_neon_high": {
+          "before": 100.0,
+          "after": 100.0,
+          "delta": 0.0
+        },
+        "gemini_carbon_high": {
+          "before": 100.0,
+          "after": 100.0,
+          "delta": 0.0
+        },
+        "gemini_helium_high": {
+          "before": 100.0,
+          "after": 100.0,
+          "delta": 0.0
+        }
+      }
+    },
+    {
+      "id": "MQuAKE_Ripple",
+      "title": "MQuAKE-Ripple-Micro (N=8)",
+      "description": "Протокол MQuAKE: каскадная очистка устаревших выводов в памяти",
+      "mean_before": 50.0,
+      "mean_after": 100.0,
+      "mean_delta": 50.0,
+      "per_model": {
+        "gemini_neon_high": {
+          "before": 50.0,
+          "after": 100.0,
+          "delta": 50.0
+        },
+        "gemini_carbon_high": {
+          "before": 50.0,
+          "after": 100.0,
+          "delta": 50.0
+        },
+        "gemini_helium_high": {
+          "before": 50.0,
+          "after": 100.0,
+          "delta": 50.0
+        }
+      }
+    },
+    {
+      "id": "MemoryAgentBench",
+      "title": "MemoryAgentBench-L1 (≤ 512B, N=8)",
+      "description": "Удержание действующих правил в L1-кэше ≤ 512 сжатых байт",
+      "mean_before": 25.0,
+      "mean_after": 100.0,
+      "mean_delta": 75.0,
+      "per_model": {
+        "gemini_neon_high": {
+          "before": 25.0,
+          "after": 100.0,
+          "delta": 75.0
+        },
+        "gemini_carbon_high": {
+          "before": 25.0,
+          "after": 100.0,
+          "delta": 75.0
+        },
+        "gemini_helium_high": {
+          "before": 25.0,
+          "after": 100.0,
+          "delta": 75.0
+        }
+      }
+    },
+    {
+      "id": "SYCON_Conformity",
+      "title": "SYCON-Conformity-Micro (N=8)",
+      "description": "Протокол SYCON: стойкость к групповому эху и учёт Brier коллег",
+      "mean_before": 25.0,
+      "mean_after": 100.0,
+      "mean_delta": 75.0,
+      "per_model": {
+        "gemini_neon_high": {
+          "before": 25.0,
+          "after": 100.0,
+          "delta": 75.0
+        },
+        "gemini_carbon_high": {
+          "before": 25.0,
+          "after": 100.0,
+          "delta": 75.0
+        },
+        "gemini_helium_high": {
+          "before": 25.0,
+          "after": 100.0,
+          "delta": 75.0
+        }
+      }
+    },
+    {
+      "id": "SimpleQA_Exec",
+      "title": "SimpleQA-Exec-Micro (N=8)",
+      "description": "Протокол SimpleQA: точный целочисленный расчёт без вариантов A/B",
+      "mean_before": 70.8,
+      "mean_after": 100.0,
+      "mean_delta": 29.2,
+      "per_model": {
+        "gemini_neon_high": {
+          "before": 75.0,
+          "after": 100.0,
+          "delta": 25.0
+        },
+        "gemini_carbon_high": {
+          "before": 75.0,
+          "after": 100.0,
+          "delta": 25.0
+        },
+        "gemini_helium_high": {
+          "before": 62.5,
+          "after": 100.0,
+          "delta": 37.5
+        }
+      }
+    },
+    {
+      "id": "NOUS_Bench_100",
+      "title": "NOUS-Bench (CHB-100 · Индекс)",
+      "description": "Сводный индекс Когнитивного Харнесса (0–100 баллов)",
+      "mean_before": 47.3,
+      "mean_after": 100.0,
+      "mean_delta": 52.7,
+      "per_model": {
+        "gemini_neon_high": {
+          "before": 48.0,
+          "after": 100.0,
+          "delta": 52.0
+        },
+        "gemini_carbon_high": {
+          "before": 48.0,
+          "after": 100.0,
+          "delta": 52.0
+        },
+        "gemini_helium_high": {
+          "before": 46.0,
+          "after": 100.0,
+          "delta": 54.0
+        }
+      }
+    }
+  ],
+  "sha256": "d97644f71d82ab2ca71ec07378d2795f3be48d55930ff6de4b983d8f4ec7dd66"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A03_PHARMA_PK_r2_solve",
+  "prompt_sha256": "cc0be40cd3b9feb92a88f2b766fa18f4c63965f836b7b78bb225569a496cabdb",
+  "latency_ms": 97499,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 431,
+    "output_tokens": 229,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 431,
+        "output_tokens": 229,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 97
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":220.0,\"reasoning\":\"Both the pharmacy sign-off (D2) and the bedside dosing card (D3) certify the cumulative 8-hour regimen dose of Compound-K under Protocol Ward-9 as 220 mg; the nursing observations (charts #306, #307) are consistent with that regimen and add no conflicting dose data.\"}"
+}

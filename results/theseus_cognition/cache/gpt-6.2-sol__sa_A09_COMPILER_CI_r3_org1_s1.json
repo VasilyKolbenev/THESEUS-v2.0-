@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A09_COMPILER_CI_r3_org1_s1",
+  "prompt_sha256": "7e0d68282a84962bbea434d4ce08d8afe7733f1e1fc9b1ac9f9839bd154f4ee8",
+  "latency_ms": 8730,
+  "usage": {
+    "input_tokens": 5772,
+    "input_tokens_details": {
+      "cached_tokens": 3696,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 352,
+    "output_tokens_details": {
+      "reasoning_tokens": 193
+    },
+    "total_tokens": 6124,
+    "attribution": {
+      "items": {
+        "msg_05cae77ba91a9093016b324930d0c487d18f02402cb7620572": {
+          "input_tokens": 702,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 702,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05cae77ba91a9093016b324930d0c487d19429e3c2fca5a288": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05cae77ba91a9093016b324930d0c487d1b988414aa3cf2aec": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05cae77ba91a9093016b324936bfdc87d1b0e9e30a0728699e": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 159,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 159
+            }
+          ]
+        },
+        "rs_05cae77ba91a9093016b3249313f5c87d1836e41529ec6430d": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 193
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"D1\", \"D2\", \"D3\"],\n  \"minimal_root_nogoods\": [[\"R1\", \"R2\"]],\n  \"confirmed_roots\": [],\n  \"inferred_root_updates\": {},\n  \"reasoning\": \"OBS_1 gives parse_ms + codegen_ms = 90 ms, while R1 and R2 jointly predict 70 ms. It does not determine either timing individually. Under S1, the gate duration is 5 × 90 + 5 × parse_ms, which exceeds 450 ms because parsing and typechecking take positive time. OBS_2 and OBS_3 provide no independent verification of any root.\"\n}"
+}

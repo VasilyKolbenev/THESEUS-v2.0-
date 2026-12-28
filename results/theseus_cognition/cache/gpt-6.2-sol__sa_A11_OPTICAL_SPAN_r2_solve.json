@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A11_OPTICAL_SPAN_r2_solve",
+  "prompt_sha256": "148612f36f566ad3615b677353d78d3357e026bbc6c98435b66045984f6e1b40",
+  "latency_ms": 2759,
+  "usage": {
+    "input_tokens": 5321,
+    "input_tokens_details": {
+      "cached_tokens": 2980,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 41,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5362,
+    "attribution": {
+      "items": {
+        "msg_098f7897a0316e09016b324942a51887d09cc5b67de87a40c5": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_098f7897a0316e09016b324942a51c87d0b76d716d33de929e": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_098f7897a0316e09016b324942a51c87d0b964839c7cb40c0c": {
+          "input_tokens": 251,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 251,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_098f7897a0316e09016b32494377dc87d0bc6c08e9e46b980a": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 41,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 41
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":-30.0,\"reasoning\":\"The NOC acceptance card records −30 dBm, matching the Transport Engineering sign-off’s expected value.\"}"
+}

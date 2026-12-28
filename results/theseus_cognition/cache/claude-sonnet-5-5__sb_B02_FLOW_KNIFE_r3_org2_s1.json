@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sb_B02_FLOW_KNIFE_r3_org2_s1",
+  "prompt_sha256": "3404446a9cb61f0e2f3dca0781a5356bd91efe3bcf8be1054d713e0a052a13fb",
+  "latency_ms": 9613,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1316,
+    "output_tokens": 915,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1316,
+        "output_tokens": 915,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 198
+    }
+  },
+  "content": "{\n  \"w_plus_summary\": \"Valve trim offset theta = 0, so f_N = 50 L/min and f_S = 70 L/min. North is below cap: Q_N = 200 kW. South gives Q_S = 328 kW. Total = 528 kW.\",\n  \"python_witness_plus\": \"theta=0\\nf_N=50+theta\\nf_S=70-theta\\nassert -20<=theta<=20\\nassert f_N+f_S==120\\nassert f_N>=0 and f_S>=0\\nQ_N=min(220,4*f_N)\\nQ_S=4*f_S+48\\nassert Q_N==min(220,4*(50+theta))\\nassert Q_S==4*(70-theta)+48\\nans_plus=Q_N+Q_S\\nans_plus\",\n  \"ans_plus\": 528,\n  \"probe_outputs_plus\": {\n    \"A\": \"120 L/min\",\n    \"B\": \"theta = 0\",\n    \"C\": \"48 kW\"\n  },\n  \"counterfactual_exists\": true,\n  \"w_minus_summary\": \"Valve trim offset theta = 10, still within [-20,20], so f_N = 60 L/min and f_S = 60 L/min. North is saturated at Q_N = 220 kW. South gives Q_S = 288 kW. Total = 508 kW, different from 528 kW.\",\n  \"python_witness_minus\": \"theta=10\\nf_N=50+theta\\nf_S=70-theta\\nassert -20<=theta<=20\\nassert f_N+f_S==120\\nassert f_N>=0 and f_S>=0\\nQ_N=min(220,4*f_N)\\nQ_S=4*f_S+48\\nassert Q_N==min(220,4*(50+theta))\\nassert Q_S==4*(70-theta)+48\\nans_minus=Q_N+Q_S\\nans_minus\",\n  \"ans_minus\": 508,\n  \"probe_outputs_minus\": {\n    \"A\": \"120 L/min\",\n    \"B\": \"theta = 10\",\n    \"C\": \"48 kW\"\n  },\n  \"best_discriminating_probe\": \"B\",\n  \"clarifying_question\": \"\"\n}"
+}

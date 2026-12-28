@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A09_COMPILER_CI_r3_org1_s2",
+  "prompt_sha256": "79523f370396c907723deb47e3194a8dae78911748c191fbc1859bc2e0bf851a",
+  "latency_ms": 12792,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 990,
+    "output_tokens": 634,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 990,
+        "output_tokens": 634,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 410
+    }
+  },
+  "content": "{\"confirmed_roots\":[\"R2\"],\"falsified_roots\":[\"R1\"],\"updated_root_claims\":{\"R1\":\"Frontend AST parse + typecheck takes 40 ms per module.\"},\"reasoning\":\"The R1 probe reports 40 ms per module, contradicting R1's 20 ms value, so R1 is falsified and updated to 40 ms. OBS_1 gives 1*parse_ms + 1*codegen_ms = 90 ms; substituting parse_ms = 40 yields codegen_ms = 50 ms, matching R2 unchanged. R3 and S1 are outside the conflict set and are not independently confirmed by this probe.\"}"
+}

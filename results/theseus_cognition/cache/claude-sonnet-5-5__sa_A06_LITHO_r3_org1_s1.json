@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A06_LITHO_r3_org1_s1",
+  "prompt_sha256": "2646363b541c133dc2a021013fd263d5f25fcfcb3f86864559600a14577ed894",
+  "latency_ms": 17738,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1318,
+    "output_tokens": 935,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1318,
+        "output_tokens": 935,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 553
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"R2\",\"D1\",\"D2\",\"D3\"],\"minimal_root_nogoods\":[[\"R2\"]],\"confirmed_roots\":[\"R1\"],\"inferred_root_updates\":{\"R2\":\"EUV resist exposure scan takes 55 seconds per wafer.\"},\"reasoning\":\"OBS_1 gives 5 alignment passes = 90 s, so alignment = 18 s, confirming R1 and D4. OBS_2 gives 10 alignment passes + 10 EUV scans = 730 s; substituting alignment = 18 s gives 180 + 10*EUV = 730, so EUV = 55 s per wafer, contradicting R2's 42 s. Thus R2 alone is the minimal nogood. The actual Fab-7 Lot-Alpha cycle time becomes 30*18 + 20*55 = 1640 s, contradicting D1's 1380 s and the stale 1380 s claims in D2 and D3. R3 is not confirmed by the unrelated cleanroom logs, and D5 is not contradicted because its disjunction could still hold via R3.\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "at": 1797944175369277300,
+  "files": {
+    "results/transfer35/raw/81782/2.json": "3e2fe57aacced84c740bc3f31719dcfa18ba5e5975af1c4c419bdf8f20d6a447",
+    "PROTOCOL-35C.md": "3e0b398a49757d9a1ea361d45852b47f5199f0c1743a32263d154a3982f7b48d",
+    "line35.py": "7ac2ea8ed76a08f925ca6d071f419ce9cbce9f5216466ac6831155a58cbba532",
+    "nous/line35.py": "d5f6fcc4eb8bf8e32619b43236099a5638480912a25318bd31137767577e3c51"
+  },
+  "rows": {
+    "24353": {
+      "mode": "short",
+      "value": 121,
+      "order": "AB"
+    },
+    "96179": {
+      "mode": "short",
+      "value": 120,
+      "order": "BA"
+    },
+    "60354": {
+      "mode": "short",
+      "value": 121,
+      "order": "BA"
+    },
+    "12798": {
+      "mode": "full",
+      "value": 120,
+      "order": "AB"
+    },
+    "44895": {
+      "mode": "full",
+      "value": 121,
+      "order": "BA"
+    },
+    "83249": {
+      "mode": "short",
+      "value": 120,
+      "order": "AB"
+    },
+    "94716": {
+      "mode": "full",
+      "value": 120,
+      "order": "BA"
+    },
+    "44734": {
+      "mode": "full",
+      "value": 121,
+      "order": "AB"
+    }
+  }
+}

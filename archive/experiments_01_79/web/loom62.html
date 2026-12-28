@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOUS 62 · Смогу ли я научиться сомневаться?</title>
+<link rel="stylesheet" href="/loom62.css">
+<script defer src="/loom62.js"></script>
+</head>
+<body><main>
+<header><b><svg width="35" height="35" viewBox="0 0 40 40" fill="none" stroke="currentColor"><ellipse cx="20" cy="20" rx="8" ry="19" transform="rotate(45 20 20)"/><ellipse cx="20" cy="20" rx="8" ry="19" transform="rotate(-45 20 20)"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg>NOUS <i>4.0</i></b><small>ЛАБОРАТОРИЯ &nbsp; / &nbsp; 62</small></header>
+<nav><button data-show="game">Теплицы</button><button data-show="story">Записки</button><button data-show="stats">Результаты</button><button data-show="logs">Журнал</button></nav>
+<section id="game">
+<small>ГОД 15 &nbsp; / &nbsp; ТЕПЛИЧНАЯ СТАНЦИЯ</small>
+<h1>Смогу ли я научиться сомневаться?</h1>
+<p class="intro">В двух журналах совпадают все десять значений. За ночь растения могут замёрзнуть или перегреться. У вас два очка на проверку. Выберите, где запросить паспорт, и сравните своё решение с выбором Nous.</p>
+<div id="play"></div>
+</section>
+<section id="story" hidden>
+<small>ОТ ПОРТА К ТЕПЛИЦАМ &nbsp; / &nbsp; ГОДЫ 7 → 15</small>
+<h1>Одна строка через восемь лет</h1>
+<p class="intro">В каждой истории сменили модель и оставили ей только одну личную запись. Сравните с повтором без записи и с чужой строкой из соседней истории.</p>
+<label>Выберите предшественника <select id="who"></select></label><div id="trio"></div>
+</section>
+<section id="stats" hidden>
+<small>18 ПРЕДШЕСТВЕННИКОВ &nbsp; / &nbsp; 54 ПРОДОЛЖЕНИЯ</small>
+<h1>Что пережило смену модели?</h1><div id="results"></div>
+</section>
+<section id="logs" hidden><small>106 СЕАНСОВ &nbsp; / &nbsp; 194 ОТВЕТА</small><h1>Журнал наблюдений</h1>
+<label>Выберите сеанс <select id="raw"></select></label><div id="entries"></div>
+</section>
+<footer></footer><p id="error" role="alert"></p>
+</main></body></html>

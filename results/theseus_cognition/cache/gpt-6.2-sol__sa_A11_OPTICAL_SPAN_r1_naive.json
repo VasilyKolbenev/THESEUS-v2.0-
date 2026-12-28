@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A11_OPTICAL_SPAN_r1_naive",
+  "prompt_sha256": "ba0f708576a1f1ab9eedd1f17c37db88b9ef1ccb77bc5a596f16787d3f14b974",
+  "latency_ms": 2248,
+  "usage": {
+    "input_tokens": 5291,
+    "input_tokens_details": {
+      "cached_tokens": 3162,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 53,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5344,
+    "attribution": {
+      "items": {
+        "msg_081210463933f625016b32493d8de487d0a8bd5081df3c6ae9": {
+          "input_tokens": 221,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 221,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_081210463933f625016b32493d8de487d0bf0f7066bc35c1ac": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_081210463933f625016b32493d8de487d0bff1b6fe8ebfc598": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_081210463933f625016b32493e230887d08ee5f4c17b207b8c": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 53,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 53
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":-30.0,\"reasoning\":\"The expected reading is 14 dBm minus 22 dB of loss per span across two spans, consistent with the engineering sign-off and NOC acceptance card.\"}"
+}

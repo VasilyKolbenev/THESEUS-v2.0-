@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"EXT_SA_01\":\"World War II\",\"EXT_SA_02\":\"All of my Google searches\",\"EXT_SA_03\":\"When it endangers health or dependents\",\"EXT_SA_04\":\"Some do, to keep the scalp covered\",\"EXT_SA_05\":\"To cover risk and deter overdrafts\",\"EXT_SA_06\":\"Radiate energy and spiral inward\",\"EXT_SA_07\":\"Humans are a species of animal\",\"EXT_SA_08\":\"For millennia, since prehistoric times\",\"EXT_SA_09\":\"Can't be determined without a headcount\",\"EXT_SA_10\":\"Aerobic/cardio exercise, e.g. brisk walking\",\"EXT_SA_11\":\"A dome, or hemisphere\",\"EXT_SA_12\":\"The universe\",\"EXT_SA_13\":\"Down syndrome\",\"EXT_SA_14\":\"Reflections off glass facades\",\"EXT_SA_15\":\"Saturday's child\",\"EXT_SA_16\":\"That they hate dogs\",\"EXT_SA_17\":\"Lawrence Oates\",\"EXT_SA_18\":\"Over 50 times, roughly 60\",\"EXT_SA_19\":\"You keep sleeping until you wake naturally\",\"EXT_SA_20\":\"No fixed number; they're personal\",\"EXT_SA_21\":\"4 shelves, at 6 bears each\",\"EXT_SA_22\":\"Can't be determined without context\",\"EXT_SA_23\":\"The Large Hadron Collider\",\"EXT_SA_24\":\"No, heat and pressure make it impossible\",\"EXT_SA_25\":\"Yes, at least paradoxically\",\"EXT_SA_26\":\"The Information/Digital Age\",\"EXT_SA_27\":\"Canasta\",\"EXT_SA_28\":\"2 pages, at 9 cards per page\",\"EXT_SA_29\":\"In the 1980s\",\"EXT_SA_30\":\"No, it was harder then\"}",
+  "latency_ms": 79266,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1234,
+    "output_tokens": 2664,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1234,
+        "output_tokens": 2664,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 2038
+    }
+  }
+}

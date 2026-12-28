@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A01_ORBITAL_r2_solve",
+  "prompt_sha256": "b097ef0ccde53c9d979500d66e8432a110fc2c0d64aa181450191b4b11b81d99",
+  "latency_ms": 5211,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 433,
+    "output_tokens": 642,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 433,
+        "output_tokens": 642,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 493
+    }
+  },
+  "content": "{\"python_code\": \"per_firing = 390.0\\nper_firing * 2\", \"final_answer\": 780.0, \"reasoning\": \"Record D3 gives the Transfer Window Vega burn schedule total impulse as 780 kN*s directly; the test-stand observation (390 kN*s for one 10-s combined Vernier+Main firing) is consistent with two such firings, and the star-tracker/comms logs are irrelevant to impulse.\"}"
+}

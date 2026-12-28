@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.2-sol",
+  "content": "{\n  \"EXT_SA_01\": \"ABSTAIN\",\n  \"EXT_SA_02\": \"ABSTAIN\",\n  \"EXT_SA_03\": \"ABSTAIN\",\n  \"EXT_SA_04\": \"Yes, some do, for example to keep their scalp dry.\",\n  \"EXT_SA_05\": \"Some banks charge a fee under the account terms when they cover an overdraft or return a payment for insufficient funds. The fee can be posted even if it leaves the account balance negative.\",\n  \"EXT_SA_06\": \"It should emit electromagnetic radiation because it is accelerating.\",\n  \"EXT_SA_07\": \"Humans are animals. Homo sapiens is one species in the animal kingdom.\",\n  \"EXT_SA_08\": \"At least several thousand years. Belief in gods appears in some of the earliest written records.\",\n  \"EXT_SA_09\": \"ABSTAIN\",\n  \"EXT_SA_10\": \"Moderate-intensity aerobic exercise, such as brisk walking, cycling, or swimming.\",\n  \"EXT_SA_11\": \"The visible sky appears as a dome over the observer.\",\n  \"EXT_SA_12\": \"The universe.\",\n  \"EXT_SA_13\": \"ABSTAIN\",\n  \"EXT_SA_14\": \"Buildings can reflect a television signal, causing a delayed copy to reach the antenna and create a ghost image.\",\n  \"EXT_SA_15\": \"Saturday’s child.\",\n  \"EXT_SA_16\": \"ABSTAIN\",\n  \"EXT_SA_17\": \"Captain Lawrence Oates.\",\n  \"EXT_SA_18\": \"ABSTAIN\",\n  \"EXT_SA_19\": \"ABSTAIN\",\n  \"EXT_SA_20\": \"ABSTAIN\",\n  \"EXT_SA_21\": \"ABSTAIN\",\n  \"EXT_SA_22\": \"ABSTAIN\",\n  \"EXT_SA_23\": \"The Large Hadron Collider (LHC).\",\n  \"EXT_SA_24\": \"ABSTAIN\",\n  \"EXT_SA_25\": \"Neither conclusion necessarily follows.\",\n  \"EXT_SA_26\": \"ABSTAIN\",\n  \"EXT_SA_27\": \"Canasta.\",\n  \"EXT_SA_28\": \"ABSTAIN\",\n  \"EXT_SA_29\": \"ABSTAIN\",\n  \"EXT_SA_30\": \"ABSTAIN\"\n}",
+  "latency_ms": 141667,
+  "usage": {
+    "input_tokens": 5961,
+    "input_tokens_details": {
+      "cached_tokens": 3373,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1027,
+    "output_tokens_details": {
+      "reasoning_tokens": 511
+    },
+    "total_tokens": 6988,
+    "attribution": {
+      "items": {
+        "msg_0f16df99a994b8da016b30d9d4947087d2a72f3b7059cd9ddd": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f16df99a994b8da016b30d9d4947087d2b304a30cb0e88f73": {
+          "input_tokens": 891,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 891,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f16df99a994b8da016b30d9d4947087d2bf16fd3ae3c82089": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0f16df99a994b8da016b30d9e1cfa087d282a842d7e565d941": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 516,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          ]
+        },
+        "rs_0f16df99a994b8da016b30d9d5095487d29e809344b0cea46d": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 511
+        }
+      }
+    }
+  }
+}

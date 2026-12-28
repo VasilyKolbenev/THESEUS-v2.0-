@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A04_QUORUM_r2_plan",
+  "prompt_sha256": "bbf5e5ecff7490335cddf2694b9dbd072936e720ee1f8116e0b14f533a8a88cc",
+  "latency_ms": 6831,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 473,
+    "output_tokens": 718,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 473,
+        "output_tokens": 718,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 570
+    }
+  },
+  "content": "{\"probe\":\"R1\",\"reasoning\":\"Records don't measure the full pipeline: the 62 ms microbench covers only 2 local Protobuf framings plus 2 cross-AZ commits (a subset), and 100 ms is the SLA target, not today's observed latency. Probing R1 to get a direct measurement of the Checkout-SLA transaction pipeline rather than conflating a partial component or a target with the actual end-to-end time.\"}"
+}

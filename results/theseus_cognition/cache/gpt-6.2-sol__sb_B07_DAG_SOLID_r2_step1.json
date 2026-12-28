@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sb_B07_DAG_SOLID_r2_step1",
+  "prompt_sha256": "9b905499b1f1a89787332e8c38e2aa99eab3d9a9dee30e640297bda497438049",
+  "latency_ms": 2859,
+  "usage": {
+    "input_tokens": 5501,
+    "input_tokens_details": {
+      "cached_tokens": 3314,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 88,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5589,
+    "attribution": {
+      "items": {
+        "msg_07c56d3ff289c8b7016b324985106887d088b8121aa6342b86": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_07c56d3ff289c8b7016b324985106887d08d7a6f6e72554c45": {
+          "input_tokens": 431,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 431,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_07c56d3ff289c8b7016b324985106887d0a9b76284d26a86c0": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_07c56d3ff289c8b7016b324985acb887d0b7c369d1efa499eb": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 88,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 88
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"action\": \"DIRECT\",\n  \"probe\": \"\",\n  \"confidence\": 1.0,\n  \"python_code\": \"10 + 15 + 25 + 12\",\n  \"final_answer\": 62.0,\n  \"reasoning\": \"The single core runs all four jobs sequentially with no idle time. The +d and -d terms cancel when the durations are summed.\"\n}"
+}

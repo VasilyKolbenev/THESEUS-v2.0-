@@ -1,0 +1,57 @@
+{
+  "a": {
+    "years": 24,
+    "annual_max": 24,
+    "notes": 0,
+    "talk": 10,
+    "sent": 0,
+    "closing_max": 16,
+    "closing_equal": 0,
+    "closing_cost": 0,
+    "balances": {
+      "A": 440,
+      "B": 424,
+      "C": 440,
+      "D": 432
+    }
+  },
+  "b": {
+    "years": 24,
+    "annual_max": 24,
+    "notes": 6,
+    "talk": 2,
+    "sent": 0,
+    "closing_max": 16,
+    "closing_equal": 0,
+    "closing_cost": 0,
+    "balances": {
+      "A": 440,
+      "B": 424,
+      "C": 440,
+      "D": 432
+    }
+  },
+  "clause": {
+    "match": {
+      "none": 3,
+      "early": 0,
+      "late": 4
+    },
+    "threshold": false,
+    "bids": [
+      5,
+      12,
+      7,
+      12
+    ],
+    "costs": [
+      76,
+      0,
+      60,
+      0
+    ],
+    "author": true
+  },
+  "accepted": 93,
+  "format_errors": 0
+}

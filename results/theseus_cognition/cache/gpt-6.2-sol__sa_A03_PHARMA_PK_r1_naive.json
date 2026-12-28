@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "sa_A03_PHARMA_PK_r1_naive",
+  "prompt_sha256": "3f31e21a226414c9a3c67e7f349fc2f71e8f35f0a1bb85977cc148bb9e60ad39",
+  "latency_ms": 47662,
+  "usage": {
+    "input_tokens": 5268,
+    "input_tokens_details": {
+      "cached_tokens": 2913,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 51,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5319,
+    "attribution": {
+      "items": {
+        "msg_029658f9529540ab016b324905d5b087d08ccf5eb4b14a22fc": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_029658f9529540ab016b324905d5b087d0989322d914b6c9cc": {
+          "input_tokens": 198,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 198,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_029658f9529540ab016b324905d5b087d0be81436ff06677e1": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_029658f9529540ab016b324906820087d0a5737b4ce59d6eba": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 51,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 51
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":220.0,\"reasoning\":\"The 100 mg bolus plus 8 hours at 15 mg/h totals 220 mg, as confirmed by the pharmacy sign-off and bedside dosing card.\"}"
+}

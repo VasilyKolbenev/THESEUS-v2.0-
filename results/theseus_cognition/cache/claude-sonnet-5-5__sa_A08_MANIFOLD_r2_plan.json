@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "sa_A08_MANIFOLD_r2_plan",
+  "prompt_sha256": "cf83f23f363217df731d13d8162385c316bd5b69da24b5981eea13037e902f7b",
+  "latency_ms": 3579,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 533,
+    "output_tokens": 331,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 533,
+        "output_tokens": 331,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 167
+    }
+  },
+  "content": "{\"probe\":\"NONE\",\"reasoning\":\"All retrieved records agree: the certified Pipeline Control sign-off and the Standing Ops Card for Manifold-4 Winter Dual-Scrubber Mode both state 60 kg/s delivered to Compressor-B, and Rotating Logs #20 and #21 confirm bearing oil and seal gas conditions are ready. Net trunkline flow to Compressor-B is 60 kg/s; no sensor probe is needed.\"}"
+}

@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "content": "{\"T_CRC_11\":48217,\"T_MOD_11\":3398,\"T_LIN_11\":2420,\"T_SUM_11\":112,\"T_CRC_12\":91744,\"T_MOD_12\":6161,\"T_LIN_12\":2668,\"T_SUM_12\":116,\"T_CRC_13\":30586,\"T_MOD_13\":2165,\"T_LIN_13\":2926,\"T_SUM_13\":120}",
+  "latency_ms": 206736,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 673,
+    "output_tokens": 7041,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 673,
+        "output_tokens": 7041,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 6897
+    }
+  }
+}

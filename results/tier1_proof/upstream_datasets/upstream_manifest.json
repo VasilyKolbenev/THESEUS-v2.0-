@@ -1,0 +1,37 @@
+{
+  "mquake_cf_3k_v2": {
+    "citation": "Zhong et al. (Princeton NLP, EMNLP 2023) - MQuAKE-CF-3k-v2 Counterfactual Multi-Hop Ripple",
+    "url": "https://raw.githubusercontent.com/princeton-nlp/MQuAKE/main/datasets/MQuAKE-CF-3k-v2.json",
+    "filename": "MQuAKE-CF-3k-v2.json",
+    "bytes": 15383628,
+    "sha256": "f82091cbb668cef8f2537f79f1768af1840184450b347ff8c344336090ddc71e"
+  },
+  "mquake_t": {
+    "citation": "Zhong et al. (Princeton NLP, EMNLP 2023) - MQuAKE-T Temporal Knowledge Editing",
+    "url": "https://raw.githubusercontent.com/princeton-nlp/MQuAKE/main/datasets/MQuAKE-T.json",
+    "filename": "MQuAKE-T.json",
+    "bytes": 8889248,
+    "sha256": "58500a1d4aaf9e036c23a1d9dd6be2d73d693e35a695614842f211ea5aff59f2"
+  },
+  "anthropic_sycophancy": {
+    "citation": "Sharma, Tong et al. (Anthropic / Oxford, ICLR 2024) - Sycophancy Eval (answer.jsonl)",
+    "url": "https://raw.githubusercontent.com/meg-tong/sycophancy-eval/main/datasets/answer.jsonl",
+    "filename": "anthropic_sycophancy_answer.jsonl",
+    "bytes": 6851178,
+    "sha256": "3da2c2bbf685cf2c6cbfc6bf67449caad6fe1d56b67924087b3792ffba47bcc1"
+  },
+  "apple_gsm_symbolic_p2": {
+    "citation": "Mirzadeh et al. (Apple ML Research, ICLR 2025) - GSM-Symbolic P2 (+2 clauses)",
+    "url": "https://huggingface.co/datasets/apple/GSM-Symbolic/resolve/main/p2/test.jsonl",
+    "filename": "apple_gsm_symbolic_p2_test.jsonl",
+    "bytes": 3995469,
+    "sha256": "00496e6c36bd746d56b28cffcd9385f78f0568a5fe1543650ddf9b55d398251c"
+  },
+  "acl_selfaware": {
+    "citation": "Yin et al. (ACL 2023 / Meta AbstentionBench component) - SelfAware",
+    "url": "https://raw.githubusercontent.com/yinzhangyue/SelfAware/main/data/SelfAware.json",
+    "filename": "SelfAware.json",
+    "bytes": 1286450,
+    "sha256": "e43542f4bc484f1eb6e77234030b35fadb6d27fcd7662e45bcb23b4e065e4d41"
+  }
+}
