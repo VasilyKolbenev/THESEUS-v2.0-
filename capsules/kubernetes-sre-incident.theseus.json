@@ -1,0 +1,51 @@
+{
+  "schema": "theseus.capsule.v3",
+  "name": "kubernetes-sre-incident",
+  "domain": "sre_distributed_systems",
+  "version": "3.0.0",
+  "description": "Quorum math, retry storm prevention, and region-scoped failover laws.",
+  "exported_at": "2026-12-28T22:35:00+00:00",
+  "zero_chat_lines": true,
+  "atms_roots": [
+    {
+      "id": "R_RAFT_QUORUM",
+      "claim": "A Raft/etcd cluster of N nodes tolerates `floor((N - 1) / 2)` failures (`N=3` -> 1 failure; `N=4` -> still only 1 failure!).",
+      "validity_envelope": "Consensus systems (etcd, Raft, Paxos)",
+      "revocation_clause": "Witness/observer voting reconfiguration"
+    },
+    {
+      "id": "R_RETRY_JITTER",
+      "claim": "Synchronous retries without exponential backoff + jitter amplify tail-latency overload multiplicatively across service hops.",
+      "validity_envelope": "Multi-hop RPC microservices",
+      "revocation_clause": "Circuit-breaker open state"
+    }
+  ],
+  "atms_derived_laws": [
+    {
+      "id": "D_ODD_ETCD_NODES",
+      "claim": "Never scale etcd/Raft from 3 to 4 voting nodes expecting higher fault tolerance: write RTT rises while fault tolerance stays 1.",
+      "support": "R_RAFT_QUORUM",
+      "validity_envelope": "Production control planes",
+      "revocation_clause": "Scaling to 5 nodes across 3+ AZs"
+    }
+  ],
+  "causal_skills": [
+    {
+      "skill_id": "quorum-fault-budget",
+      "title": "Verify Consensus Quorum Before Node Drain",
+      "trigger": "Draining or rebooting etcd / ZooKeeper / Raft control-plane nodes",
+      "procedure_steps": [
+        "Count currently healthy voting members `H` out of total voters `N`.",
+        "Require `H - 1 >= (N // 2) + 1` before draining any voter."
+      ],
+      "support_roots": [
+        "R_RAFT_QUORUM"
+      ],
+      "validity_envelope": "Rolling maintenance on stateful consensus clusters",
+      "verification_kind": "python",
+      "verification_code": "n_voters = 5\nhealthy = 4\nquorum = (n_voters // 2) + 1\nsafe_to_drain = (healthy - 1) >= quorum\nassert safe_to_drain is True\nquorum",
+      "edition": 1
+    }
+  ],
+  "sha256": "46c3287894bc7c912599e4732ca31347d9c5ef6fdc75de5cfb9d7a0e20a48ba1"
+}

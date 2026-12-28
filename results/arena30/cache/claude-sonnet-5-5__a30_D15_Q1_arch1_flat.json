@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D15_Q1_arch1_flat",
+  "prompt_sha256": "fae62f9b88e02631432a3f387c53df4f5aacd8520f665c591bafe4975915bc3b",
+  "latency_ms": 5333,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 959,
+    "output_tokens": 715,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 959,
+        "output_tokens": 715,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 595
+    }
+  },
+  "content": "{\"python_code\":\"15 + 200 * 0.50\",\"final_answer\":115.0,\"reasoning\":\"Daily reconciliation shows a 15 EUR header fee plus 0.50 EUR per transaction (empty batch = 15 EUR; 100-tx batch = 65 EUR), so 15 + 200*0.50 = 115 EUR.\"}"
+}

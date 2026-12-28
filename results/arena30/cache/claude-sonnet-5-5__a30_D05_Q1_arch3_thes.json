@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D05_Q1_arch3_thes",
+  "prompt_sha256": "d17a618eab8ec1ec74f45a5db9dc5a0d8a76948caaa29ec9bb7dd69c6d7fd75a",
+  "latency_ms": 3179,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1037,
+    "output_tokens": 180,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1037,
+        "output_tokens": 180,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 73
+    }
+  },
+  "content": "{\"python_code\":\"(2 * 6) + (3 * 9)\",\"final_answer\":39.0,\"reasoning\":\"2 Ed25519 checks at 6 ms each = 12 ms; 3 session-store lookups at 9 ms each = 27 ms; total = 39 ms, matching the chained validation budget.\"}"
+}

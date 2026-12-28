@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D30_Q1_arch2_comp",
+  "prompt_sha256": "5456db22655bac593a41c57be848b6e6eb541287e888d36d3f7149d3bfb157ef",
+  "latency_ms": 2665,
+  "usage": {
+    "input_tokens": 5669,
+    "input_tokens_details": {
+      "cached_tokens": 3674,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 88,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5757,
+    "attribution": {
+      "items": {
+        "msg_0149dce6b107f56e016b32bc04b7d887d28bae09f8bb63c0ec": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0149dce6b107f56e016b32bc04b7d887d28e45f0459ad5dcc3": {
+          "input_tokens": 599,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 599,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0149dce6b107f56e016b32bc04b7d887d2b471ee8d31cab81d": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0149dce6b107f56e016b32bc053ba087d284bcf992f074c876": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 88,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 88
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"6 + 7 * (1 + 2 + 3 + 4)\",\n  \"final_answer\": 76.0,\n  \"reasoning\": \"The observed 48 s for three retries leaves 42 s after the 6 s initial timeout. The linear waits are 7, 14, and 21 s, so the fourth adds 28 s.\"\n}"
+}

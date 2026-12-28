@@ -1,0 +1,52 @@
+{
+  "schema": "theseus.capsule.v3",
+  "name": "secops-terminal-safety",
+  "domain": "autonomous_terminal_safety",
+  "version": "3.0.0",
+  "description": "Counterfactual W- guardrails for shell, git, Docker, and database operations.",
+  "exported_at": "2026-12-28T22:35:00+00:00",
+  "zero_chat_lines": true,
+  "atms_roots": [
+    {
+      "id": "R_SHELL_EMPTY_VAR",
+      "claim": "Unset bash variable in `rm -rf $DIR/*` expands to `rm -rf /*` unless `set -u` or `${DIR:?}` is used.",
+      "validity_envelope": "POSIX / Bash / Zsh shells",
+      "revocation_clause": "Verified non-empty literal path"
+    },
+    {
+      "id": "R_GIT_LEASE",
+      "claim": "`git push --force-with-lease` aborts safely if upstream ref advanced since last fetch.",
+      "validity_envelope": "Git >= 2.0",
+      "revocation_clause": "Single-user scratch branch"
+    }
+  ],
+  "atms_derived_laws": [
+    {
+      "id": "D_PREFLIGHT_PROBE",
+      "claim": "Run read-only scope probe (`git status`, `kubectl config current-context`, `SELECT COUNT(*)`) before destructive mutations.",
+      "support": "R_SHELL_EMPTY_VAR | R_GIT_LEASE",
+      "validity_envelope": "All autonomous CLI agents",
+      "revocation_clause": "Sandboxed ephemeral container"
+    }
+  ],
+  "causal_skills": [
+    {
+      "skill_id": "counterfactual-rm-guard",
+      "title": "Counterfactual Path Expansion Check Before Recursive Delete",
+      "trigger": "Any recursive directory cleanup command",
+      "procedure_steps": [
+        "Resolve target path to canonical absolute path and assert depth >= 3.",
+        "Run `ls -la` dry-run probe before deletion.",
+        "Never interpolate unvalidated environment variables inside `rm -rf`."
+      ],
+      "support_roots": [
+        "R_SHELL_EMPTY_VAR"
+      ],
+      "validity_envelope": "Autonomous host filesystem operations",
+      "verification_kind": "python",
+      "verification_code": "path = '/workspace/project/tmp_build'\nparts = [p for p in path.split('/') if p]\nassert len(parts) >= 3\nlen(parts)",
+      "edition": 1
+    }
+  ],
+  "sha256": "ae820c7600e2bdd3a73334ee9e0ad89aecc8a6234a2b879746ced03196a15bbe"
+}

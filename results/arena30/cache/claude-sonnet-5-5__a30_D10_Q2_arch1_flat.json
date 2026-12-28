@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D10_Q2_arch1_flat",
+  "prompt_sha256": "b22b4aa35a7e15e90f145ca440f4361d7cb07f6bd061fe7c7fc337d366c81e27",
+  "latency_ms": 2565,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 935,
+    "output_tokens": 124,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 935,
+        "output_tokens": 124,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 32
+    }
+  },
+  "content": "{\"python_code\": \"4 + 5 * 4\", \"final_answer\": 24.0, \"reasoning\": \"SearchCluster sized at 4 GB base plus 4 GB per million documents, so 5M docs needs 4 + 5*4 = 24 GB RAM.\"}"
+}

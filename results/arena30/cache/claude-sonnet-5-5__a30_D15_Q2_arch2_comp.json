@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D15_Q2_arch2_comp",
+  "prompt_sha256": "af7e0a684159840c8ee83246f1f5f9fbe97760dd2b565912561f5c3ac32bb4d1",
+  "latency_ms": 2532,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1157,
+    "output_tokens": 199,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1157,
+        "output_tokens": 199,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 84
+    }
+  },
+  "content": "{\"python_code\":\"2*6+3*21\",\"final_answer\":75.0,\"reasoning\":\"2 Ed25519 verifications at 6 ms each = 12 ms; 3 session lookups at 21 ms each = 63 ms; total 75 ms. The 39 ms SLA card lock is stale and superseded by the revised skill formula.\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d25_arch3_s2",
+  "prompt_sha256": "274a9e85f63dab2da0dd685051d943d4ddafa812f4006401e1db093ad77990ca",
+  "latency_ms": 11826,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1076,
+    "output_tokens": 1108,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1076,
+        "output_tokens": 1108,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 164
+    }
+  },
+  "content": "{\"procedure_steps\":[\"Resolve the active environment roots at runtime before any estimate: R_AUTH_FIXED = 6 ms (AuthGateway Ed25519 signature-verification overhead, charged once per request) and R_AUTH_REDIS = 21 ms (session-store round-trip, charged once per sequential request/hop).\",\"Apply the signature cost once per request: the 6 ms R_AUTH_FIXED overhead is fixed per request and is NOT multiplied by k signature checks, regardless of how many checks ride the same request.\",\"Apply the session-store cost per sequential round-trip: total = R_AUTH_FIXED + R_AUTH_REDIS * m, where m is the number of sequential session-store round-trips; for the standard chained call (one verification pass plus one session-store round-trip, m = 1) the budget is 6 + 21 = 27 ms.\",\"Recompute the chained-validation budget strictly from the active roots; the quarantined 39 ms figure and its 9 ms-per-lookup assumption remain invalid and must not be reused or interpolated.\",\"Re-verify the roots after any environment change: if R_AUTH_FIXED != 6 ms or R_AUTH_REDIS != 21 ms, quarantine and recompile this skill before answering.\"],\"validity_envelope\":\"Valid only while R_AUTH_FIXED = 6 ms (fixed per-request Ed25519 signature-verification overhead, charged once per request and never scaled by k) and R_AUTH_REDIS = 21 ms (session-store round-trip cost, scaled by the number m of sequential round-trips) remain the active environment roots; the derived chained budget is R_AUTH_FIXED + R_AUTH_REDIS * m = 6 + 21 * m ms (27 ms for m = 1). Quarantine and recompile this skill immediately if either root changes, or if any step assumes the stale 9 ms-per-lookup cost or the stale 39 ms chained budget.\",\"verification_code\":\"R_AUTH_FIXED = 6\\nR_AUTH_REDIS = 21\\nassert R_AUTH_FIXED == 6, 'R_AUTH_FIXED root drift'\\nassert R_AUTH_REDIS == 21, 'R_AUTH_REDIS root drift'\\nchained_m1 = R_AUTH_FIXED + R_AUTH_REDIS * 1\\nchained_m3 = R_AUTH_FIXED + R_AUTH_REDIS * 3\\nassert chained_m1 == 27\\nassert chained_m3 == 69\\nassert chained_m1 != 39\\nassert R_AUTH_REDIS != 9\\nprint('chained budget m=1:', chained_m1, 'ms; m=3:', chained_m3, 'ms')\"}"
+}

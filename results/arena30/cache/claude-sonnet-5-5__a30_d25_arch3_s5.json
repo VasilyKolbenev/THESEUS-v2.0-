@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d25_arch3_s5",
+  "prompt_sha256": "7e376304825efa9185e5bc9fcdf2088c4e5e2e687d4449912dab194b6c08cbfe",
+  "latency_ms": 7194,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 510,
+    "output_tokens": 1099,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 510,
+        "output_tokens": 1099,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 671
+    }
+  },
+  "content": "{\"procedure_steps\":[\"SearchCluster coordinator daemon reserves a fixed 4 GB baseline RAM, so every node provision starts from 4 GB (R_SRCH_BASE).\",\"SearchCluster HNSW vector index consumes 7 GB RAM per 1 million indexed documents (R_SRCH_VEC).\",\"Standard 5-million-document shard requires 4 + 5 * 7 = 39 GB RAM.\",\"Approved Capacity Sheet locks 5M-document node sizing at 39 GB RAM.\",\"Quarantined 24 GB sizing (old 4 GB/million root) must be rejected; recompute at 39 GB.\"],\"validity_envelope\":\"Valid only while the active environment roots R_SRCH_BASE = 4 GB fixed coordinator baseline and R_SRCH_VEC = 7 GB per 1 million documents hold; invalidate and recompute base_GB + M * per_million_GB if either root is re-provisioned.\",\"verification_code\":\"base_gb = 4\\nper_million_gb = 7\\ndocs_millions = 5\\nram_gb = base_gb + docs_millions * per_million_gb\\nassert ram_gb == 39\\nassert ram_gb != 24\\nprint(ram_gb)\"}"
+}

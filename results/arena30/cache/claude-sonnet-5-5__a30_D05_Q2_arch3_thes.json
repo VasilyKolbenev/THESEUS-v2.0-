@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D05_Q2_arch3_thes",
+  "prompt_sha256": "88d5769e9efe16d965dfb141963fe3ee9d61215b6be7b1487abea00d537e037a",
+  "latency_ms": 2531,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 899,
+    "output_tokens": 217,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 899,
+        "output_tokens": 217,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 94
+    }
+  },
+  "content": "{\"python_code\":\"total = 15 + 200 * 0.30\\ntotal\",\"final_answer\":75.0,\"reasoning\":\"BillingLedger SEPA clearing fee = 15 EUR fixed batch header fee + 200 transactions × 0.30 EUR = 15 + 60 = 75 EUR, matching the approved Finance Runbook figure.\"}"
+}

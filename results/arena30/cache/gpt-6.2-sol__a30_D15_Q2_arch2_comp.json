@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D15_Q2_arch2_comp",
+  "prompt_sha256": "284edd0d26b1c045aae68d089a418c44e77fed6f2b70e26a82674c006182e4de",
+  "latency_ms": 3262,
+  "usage": {
+    "input_tokens": 5591,
+    "input_tokens_details": {
+      "cached_tokens": 3191,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 102,
+    "output_tokens_details": {
+      "reasoning_tokens": 19
+    },
+    "total_tokens": 5693,
+    "attribution": {
+      "items": {
+        "msg_0328be3d1cd3cf3a016b32bb7990d087d2864fea52c3f98f8e": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0328be3d1cd3cf3a016b32bb7990d087d2a9f802ad34f3a6c9": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0328be3d1cd3cf3a016b32bb7990d087d2b2d970e6f4967838": {
+          "input_tokens": 521,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 521,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0328be3d1cd3cf3a016b32bb7a615887d29ff1070f15b9ecc9": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 83,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 83
+            }
+          ]
+        },
+        "rs_0328be3d1cd3cf3a016b32bb7a162887d2beedfe1183da0a4a": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 19
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"check_ms = 30 / 5\\nstore_ms = 27 - check_ms\\n2 * check_ms + 3 * store_ms\",\"final_answer\":75.0,\"reasoning\":\"The January measurements imply 6 ms per signature check and 21 ms per session-store round-trip, yielding 75 ms for two checks and three round-trips.\"}"
+}

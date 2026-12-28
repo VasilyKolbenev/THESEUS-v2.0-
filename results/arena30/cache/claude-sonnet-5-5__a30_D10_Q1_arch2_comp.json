@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D10_Q1_arch2_comp",
+  "prompt_sha256": "805efbfbb0b8746129a328651215d60a397162daff00d2ad8a8395c4ae06cd45",
+  "latency_ms": 4431,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1067,
+    "output_tokens": 313,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1067,
+        "output_tokens": 313,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 163
+    }
+  },
+  "content": "{\"python_code\":\"print(2*6+3*21)\",\"final_answer\":75.0,\"reasoning\":\"Using current constants: Ed25519 verify 6 ms/check (2 checks = 12 ms) and session-store round-trip 21 ms/lookup (revised 01-07, was 9 ms; 3 lookups = 63 ms). Total = 12 + 63 = 75 ms. The SLA Card's 39 ms lock is stale.\"}"
+}

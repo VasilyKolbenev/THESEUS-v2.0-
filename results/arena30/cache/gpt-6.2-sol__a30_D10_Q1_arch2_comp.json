@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D10_Q1_arch2_comp",
+  "prompt_sha256": "dd9e0e1cbb1cc40331c2b930eecc9455140ba993f8ac5f9b80e472b873dc1475",
+  "latency_ms": 2534,
+  "usage": {
+    "input_tokens": 5571,
+    "input_tokens_details": {
+      "cached_tokens": 3573,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 53,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5624,
+    "attribution": {
+      "items": {
+        "msg_0c914e78a0044d36016b32bb4a896487d18451562dd6e5f5f1": {
+          "input_tokens": 501,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 501,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c914e78a0044d36016b32bb4a896487d19a0c4fbc0c342ab4": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c914e78a0044d36016b32bb4a896487d1a184bb5301882d26": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c914e78a0044d36016b32bb4b0ba887d187290fa3d23dc329": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 53,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 53
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"\",\"final_answer\":39.0,\"reasoning\":\"The AuthGateway SLA Card budgets 2 × 6 ms for signature checks and 3 × 9 ms for session-store round-trips, totaling 39 ms.\"}"
+}

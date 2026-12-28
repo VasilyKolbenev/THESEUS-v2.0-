@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d15_arch3_s1",
+  "prompt_sha256": "beb1ae18543f125fdf32fa52d271a0419abd28cb96dcc4626b0292e05eace56c",
+  "latency_ms": 4903,
+  "usage": {
+    "input_tokens": 6225,
+    "input_tokens_details": {
+      "cached_tokens": 3501,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 221,
+    "output_tokens_details": {
+      "reasoning_tokens": 19
+    },
+    "total_tokens": 6446,
+    "attribution": {
+      "items": {
+        "msg_0d6068376c2a71c2016b32bb5f340087d29525e58324148d34": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d6068376c2a71c2016b32bb5f340087d2a9a54269dbbde270": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d6068376c2a71c2016b32bb5f340087d2a9d77c489a7a264c": {
+          "input_tokens": 1155,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1155,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d6068376c2a71c2016b32bb5ff3ec87d295d49664e3b7345d": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 202,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 202
+            }
+          ]
+        },
+        "rs_0d6068376c2a71c2016b32bb5fb26887d292c3c3017d5fe211": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 19
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"R_BILL_TX\", \"SKILL:billing-batch-quote\"],\n  \"minimal_root_nogoods\": [[\"R_BILL_TX\"]],\n  \"confirmed_roots\": [\"R_BILL_BASE\"],\n  \"inferred_root_updates\": {\n    \"R_BILL_TX\": \"BillingLedger variable clearing fee is 0.50 EUR per transaction.\"\n  },\n  \"reasoning\": \"The empty batch independently verifies the 15 EUR header fee. The 100-transaction batch cost 65 EUR, while the original rates predict 15 + 100 × 0.30 = 45 EUR. With the header fee verified, the transaction fee is uniquely determined as (65 − 15) / 100 = 0.50 EUR, yielding a 200-transaction quote of 115 EUR instead of 75 EUR. The routine notes provide no measurements.\"\n}"
+}

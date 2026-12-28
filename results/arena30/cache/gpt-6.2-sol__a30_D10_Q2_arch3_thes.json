@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D10_Q2_arch3_thes",
+  "prompt_sha256": "abdf9a4844faec55dd5b78a350d4cb27952369f8792e6992ee88c8037eb959cf",
+  "latency_ms": 2471,
+  "usage": {
+    "input_tokens": 5650,
+    "input_tokens_details": {
+      "cached_tokens": 3385,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 55,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5705,
+    "attribution": {
+      "items": {
+        "msg_0a737bae63fe7031016b32bb55165c87d09820db26cdd68aaa": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a737bae63fe7031016b32bb55165c87d0982cf563f3a6e3e4": {
+          "input_tokens": 580,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 580,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a737bae63fe7031016b32bb55165c87d0a55094bd139ad89a": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a737bae63fe7031016b32bb559c8487d0b9ffebe7941fc59e": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 55,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 55
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"4 + 5 * 4\",\n  \"final_answer\": 24.0,\n  \"reasoning\": \"The shard requires 4 GB of baseline RAM plus 20 GB for 5 million documents.\"\n}"
+}

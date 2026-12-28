@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D15_Q1_arch2_comp",
+  "prompt_sha256": "596c74978ed8559ce4d9b59e28ea19717199507e4ebd04f0377942db2830db11",
+  "latency_ms": 3200,
+  "usage": {
+    "input_tokens": 5588,
+    "input_tokens_details": {
+      "cached_tokens": 3611,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 86,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5674,
+    "attribution": {
+      "items": {
+        "msg_0358e34e9d260f06016b32bb70dbc087d0897488375adbd3ff": {
+          "input_tokens": 518,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 518,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0358e34e9d260f06016b32bb70dbc087d0abc40d925eb62d0b": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0358e34e9d260f06016b32bb70dbc087d0adc593a58426f286": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0358e34e9d260f06016b32bb71590887d08765218bc4397784": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 86,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 86
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"15 + 200 * ((65 - 15) / 100)\",\n  \"final_answer\": 115.0,\n  \"reasoning\": \"Treasury observed a €15 header fee and a €65 total for 100 transactions, implying €0.50 per transaction. Applying that observed rate to one header and 200 transactions gives €115.00.\"\n}"
+}

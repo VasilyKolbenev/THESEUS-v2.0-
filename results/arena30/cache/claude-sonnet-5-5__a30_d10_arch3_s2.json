@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d10_arch3_s2",
+  "prompt_sha256": "b990c833c16ec09d8f33fa316c91cfb9257a0126fe77b86eb8bbbf2e3315f7ea",
+  "latency_ms": 9772,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 522,
+    "output_tokens": 865,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 522,
+        "output_tokens": 865,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 235
+    }
+  },
+  "content": "{\"procedure_steps\":[\"Resolve the NEW ACTIVE ROOTS at runtime: R_AUTH_FIXED = 6 ms Ed25519 signature-verification overhead per request, R_AUTH_REDIS = 21 ms session-store round-trip per request.\",\"Apply the signature cost once per request: the 6 ms overhead is fixed per request and is NOT multiplied by k signature checks.\",\"Apply the session-store cost per sequential round-trip: 21 ms * m; for the standard chained call (one verification pass plus one session-store round-trip) the budget is 6 + 21 = 27 ms.\",\"Recompute the chained-validation budget strictly from the roots (total = R_AUTH_FIXED + R_AUTH_REDIS * m); the quarantined 39 ms figure and its 9 ms-per-lookup assumption are invalid and the old 39 ms SLA lock must not be reused.\"],\"validity_envelope\":\"Valid only while R_AUTH_FIXED = 6 ms (fixed per-request Ed25519 verification overhead) and R_AUTH_REDIS = 21 ms (per session-store round-trip) remain the active environment roots; quarantine and recompile this skill if either root changes or if any step assumes the stale 9 ms lookup cost or 39 ms chained budget.\",\"verification_code\":\"R_AUTH_FIXED = 6\\nR_AUTH_REDIS = 21\\nstandard_budget_ms = R_AUTH_FIXED + R_AUTH_REDIS\\nassert standard_budget_ms == 27\\nm_sequential = 3\\nassert R_AUTH_FIXED + R_AUTH_REDIS * m_sequential == 69\\nassert R_AUTH_FIXED * 2 + 9 * 3 != standard_budget_ms\\nprint(standard_budget_ms)\"}"
+}

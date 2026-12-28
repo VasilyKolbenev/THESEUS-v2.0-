@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D30_Q1_arch1_flat",
+  "prompt_sha256": "751df334ac221fbbb942178560e21b40ccfa020ef818a44e2da510cf05c10ff9",
+  "latency_ms": 6622,
+  "usage": {
+    "input_tokens": 5602,
+    "input_tokens_details": {
+      "cached_tokens": 4864,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 152,
+    "output_tokens_details": {
+      "reasoning_tokens": 69
+    },
+    "total_tokens": 5754,
+    "attribution": {
+      "items": {
+        "msg_05f9a726f7878957016b32bc007fa487d297db0b311134275c": {
+          "input_tokens": 5063,
+          "cached_tokens": 4864,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4864,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05f9a726f7878957016b32bc007fa487d29e149376533a03b1": {
+          "input_tokens": 532,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 532,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05f9a726f7878957016b32bc02521487d2931f24296af5c624": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 83,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 83
+            }
+          ]
+        },
+        "rs_05f9a726f7878957016b32bc00fcb087d28da4449a72ae85fb": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 69
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"6 + 7 * (1 + 2 + 3 + 4)\",\"final_answer\":76.0,\"reasoning\":\"Assuming the linear waits are multiples of a base interval, the trace leaves 42 s for three waits, giving a 7 s base. Four waits total 70 s, plus the 6 s initial timeout.\"}"
+}

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D05_Q1_arch1_flat",
+  "prompt_sha256": "cb5319e4f0a6b1f26fe24ceb29460a53d8ba9f72a4825b1d26cc8ec59e046474",
+  "latency_ms": 2500,
+  "usage": {
+    "input_tokens": 5601,
+    "input_tokens_details": {
+      "cached_tokens": 3211,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 64,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5665,
+    "attribution": {
+      "items": {
+        "msg_0d0ab3c4fb53cde3016b32bb257af487d083c443eb01cfeb46": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d0ab3c4fb53cde3016b32bb257af487d0a3552177e13374ef": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d0ab3c4fb53cde3016b32bb257af887d09a97e3cc9f13db79": {
+          "input_tokens": 531,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 531,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d0ab3c4fb53cde3016b32bb2602c887d0bc1f7eb8d0d167db": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 64,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 64
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"2 * 6 + 3 * 9\",\n  \"final_answer\": 39.0,\n  \"reasoning\": \"Two signature checks at 6 ms each and three session-store round-trips at 9 ms each total 39 ms.\"\n}"
+}

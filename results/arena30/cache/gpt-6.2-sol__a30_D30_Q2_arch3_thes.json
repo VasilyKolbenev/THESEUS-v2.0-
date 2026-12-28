@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D30_Q2_arch3_thes",
+  "prompt_sha256": "47002282a66d96bd5f6c97a271e72e7db346fa293a5132ec8738f69a03d98316",
+  "latency_ms": 2731,
+  "usage": {
+    "input_tokens": 5436,
+    "input_tokens_details": {
+      "cached_tokens": 3364,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 71,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5507,
+    "attribution": {
+      "items": {
+        "msg_05602b71a2c6df1a016b32bc10c20487d0882755ec27fbb435": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05602b71a2c6df1a016b32bc10c20487d0b949684aae7fd533": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05602b71a2c6df1a016b32bc10c20887d0a309cf0da86bdce7": {
+          "input_tokens": 366,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 366,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05602b71a2c6df1a016b32bc1146d487d0b5839f2486cc8353": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 71,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 71
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"2 * 6 + 3 * 21 + 4 + 5 * 7\",\n  \"final_answer\": 114.0,\n  \"reasoning\": \"AuthGateway latency is 75 ms and SearchCluster RAM is 39 GB. Their numeric sum is 114.\"\n}"
+}

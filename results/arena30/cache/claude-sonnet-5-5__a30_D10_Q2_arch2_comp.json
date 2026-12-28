@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D10_Q2_arch2_comp",
+  "prompt_sha256": "cea6f830c3f2d51c4c8e9e5f79c062b365537a75f15582a54839f98a3617699d",
+  "latency_ms": 2497,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1062,
+    "output_tokens": 254,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1062,
+        "output_tokens": 254,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 130
+    }
+  },
+  "content": "{\"python_code\":\"base_GB = 4\\nper_million_GB = 4\\nbase_GB + 5 * per_million_GB\",\"final_answer\":24.0,\"reasoning\":\"search-node-sizing skill: 4 GB coordinator baseline + 5M docs * 4 GB per million = 24 GB per shard; matches the locked Capacity Sheet value.\"}"
+}

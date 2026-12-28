@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D10_Q2_arch2_comp",
+  "prompt_sha256": "fa8992979f004e6ec90d3e53b57ff7276c7c27011d73aa54c6105114ec2f4630",
+  "latency_ms": 2430,
+  "usage": {
+    "input_tokens": 5572,
+    "input_tokens_details": {
+      "cached_tokens": 3124,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 54,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5626,
+    "attribution": {
+      "items": {
+        "msg_01258431bb7919d7016b32bb527f8887d2808ff1d61be6034b": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_01258431bb7919d7016b32bb527f8887d2a77cb8ae08b2116a": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_01258431bb7919d7016b32bb527f8887d2b8908dc22f4ea917": {
+          "input_tokens": 502,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 502,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_01258431bb7919d7016b32bb52ee4087d297372f385ae28e83": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 54,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 54
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"4 + 5 * 4\",\n  \"final_answer\": 24.0,\n  \"reasoning\": \"The Capacity Sheet specifies 4 GB of base RAM plus 4 GB per million documents.\"\n}"
+}

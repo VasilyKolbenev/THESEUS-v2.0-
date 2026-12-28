@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d30_arch3_s1",
+  "prompt_sha256": "cbaba721ddbf4ae324ec00c94a422413bc9e609ec79acdc388e4549001617e19",
+  "latency_ms": 4017,
+  "usage": {
+    "input_tokens": 5895,
+    "input_tokens_details": {
+      "cached_tokens": 3305,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 178,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6073,
+    "attribution": {
+      "items": {
+        "msg_0b187e497f941ad7016b32bbe45b0887d28032c05efecd78a8": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b187e497f941ad7016b32bbe45b0887d280ebacb7df71da06": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b187e497f941ad7016b32bbe45b0887d2b27ff620ef2bfde3": {
+          "input_tokens": 825,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 825,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b187e497f941ad7016b32bbe4c58087d2bc721c473ba771da": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 178,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 178
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"R_HOOK_STEP\", \"SKILL:webhook-deadline-calc\"],\n  \"minimal_root_nogoods\": [[\"R_HOOK_STEP\"]],\n  \"confirmed_roots\": [\"R_HOOK_INIT\"],\n  \"inferred_root_updates\": {\n    \"R_HOOK_STEP\": \"WebhookWorker linear retry wait interval is 14 seconds per retry.\"\n  },\n  \"reasoning\": \"OBS_1 independently fixes the initial timeout at 6 seconds. Substituting that value into OBS_2 gives 6 + 3 × retry_wait = 48, so retry_wait is 14 seconds. The four-retry exhaustion window is therefore 6 + 4 × 14 = 62 seconds, contradicting the skill's 30-second prediction.\"\n}"
+}

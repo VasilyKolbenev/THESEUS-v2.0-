@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D25_Q1_arch3_thes",
+  "prompt_sha256": "ffbd5d5ade1158e9bae802e3611649a86aa42cc2d044d0dc8bd131aa2ee4feef",
+  "latency_ms": 2657,
+  "usage": {
+    "input_tokens": 5496,
+    "input_tokens_details": {
+      "cached_tokens": 3244,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 56,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5552,
+    "attribution": {
+      "items": {
+        "msg_0d74697703708fc7016b32bbcf2c3887d2a512b77fd3a4ee14": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d74697703708fc7016b32bbcf2c3887d2acd896ef2a4d86a0": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d74697703708fc7016b32bbcf2c3887d2b01ef42d0a7a8d04": {
+          "input_tokens": 426,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 426,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0d74697703708fc7016b32bbcfcc5887d299c435fa46bb4008": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 56,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 56
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"4 + 5 * 7\",\n  \"final_answer\": 39.0,\n  \"reasoning\": \"The 4 GB baseline plus 35 GB for the vector index totals 39 GB of RAM.\"\n}"
+}

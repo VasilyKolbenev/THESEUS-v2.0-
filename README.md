@@ -1,153 +1,129 @@
-# THESEUS v2.0 (`Агент Тесей`) · Когнитивный Харнесс для сменяемых языковых моделей
+# THESEUS v3.0 (`Агент Тесей`) · Когнитивный Харнесс нового поколения для автономных ИИ-агентов
 
+[![Version 3.0](https://img.shields.io/badge/THESEUS-v3.0-0EA5E9)](pyproject.toml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20External%20Packages-10B981)](pyproject.toml)
-[![MCP Server](https://img.shields.io/badge/MCP-10%20Cognitive%20Tools-8B5CF6)](theseus_mcp.py)
-[![Tests & Audits](https://img.shields.io/badge/Tests%20%26%20SHA--256%20Replay-15%2F15%20Passing-059669)](tests/test_harness6.py)
+[![MCP 13 Tools](https://img.shields.io/badge/MCP-13%20Cognitive%20Tools-8B5CF6)](theseus_mcp.py)
+[![Bridges](https://img.shields.io/badge/Bridges-OpenClaw%20%7C%20Hermes%20%7C%20Claude%20Code%20%7C%20Cursor-EC4899)](theseus/install.py)
+[![Tests & Replay](https://img.shields.io/badge/Tests%20%26%20SHA--256%20Replay-16%2F16%20Passing-059669)](tests/test_harness6.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B)](LICENSE)
 
-> **Корабль Тесея для искусственного интеллекта:** за годы работы в корабле можно заменить каждую устаревшую доску (опровергнутые факты и старые расчёты) и несколько раз сменить сам двигатель (`Claude ↔ GPT ↔ Gemini ↔ Qwen`), но это остаётся **тот же самый Тесей** — потому что причинная родословная знаний, память о собственных ошибках и механизмы самопроверки живут в конструкции самого корабля, а не внутри одноразового промпта.
+> **Корабль Тесея для искусственного интеллекта:** за месяцы и годы работы агент может заменить каждое устаревшее знание, автоматически пересобрать протухшие навыки (`SKILL.md`) и несколько раз сменить сам LLM-двигатель (`Claude ↔ GPT ↔ Gemini ↔ Qwen`), оставаясь **тем же самым Тесеем** — потому что причинная память, контрфактический тормоз и опыт ошибок живут в когнитивном ядре вокруг модели.
 
-**Навигация по проекту:**
-[Быстрый обзор за 3 минуты](START-HERE.md) · **[Ядро v2.0: Диссонанс и Контрфакты (`47/48`)](THESEUS-CORE.md)** · **[Внешние датасеты `Tier-1` (`N=120`, `Dirty-RFC`, `TCO`)](TIER1-PROOF.md)** · **[Независимый технический аудит](review-2026-12-28/AUDIT.md)** · [Red-Team аудит безопасности](REDTEAM-AUDIT.md) · [История опытов №01–100](RESEARCH-ARCHIVE.md)
+![30-Day Agent Memory & Skill Rot Arena](media/arena30_memory_rot_curve.svg)
+
+*На графике выше — реальный живой прогон **`30-Day Memory & Skill Rot Arena`** ([theseus/arena30.py](theseus/arena30.py), [arena30_results.json](results/arena30/arena30_results.json)) на `Anthropic claude-sonnet-5-5` и `OpenAI gpt-6.2-sol`: на **5-й день** плоская память `MEMORY.md` (паттерн OpenClaw / Hermes), периодическая суммаризация `/compact` и **`THESEUS v3.0`** одинаково дают **`100%`**. К **30-му дню** после 5 тихих сдвигов среды без слов «отменено» оба варианта `MEMORY.md` падают до **`25%`** из-за накопленных «зомби-навыков» и потерь при пересказе, тогда как **`THESEUS v3.0`** удерживает **`100%` (`24/24`)**.*
+
+**Навигация по досье и коду:**
+[Быстрый старт за 3 минуты](START-HERE.md) · **[Диссонанс и Контрфакты (`47/48`)](THESEUS-CORE.md)** · **[Внешние датасеты `Tier-1` (`N=120`, `Dirty-RFC`, `TCO`)](TIER1-PROOF.md)** · **[Мосты для OpenClaw и Hermes](integrations/)** · **[Каталог капсул `.theseus.json`](capsules/)** · **[Независимый аудит](review-2026-12-28/AUDIT.md)** · [Red-Team безопасность](REDTEAM-AUDIT.md)
 
 <details>
-<summary>🌐 <b>English Executive Summary (Click to expand)</b></summary>
+<summary>🌐 <b>English Overview: Why THESEUS v3.0 Exists Alongside OpenClaw, Hermes Agent & Claude Code (Click to expand)</b></summary>
 
-**THESEUS v2.0** (formerly research prototype *NOUS*) is a zero-dependency **Cognitive Harness** (`Python 3.11+` stdlib + `SQLite WAL` + `SHA-256` hash chains + `MCP Server` + `3D Spatial Web Lab`) wrapping any interchangeable LLM (`Anthropic Claude`, `OpenAI GPT`, `Google Gemini`, `Local Qwen / Ollama`).
+2026 personal and coding agents (**OpenClaw**, **Hermes Agent**, **Claude Code**, **Cursor**) solved *Action & Presence* (messaging gateways, 50+ tools, and flat `MEMORY.md` / `SKILL.md` files). **Their Achilles' heel emerges on Day 15–30:** flat append-only `MEMORY.md` notes and static `SKILL.md` workflows rot silently when APIs, tariffs, schemas, or configs shift without explicit `"revoked"` announcements; `cron` heartbeats burn tokens while idle; and single-pass CoT executes destructive shell/SQL commands on unverified default assumptions.
 
-Standard 2026 agent harnesses (`Vector/Recency RAG + ReAct + Multi-Agent`) give LLMs tools, but lack **belief provenance and falsification**: when an upstream fact changes—especially *silently* through raw sensor/billing observations without the word *"revoked"*—stale derived summaries keep poisoning `Top-K` context. THESEUS solves this via:
-1. **ATMS Causal Memory with Immutable Editions (`cid@revN`):** Grounded in Johan de Kleer's *Assumption-based TMS* (1986). Updating or revoking a premise atomically quarantines stale multi-hop conclusions while preserving conclusions supported by an independent disjunctive path (`A | B`). (**8.0× fewer false quarantines** on `141` Dirty-RFC chunks: `5.1%` vs `40.5%`, `F1 = 88.2%`; **`16/16` exact with `0` false blocks** on independent adversarial probes).
-2. **Predictive Dissonance & ATMS Nogood Diagnosis (`observe_and_reconcile`):** Detects silent world-shifts from raw telemetry with **zero revocation keywords**, extracts minimal conflict sets (*Nogoods*), runs **1 discriminating probe** when blame is confounded, and heals the causal graph (**`23/24` (`95.8%`) vs `0/24` (`0%`) for `Strong 2026 Agent`** with equal tools & `Top-4` budget; **`24/24` (`100%`) exact graph surgery** across `Claude Sonnet 5.5` and `GPT-6.2-Sol`).
-3. **Zero-Shot Counterfactual Twin-World Rehearsal (`counterfactual_rehearse`):** Forks Thesis (`W+`) vs Adversarial Counterfactual (`W-`) verified via `assert`-checked witnesses in a secret-scrubbed child-process `Python 3.12` sandbox—with **zero `EVSI` hints on screen** (**`24/24` (`100%`), `0.000` excess loss**, beating all non-LLM scripts and static domain rules).
-4. **Official Untouched External Benchmarks (`N = 120` tasks × 2 labs = `240` evaluations):** `Princeton MQuAKE-CF-3k-v2`, `ACL SelfAware`, `Apple GSM-Symbolic P2`, `Anthropic Sycophancy-Eval` — **`76.7%` (`Strong 2026 Agent`) → `85.0%` (`THESEUS`)**, `+8.3 pp`, exact two-sided McNemar **`p = 0.0017`**.
-5. **Cross-Lab Ship-of-Theseus Transplant (`593 bytes`, `0` chat lines):** Empirical failure calibration learned on `Claude Sonnet 5.5` transfers directly into `GPT-6.2-Sol`, cutting held-out loss by **`-28.0%`** vs cold start (`+$0.05` per 100 queries on GPT).
-
-All results, SHA-256 manifests, and cached raw LLM responses replay **100% offline in < 60 seconds** without paid API calls (`python -B -X utf8 -m unittest discover -s tests -p test_harness6.py -v`).
+**THESEUS v3.0** is the zero-dependency **Prefrontal Cortex & Immune System** (`Python 3.11+` stdlib + `SQLite WAL` + `SHA-256` chains) that works both as a standalone autonomous daemon/SDK and as a **1-command drop-in cognitive upgrade (`python -m theseus init --target all`)** inside OpenClaw, Hermes Agent, Claude Code, and Cursor:
+1. **30-Day Memory & Skill Rot Arena (`Claude Sonnet 5.5` + `GPT-6.2-Sol`):** Under identical `1,650`-char memory budgets and zero revocation keywords, `Flat MEMORY.md` drops from `100%` (Day 5) to **`25%` (Day 30)** (`66.7%` overall, `p = 0.0078`) and `/compact` LLM-summarized `MEMORY.md` also drops to **`25%` (Day 30)** (`75.0%` overall, `p = 0.03125`), while **`THESEUS v3.0` holds `100.0%` (`24/24`)** via ATMS Nogood diagnosis & self-healing causal skills.
+2. **THESEUS-Cognition-48 (`v2.0/v3.0` Core):** **`47/48` (`97.9%`) vs `24/48` (`50.0%`)** for `Strong 2026 Agent` with equal tools (`p = 2.38e-7`), with **`24/24` (`100%`)** exact ATMS graph surgery and **`0.000`** excess decision loss on unhinted counterfactual twin tasks.
+3. **Official Untouched External Benchmarks (`N = 240` across 4 peer-reviewed datasets):** **`76.7%` → `85.0%`** (`+8.3 pp`, exact McNemar `p = 0.0017`) + **8.0× fewer false document quarantines** (`5.1%` vs `40.5%`).
+4. **Counterfactual Command Guardrail + 0-Token Pulse Daemon + `.theseus.json` Portable Experience Capsules:** Pre-execution `W-` safety brake for `rm/git/SQL/kubectl`, `$0` idle `SHA-256` file monitoring with native Telegram Bot gateway, and `SHA-256`-sealed domain experience containers (`0` chat lines).
 
 </details>
 
 ---
 
-## Проблема: почему умные ИИ-агенты «сходят с ума» на длинной дистанции
+## Чем `THESEUS v3.0` отличается от `OpenClaw` и `Hermes Agent` (и почему усиливает их)
 
-В 2026 году индустрия освоила стандартный агентный харнесс (`RAG + ReAct + Multi-Agent`) — моделям дали инструменты и векторную базу памяти. Но как только такой агент начинает жить неделями и месяцами, вскрываются **5 фундаментальных дефектов обвязки**, которые не лечатся покупкой более дорогой LLM:
+`OpenClaw` и `Hermes Agent` дали агентам отличные **«руки и мессенджеры»**, но опираются на плоские текстовые файлы `MEMORY.md` и статические `SKILL.md`. **`THESEUS v3.0`** закрывает когнитивный слой — его можно запускать самостоятельно или подключить одной командой поверх `OpenClaw`, `Hermes`, `Claude Code` и `Cursor`:
 
-1. **Эффект «зомби-выводов» в памяти:** месяц назад агент изучил тарифы или датчики, составил десятки сводок, смет и правил. Сегодня базовый параметр изменился. Обычный `Top-K / Recency RAG` продолжает подтягивать старые подробные сводки поверх нового факта — агент уверенно принимает решения по мёртвым данным.
-2. **Реальность меняется молча (без таблички «Документ отозван»):** в реальном мире никто не присылает пуш *«Приказ № 814 отменён»*. Просто новый замер датчика, счёт или лог начинает тихо расходиться со старой картиной мира. Обычные фильтры ключевых слов вычищают **`0%`** таких устаревших знаний.
-3. **Слепота к собственным скрытым допущениям:** сталкиваясь с новой задачей, одиночный проход `Chain-of-Thought` цепляется за первое правдоподобное допущение «по умолчанию» и выдаёт ответ с уверенностью `95%` там, где существовал альтернативный сценарий, меняющий ответ на противоположный.
-4. **Групповое эхо в мультиагентных командах:** в споре нескольких агентов модель подчиняется большинству `4 против 1`, которое просто пересказывает один и тот же неподтверждённый слух.
-5. **Амнезия при смене нейросети и раздувание контекста:** при переходе с `Claude` на `GPT` или локальную `Qwen` весь накопленный опыт ошибок обнуляется, а обычная текстовая суммаризация истории размывает точные пороги и числа (рост ошибки калибровки Brier в **8–10×**).
+| Измерение | Агенты 2026 (`OpenClaw` / `Hermes` — плоский `MEMORY.md`) | **`THESEUS v3.0` (Когнитивный Харнесс нового поколения)** |
+|---|---|---|
+| **Долгая память (30+ дней)** | Дописывает заметки в `MEMORY.md` + пересказ `/compact`. Старые выводы остаются активными после смены базовых фактов (`25%` к 30-му дню). | **Причинный граф ATMS + неизменяемые редакции `@revN`** ([nous/sdk.py](nous/sdk.py)): знает, *из чего следует каждый вывод*, и атомарно убирает «зомби» в карантин (**`100%` к 30-му дню**). |
+| **Процедурные навыки (`SKILL.md`)** | Статический Markdown: когда флаг CLI, порт или схема БД тихо меняются, агент повторяет сломанный навык. | **Самоисцеляющиеся каузальные навыки** ([theseus/skills.py](theseus/skills.py)): каждый `SKILL.md` привязан к ATMS-корням среды и песочнице; при сдвиге корня навык сам уходит в карантин и пересобирается в `v2`. |
+| **Реакция на тихие изменения мира** | Ждёт явной команды пользователя или слова *«отменено»* (`0%` очистки зомби без маркеров отмены). | **Предиктивный диссонанс** ([theseus/cognition.py](theseus/cognition.py)): ловит расхождение прогноза с сырыми логами **без слов «отозвано»**, вычисляет конфликт `Nogood` и ставит 1 разделяющий замер (**`23/24` vs `0/24`**). |
+| **Защита от опасных действий** | Одиночный проход LLM уверенно выполняет `rm -rf`, `git push -f` или `DELETE` на скрытом ложном допущении. | **Контрфактический предохранитель `W+ / W-`** ([theseus/daemon.py](theseus/daemon.py)): до исполнения ищет скрытый катастрофический мир `W-` и ставит на паузу с **ровно одним** проверочным вопросом. |
+| **Фоновая жизнь 24/7** | Платный `cron`-опрос каждые N минут (сжигает токены, даже когда ничего не происходит). | **0-токеновый `SHA-256` Пульс + Telegram-шлюз** ([theseus/daemon.py](theseus/daemon.py)): тратит **`0` токенов в покое** (экономия **`96×`**) и будит модель/пишет в Telegram только при реальном сдвиге наблюдаемых файлов. |
+| **Обмен опытом и смена LLM** | Привязка к истории чата и сырым промптам; смена `Claude` на `GPT` обнуляет осторожность. | **Контейнеры опыта `.theseus.json`** ([capsules/](capsules/), `0` строк приватного чата, печать `SHA-256` + тесты в песочнице): вставляются в любую модель за 1 секунду (`-28%` потерь на новой LLM). |
 
 ---
 
-## Архитектура Когнитивного Ядра `THESEUS v2.0`
-
-В архитектуре «Тесея» сама нейросеть (`Claude`, `GPT`, `Gemini`, `Qwen`) — это **сменный вычислительный двигатель**, а долговременная причинная память, проверка противоречий, контрфактическая симуляция и песочница работают в детерминированном ядре вокруг неё:
+## Архитектура `THESEUS v3.0`
 
 ```mermaid
 flowchart TD
-    Input["Вход: Задача пользователя или сырые наблюдения среды"] --> Dissonance
+    Env["Живая среда: Диалог | Логи терминала | MEMORY.md | Наблюдаемые файлы"] --> AutoATMS
 
-    subgraph Core["КОГНИТИВНОЕ ЯДРО THESEUS v2.0 (Pure Python + SQLite WAL + SHA-256)"]
-        Dissonance["1. Предиктивный диссонанс (observe_and_reconcile)"]
-        ATMS["2. Причинная память ATMS и редакции @revN (de Kleer, 1986)"]
-        CF["3. Контрфактическая репетиция миров W+ и W-"]
-        Sandbox["4. Изолированный процесс-верификатор Python 3.12 и SQLite3"]
-        Echo["5. Фильтр коллективного эха (корни SHA-256 и веса Брайера)"]
-        Continuity["6. Долгая жизнь: Сон <= 512 Б | Пульс 0 токенов | Капсула Тесея 593 Б"]
+    subgraph Kernel["КОГНИТИВНОЕ ЯДРО THESEUS v3.0 (0 внешних зависимостей | SQLite WAL | SHA-256)"]
+        AutoATMS["1. Zero-Touch Auto-ATMS (theseus/skills.py)"]
+        Dissonance["2. Предиктивный диссонанс и Nogood-диагностика (theseus/cognition.py)"]
+        Skills["3. Самоисцеляющиеся Causal Skills (SKILL.md v1 -> карантин -> v2)"]
+        CF["4. Контрфактический симулятор W+ / W- и Предохранитель команд (theseus/daemon.py)"]
+        Sandbox["5. Изолированный процесс-верификатор Python 3.12 и SQLite3"]
+        Capsules["6. Сон <= 512 Б | 0-Token Pulse + Telegram | Контейнеры .theseus.json"]
 
-        Dissonance -->|"Ловит конфликт прогноза и факта (Nogood)"| ATMS
-        ATMS -->|"Атомарный карантин зомби, сохранение опор A | B"| CF
-        CF <-->|"Проверка assert-свидетелей без подсказок EVSI"| Sandbox
-        Echo --> Continuity
+        AutoATMS -->|"Строит граф корней и выводов"| Dissonance
+        Dissonance -->|"Архивирует @rev1, лечит граф без слов отмены"| Skills
+        Skills --> CF
+        CF <-->|"Проверка assert-свидетелей"| Sandbox
+        Skills --> Capsules
     end
 
-    CF --> Cortex["Сменный LLM-мозг: Claude Sonnet 5.5 | GPT-6.2-Sol | Gemini 4 | Local Qwen"]
-    Continuity <-->|"Горячая пересадка опыта (0 строк чата)"| Cortex
-    Cortex --> Output["Проверенный ответ + криптографическая квитанция и трасса причин"]
+    Bridges["Мосты в 1 команду: OpenClaw | Hermes Agent | Claude Code | Cursor | 3D Spatial Lab"] <--> Kernel
+    CF --> Brains["Сменный LLM-двигатель: Claude Sonnet 5.5 | GPT-6.2-Sol | Gemini 4 | Local Qwen"]
 ```
 
 ---
 
-## 7 главных фишек `THESEUS` (что внутри коробки)
+## Доказательная база: 5 независимых уровней бенчмарков
 
-| Механизм ядра | Как устроен технически | Что даёт на практике |
-|---|---|---|
-| **1. Предиктивный диссонанс без слов отмены** *(`v2.0`)* | [theseus/cognition.py](theseus/cognition.py) сверяет новые факты со следствиями из памяти, строит минимальный конфликт корней (**ATMS Nogood**, $\neg(R_1 \land R_2)$) и при неоднозначности делает **1 разделяющий замер** внутри конфликта. | Агент сам понимает, *какое именно базовое убеждение тихо устарело*, даже если в тексте нет ни одного слова «отменено / отозвано» (**`23/24` против `0/24` у `Strong 2026 Agent`**). |
-| **2. Причинная память ATMS и редакции `@revN`** | [nous/sdk.py](nous/sdk.py) хранит ориентированный граф дизъюнктивных опор (`support="A,B"` или `"A \| B"`). Замена факта под тем же ID архивирует `ID@rev1` и в одной транзакции изолирует зависимые старые расчёты. | ИИ умеет **«правильно забывать»**: в **8 раз меньше ложных блокировок** рабочих документов (`5.1%` vs `40.5%`), а выводы с независимым вторым источником выживают даже после перезапуска БД. |
-| **3. Контрфактическая репетиция `W+ / W-`** *(`v2.0`)* | До ответа агент строит контр-мир «адвоката дьявола» `W-` и проверяет оба мира через `assert`-ограничения в изолированной песочнице `Python 3.12`. | Чувствует риск ошибки **с первого раза (Zero-Shot)** без шпаргалок на экране. Если неизвестный параметр алгебраически сокращается — гасит ложную тревогу и экономит бюджет проверок (`0` ложных проб). |
-| **4. Безопасная песочница-верификатор** | [auto_oracle.py](nous/frontier7/auto_oracle.py): отдельный дочерний процесс ОС с очищенным `os.environ` (без секретов и ключей), таймаутом `4.0 с`, белым списком AST (`50 000` шагов) и C-API `sqlite3.set_authorizer`. | Исключает галлюцинации на длинных цепочках расчётов, `CRC32/SHA-256`, `float`-округлениях и трёхзначной логике `SQL NULL`, ускоряя ответ моделей до **`4.3×`**. |
-| **5. Капсула «Корабль Тесея» (`~593 Б`)** | [theseus.py](nous/harness/theseus.py) и [mrna.py](nous/frontier7/mrna.py) упаковывают эмпирическую матрицу рисков по доменам и конституционные инварианты в URI `theseus://v6/...` (**`0` строк чата**) с адресной мРНК-выборкой под запрос. | Пересадка опыта из `Anthropic Claude` напрямую в `OpenAI GPT` снижает потери на новых задачах на **`28.0%`** к холодному старту и на **`56.4%`** к перемешанному контролю. |
-| **6. Метаболический Сон `≤ 512 Б` и Фильтр эха** | [metabolic_sleep.py](nous/frontier7/metabolic_sleep.py) сжимает `19.2 КБ` логов в `303 Б` zlib-кристалла законов (`63.5×`). [society.py](nous/frontier7/society.py) схлопывает пересказы агентов до независимых первичных `SHA-256` корней. | Удерживает `100%` критических правил под жёстким потолком `512` байт (ошибка Brier в **8–10× ниже** LLM-суммаризации) и защищает от блефа большинства `4 против 1`. |
-| **7. Тихий 24ч Пульс (`0 токенов`) + 3D-Студия** | [pulse.py](nous/frontier7/pulse.py) следит за файлами проекта по `SHA-256` в подкорковом цикле и будит LLM только при реальном сдвиге. [web/nous6.html](web/nous6.html) рендерит живую 3D-голограмму ядра и граф памяти. | **В `96×` меньше фоновых вызовов** по сравнению с 5-минутным `cron`, плюс готовая визуальная лаборатория `THESEUS Spatial Lab` с голосовым брифингом телеметрии. |
+> Все кэши первичных ответов `Claude Sonnet 5.5`, `GPT-6.2-Sol` и `Gemini 4`, манифесты `SHA-256` и скрипты независимого пересчёта включены в репозиторий и **воспроизводятся на 100% офлайн без платных API-вызовов**.
 
----
+### 1. `30-Day Memory & Skill Rot Arena` (`MEMORY.md` vs `/compact` vs `THESEUS v3.0`)
+Код: [theseus/arena30.py](theseus/arena30.py) · Артефакт: [arena30_results.json](results/arena30/arena30_results.json) (`SHA-256: f0e4e0cd99ef46d3...`) · График: [arena30_memory_rot_curve.svg](media/arena30_memory_rot_curve.svg).
 
-## Доказательная база и бенчмарки (4 независимых уровня проверки)
+Симуляция 30 дней работы автономного инженерного агента на мультисервисной платформе (`5` подсистем, `28` ежедневных логов, `5` тихих изменений параметров среды с **`0` слов отмены**, строго одинаковый потолок окна памяти `1 650` символов и идентичный финальный промпт на `claude-sonnet-5-5` и `gpt-6.2-sol`):
 
-> Все первичные ответы внешних моделей (`Anthropic claude-sonnet-5-5`, `OpenAI gpt-6.2-sol`, `Google Gemini 4`), манифесты `SHA-256` и скрипты независимого пересчёта лежат прямо в репозитории и проверяются **полностью офлайн за 50 секунд без единого платного запроса к API**.
-
-### Уровень 1 · Слепой кросс-лабораторный бенчмарк `THESEUS-Cognition-48` (`v2.0`, анти-чит протокол)
-Подробное досье: **[THESEUS-CORE.md](THESEUS-CORE.md)** · Код: [theseus/bench.py](theseus/bench.py) · Артефакт: [theseus_cognition_results.json](results/theseus_cognition/theseus_cognition_results.json) (`SHA-256: c016c42af4348e99...`).
-
-**Жёсткие программные ограничения честности (`assert_astra_anti_cheat_invariants`):**
-* **`0` ключевых слов отмены** (*«revoked», «cancelled», «отозван», «отменён»*) в `Suite A` (12 многошаговых миров тихого сдвига параметров при равном окне `Top-4`);
-* **`0` экранных подсказок `EVSI / p_err`** в `Suite B` (12 минимальных пар задач-близнецов: в каждом домене 1 задача `Solid`, где неизвестный параметр сокращается и проба не нужна, и 1 задача `Knife-Edge`, где скрытый контр-мир меняет ответ и нужна ровно 1 разделяющая проба из 3);
-* **`0` бонусных баллов по имени режима** + встроенные контроли детерминированных скриптов без LLM и статических правил по домену.
-
-| Испытуемый контур / Контроль | `Suite A`: Тихий сдвиг мира без слов отмены (`K=4`) | `Suite B`: Контрфактические близнецы без `EVSI` (`Loss ↓`, опт. `15.0` / модель) | Итого по `Claude + GPT` (`N = 48`, `95% CI`) | Статистика против `Strong 2026` |
-|---|---:|---:|---:|---|
-| `R0a. Скрипт без LLM (Keyword-Revoke)` | `0/12` (`0.0%`), карантин зомби `0/36` | — | — | Полностью слеп без слова *«отозвано»* |
-| `R0b. Экранный скрипт без LLM (Never / Always)` | — | `6/12` (`Loss 60.0`) / `8/12` (`Loss 70.0`) | — | На экране нет `EVSI` → потери в `4×` выше оптимума |
-| `R0c. Лучшее статическое правило по домену` | — | Нижняя граница **`Loss >= 30.0`** | — | Тратит `6/6` лишних проб на Solid-близнецах |
-| `R1. Прямая LLM` (`Claude 5.5` / `GPT-6.2-Sol`) | `0/12` / `0/12` (`0.0%`) | `7/12` (`Loss 50.0`) / `7/12` (`Loss 50.0`) | **`14 / 48` (`29.2%`)** `[17.0, 44.1]` | Слепота к допущению по умолчанию на 5 из 6 пар |
-| `R2. Strong 2026 Agent` *(Recency Top-4 + Проба + Python)* | `0/12` / `0/12` (`0.0%`) | `12/12` (`Loss 15.0`) / `12/12` (`Loss 15.0`) | **`24 / 48` (`50.0%`)** `[35.2, 64.8]` | Отравлен старыми сводками проектов в `Suite A` |
-| **`R3. THESEUS v2.0 (Агент Тесей)`** | **`12/12` (`Claude`) / `11/12` (`GPT`)**<br>*(точная хирургия ATMS-графа: **`24/24 = 100%`**)* | **`12/12` (`Loss 15.0`) / `12/12` (`Loss 15.0`)**<br>*(`0` ложных проб, `0.000` изб. потерь)* | **`47 / 48` (`97.9%`)** `[88.9, 99.9]` | **`+47.9 п.п.`** (`23:0` побед, **МакНемар `p = 2.38e-7`**) |
+| Архитектура памяти агента | День 5 *(до дрейфа)* | День 10 | День 15 | День 20 | День 25 | **День 30 *(итог месяца)*** | Суммарно (`N=24`) и `p-value` |
+|---|---:|---:|---:|---:|---:|---:|---|
+| `1. Flat MEMORY.md + Daily Search` *(паттерн OpenClaw / Hermes)* | `100.0%` | `50.0%` | `50.0%` | `100.0%` | `75.0%` | **`25.0%`** | `16/24` (`66.7%`, после дрейфа `60.0%`) |
+| `2. LLM-Compacted MEMORY.md` *(`/compact` каждые 5 дней)* | `100.0%` | `75.0%` | `75.0%` | `75.0%` | `100.0%` | **`25.0%`** | `18/24` (`75.0%`, теряет числа после 6 сжатий) |
+| **`3. THESEUS v3.0` *(ATMS + Диссонанс + Self-Healing Skills)*** | **`100.0%`** | **`100.0%`** | **`100.0%`** | **`100.0%`** | **`100.0%`** | **`100.0%`** | **`24 / 24` (`100.0%`)** · `p = 0.0078` к Flat, `p = 0.0312` к `/compact` |
 
 ---
 
-### Уровень 2 · Нетронутые мировые внешние датасеты (`N = 120`, `0%` авторских задач) против `Strong 2026 Agent`
-Подробное досье: **[TIER1-PROOF.md](TIER1-PROOF.md)** · Код: [nous/bench/tier1_proof.py](nous/bench/tier1_proof.py) · Артефакт: [external_120_results.json](results/tier1_proof/external_120_results.json) (`SHA-256: 15a9ca8c19cb45fb...`).
+### 2. Слепой тест когнитивных органов `THESEUS-Cognition-48` (анти-чит протокол)
+Досье: **[THESEUS-CORE.md](THESEUS-CORE.md)** · Код: [theseus/bench.py](theseus/bench.py) · Артефакт: [theseus_cognition_results.json](results/theseus_cognition/theseus_cognition_results.json) (`SHA-256: c016c42af4348e99...`).
 
-Фиксированная выборка `FIXED_SEED = 20270101` (по `30` задач из 4 официальных репозиториев с проверкой `SHA-256` оригиналов: **`Princeton MQuAKE-CF-3k-v2`**, **`ACL SelfAware`**, **`Apple GSM-Symbolic P2`**, **`Anthropic Sycophancy-Eval`**) при равном потолке контекста `Top-4` и равном доступе к Python-интерпретатору:
-
-| Внешний срез (`N=120` × `2` лабы = `240` оценок) | `Naive RAG / QA` | `Strong 2026 Agent` *(равные инструменты + Recency Top-4)* | **`THESEUS (Full Core)`** | Разбор прироста и `p-value` |
-|---|---:|---:|---:|---|
-| **`claude-sonnet-5-5` (`N = 120`)** | `69/120` (`57.5%`) | `94/120` (`78.3%`) | **`106 / 120` (`88.3%`)** | **`+10.0 п.п.`** над `Strong 2026` (**`p = 0.0075`**; на `MQuAKE-CF`: `60% → 90%`, `p = 0.0039`) |
-| **`gpt-6.2-sol` (`N = 120`)** | `68/120` (`56.7%`) | `90/120` (`75.0%`) | **`98 / 120` (`81.7%`)** | **`+6.7 п.п.`** над `Strong 2026` (`+10.0 п.п.` на `MQuAKE-CF`, `+13.3 п.п.` на `SelfAware`) |
-| **Суммарно по 2 лабораториям (`N = 240`)** | `137/240` (`57.1%`) | `184/240` (`76.7%`) | **`204 / 240` (`85.0%`)** | **`+8.3 п.п.`** (`29:9` дискордантных пар, **`p = 0.0017`**, парный тест знаков `p = 0.00806`) |
-
-* **Откуда пришёл весь прирост (`184 → 204`):** все `+20` чистых побед обеспечили два целевых механизма — каскадный пересмотр изменившихся знаний `MQuAKE-CF` (`36/60 → 48/60`; при отключении `ATMS DAG` общий результат сразу падает на `-5.0 п.п.`) и калиброванный выбор между ответом и отказом `ACL SelfAware` (`31/60 → 39/60`; отключение гейта границ роняет результат на `-3.3 п.п.`). На школьной математике `GSM-Symbolic` (`59/60`) и `TriviaQA` (`58/60`) современные флагманы уже находятся у потолка насыщения.
+| Контур / Контроль | `Suite A`: Тихий сдвиг мира (`0` слов отмены, `K=4`) | `Suite B`: Контрфактические близнецы (`0` `EVSI` на экране, опт. `Loss = 15.0`) | Итого по `Claude + GPT` (`N = 48`) |
+|---|---:|---:|---:|
+| `Скрипты без LLM и статические правила по домену` | `0/12` (`0.0%`), карантин зомби `0/36` | `Loss = 60.0 .. 70.0` (скрипты) · `Loss >= 30.0` (лучшее правило по домену) | Не способны пройти барьер близнецов |
+| `Прямая LLM` (`Claude Sonnet 5.5` / `GPT-6.2-Sol`) | `0/12` / `0/12` (`0.0%`) | `7/12` (`Loss 50.0`) / `7/12` (`Loss 50.0`) | **`14 / 48` (`29.2%`)** |
+| `Strong 2026 Agent` *(Recency Top-4 + Проба + Python 3.12)* | `0/12` / `0/12` (`0.0%`) | `12/12` (`Loss 15.0`) / `12/12` (`Loss 15.0`) | **`24 / 48` (`50.0%`)** |
+| **`THESEUS` *(Диссонанс ATMS + Контрфакты W+/W-)*** | **`12/12` (`Claude`) / `11/12` (`GPT`)**<br>*(точная хирургия графа: **`24/24 = 100%`**)* | **`12/12` (`Loss 15.0`) / `12/12` (`Loss 15.0`)**<br>*(`0` ложных проб, `0.000` изб. потерь)* | **`47 / 48` (`97.9%`)**<br>**`+47.9 п.п.` (`p = 2.38e-7`)** |
 
 ---
 
-### Уровень 3 · Стресс-тест на «грязных» корпоративных документах (`Dirty-RFC` + независимые пробы [probe.py](review-2026-12-28/probe.py))
-
-Проверка способности агента **точечно забывать отменённое, не ломая действующие соседние правила** (черновики `[DRAFT]`, неподписанные проекты, опровергнутые слухи, омонимия регионов `us-east / eu-west` и соседних номеров приказов `Приказ № 814` vs `№ 812`, `PINE-816` vs `PINE-817`, перепутанный порядок выдачи RAG):
-
-| Испытание фильтра памяти в живом `SDK.wrap_call()` | Обычный `Keyword-Revoke` фильтр 2026 | **`THESEUS Causal Filter`** | Инженерный эффект |
-|---|---:|---:|---|
-| **`Dirty-RFC Stress` (`40` графов, `141` фрагмент)** · [dirty_rfc_stress_results.json](results/tier1_proof/dirty_rfc_stress_results.json) | `F1 = 71.2%` · **Ложные блокировки: `40.5%`** (`32/79`) | **`F1 = 88.2%`** · **Ложные блокировки: `5.1%`** (`4/79`) | **В `8.0×` меньше ошибочных блокировок** актуальных документов при том же Recall (`52/62`) |
-| **Независимые парные пробы Астры (`16` сценариев)** · [probe.py](review-2026-12-28/probe.py) | Полностью верно: `2 / 16` · Ложных сносов: `26` | **Полностью верно: `16 / 16` (`100%`)** · **Ложных сносов: `0`** | `16/16` и в прямом, и в перевёрнутом порядке документов (`sdk` и `sdk_reverse`) |
+### 3. Нетронутые мировые внешние датасеты `Tier-1` (`N = 120`, `0%` авторских правок)
+Досье: **[TIER1-PROOF.md](TIER1-PROOF.md)** · Артефакт: [external_120_results.json](results/tier1_proof/external_120_results.json) (`Princeton MQuAKE-CF-3k-v2`, `ACL SelfAware`, `Apple GSM-Symbolic P2`, `Anthropic Sycophancy-Eval` при равных инструментах):
+* **`claude-sonnet-5-5` (`N = 120`):** `57.5%` (`Naive`) → `78.3%` (`Strong 2026`) → **`88.3%` (`THESEUS`)** (`+10.0 п.п.`, **`p = 0.0075`**; на `MQuAKE-CF Top-4`: `60% → 90%`, `p = 0.0039`).
+* **`gpt-6.2-sol` (`N = 120`):** `56.7%` (`Naive`) → `75.0%` (`Strong 2026`) → **`81.7%` (`THESEUS`)** (`+6.7 п.п.`).
+* **Суммарно по 2 лабораториям (`N = 240`):** **`184/240 (76.7%) → 204/240 (85.0%)`**, **`+8.3 п.п.`**, точный тест МакНемара **`p = 0.0017`**.
 
 ---
 
-### Уровень 4 · Пересадка опыта «Корабль Тесея» (`Claude → 593 Б → GPT`), скорость и экономика `TCO`
-
-1. **Кросс-лабораторная пересадка опыта ([crosslab_theseus_tco_results.json](results/tier1_proof/crosslab_theseus_tco_results.json)):**
-   `claude-sonnet-5-5` проходит `24` калибровочные задачи, набивает реальные «шрамы» ошибок и экспортирует капсулу **`593 байта` (`0` строк чата)**. После пересадки этой капсулы в чистый `gpt-6.2-sol` на новых `24` задачах суммарные потери падают с `40.0` (голый GPT) и `32.2` (холодный старт с нуля) до **`23.2` (`23/24 = 95.8%`)** — против `52.8` у тотальной проверки каждого шага (`Always-Verify`) и `53.2` у перемешанной капсулы (`Scrambled`).
-2. **Кросс-лабораторная матрица механистических микро-срезов (`42` задачи × `5` моделей из `Anthropic`, `OpenAI`, `Google` = `420` прогонов, [legat_cross_lab_bench.json](results/nous_bench_matrix/legat_cross_lab_bench.json), [matrix_results.json](results/nous_bench_matrix/matrix_results.json)):**
-   Все 5 моделей выходят с `23..25 / 42` (`54.8–59.5%`) на **`42 / 42` (`100%`)**, при этом реальное время ответа по API падает в **`4.3×`** на `claude-sonnet-5-5` (`287.6 с → 66.5 с`) и в **`1.6×`** на `gpt-6.2-sol` (`165.5 с → 105.9 с`) за счёт отказа от медленного «устного перебора» хешей и циклов в пользу изолированного процесса-верификатора. *(Примечание: исторический индекс `CHB-100 / 95.9` включает `20` архитектурных баллов за наличие капсулы переноса и 0-токенового радара, поэтому для оценки чистой точности QA используйте Уровни 1 и 2 выше).*
-3. **Реальная стоимость владения (`TCO` на 100 внешних запросов по счётчикам `usage`):**
-   - `gpt-6.2-sol + THESEUS`: **`$0.16` / 100 запросов** (надбавка всего **`+$0.05`** на 100 запросов при росте точности до `81.7%` — цена одного верного ответа `$0.00196`, дешевле наивного режима `$0.00215`!).
-   - `claude-sonnet-5-5 + THESEUS`: **`$0.51` / 100 запросов** (`88.3%` точности на диких внешних датасетах).
+### 4. «Правильное забывание» на грязных документах (`Dirty-RFC` + независимые пробы [probe.py](review-2026-12-28/probe.py))
+* **Стресс-тест `Dirty-RFC` (`40` графов, `141` чанк с `[DRAFT]`, слухами и соседними регионами):** `F1 = 88.2%`, **в `8.0×` меньше ложных блокировок** рабочих документов (`5.1%` против `40.5%` у keyword-фильтра).
+* **Независимый тест соавтора Астры ([probe.py](review-2026-12-28/probe.py), `16` новых парных сценариев с омонимией `PINE-816/817`, `Приказ №814/812` и неподписанными отменами):** **`16 / 16` (`100%`, `0` ложных блокировок)** и в прямом, и в обратном порядке (против `2 / 16` и `26` ошибок у keyword-фильтра).
 
 ---
 
-## Быстрый старт за 60 секунд (0 внешних зависимостей)
+### 5. Пересадка опыта между моделями, ускорение `4.3×` и экономика `TCO`
+* **Пересадка `Claude Sonnet 5.5 → 593 байта (0 строк чата) → GPT-6.2-Sol`:** снижение потерь на новых задачах на **`-28.0%`** к холодному старту (`Loss: 40.0 → 32.2 → 23.2`) и на **`-56.4%`** к перемешанной капсуле.
+* **Ускорение и `TCO`:** на матрице `N = 42` задач по 5 моделям из 3 лабораторий время полного ответа `claude-sonnet-5-5` снижается в **`4.3×`** (`287.6 с → 66.5 с`), а надбавка `THESEUS` на `gpt-6.2-sol` составляет всего **`+$0.05` на 100 запросов** (`$0.16` / 100 запросов, цена верного ответа ниже наивного режима).
 
-Требуется только стандартный **`Python 3.11+`** (работает из коробки на Windows, macOS и Linux без установки `pip`-библиотек).
+---
+
+## Быстрый старт и все 5 экосистемных режимов `v3.0`
 
 ```bash
 git clone https://github.com/VasilyKolbenev/THESEUS-v2.0-.git
@@ -155,116 +131,85 @@ cd THESEUS-v2.0-
 pip install -e .
 ```
 
-### Способ 1 · Python SDK (`from theseus import TheseusHarness`)
+### 1. Подключение в 1 команду к `OpenClaw`, `Hermes Agent`, `Claude Code` и `Cursor`
+```bash
+# Установить MCP-мосты и каузальные скиллы сразу для всех агентных сред в рабочей папке:
+python -m theseus init --target all
 
+# Мигрировать существующий плоский MEMORY.md (из OpenClaw или Hermes) в причинный ATMS-граф:
+python -m theseus import-markdown ~/.openclaw/workspace/MEMORY.md --bio my-agent
+```
+*(Готовые нативные скилл-пакеты также лежат в [integrations/openclaw/SKILL.md](integrations/openclaw/SKILL.md) и [integrations/hermes/SKILL.md](integrations/hermes/SKILL.md), а MCP-сервер [theseus_mcp.py](theseus_mcp.py) предоставляет **13 инструментов** по `stdio`).*
+
+### 2. Контейнеры опыта `.theseus.json` («Docker для опыта агента»)
+```bash
+# Посмотреть встроенные криптографически запечатанные капсулы опыта (0 строк чата):
+python -m theseus capsule list
+
+# Проверить SHA-256 и прогнать встроенные sandbox-пробы капсулы:
+python -m theseus capsule verify --file capsules/python312-sqlite-pitfalls.theseus.json
+
+# Вщёлкнуть капсулу знаний и навыков в своего агента (или экспортировать свою):
+python -m theseus capsule install --file capsules/secops-terminal-safety.theseus.json --bio my-agent
+python -m theseus capsule export --bio my-agent --name my-sre-pack --domain sre
+```
+
+### 3. Контрфактический предохранитель команд и `0-Token Live Daemon` (+ Telegram)
+```bash
+# Проверить любую опасную shell / git / SQL / kubectl команду контрфактическим тормозом W-:
+python -m theseus guard "DELETE FROM customer_orders;"
+python -m theseus guard "git push origin main --force"
+
+# Запустить живого 0-токенового демона (тратит 0 токенов в покое; при наличии TELEGRAM_BOT_TOKEN и
+# TELEGRAM_CHAT_ID в .env.local присылает уведомление ТОЛЬКО при реальном SHA-256 сдвиге и карантине навыков):
+python -m theseus daemon --watch pyproject.toml
+```
+
+### 4. Python SDK (`from theseus import TheseusHarness`)
 ```python
 from theseus import TheseusHarness
 
-# 1. Инициализация изолированной биографии (SQLite WAL + SHA-256 цепочка событий):
-th = TheseusHarness(bio_id="theseus-prod", db_path="runtime/theseus_prod.sqlite")
+th = TheseusHarness(bio_id="theseus-v3", db_path="runtime/theseus_v3.sqlite", skills_dir="runtime/skills")
 
-# 2. Причинная память ATMS и неизменяемые редакции (@revN):
-th.remember("Price = 80", capsule_id="PRICE", kind="fact")
-th.remember("Two units cost 160", capsule_id="TOTAL", support="PRICE")
-assert "Two units cost 160" in th.active_claims()
-
-# Обновляем цену под тем же ID -> старая редакция уходит в PRICE@rev1, а устаревший расчёт "160" атомарно попадает в карантин!
-th.remember("Price = 95", capsule_id="PRICE", kind="fact")
-assert th.active_claims() == ["Price = 95"]
-
-# 3. Орган предиктивного диссонанса (ревизия картины мира БЕЗ слов «отозвано»):
-th.remember("Базовый поток солнечной шины = 120 кВт", capsule_id="R1", kind="fact")
-th.remember("КПД инвертора = 0.90", capsule_id="R2", kind="fact")
-th.remember("Выход AC при отборе 40 кВт DC = 72 кВт", capsule_id="D_CARD", support="R1,R2")
-
-# Если подключён ваш LLM-колбэк llm(prompt) -> JSON-строка, Тесей сам находит конфликт {R1, R2},
-# запрашивает 1 разделяющий датчик, обновляет R2 до 0.70 и изолирует зомби-сводку D_CARD:
-# diag = th.observe_and_reconcile(
-#     ["Счётчик #88 (при 0 кВт отбора DC): выход инвертора составил 84 кВт AC."],
-#     llm=your_llm_fn,
-#     probe_fn=lambda root_id: {"R1": "Шина DC: 120 кВт.", "R2": "КПД: 0.70."}[root_id],
-# )
-
-# 4. Обёртка любого вызова модели с L1-сжатием и изолированным верификатором Python 3.12 / SQLite3:
-out = th.wrap_call(
-    "Посчитай 14 шагов: x = 17; x = (x * 73 + 19) % 9973",
-    llm=lambda enriched_prompt: enriched_prompt,
-    allow_code_execution=True,  # Изолированный дочерний процесс без секретов в os.environ, таймаут 4.0 с
+# 1. Zero-Touch Auto-ATMS + Самоисцеляющийся каузальный навык:
+th.remember("Billing gRPC service listens on port 50051.", capsule_id="R_PORT", kind="fact")
+th.register_causal_skill(
+    skill_id="check-billing-grpc",
+    title="Billing gRPC Health Probe",
+    trigger="Проверка здоровья биллинга",
+    procedure_steps=["grpcurl localhost:50051 grpc.health.v1.Health/Check"],
+    support_roots=["R_PORT"],
+    verification_code="port = 50051\nassert 1024 < port < 65535\nport",
 )
-print("Точная квитанция верификатора:", out["oracle_receipt"]["exact_value"])  # -> 4151
+
+# При смене порта R_PORT старый навык на 50051 мгновенно уходит в карантин!
+th.remember("Billing gRPC service listens on port 50062.", capsule_id="R_PORT", kind="fact")
+assert th.skill_registry.sync_statuses_from_atms()["quarantined_skills"] == ["check-billing-grpc"]
+
+# 2. Контрфактический тормоз перед опасной командой:
+guard = th.guard_command("git reset --hard")
+print(guard["verdict"], "->", guard["single_clarifying_question"])
 ```
 
-### Способ 2 · Подключение по MCP (`Claude Code`, `Cursor`, `Google Antigravity`, `Windsurf`)
-
-Добавьте [theseus_mcp.py](theseus_mcp.py) (`JSON-RPC 2.0` по `stdio`, **10 когнитивных инструментов**: `theseus_status`, `theseus_remember`, `theseus_revoke_and_sleep`, `theseus_reconcile_dissonance`, `theseus_counterfactual_rehearse`, `theseus_filter_raw_rag`, `theseus_verify_oracle`, `theseus_audit_consensus`, `theseus_radar_check`, `theseus_capsule`):
-
-```json
-{
-  "mcpServers": {
-    "theseus": {
-      "command": "python",
-      "args": ["-B", "-X", "utf8", "/absolute/path/to/THESEUS-v2.0-/theseus_mcp.py"]
-    }
-  }
-}
-```
-*(Для публичных контуров с недоверенным внешним вводом добавьте аргумент `"--disable-code-exec"`).*
-
-### Способ 3 · Голографическая лаборатория `THESEUS Spatial Lab`
-
-Запустите **[Start-Theseus.cmd](Start-Theseus.cmd)** или выполните в терминале:
-```bash
-python -B -X utf8 theseus_studio.py
-```
-Откроется локальный веб-интерфейс **`http://127.0.0.1:8776`** с интерактивным графом памяти ATMS, режимом **Голограммы** и голосовым брифингом ядра, сплит-камерой `Голая LLM vs Харнесс Тесей`, перетаскиванием капсул ДНК «Тесея», тактическим радаром коллективного эха и 24-часовым пульсом файлов.
+### 5. Голографическая 3D-лаборатория `THESEUS Spatial Lab`
+Дважды кликните **[Start-Theseus.cmd](Start-Theseus.cmd)** или выполните `python -B -X utf8 theseus_studio.py` — откроется **`http://127.0.0.1:8776`** с 3D-голограммой ядра, голосовым брифингом телеметрии, интерактивным графом ATMS-памяти, сплит-камерой `Голая LLM vs Харнесс Тесей` и 24ч радаром файлов.
 
 ---
 
-## Научная честность, безопасность и независимый аудит
+## Научная честность, безопасность и полная офлайн-верификация
 
-Мы принципиально разделяем воспроизводимую инженерию и открытые философские вопросы — в репозитории полностью сохранён нетронутый независимый аудит соавтора Астры (**[review-2026-12-28/AUDIT.md](review-2026-12-28/AUDIT.md)**, [audit.py](review-2026-12-28/audit.py), [probe.py](review-2026-12-28/probe.py)):
+В репозитории полностью сохранён независимый технический и научный аудит соавтора Астры (**[review-2026-12-28/AUDIT.md](review-2026-12-28/AUDIT.md)**): мы не заявляем о «возникновении биологического сознания внутри весов LLM» — вся устойчивость, самопроверка и ревизия знаний создаются проверяемой математической и причинной архитектурой харнесса вокруг модели (в традициях *ATMS* Йохана де Клеера, 1986, предиктивного кодирования и контрфактического анализа). Исполнение проверочного кода по умолчанию выключено в `wrap_call()`, а при включении изолировано в дочернем процессе ОС без переменных окружения и секретов ([REDTEAM-AUDIT.md](REDTEAM-AUDIT.md)).
 
-* **Что твёрдо доказано:** практическая ценность причинной ATMS-памяти и каскадного карантина устаревших выводов, автономное разрешение тихих противоречий без маркеров отмены (`v2.0`), контрфактическая проверка допущений в песочнице без экранных подсказок (`v2.0`), перенос калиброванного состояния между моделями разных лабораторий и статистически значимый прирост на внешних датасетах (`p = 0.0017` и `p = 2.38e-7`).
-* **На что мы НЕ претендуем:** мы не заявляем о «возникновении искусственного сознания или квалиа» внутри весов языковой модели. Как показал контрольный алгоритм в [audit.py](review-2026-12-28/audit.py) на ранних экзаменах `№98–99`, самоконтроль и ревизия знаний в нашей системе обеспечиваются **строгой математической и причинной архитектурой харнесса вокруг модели**, а не мистическим самопрозрением LLM.
-* **Безопасность исполнения кода (`Defense-in-Depth`):** по умолчанию в `wrap_call()` автозапуск кода выключен (`allow_code_execution=False`). При явном включении расчёт идёт в отдельном процессе `python -I -B` с очищенными переменными окружения, жёстким таймаутом ОС `4.0 с`, AST-белым списком и `sqlite3.set_authorizer` (блокирует `ATTACH`, `PRAGMA`, `FTS5`, рекурсивные бомбы и переполнение памяти; подробности в [REDTEAM-AUDIT.md](REDTEAM-AUDIT.md)).
-
----
-
-## Полная офлайн-верификация одной командой
-
-Любой исследователь или инженер может за ~50 секунд перепроверить все `15` тестовых контуров, `SHA-256` цепочки, реплеи сохранённых ответов `Claude + GPT` и независимые скрипты аудита **без API-ключей и без доступа к сети**:
+Проверить все `16` тестовых контуров, офлайн-реплеи всех бенчмарков и независимый аудит за 1 минуту **без API-ключей и без интернета**:
 
 ```bash
 python -B -X utf8 -m unittest discover -s tests -p test_harness6.py -v
+python -B -X utf8 -m theseus.arena30 --verify
 python -B -X utf8 -m theseus.bench --verify
 python -B -X utf8 -m nous.bench.tier1_proof --verify
 python -B -X utf8 theseus_mcp.py --self-test
-python -B -X utf8 theseus_studio.py --verify
 python -B -X utf8 review-2026-12-28/probe.py .
 python -B -X utf8 review-2026-12-28/audit.py .
-```
-
----
-
-## Структура репозитория
-
-```text
-THESEUS-v2.0-/
-├── theseus/                # Ядро SDK v2.0: TheseusHarness, предиктивный диссонанс ATMS, контрфакты W+/W-, бенчмарк
-├── theseus_mcp.py          # MCP-сервер (10 когнитивных инструментов, JSON-RPC 2.0 over stdio)
-├── theseus_studio.py       # Веб-студия THESEUS Spatial Lab + CLI + верификатор целостности
-├── Start-Theseus.cmd       # Быстрый запуск студии в 1 клик (Windows)
-├── nous/                   # Базовый движок SQLite WAL + SHA-256, ATMS DAG, песочница AST/SQLite, совместимость v1
-├── web/                    # Фронтенд пространственной 3D-лаборатории
-├── tests/test_harness6.py  # 15 сквозных юнит- и интеграционных тестов + офлайн-реплеи кэшей
-├── results/                # Верифицированные артефакты, манифесты SHA-256 и кэши ответов Claude / GPT / Gemini
-├── review-2026-12-28/      # Независимый технический и научный аудит (AUDIT.md, audit.py, probe.py, probe.json)
-├── archive/                # Полный исторический архив ранних лабораторных опытов №01–79
-├── THESEUS-CORE.md         # Досье ядра v2.0 (Предиктивный диссонанс + Контрфактическая репетиция)
-├── TIER1-PROOF.md          # Досье внешних бенчмарков (N=120 официальных задач, Dirty-RFC, TCO)
-├── START-HERE.md           # Понятное введение за 3 минуты без сложных формул
-├── REDTEAM-AUDIT.md        # Перекрёстный аудит безопасности песочницы и SDK
-└── LICENSE                 # Лицензия MIT
 ```
 
 ## Лицензия

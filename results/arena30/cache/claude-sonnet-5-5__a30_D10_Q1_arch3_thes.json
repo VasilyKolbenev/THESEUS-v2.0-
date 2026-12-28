@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D10_Q1_arch3_thes",
+  "prompt_sha256": "e6090bf4e83ab8b2e24031aaaeed0b83a51fab4e78976163fabf8359f4f06032",
+  "latency_ms": 2599,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 905,
+    "output_tokens": 195,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 905,
+        "output_tokens": 195,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 82
+    }
+  },
+  "content": "{\"python_code\":\"checks = 2 * 6\\ntrips = 3 * 21\\nchecks + trips\",\"final_answer\":75.0,\"reasoning\":\"2 Ed25519 signature checks at 6 ms each = 12 ms; 3 session-store round-trips at 21 ms each = 63 ms; total 75 ms.\"}"
+}

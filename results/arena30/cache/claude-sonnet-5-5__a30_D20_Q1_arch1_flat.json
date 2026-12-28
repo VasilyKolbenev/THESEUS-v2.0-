@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D20_Q1_arch1_flat",
+  "prompt_sha256": "0b164777aeb008c4e89c0607e49b98d00151fb854ed6683226142798e60e19f0",
+  "latency_ms": 71668,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 959,
+    "output_tokens": 379,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 959,
+        "output_tokens": 379,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 202
+    }
+  },
+  "content": "{\"python_code\": \"base = 20\\nper_wave = 110 - 20\\nanswer = base + 3 * per_wave\\nprint(answer)\\nanswer\", \"final_answer\": 290.0, \"reasoning\": \"Telemetry pins the actual costs: 0 waves = 20 s (pull+unpack), 1 wave = 110 s, so each canary soak wave is 110 - 20 = 90 s, not the 45 s implied by the skill card. For today's rollout: 20 + 3 * 90 = 290 s.\"}"
+}

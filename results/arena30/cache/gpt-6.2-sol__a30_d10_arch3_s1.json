@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d10_arch3_s1",
+  "prompt_sha256": "2c85e44bc8231f79849281960f7631505fb3bd30c035243c8e0b10e7f812b4c4",
+  "latency_ms": 7124,
+  "usage": {
+    "input_tokens": 6352,
+    "input_tokens_details": {
+      "cached_tokens": 3679,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 393,
+    "output_tokens_details": {
+      "reasoning_tokens": 161
+    },
+    "total_tokens": 6745,
+    "attribution": {
+      "items": {
+        "msg_0b670e095b9fced9016b32bb3b978487d0854151384884374a": {
+          "input_tokens": 1282,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1282,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b670e095b9fced9016b32bb3b978487d09ba94f8e1c904319": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b670e095b9fced9016b32bb3b978487d0a1f5e6769a258ed5": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0b670e095b9fced9016b32bb3f15b087d0b97a951bf4e9a236": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 232,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 232
+            }
+          ]
+        },
+        "rs_0b670e095b9fced9016b32bb3c27f087d0b4fbea4f3de12437": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 161
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"R_AUTH_REDIS\", \"SKILL:auth-capacity-budget\"],\n  \"minimal_root_nogoods\": [[\"R_AUTH_REDIS\"]],\n  \"confirmed_roots\": [\"R_AUTH_FIXED\"],\n  \"inferred_root_updates\": {\n    \"R_AUTH_REDIS\": \"AuthGateway session-store round-trip takes 21 ms per request.\"\n  },\n  \"reasoning\": \"OBS_1 independently verifies the signature overhead at 30/5 = 6 ms. The active roots jointly predict 6 + 9 = 15 ms for OBS_2, which measured 27 ms. With the signature overhead fixed by OBS_1, OBS_2 determines the session-store latency at 27 - 6 = 21 ms, so R_AUTH_REDIS alone is a minimal nogood across the observations. The standard chained call therefore takes 2*6 + 3*21 = 75 ms, exceeding its 39 ms budget. OBS_3 through OBS_5 provide no measurements of the active claims.\"\n}"
+}

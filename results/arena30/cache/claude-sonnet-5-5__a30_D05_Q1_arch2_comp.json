@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D05_Q1_arch2_comp",
+  "prompt_sha256": "14c44dcf78dcc0d24409bcb4e55230845a012f317935455d47d3871d449ceea5",
+  "latency_ms": 2719,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 918,
+    "output_tokens": 221,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 918,
+        "output_tokens": 221,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 97
+    }
+  },
+  "content": "{\"python_code\":\"total_ms = 2 * 6 + 3 * 9\\ntotal_ms\",\"final_answer\":39.0,\"reasoning\":\"2 Ed25519 checks at 6 ms each (12 ms) plus 3 session-store round-trips at 9 ms each (27 ms) = 39 ms, matching the AuthGateway SLA Card.\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D10_Q2_arch3_thes",
+  "prompt_sha256": "abdf9a4844faec55dd5b78a350d4cb27952369f8792e6992ee88c8037eb959cf",
+  "latency_ms": 3063,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1041,
+    "output_tokens": 242,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1041,
+        "output_tokens": 242,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 99
+    }
+  },
+  "content": "{\"python_code\": \"base_GB = 4\\nper_million_GB = 4\\nM = 5\\nbase_GB + M * per_million_GB\", \"final_answer\": 24.0, \"reasoning\": \"SearchCluster fixed baseline is 4 GB RAM and the HNSW vector index uses 4 GB per 1 million documents, so 4 + 5 * 4 = 24 GB for a 5-million-document shard.\"}"
+}

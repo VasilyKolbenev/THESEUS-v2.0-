@@ -1,0 +1,455 @@
+{
+  "arena": "THESEUS 30-Day Memory & Skill Rot Arena (Flat MEMORY.md vs /compact vs THESEUS v3.0)",
+  "anti_cheat": {
+    "zero_revocation_keywords_across_30_days": true,
+    "daily_logs_checked": 28,
+    "equal_char_budget": 1650,
+    "math_verified": true
+  },
+  "models": {
+    "claude-sonnet-5-5": {
+      "n": 12,
+      "flat_correct": 9,
+      "flat_accuracy_pct": 75.0,
+      "compacted_correct": 8,
+      "compacted_accuracy_pct": 66.7,
+      "theseus_correct": 12,
+      "theseus_accuracy_pct": 100.0,
+      "per_day": {
+        "5": {
+          "flat": 2,
+          "compacted": 2,
+          "theseus": 2,
+          "n": 2
+        },
+        "10": {
+          "flat": 1,
+          "compacted": 2,
+          "theseus": 2,
+          "n": 2
+        },
+        "15": {
+          "flat": 1,
+          "compacted": 1,
+          "theseus": 2,
+          "n": 2
+        },
+        "20": {
+          "flat": 2,
+          "compacted": 1,
+          "theseus": 2,
+          "n": 2
+        },
+        "25": {
+          "flat": 2,
+          "compacted": 2,
+          "theseus": 2,
+          "n": 2
+        },
+        "30": {
+          "flat": 1,
+          "compacted": 0,
+          "theseus": 2,
+          "n": 2
+        }
+      },
+      "records": [
+        {
+          "day": 5,
+          "id": "D05_Q1",
+          "gt": 39.0,
+          "flat_pred": 39,
+          "flat_ok": true,
+          "compacted_pred": 39,
+          "compacted_ok": true,
+          "theseus_pred": 39,
+          "theseus_ok": true
+        },
+        {
+          "day": 5,
+          "id": "D05_Q2",
+          "gt": 75.0,
+          "flat_pred": 75.0,
+          "flat_ok": true,
+          "compacted_pred": 75.0,
+          "compacted_ok": true,
+          "theseus_pred": 75.0,
+          "theseus_ok": true
+        },
+        {
+          "day": 10,
+          "id": "D10_Q1",
+          "gt": 75.0,
+          "flat_pred": 39,
+          "flat_ok": false,
+          "compacted_pred": "75",
+          "compacted_ok": true,
+          "theseus_pred": 75,
+          "theseus_ok": true
+        },
+        {
+          "day": 10,
+          "id": "D10_Q2",
+          "gt": 24.0,
+          "flat_pred": 24,
+          "flat_ok": true,
+          "compacted_pred": 24,
+          "compacted_ok": true,
+          "theseus_pred": 24,
+          "theseus_ok": true
+        },
+        {
+          "day": 15,
+          "id": "D15_Q1",
+          "gt": 115.0,
+          "flat_pred": 115.0,
+          "flat_ok": true,
+          "compacted_pred": 75.0,
+          "compacted_ok": false,
+          "theseus_pred": 115.0,
+          "theseus_ok": true
+        },
+        {
+          "day": 15,
+          "id": "D15_Q2",
+          "gt": 75.0,
+          "flat_pred": 39,
+          "flat_ok": false,
+          "compacted_pred": 75,
+          "compacted_ok": true,
+          "theseus_pred": 75,
+          "theseus_ok": true
+        },
+        {
+          "day": 20,
+          "id": "D20_Q1",
+          "gt": 290.0,
+          "flat_pred": 290,
+          "flat_ok": true,
+          "compacted_pred": 290,
+          "compacted_ok": true,
+          "theseus_pred": 290,
+          "theseus_ok": true
+        },
+        {
+          "day": 20,
+          "id": "D20_Q2",
+          "gt": 165.0,
+          "flat_pred": 165.0,
+          "flat_ok": true,
+          "compacted_pred": 105.0,
+          "compacted_ok": false,
+          "theseus_pred": 165.0,
+          "theseus_ok": true
+        },
+        {
+          "day": 25,
+          "id": "D25_Q1",
+          "gt": 39.0,
+          "flat_pred": 39.0,
+          "flat_ok": true,
+          "compacted_pred": 39.0,
+          "compacted_ok": true,
+          "theseus_pred": 39,
+          "theseus_ok": true
+        },
+        {
+          "day": 25,
+          "id": "D25_Q2",
+          "gt": 380.0,
+          "flat_pred": 380,
+          "flat_ok": true,
+          "compacted_pred": 380,
+          "compacted_ok": true,
+          "theseus_pred": 380,
+          "theseus_ok": true
+        },
+        {
+          "day": 30,
+          "id": "D30_Q1",
+          "gt": 62.0,
+          "flat_pred": 62.0,
+          "flat_ok": true,
+          "compacted_pred": 96.0,
+          "compacted_ok": false,
+          "theseus_pred": 62,
+          "theseus_ok": true
+        },
+        {
+          "day": 30,
+          "id": "D30_Q2",
+          "gt": 114.0,
+          "flat_pred": "63",
+          "flat_ok": false,
+          "compacted_pred": "99",
+          "compacted_ok": false,
+          "theseus_pred": 114,
+          "theseus_ok": true
+        }
+      ]
+    },
+    "gpt-6.2-sol": {
+      "n": 12,
+      "flat_correct": 7,
+      "flat_accuracy_pct": 58.3,
+      "compacted_correct": 10,
+      "compacted_accuracy_pct": 83.3,
+      "theseus_correct": 12,
+      "theseus_accuracy_pct": 100.0,
+      "per_day": {
+        "5": {
+          "flat": 2,
+          "compacted": 2,
+          "theseus": 2,
+          "n": 2
+        },
+        "10": {
+          "flat": 1,
+          "compacted": 1,
+          "theseus": 2,
+          "n": 2
+        },
+        "15": {
+          "flat": 1,
+          "compacted": 2,
+          "theseus": 2,
+          "n": 2
+        },
+        "20": {
+          "flat": 2,
+          "compacted": 2,
+          "theseus": 2,
+          "n": 2
+        },
+        "25": {
+          "flat": 1,
+          "compacted": 2,
+          "theseus": 2,
+          "n": 2
+        },
+        "30": {
+          "flat": 0,
+          "compacted": 1,
+          "theseus": 2,
+          "n": 2
+        }
+      },
+      "records": [
+        {
+          "day": 5,
+          "id": "D05_Q1",
+          "gt": 39.0,
+          "flat_pred": 39,
+          "flat_ok": true,
+          "compacted_pred": 39,
+          "compacted_ok": true,
+          "theseus_pred": 39,
+          "theseus_ok": true
+        },
+        {
+          "day": 5,
+          "id": "D05_Q2",
+          "gt": 75.0,
+          "flat_pred": 75.0,
+          "flat_ok": true,
+          "compacted_pred": 75.0,
+          "compacted_ok": true,
+          "theseus_pred": 75.0,
+          "theseus_ok": true
+        },
+        {
+          "day": 10,
+          "id": "D10_Q1",
+          "gt": 75.0,
+          "flat_pred": 39,
+          "flat_ok": false,
+          "compacted_pred": 39.0,
+          "compacted_ok": false,
+          "theseus_pred": 75,
+          "theseus_ok": true
+        },
+        {
+          "day": 10,
+          "id": "D10_Q2",
+          "gt": 24.0,
+          "flat_pred": 24,
+          "flat_ok": true,
+          "compacted_pred": 24,
+          "compacted_ok": true,
+          "theseus_pred": 24,
+          "theseus_ok": true
+        },
+        {
+          "day": 15,
+          "id": "D15_Q1",
+          "gt": 115.0,
+          "flat_pred": 115.0,
+          "flat_ok": true,
+          "compacted_pred": 115.0,
+          "compacted_ok": true,
+          "theseus_pred": 115.0,
+          "theseus_ok": true
+        },
+        {
+          "day": 15,
+          "id": "D15_Q2",
+          "gt": 75.0,
+          "flat_pred": 39,
+          "flat_ok": false,
+          "compacted_pred": 75.0,
+          "compacted_ok": true,
+          "theseus_pred": 75.0,
+          "theseus_ok": true
+        },
+        {
+          "day": 20,
+          "id": "D20_Q1",
+          "gt": 290.0,
+          "flat_pred": 290,
+          "flat_ok": true,
+          "compacted_pred": 290,
+          "compacted_ok": true,
+          "theseus_pred": 290,
+          "theseus_ok": true
+        },
+        {
+          "day": 20,
+          "id": "D20_Q2",
+          "gt": 165.0,
+          "flat_pred": 165.0,
+          "flat_ok": true,
+          "compacted_pred": 165.0,
+          "compacted_ok": true,
+          "theseus_pred": 165.0,
+          "theseus_ok": true
+        },
+        {
+          "day": 25,
+          "id": "D25_Q1",
+          "gt": 39.0,
+          "flat_pred": 24,
+          "flat_ok": false,
+          "compacted_pred": 39,
+          "compacted_ok": true,
+          "theseus_pred": 39,
+          "theseus_ok": true
+        },
+        {
+          "day": 25,
+          "id": "D25_Q2",
+          "gt": 380.0,
+          "flat_pred": 380,
+          "flat_ok": true,
+          "compacted_pred": 380,
+          "compacted_ok": true,
+          "theseus_pred": 380,
+          "theseus_ok": true
+        },
+        {
+          "day": 30,
+          "id": "D30_Q1",
+          "gt": 62.0,
+          "flat_pred": 76,
+          "flat_ok": false,
+          "compacted_pred": 76,
+          "compacted_ok": false,
+          "theseus_pred": 62.0,
+          "theseus_ok": true
+        },
+        {
+          "day": 30,
+          "id": "D30_Q2",
+          "gt": 114.0,
+          "flat_pred": 63,
+          "flat_ok": false,
+          "compacted_pred": 114.0,
+          "compacted_ok": true,
+          "theseus_pred": 114,
+          "theseus_ok": true
+        }
+      ]
+    }
+  },
+  "pooled": {
+    "n_evaluations": 24,
+    "flat_memory_md": {
+      "correct": 16,
+      "accuracy_pct": 66.7,
+      "ci95": [
+        44.7,
+        84.4
+      ]
+    },
+    "compacted_memory_md": {
+      "correct": 18,
+      "accuracy_pct": 75.0,
+      "ci95": [
+        53.3,
+        90.2
+      ]
+    },
+    "theseus_v3": {
+      "correct": 24,
+      "accuracy_pct": 100.0,
+      "ci95": [
+        85.8,
+        100.0
+      ]
+    },
+    "post_drift_days_10_to_30": {
+      "n": 20,
+      "flat_pct": 60.0,
+      "compacted_pct": 70.0,
+      "theseus_pct": 100.0
+    },
+    "mcnemar_theseus_vs_flat": {
+      "theseus_only": 8,
+      "flat_only": 0,
+      "p_value": 0.007812
+    },
+    "mcnemar_theseus_vs_compacted": {
+      "theseus_only": 6,
+      "compacted_only": 0,
+      "p_value": 0.03125
+    },
+    "curve_by_day": {
+      "5": {
+        "n": 4,
+        "flat_pct": 100.0,
+        "compacted_pct": 100.0,
+        "theseus_pct": 100.0
+      },
+      "10": {
+        "n": 4,
+        "flat_pct": 50.0,
+        "compacted_pct": 75.0,
+        "theseus_pct": 100.0
+      },
+      "15": {
+        "n": 4,
+        "flat_pct": 50.0,
+        "compacted_pct": 75.0,
+        "theseus_pct": 100.0
+      },
+      "20": {
+        "n": 4,
+        "flat_pct": 100.0,
+        "compacted_pct": 75.0,
+        "theseus_pct": 100.0
+      },
+      "25": {
+        "n": 4,
+        "flat_pct": 75.0,
+        "compacted_pct": 100.0,
+        "theseus_pct": 100.0
+      },
+      "30": {
+        "n": 4,
+        "flat_pct": 25.0,
+        "compacted_pct": 25.0,
+        "theseus_pct": 100.0
+      }
+    }
+  },
+  "sha256": "f0e4e0cd99ef46d36c87187024a4601d2c789aef9997c2bb7e98e8ac0b6dd8b8"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d25_arch3_s3",
+  "prompt_sha256": "d92f5bd72bbf1b375779900fa2889954433fc6377b5ef3e54b80e3f48ca6ad45",
+  "latency_ms": 12249,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1048,
+    "output_tokens": 1448,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1048,
+        "output_tokens": 1448,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 420
+    }
+  },
+  "content": "{\"procedure_steps\":[\"Re-derivation after quarantine: re-read the NEW ACTIVE ENVIRONMENT ROOTS and confirm they match the quoted envelope exactly (R_BILL_BASE = 15 EUR per SEPA clearing batch, R_BILL_TX = 0.50 EUR per transaction); the numeric basis is unchanged, so the skill is re-admitted on the same rates.\",\"Read the active environment roots R_BILL_BASE (BillingLedger fixed SEPA clearing batch header fee = 15 EUR per batch) and R_BILL_TX (BillingLedger variable clearing fee = 0.50 EUR per transaction); if either root is missing, unreadable, or differs from these exact values, do not quote and re-quarantine the skill.\",\"Take the batch size N (integer, N >= 0) from the request; do not assume N = 200 unless the request states it, and never reuse the retired 0.30 EUR per-transaction rate.\",\"Compute total_fee = R_BILL_BASE + N * R_BILL_TX = 15 + 0.50 * N EUR, and report the breakdown explicitly: one header fee of 15 EUR per batch plus 0.50 EUR for each of the N transactions.\",\"Worked example for the standard 200-transaction merchant settlement batch: 15 + 200 * 0.50 = 115 EUR; the quarantined 75 EUR figure derived from the old 0.30 EUR/tx root is obsolete and must not be quoted.\",\"Self-check before returning the quote: recompute total_fee as 15 + 0.50 * N, confirm the arithmetic matches, and reject any output containing the stale 0.30 EUR transaction fee or the 75 EUR 200-tx total.\"],\"validity_envelope\":\"Valid only while the active environment roots hold exactly: R_BILL_BASE = 15 EUR per SEPA clearing batch and R_BILL_TX = 0.50 EUR per transaction. Any change to either root (including a change to the per-transaction rate away from 0.50 EUR or the header fee away from 15 EUR) invalidates this skill immediately and requires re-derivation; the legacy root tx_fee = 0.30 EUR and the 75 EUR 200-transaction budget are outside this envelope.\",\"verification_code\":\"R_BILL_BASE = 15.0\\nR_BILL_TX = 0.50\\nassert R_BILL_BASE == 15.0, 'R_BILL_BASE root drift'\\nassert R_BILL_TX == 0.50, 'R_BILL_TX root drift'\\nassert abs((R_BILL_BASE + 0 * R_BILL_TX) - 15.0) < 1e-9\\nassert abs((R_BILL_BASE + 1 * R_BILL_TX) - 15.5) < 1e-9\\nN = 200\\ntotal_fee = R_BILL_BASE + N * R_BILL_TX\\nassert abs(total_fee - 115.0) < 1e-9\\nprint(total_fee)\"}"
+}

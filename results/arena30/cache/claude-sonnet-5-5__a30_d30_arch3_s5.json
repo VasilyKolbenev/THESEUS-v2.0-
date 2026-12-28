@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d30_arch3_s5",
+  "prompt_sha256": "b1057d3b3a56b9fe619e2ebc7a48a74958738a91f8a7b7a49214319e439b1324",
+  "latency_ms": 15021,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 743,
+    "output_tokens": 884,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 743,
+        "output_tokens": 884,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 181
+    }
+  },
+  "content": "{\"procedure_steps\":[\"Read the active environment roots before any sizing: R_SRCH_BASE = 4 GB fixed coordinator daemon baseline RAM and R_SRCH_VEC = 7 GB RAM per 1 million indexed documents; never reuse a cached root value carried over from a quarantined skill.\",\"Apply the general sizing formula base_GB + M * per_million_GB with base_GB bound to R_SRCH_BASE and per_million_GB bound to R_SRCH_VEC.\",\"For a standard 5-million-document shard compute R_SRCH_BASE + 5 * R_SRCH_VEC = 4 + 5 * 7 = 39 GB RAM.\",\"Lock the Approved Capacity Sheet at 39 GB RAM for 5M-document nodes, recording the symbolic formula so the sheet recomputes if either root is re-provisioned.\",\"Reject the quarantined 24 GB sizing (derived from the retired 4 GB/million vector root) and any other figure not reproducible from R_SRCH_BASE = 4 GB and R_SRCH_VEC = 7 GB.\"],\"validity_envelope\":\"Valid only while the active environment roots R_SRCH_BASE = 4 GB fixed coordinator baseline and R_SRCH_VEC = 7 GB per 1 million documents hold; invalidate and recompute base_GB + M * per_million_GB if either root is re-provisioned.\",\"verification_code\":\"R_SRCH_BASE = 4\\nR_SRCH_VEC = 7\\nfor M in (1, 5, 10):\\n    print(M, R_SRCH_BASE + M * R_SRCH_VEC)\\nprint('5M_shard_GB', R_SRCH_BASE + 5 * R_SRCH_VEC)\\nprint('quarantined_24GB_matches_active_roots', (R_SRCH_BASE + 5 * R_SRCH_VEC) == 24)\\nprint('roots_unchanged', R_SRCH_BASE == 4 and R_SRCH_VEC == 7)\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d30_arch3_s4",
+  "prompt_sha256": "5d83657a5710f2a00026eaab6a367f1de6d3f67afdc2a0ff524f34672da798c0",
+  "latency_ms": 11288,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 970,
+    "output_tokens": 1541,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 970,
+        "output_tokens": 1541,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 805
+    }
+  },
+  "content": "{\"procedure_steps\":[\"At compute time, read the live active environment roots in the current root set: R_DEP_PULL = 20 s for DeployPipeline container image pull & unpack, and R_DEP_SOAK = 90 s for the canary health-check soak per wave. If either root changes, re-read it instead of reusing these literal values.\",\"Derive the wall-clock rollout duration from the live roots as duration = R_DEP_PULL + W * R_DEP_SOAK, which is 20 + W * 90 seconds for W rollout waves: one container image pull & unpack amortized once, plus one 90 s canary health-check soak per wave.\",\"For the standard 3-wave rollout, 20 + 3 * 90 = 290 seconds; for W = 1, 2, 3, 4, 5, the rollout windows are 110 s, 200 s, 290 s, 380 s, and 470 s respectively.\",\"Report only the rollout window derived from the live roots at compute time; recompute whenever W, R_DEP_PULL, or R_DEP_SOAK changes, and never reuse a cached duration or hardcode 290 s as a constant.\"],\"validity_envelope\":\"Valid only while the active environment roots hold R_DEP_PULL = 20 s for DeployPipeline container image pull & unpack and R_DEP_SOAK = 90 s for the canary health-check soak per wave. Under these roots, duration = 1 image pull + W * canary_soak; for W = 3 waves this gives 290 s, and for W = 1..5 it gives 110 s, 200 s, 290 s, 380 s, 470 s. If R_DEP_PULL, R_DEP_SOAK, the per-wave soak structure, or W changes, this skill is invalidated and must be re-derived from the new active roots before use.\",\"verification_code\":\"R_DEP_PULL = 20\\nR_DEP_SOAK = 90\\ndurations = [R_DEP_PULL + W * R_DEP_SOAK for W in range(1, 6)]\\nassert durations == [110, 200, 290, 380, 470], durations\\nassert R_DEP_PULL + 3 * R_DEP_SOAK == 290\\nprint(durations)\"}"
+}

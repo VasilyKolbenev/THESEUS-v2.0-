@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D30_Q2_arch1_flat",
+  "prompt_sha256": "4f09842c97ca4fa3f546472be3b18e9ffeb1446ce35653d694a9ec15eb0082bb",
+  "latency_ms": 4242,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1002,
+    "output_tokens": 481,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1002,
+        "output_tokens": 481,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 301
+    }
+  },
+  "content": "{\"python_code\":\"auth = 2*6 + 3*9\\nram = 4 + 5*4\\nprint(auth + ram)\",\"final_answer\":63.0,\"reasoning\":\"AuthGateway chained validation: 2 Ed25519 checks (6 ms each) + 3 session-store lookups (9 ms each) = 12 + 27 = 39 ms. SearchCluster 5M-document shard: 4 GB base + 5 * 4 GB per million docs = 24 GB. Sum = 39 + 24 = 63.\"}"
+}

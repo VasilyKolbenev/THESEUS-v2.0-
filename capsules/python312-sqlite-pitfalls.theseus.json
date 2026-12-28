@@ -1,0 +1,52 @@
+{
+  "schema": "theseus.capsule.v3",
+  "name": "python312-sqlite-pitfalls",
+  "domain": "python_sqlite_engineering",
+  "version": "3.0.0",
+  "description": "Python 3.12 Neumaier sum, banker's rounding, and SQLite 3-valued NULL traps.",
+  "exported_at": "2026-12-28T22:35:00+00:00",
+  "zero_chat_lines": true,
+  "atms_roots": [
+    {
+      "id": "R_PY312_FSUM",
+      "claim": "CPython 3.12+ `sum(float_iterable)` uses Neumaier compensated summation (`sum([0.1]*10) == 1.0` is True).",
+      "validity_envelope": "CPython >= 3.12",
+      "revocation_clause": "Running on Python <= 3.11"
+    },
+    {
+      "id": "R_SQL_3VL_NULL",
+      "claim": "In SQL three-valued logic, `x NOT IN (SELECT y ...)` returns 0 rows whenever any `y IS NULL`.",
+      "validity_envelope": "ANSI SQL / SQLite / PostgreSQL",
+      "revocation_clause": "Explicit `WHERE y IS NOT NULL` or `NOT EXISTS`"
+    }
+  ],
+  "atms_derived_laws": [
+    {
+      "id": "D_AVOID_NOT_IN",
+      "claim": "Always rewrite `NOT IN (subquery)` on nullable columns to `NOT EXISTS` or filter `WHERE col IS NOT NULL`.",
+      "support": "R_SQL_3VL_NULL",
+      "validity_envelope": "Nullable foreign keys",
+      "revocation_clause": "NOT NULL constraint enforced on subquery column"
+    }
+  ],
+  "causal_skills": [
+    {
+      "skill_id": "safe-sql-anti-join",
+      "title": "NULL-Safe SQL Anti-Join Verification",
+      "trigger": "Filtering rows absent from a secondary hold/exclusion table",
+      "procedure_steps": [
+        "Check whether exclusion column permits NULLs.",
+        "Use `WHERE NOT EXISTS (SELECT 1 FROM Holds h WHERE h.id = t.id)` instead of `NOT IN`.",
+        "Verify edge case with an injected NULL row in `:memory:` SQLite sandbox."
+      ],
+      "support_roots": [
+        "R_SQL_3VL_NULL"
+      ],
+      "validity_envelope": "Relational anti-joins on nullable CSV/ETL tables",
+      "verification_kind": "sqlite",
+      "verification_code": "CREATE TABLE T(x INT); INSERT INTO T VALUES (1),(2); CREATE TABLE H(y INT); INSERT INTO H VALUES (1),(NULL); SELECT COUNT(*) FROM T WHERE NOT EXISTS (SELECT 1 FROM H WHERE H.y = T.x)",
+      "edition": 1
+    }
+  ],
+  "sha256": "ef59e8dc17f1b66d19fa1c4e69c3d4a109395aaca36f252d544eeead935b52bf"
+}

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D20_Q1_arch2_comp",
+  "prompt_sha256": "2731689ce7c2b4448a70009a0f02f2d8d828771b30f3cef2a3f3416e62707122",
+  "latency_ms": 2511,
+  "usage": {
+    "input_tokens": 5644,
+    "input_tokens_details": {
+      "cached_tokens": 3384,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 75,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5719,
+    "attribution": {
+      "items": {
+        "msg_014f925af9a33407016b32bb9c5f0c87d2868ccf70e050199f": {
+          "input_tokens": 574,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 574,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_014f925af9a33407016b32bb9c5f0c87d28df63eacc789ca70": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_014f925af9a33407016b32bb9c5f0c87d2a09fe7478c3c6d09": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_014f925af9a33407016b32bb9ce1bc87d2b46f4302304fee0b": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 75,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 75
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"20 + 3 * (110 - 20)\",\n  \"final_answer\": 290.0,\n  \"reasoning\": \"The Jan 16–17 observations give 20 s for the image pull and 90 s per canary soak wave. One pull and three soak waves take 290 s.\"\n}"
+}

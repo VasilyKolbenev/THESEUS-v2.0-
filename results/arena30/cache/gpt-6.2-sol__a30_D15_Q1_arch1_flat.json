@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D15_Q1_arch1_flat",
+  "prompt_sha256": "fae62f9b88e02631432a3f387c53df4f5aacd8520f665c591bafe4975915bc3b",
+  "latency_ms": 4144,
+  "usage": {
+    "input_tokens": 5611,
+    "input_tokens_details": {
+      "cached_tokens": 3395,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 164,
+    "output_tokens_details": {
+      "reasoning_tokens": 72
+    },
+    "total_tokens": 5775,
+    "attribution": {
+      "items": {
+        "msg_073b96518445e887016b32bb6c841087d2813818181d489496": {
+          "input_tokens": 541,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 541,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_073b96518445e887016b32bb6c841087d2a41ffb70cbb7a9a0": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_073b96518445e887016b32bb6c841087d2b590e639027fb598": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_073b96518445e887016b32bb6e76ac87d28da6b1673266206d": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 92,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 92
+            }
+          ]
+        },
+        "rs_073b96518445e887016b32bb6d5b1487d29486ab6492f0f5ca": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 72
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"15 + 200 * ((65 - 15) / 100)\",\n  \"final_answer\": 115.0,\n  \"reasoning\": \"Treasury’s clearing charges imply a EUR 15 header fee and EUR 0.50 per transaction. Applying that rate to 200 transactions gives EUR 115.00. The pinned EUR 75 figure is the merchant settlement budget.\"\n}"
+}

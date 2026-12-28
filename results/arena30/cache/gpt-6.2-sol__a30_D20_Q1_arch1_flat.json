@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D20_Q1_arch1_flat",
+  "prompt_sha256": "0b164777aeb008c4e89c0607e49b98d00151fb854ed6683226142798e60e19f0",
+  "latency_ms": 3699,
+  "usage": {
+    "input_tokens": 5614,
+    "input_tokens_details": {
+      "cached_tokens": 3572,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 106,
+    "output_tokens_details": {
+      "reasoning_tokens": 15
+    },
+    "total_tokens": 5720,
+    "attribution": {
+      "items": {
+        "msg_06b1617cd205cfa6016b32bb98cd9087d08f3950a5cf21a12e": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06b1617cd205cfa6016b32bb98cd9087d0a079d0adb5606e0c": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06b1617cd205cfa6016b32bb98cd9087d0ab809d3a27d211de": {
+          "input_tokens": 544,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 544,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06b1617cd205cfa6016b32bb99dd4487d0b291ee89d272a055": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 91,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 91
+            }
+          ]
+        },
+        "rs_06b1617cd205cfa6016b32bb99d90487d0a6afc125f4048092": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 15
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"20 + 3 * (110 - 20)\",\n  \"final_answer\": 290.0,\n  \"reasoning\": \"Runner telemetry shows a 20 s image pull and a 90 s canary soak wave. Assuming each wave takes the same time, three waves plus the pull take 290 s. The approved 155 s window uses 45 s per wave.\"\n}"
+}

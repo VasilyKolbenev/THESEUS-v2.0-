@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D25_Q2_arch3_thes",
+  "prompt_sha256": "ded4b1f3c5a90cb74ced0ff792618db2f7a36618cb497318374874981254a364",
+  "latency_ms": 2828,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 773,
+    "output_tokens": 267,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 773,
+        "output_tokens": 267,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 156
+    }
+  },
+  "content": "{\"python_code\":\"20 + 4 * 90\",\"final_answer\":380.0,\"reasoning\":\"1 image pull at 20 s plus 4 canary soak waves at 90 s each: 20 + 360 = 380 s. Auth, billing, webhook, and search rates are irrelevant to DeployPipeline rollout time.\"}"
+}

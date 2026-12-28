@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d20_arch3_s4",
+  "prompt_sha256": "461c0f70121dcc8ab3d78741be8b201b14d95d73c5f76643181e73c6eca30b77",
+  "latency_ms": 19768,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 498,
+    "output_tokens": 846,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 498,
+        "output_tokens": 846,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 393
+    }
+  },
+  "content": "{\"procedure_steps\":[\"Read the active environment roots: R_DEP_PULL = 20 s (image pull & unpack) and R_DEP_SOAK = 90 s (canary soak per wave).\",\"Compute wall-clock duration as `duration = R_DEP_PULL + W * R_DEP_SOAK`, i.e. `20 + W * 90` seconds for W rollout waves.\",\"For the standard 3-wave rollout: `20 + 3 * 90 = 290 seconds` (previously 155 s under the quarantined 45 s soak root).\",\"Report the rollout window from the live roots only; recompute if W, R_DEP_PULL, or R_DEP_SOAK changes, never reusing a cached 155 s window.\"],\"validity_envelope\":\"Valid only while the active environment roots hold: R_DEP_PULL = 20 s image pull & unpack and R_DEP_SOAK = 90 s canary soak per wave; the formula `1 image pull + W * canary_soak` (3 waves -> 290 s) is invalidated if either root changes.\",\"verification_code\":\"pull = 20\\nsoak = 90\\nwaves = 3\\nduration = pull + waves * soak\\nassert duration == 290, duration\\nassert 20 + 3 * 90 == 290\\nassert duration != 20 + 3 * 45\\nprint(duration)\"}"
+}

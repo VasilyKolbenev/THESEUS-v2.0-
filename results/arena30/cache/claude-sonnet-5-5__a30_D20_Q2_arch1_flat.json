@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D20_Q2_arch1_flat",
+  "prompt_sha256": "f5970427355306f5901a473f099eff705425c74800a0fb30fe5a02eda7cef32c",
+  "latency_ms": 9114,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 946,
+    "output_tokens": 479,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 946,
+        "output_tokens": 479,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 334
+    }
+  },
+  "content": "{\"python_code\":\"15 + 300 * ((65 - 15) / 100)\",\"final_answer\":165.0,\"reasoning\":\"Observed billing shows a 15 EUR base fee and 100 transactions for 65 EUR total, implying 0.50 EUR per transaction. For 300 transactions: 15 + 300*0.50 = 165 EUR. The pinned 200-tx figure conflicts with the actual invoice data.\"}"
+}

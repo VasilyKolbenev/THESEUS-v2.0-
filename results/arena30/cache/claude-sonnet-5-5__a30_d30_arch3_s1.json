@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d30_arch3_s1",
+  "prompt_sha256": "cbaba721ddbf4ae324ec00c94a422413bc9e609ec79acdc388e4549001617e19",
+  "latency_ms": 8970,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1521,
+    "output_tokens": 1385,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1521,
+        "output_tokens": 1385,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1061
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"R_HOOK_STEP\",\"SKILL:webhook-deadline-calc\"],\"minimal_root_nogoods\":[[\"R_HOOK_STEP\"]],\"confirmed_roots\":[\"R_HOOK_INIT\"],\"inferred_root_updates\":{\"R_HOOK_STEP\":\"WebhookWorker linear retry wait interval is 14 seconds per retry.\"},\"reasoning\":\"OBS_1 directly confirms R_HOOK_INIT=6s. OBS_2 gives init + 3*step = 48s; substituting init=6s yields step=14s, contradicting R_HOOK_STEP=6s. The derived skill's 4-retry exhaustion formula therefore conflicts: its original 6+4*6=30s is invalid, and the updated value would be 6+4*14=62s. OBS_3–OBS_5 are routine notes with no bearing on these parameters.\"}"
+}

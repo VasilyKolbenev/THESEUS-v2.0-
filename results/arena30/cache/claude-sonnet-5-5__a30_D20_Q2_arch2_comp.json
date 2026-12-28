@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D20_Q2_arch2_comp",
+  "prompt_sha256": "03a0b1718e533730e18cae6f17a6328c2aed69ac5a3632c6a24c2955b9fd98dd",
+  "latency_ms": 5205,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1072,
+    "output_tokens": 747,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1072,
+        "output_tokens": 747,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 504
+    }
+  },
+  "content": "{\"python_code\":\"header_fee = 15.0\\nper_tx = 0.30\\ntotal = header_fee + 300 * per_tx\\ntotal\",\"final_answer\":105.0,\"reasoning\":\"BillingLedger SEPA fee per the finance runbook/verified constants: 15 EUR batch header + 0.30 EUR per transaction; 0 tx = 15 EUR (#219). For 300 transactions: 15 + 300*0.30 = 15 + 90 = 105 EUR. Note: Treasury #220's 100-tx observation of 65 EUR implies a 0.50/tx rate and is flagged for reconciliation, but it is not the locked rate, so the 0.30/tx rate is used here.\"}"
+}

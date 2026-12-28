@@ -1,0 +1,34 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d10_arch3_s1",
+  "prompt_sha256": "2c85e44bc8231f79849281960f7631505fb3bd30c035243c8e0b10e7f812b4c4",
+  "latency_ms": 7561,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 2358
+    },
+    "cache_creation_input_tokens": 2358,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 4,
+    "output_tokens": 548,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 2358
+        },
+        "cache_creation_input_tokens": 2358,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 4,
+        "output_tokens": 548,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 216
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"R_AUTH_REDIS\",\"SKILL:auth-capacity-budget\"],\"minimal_root_nogoods\":[[\"R_AUTH_REDIS\"]],\"confirmed_roots\":[\"R_AUTH_FIXED\"],\"inferred_root_updates\":{\"R_AUTH_REDIS\":\"AuthGateway session-store round-trip takes 21 ms per request.\"},\"reasoning\":\"OBS_1 gives 30/5 = 6 ms per Ed25519 verification, confirming R_AUTH_FIXED. OBS_2 then gives session-store latency = 27 - 6 = 21 ms, contradicting R_AUTH_REDIS (9 ms). The derived skill's 39 ms prediction (2*6 + 3*9) therefore fails; under the observed values it would be 2*6 + 3*21 = 75 ms. The routine notes provide no quantitative constraint on any other root.\"}"
+}

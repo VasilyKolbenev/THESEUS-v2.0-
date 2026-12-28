@@ -151,6 +151,46 @@ THESEUS_MCP_TOOLS: list[dict[str, Any]] = [
             "required": ["action"],
         },
     },
+    {
+        "name": "theseus_ingest_episode",
+        "description": "Zero-Touch Auto-ATMS (v3.0): автоматически разобрать сырой фрагмент диалога, логов или MEMORY.md на первичные корни и зависимые выводы без ручной разметки support.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "raw_text": {"type": "string", "description": "Сырой текст заметок, логов или MEMORY.md"},
+            },
+            "required": ["raw_text"],
+        },
+    },
+    {
+        "name": "theseus_register_causal_skill",
+        "description": "Самоисцеляющийся каузальный навык (v3.0): зарегистрировать процедурный SKILL, привязанный к ATMS-корням среды, который автоматически уходит в карантин при тихом сдвиге среды.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "skill_id": {"type": "string"},
+                "title": {"type": "string"},
+                "trigger": {"type": "string"},
+                "procedure_steps": {"type": "array", "items": {"type": "string"}},
+                "support_roots": {"type": "array", "items": {"type": "string"}},
+                "validity_envelope": {"type": "string"},
+                "verification_code": {"type": "string"},
+            },
+            "required": ["skill_id", "title", "trigger", "procedure_steps", "support_roots"],
+        },
+    },
+    {
+        "name": "theseus_guard_command",
+        "description": "Контрфактический предохранитель действий (v3.0): проверить терминальную/git/SQL/kubectl команду на скрытые катастрофические миры W- перед исполнением.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "command": {"type": "string", "description": "Команда для проверки перед запуском"},
+                "context": {"type": "string", "description": "Контекст выполнения (необязательно)"},
+            },
+            "required": ["command"],
+        },
+    },
 ]
 
 
@@ -212,6 +252,20 @@ class TheseusMCPServer:
                     new_name=str(args.get("new_name") or "Сосуд Тесея"),
                 )
             return self.harness.export_theseus()
+        if name == "theseus_ingest_episode":
+            return self.harness.ingest_episode(str(args["raw_text"]), use_llm=False)
+        if name == "theseus_register_causal_skill":
+            return self.harness.register_causal_skill(
+                skill_id=str(args["skill_id"]),
+                title=str(args["title"]),
+                trigger=str(args["trigger"]),
+                procedure_steps=[str(x) for x in (args.get("procedure_steps") or [])],
+                support_roots=[str(x) for x in (args.get("support_roots") or [])],
+                validity_envelope=str(args.get("validity_envelope") or "Действующая конфигурация среды"),
+                verification_code=str(args.get("verification_code") or ""),
+            )
+        if name == "theseus_guard_command":
+            return self.harness.guard_command(str(args["command"]), context=str(args.get("context") or ""))
         raise ValueError(f"Неизвестный инструмент THESEUS MCP: {name}")
 
     def handle_jsonrpc(self, msg: dict[str, Any]) -> dict[str, Any] | None:
@@ -228,7 +282,7 @@ class TheseusMCPServer:
                 "result": {
                     "protocolVersion": proto,
                     "capabilities": {"tools": {"listChanged": False}},
-                    "serverInfo": {"name": "theseus-cognitive-harness", "version": "2.0.0"},
+                    "serverInfo": {"name": "theseus-cognitive-harness", "version": "3.0.0"},
                 },
             }
         if method == "ping":

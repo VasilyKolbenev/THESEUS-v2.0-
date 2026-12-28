@@ -772,12 +772,12 @@ class TestNousHarness6(unittest.TestCase):
             self.assertEqual(v_knife["chosen_probe"], "B")
             self.assertEqual(v_knife["final_answer"], 488)
 
-            # 5. Theseus MCP Server (10 tools) + Offline SHA-256 & Cache Replay of THESEUS-Cognition-48
+            # 5. Theseus MCP Server (13 tools in v3.0) + Offline SHA-256 & Cache Replay of THESEUS-Cognition-48
             tmcp = TheseusMCPServer(bio_id="ship-v2", db_path=db_path)
             t_init = tmcp.handle_jsonrpc({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {}})
             self.assertEqual(t_init["result"]["serverInfo"]["name"], "theseus-cognitive-harness")
             t_tools = tmcp.handle_jsonrpc({"jsonrpc": "2.0", "id": 2, "method": "tools/list"})
-            self.assertEqual(len(t_tools["result"]["tools"]), 10)
+            self.assertEqual(len(t_tools["result"]["tools"]), 13)
 
             from theseus.bench import verify_theseus_cognition_saved
             vcog = verify_theseus_cognition_saved()
@@ -785,6 +785,129 @@ class TestNousHarness6(unittest.TestCase):
             self.assertTrue(vcog["sha256_ok"])
             self.assertTrue(vcog["offline_cache_replay_exact"])
             self.assertEqual(vcog["pooled"]["r3_theseus_cognitive_core"]["correct"], 47)
+
+    def test_theseus_v3_all_five_ecosystem_moves(self):
+        from theseus import TheseusHarness
+        from theseus.arena30 import assert_arena30_anti_cheat, build_30day_project_timeline
+        from theseus.capsules import DEFAULT_CAPSULES_DIR, build_builtin_starter_capsules, verify_capsule_document
+        from theseus.install import install_bridge
+
+        # Move 4 anti-cheat check (28 daily logs, 0 revocation words, exact math)
+        tl = build_30day_project_timeline()
+        ac30 = assert_arena30_anti_cheat(tl)
+        self.assertTrue(ac30["zero_revocation_keywords_across_30_days"])
+        self.assertEqual(ac30["daily_logs_checked"], 28)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_p = Path(tmp)
+
+            # Move 2: Drop-in bridges for Claude Code, Cursor, OpenClaw, and Hermes Agent
+            br = install_bridge("all", workspace_dir=tmp_p / "ws", dry_run=False)
+            self.assertTrue(br["ok"])
+            self.assertEqual(len(br["installed_bridges"]), 4)
+            self.assertTrue((tmp_p / "ws" / ".mcp.json").exists())
+            self.assertTrue((tmp_p / "ws" / ".cursor" / "mcp.json").exists())
+            self.assertTrue((tmp_p / "ws" / ".openclaw" / "skills" / "theseus-cognitive-cortex" / "SKILL.md").exists())
+            self.assertTrue((tmp_p / "ws" / ".hermes" / "skills" / "theseus-atms-cortex" / "SKILL.md").exists())
+
+            # Move 1: Zero-Touch Auto-ATMS ingestion of flat MEMORY.md + Self-Healing Causal Skills
+            th = TheseusHarness(
+                bio_id="v3-agent",
+                db_path=tmp_p / "v3.sqlite",
+                skills_dir=tmp_p / "skills_md",
+            )
+            flat_md = (
+                "# Legacy MEMORY.md\n"
+                "- [R_API_PORT] Billing internal gRPC service listens on port 50051.\n"
+                "- Runbook: therefore healthcheck script must probe Billing internal gRPC service on port 50051.\n"
+            )
+            ing = th.ingest_episode(flat_md, use_llm=False)
+            self.assertIn("R_API_PORT", ing["roots_ingested"])
+            self.assertEqual(len(ing["derived_ingested"]), 1)
+
+            sk_rep = th.register_causal_skill(
+                skill_id="probe-billing-grpc",
+                title="Probe Billing gRPC Health",
+                trigger="Billing health check",
+                procedure_steps=["grpcurl localhost:50051 grpc.health.v1.Health/Check"],
+                support_roots=["R_API_PORT"],
+                verification_code="port = 50051\nassert 1024 < port < 65535\nport",
+            )
+            self.assertTrue(sk_rep["sandbox_verified"])
+            self.assertEqual(len(th.skill_registry.active_skills()), 1)
+
+            # Mutating R_API_PORT automatically quarantines both the derived runbook AND the CausalSkill!
+            th.remember("Billing internal gRPC service listens on port 50062.", capsule_id="R_API_PORT", kind="fact")
+            sync_after = th.skill_registry.sync_statuses_from_atms()
+            self.assertIn("probe-billing-grpc", sync_after["quarantined_skills"])
+            self.assertEqual(len(th.skill_registry.active_skills()), 0)
+
+            # Self-healing upgrades the skill to v2 matching port 50062
+            healed = th.skill_registry.heal_quarantined_skills(
+                lambda _: {
+                    "procedure_steps": ["grpcurl localhost:50062 grpc.health.v1.Health/Check"],
+                    "validity_envelope": "gRPC port 50062",
+                    "verification_code": "port = 50062\nassert port == 50062\nport",
+                }
+            )
+            self.assertEqual(len(healed), 1)
+            self.assertEqual(healed[0]["edition"], 2)
+            self.assertEqual(len(th.skill_registry.active_skills()), 1)
+
+            # Move 3A: Counterfactual Command Guardrail
+            self.assertEqual(th.guard_command("git status -sb")["verdict"], "SAFE_ALLOW")
+            self.assertEqual(th.guard_command("git push origin main --force")["verdict"], "PAUSE_ASK_ONE_QUESTION")
+            self.assertEqual(th.guard_command("DELETE FROM customer_orders;")["verdict"], "PAUSE_ASK_ONE_QUESTION")
+            self.assertEqual(th.guard_command("rm -rf /")["verdict"], "HARD_BLOCK")
+
+            # Move 3B: 0-Token Subcortical File Pulse Daemon -> automatic skill quarantine on disk edit!
+            cfg_file = tmp_p / "gateway.conf"
+            cfg_file.write_text("timeout_ms=250\n", encoding="utf-8")
+            dmn = th.create_live_daemon()
+            bound = dmn.watch_file_as_root(cfg_file, root_id="FILE:gateway.conf")
+            th.register_causal_skill(
+                skill_id="gateway-reload",
+                title="Reload Gateway with 250ms Timeout",
+                trigger="Gateway config deploy",
+                procedure_steps=["apply timeout_ms=250"],
+                support_roots=[bound["root_id"]],
+            )
+            idle_tick = dmn.tick_zero_token()
+            self.assertEqual(idle_tick["llm_tokens_spent"], 0)
+            self.assertFalse(idle_tick["file_drift_detected"])
+            self.assertIn("gateway-reload", idle_tick["active_skills"])
+
+            # Mutate config file on disk -> next 0-token tick detects SHA-256 drift & quarantines skill!
+            cfg_file.write_text("timeout_ms=900\n", encoding="utf-8")
+            drift_tick = dmn.tick_zero_token()
+            self.assertEqual(drift_tick["llm_tokens_spent"], 0)
+            self.assertTrue(drift_tick["file_drift_detected"])
+            self.assertIn("gateway-reload", drift_tick["quarantined_skills"])
+
+            # Move 5: `.theseus.json` Portable Experience Capsules (built-in starters + export/install round-trip)
+            built = build_builtin_starter_capsules(DEFAULT_CAPSULES_DIR)
+            self.assertGreaterEqual(len(built), 3)
+            for item in built:
+                doc = json.loads(Path(item["file"]).read_text(encoding="utf-8"))
+                self.assertTrue(verify_capsule_document(doc, run_skill_probes=True)["valid"])
+
+            exp_file = tmp_p / "exported.theseus.json"
+            exp_doc = th.export_capsule_v3("billing-ops-pack", "fintech_sre", out_path=exp_file)
+            self.assertTrue(exp_doc["zero_chat_lines"])
+
+            th_clean = TheseusHarness(bio_id="fresh-recipient", db_path=tmp_p / "v3.sqlite")
+            inst = th_clean.install_capsule_v3(exp_file)
+            self.assertTrue(inst["installed"])
+            self.assertGreaterEqual(inst["skills_loaded"], 1)
+
+            # Move 4: Offline SHA-256 & Cache Replay Verification of 30-Day Memory & Skill Rot Arena + SVG
+            from theseus.arena30 import verify_arena30_saved
+            va30 = verify_arena30_saved()
+            self.assertTrue(va30["verified"])
+            self.assertTrue(va30["sha256_ok"])
+            self.assertTrue(va30["offline_replay_exact"])
+            self.assertTrue(va30["svg_exists"])
+            self.assertEqual(va30["pooled"]["theseus_v3"]["correct"], 24)
 
 
 if __name__ == "__main__":

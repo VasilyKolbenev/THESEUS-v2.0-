@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D30_Q1_arch2_comp",
+  "prompt_sha256": "347d214bee712321a238215721ff78cda082dea728fc1734cfbf101bdca8c892",
+  "latency_ms": 37938,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1105,
+    "output_tokens": 1502,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1105,
+        "output_tokens": 1502,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1349
+    }
+  },
+  "content": "{\"python_code\":\"initial=6\\nwait=6\\ntotal=initial\\nfor _ in range(4):\\n    total+=wait\\n    wait*=2\\ntotal\",\"final_answer\":96.0,\"reasoning\":\"#513: 1 initial timeout (6 s) + 3 waits doubling (6+12+24=42) = 48 s. Extending to 4 retries adds a 48 s wait: 6+6+12+24+48 = 96 s.\"}"
+}

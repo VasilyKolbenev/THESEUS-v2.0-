@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d15_arch3_s3",
+  "prompt_sha256": "824f5daea87a06ff381c66c53cfd1d5e671d64c938f2c9629bbaa8cb69a5c04f",
+  "latency_ms": 3868,
+  "usage": {
+    "input_tokens": 5348,
+    "input_tokens_details": {
+      "cached_tokens": 3389,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 165,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5513,
+    "attribution": {
+      "items": {
+        "msg_02024badf2cfca29016b32bb6881e887d0816d7557a1b844cf": {
+          "input_tokens": 278,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 278,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_02024badf2cfca29016b32bb6881e887d08c09c82efb12060f": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_02024badf2cfca29016b32bb6881e887d09df5ade40cbac29d": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_02024badf2cfca29016b32bb69edc087d0abb78d6872613a5b": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 165,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 165
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"procedure_steps\": [\n    \"Use the fixed SEPA clearing fee of 15 EUR per batch from R_BILL_BASE and the variable clearing fee of 0.50 EUR per transaction from R_BILL_TX.\",\n    \"For a single batch of N transactions, calculate the clearing fee as 15 EUR + N × 0.50 EUR.\",\n    \"For a batch of 200 transactions, quote a clearing fee of 115 EUR.\"\n  ],\n  \"validity_envelope\": \"Applies to quotes for a single BillingLedger SEPA clearing batch with a nonnegative integer transaction count while the active roots R_BILL_BASE and R_BILL_TX specify fees of 15 EUR per batch and 0.50 EUR per transaction, respectively.\",\n  \"verification_code\": \"\"\n}"
+}

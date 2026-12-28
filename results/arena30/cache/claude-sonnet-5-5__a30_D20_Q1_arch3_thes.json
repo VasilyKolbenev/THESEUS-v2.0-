@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D20_Q1_arch3_thes",
+  "prompt_sha256": "01c40ff0ae729c15ea842731e8d04b536527d07550215c3e7da7b8a42bbac906",
+  "latency_ms": 3800,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 773,
+    "output_tokens": 218,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 773,
+        "output_tokens": 218,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 83
+    }
+  },
+  "content": "{\"python_code\":\"image_pull = 20\\nsoak_wave = 90\\nwaves = 3\\nimage_pull + waves * soak_wave\",\"final_answer\":290.0,\"reasoning\":\"DeployPipeline image pull & unpack is 20 s (once), and each canary health-check soak wave is 90 s; 3 waves = 270 s. Total = 20 + 270 = 290 s.\"}"
+}

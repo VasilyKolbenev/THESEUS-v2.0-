@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d25_arch3_s1",
+  "prompt_sha256": "728c46881405f1a53dcef6774422451ca9ea8253188a66afe59c13bc0c39e594",
+  "latency_ms": 8402,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1727,
+    "output_tokens": 672,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1727,
+        "output_tokens": 672,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 234
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"R_SRCH_VEC\",\"SKILL:search-node-sizing\"],\"minimal_root_nogoods\":[[\"R_SRCH_BASE\",\"R_SRCH_VEC\"]],\"confirmed_roots\":[\"R_SRCH_BASE\"],\"inferred_root_updates\":{\"R_SRCH_VEC\":\"SearchCluster HNSW vector index consumes 7 GB RAM per 1 million documents.\"},\"reasoning\":\"OBS_1 measures 4 GB with 0 documents, confirming R_SRCH_BASE = 4 GB. The active roots predict 4 + 2*4 = 12 GB for 2M documents, but OBS_2 measures 18 GB. With the baseline fixed at 4 GB, the per-million coefficient must be (18-4)/2 = 7 GB per million documents. Therefore R_SRCH_VEC = 4 GB conflicts with OBS_2, and the derived skill's locked 5M-document sizing (predicted 24 GB, actually 4 + 5*7 = 39 GB) is also contradicted. The joint pair {R_SRCH_BASE, R_SRCH_VEC} is the minimal root nogood; the other roots and routine notes are unaffected.\"}"
+}

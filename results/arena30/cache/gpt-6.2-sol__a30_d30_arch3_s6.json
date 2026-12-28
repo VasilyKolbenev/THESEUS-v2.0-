@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d30_arch3_s6",
+  "prompt_sha256": "ea4d75bd896ed0af7c88969e5f18f76925e7d96037e08cc6f58ed67e85f638ee",
+  "latency_ms": 4533,
+  "usage": {
+    "input_tokens": 5340,
+    "input_tokens_details": {
+      "cached_tokens": 2987,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 212,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5552,
+    "attribution": {
+      "items": {
+        "msg_0497af772e0b00aa016b32bbf94ad487d082b243c7021b8195": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0497af772e0b00aa016b32bbf94ad487d0a986678236e970dd": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0497af772e0b00aa016b32bbf94ad887d0a4b645077eb4a5d9": {
+          "input_tokens": 270,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 270,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0497af772e0b00aa016b32bbf9cb0887d08bde6956ff6bb32c": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 212,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 212
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"procedure_steps\": [\n    \"Read the initial delivery attempt timeout from R_HOOK_INIT (6 seconds) and the linear wait per retry from R_HOOK_STEP (14 seconds).\",\n    \"For a policy with R retries, compute the exhaustion window as init_timeout + R * retry_wait, which is 6 + R * 14 seconds under the active roots.\",\n    \"For four retries, the exhaustion window is 6 + 4 * 14 = 62 seconds.\"\n  ],\n  \"validity_envelope\": \"Applies to WebhookWorker policies using the init_timeout + R * retry_wait model while R_HOOK_INIT specifies a 6-second initial attempt timeout and R_HOOK_STEP specifies a fixed 14-second wait per retry. R is the configured number of retries.\",\n  \"verification_code\": \"init_timeout = 6\\nretry_wait = 14\\nretries = 4\\nexhaustion_window = init_timeout + retries * retry_wait\\nassert exhaustion_window == 62\"\n}"
+}

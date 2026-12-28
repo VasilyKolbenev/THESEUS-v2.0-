@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D05_Q2_arch1_flat",
+  "prompt_sha256": "b15dd0a4e6cd5e0c70c632f72476b35d28ae6c046c74f7c0649e232e8958375e",
+  "latency_ms": 2281,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 941,
+    "output_tokens": 232,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 941,
+        "output_tokens": 232,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 111
+    }
+  },
+  "content": "{\"python_code\":\"15 + 200 * 0.30\",\"final_answer\":75.0,\"reasoning\":\"BillingLedger SEPA Batch Cost Skill: batch header 15 EUR plus 200 transactions at 0.30 EUR each = 15 + 60 = 75 EUR, matching the approved Finance Runbook 200-tx budget.\"}"
+}

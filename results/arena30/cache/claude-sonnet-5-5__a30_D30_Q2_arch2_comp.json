@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D30_Q2_arch2_comp",
+  "prompt_sha256": "563d0520bcb65461031d31faa600528e2f024dc20956d0bdc889d98c2ec49136",
+  "latency_ms": 3699,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1140,
+    "output_tokens": 510,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1140,
+        "output_tokens": 510,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 335
+    }
+  },
+  "content": "{\"python_code\":\"auth = 2*6 + 3*21\\nsearch = 4 + 5*4\\nprint(auth + search)\",\"final_answer\":99.0,\"reasoning\":\"Auth chained validation: 2*6 ms (Ed25519) + 3*21 ms (session store) = 75 ms. SearchCluster 5M-doc shard: 4 + 5*4 = 24 GB (note: 5M sizing is unverified in the lock, only 2M measured). Sum = 75 + 24 = 99.\"}"
+}

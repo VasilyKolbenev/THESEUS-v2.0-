@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D30_Q1_arch3_thes",
+  "prompt_sha256": "bb218a394dd42d841eda3058dda8299a276270fbfb4d586776502efb1bbf01cd",
+  "latency_ms": 2357,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 650,
+    "output_tokens": 171,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 650,
+        "output_tokens": 171,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 98
+    }
+  },
+  "content": "{\"python_code\":\"6 + 4 * 14\",\"final_answer\":62.0,\"reasoning\":\"Initial timeout 6s plus 4 retries × 14s linear wait = 6 + 56 = 62s.\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D25_Q1_arch3_thes",
+  "prompt_sha256": "ffbd5d5ade1158e9bae802e3611649a86aa42cc2d044d0dc8bd131aa2ee4feef",
+  "latency_ms": 2393,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 783,
+    "output_tokens": 206,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 783,
+        "output_tokens": 206,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 62
+    }
+  },
+  "content": "{\"python_code\": \"base_GB = 4\\nper_million_GB = 7\\ntotal_GB = base_GB + 5 * per_million_GB\\ntotal_GB\", \"final_answer\": 39.0, \"reasoning\": \"SearchCluster baseline RAM is 4 GB fixed plus 7 GB per 1 million documents; for a 5-million-document shard: 4 + 5 * 7 = 39 GB.\"}"
+}

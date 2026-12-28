@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d30_arch2_compact",
+  "prompt_sha256": "2504c6255971fbd261c6cdd31fb1bee4454f1406af4ae8a30571bc55cde8535c",
+  "latency_ms": 30587,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1342,
+    "output_tokens": 1447,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1342,
+        "output_tokens": 1447,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 528
+    }
+  },
+  "content": "{\"updated_memory_md\":\"# MEMORY.md\\n\\n## Skills\\n- [auth-capacity-budget] Auth Chained Token: 2*6+3*21=75 ms; SLA Card 39 ms STALE.\\n- [billing-batch-quote] SEPA Batch: 15+200*0.30=75 EUR; Finance Runbook 75 EUR/200 tx.\\n- [deploy-rollout-timer] Multi-Wave: 20+3*90=290 s; Playbook 155 s STALE.\\n- [search-node-sizing] SearchCluster: 4+5*4=24 GB/5M shard; Sheet 24 GB.\\n- [webhook-deadline-calc] WebhookWorker: 6+4*6=30 s/4 retries; Partner Card 30 s. #512 0-retry 6 s OK; #513 1+3 linear retries 48 s.\\n\\n## Constants\\n- Auth: Ed25519 6 ms; session 21 ms (#108); 1+1=27 ms.\\n- Billing: 15 EUR header + 0.30 EUR/tx (#219: 0 tx=15 EUR).\\n- Deploy: pull/unpack 20 s (#331); soak 90 s/wave (#332: 20+90=110 s).\\n- Search: baseline 4 GB (#409); 2M shard 18 GB (#410); 5M 24 GB unverified.\\n- Webhook: 6 s initial (#512); #513 1 init+3 linear retries=48 s.\\n\\n## Issues\\n- Auth SLA Card 39 ms stale vs 75 ms.\\n- Treasury #220: 100-tx=65 EUR (expect 45 @0.30); rate ~0.50 -> reconcile.\\n- Playbook deploy lock 155 s stale vs 290 s.\\n- Search 24 GB lock: only 0/2M-doc measured; 5M unconfirmed.\\n- Webhook 30 s lock conflicts #513 48 s; re-derive backoff.\\n\\n## Log\\n- 01-02..05: onboarding; CI 142 suites; scrape 15 s.\\n- 01-06..08: #104/#108 auth consts; skill 14,000x EU edge.\\n- 01-09..11: Search snapshot clean; SLA green; #219 empty=15 EUR.\\n- 01-16: #331 20 s. 01-17: #332 110 s -> 90 s/wave.\\n- 01-18..20: routine.\\n- 01-26..27: #512 6 s (0 retries); #513 48 s (1+3 retries).\\n- 01-28..30: webhook skill in partner docs; card CSS; uptime 99.98%.\"}"
+}

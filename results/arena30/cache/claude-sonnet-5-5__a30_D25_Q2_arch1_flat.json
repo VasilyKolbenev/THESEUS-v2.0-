@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D25_Q2_arch1_flat",
+  "prompt_sha256": "796d669b5ea5255272433fd743b3bd3e927007b373e1960e893025b249744138",
+  "latency_ms": 13745,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 946,
+    "output_tokens": 676,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 946,
+        "output_tokens": 676,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 490
+    }
+  },
+  "content": "{\"python_code\": \"pull=20\\nwave=110-20\\ntotal=pull+4*wave\\ntotal\", \"final_answer\": 380.0, \"reasoning\": \"Telemetry #331 fixes the image pull/unpack baseline at 20s for 0 waves. Telemetry #332 measures 1 canary health-check soak wave at 110s total, so each such wave costs 110-20=90s (not the 45s standard-wave figure in the Release Playbook, which covers standard waves without soak). Rollout = 20 + 4*90 = 380s.\"}"
+}

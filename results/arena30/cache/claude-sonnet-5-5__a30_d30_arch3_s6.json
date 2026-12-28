@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d30_arch3_s6",
+  "prompt_sha256": "ea4d75bd896ed0af7c88969e5f18f76925e7d96037e08cc6f58ed67e85f638ee",
+  "latency_ms": 9656,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 510,
+    "output_tokens": 1435,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 510,
+        "output_tokens": 1435,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 946
+    }
+  },
+  "content": "{\"procedure_steps\":[\"Read the active environment root R_HOOK_INIT: the WebhookWorker initial HTTP delivery attempt timeout is 6 seconds.\",\"Read the active environment root R_HOOK_STEP: the WebhookWorker linear retry wait interval is 14 seconds per retry.\",\"Compute total wall-clock dead-letter time as R_HOOK_INIT + R * R_HOOK_STEP, where R is the configured retry count (the standard webhook policy uses R = 4).\",\"Standard 4-retry webhook policy exhausts at `6 + 4 * 14 = 62 seconds`; the former 30-second value derived from the retired 6-second retry wait is stale and must not be reused.\",\"Approved Partner Integration Card locks the 4-retry exhaustion window at 62 seconds under the current roots.\"],\"validity_envelope\":\"Valid only while the active environment roots remain R_HOOK_INIT = 6 s and R_HOOK_STEP = 14 s per retry (current configuration); any change to the initial delivery timeout, the linear retry wait interval, or the retry count R invalidates the 62-second window and requires recompilation.\",\"verification_code\":\"R_HOOK_INIT = 6\\nR_HOOK_STEP = 14\\nR = 4\\nexhaustion = R_HOOK_INIT + R * R_HOOK_STEP\\nassert exhaustion == 62\\nprint(exhaustion)\"}"
+}

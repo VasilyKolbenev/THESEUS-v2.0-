@@ -2,3 +2,4 @@
 # so cryptographic SHA-256 manifests (freeze97.json, upstream_manifest.json, stimuli) verify byte-for-byte after git clone.
 nous/harness/** -text
 results/** -text
+capsules/** -text

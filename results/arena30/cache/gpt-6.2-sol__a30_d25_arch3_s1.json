@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d25_arch3_s1",
+  "prompt_sha256": "728c46881405f1a53dcef6774422451ca9ea8253188a66afe59c13bc0c39e594",
+  "latency_ms": 4376,
+  "usage": {
+    "input_tokens": 6002,
+    "input_tokens_details": {
+      "cached_tokens": 3633,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 198,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6200,
+    "attribution": {
+      "items": {
+        "msg_0894822ff7ab6406016b32bbb4554c87d09520cd1e1abb2122": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0894822ff7ab6406016b32bbb4554c87d095a4ef7bd38ab853": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0894822ff7ab6406016b32bbb4554c87d0aa82c0ed27b2bbfd": {
+          "input_tokens": 932,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 932,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0894822ff7ab6406016b32bbb4ddc887d0b8ba6942a1090693": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 198,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 198
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"R_SRCH_VEC\", \"SKILL:search-node-sizing\"],\n  \"minimal_root_nogoods\": [[\"R_SRCH_VEC\"]],\n  \"confirmed_roots\": [\"R_SRCH_BASE\"],\n  \"inferred_root_updates\": {\n    \"R_SRCH_VEC\": \"SearchCluster HNSW vector index consumes 7 GB RAM per 1 million documents.\"\n  },\n  \"reasoning\": \"OBS_1 fixes the baseline at 4 GB. With that baseline, the original vector rate predicts 4 + 2 × 4 = 12 GB for OBS_2. The measured 18 GB implies a rate of (18 − 4) / 2 = 7 GB per million documents under the graph's linear model. The updated model predicts 39 GB for 5 million documents, contradicting the skill's 24 GB sizing.\"\n}"
+}

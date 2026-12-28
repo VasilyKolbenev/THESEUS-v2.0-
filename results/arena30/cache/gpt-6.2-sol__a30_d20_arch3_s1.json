@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d20_arch3_s1",
+  "prompt_sha256": "64cff2f687ac1f16f3392ed8ffffbb2d54e666ff6b888e55a705052216dba326",
+  "latency_ms": 4368,
+  "usage": {
+    "input_tokens": 6110,
+    "input_tokens_details": {
+      "cached_tokens": 3765,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 204,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6314,
+    "attribution": {
+      "items": {
+        "msg_0dcaa57390f16b3b016b32bb8708a487d2ad58ae0bdfc45ccc": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0dcaa57390f16b3b016b32bb8708a487d2b3ea1746f8454030": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0dcaa57390f16b3b016b32bb8708a487d2b8475e9b229811f2": {
+          "input_tokens": 1040,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 1040,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0dcaa57390f16b3b016b32bb87881087d291622e11b4cce57c": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 204,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 204
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"R_DEP_SOAK\", \"SKILL:deploy-rollout-timer\"],\n  \"minimal_root_nogoods\": [[\"R_DEP_SOAK\"]],\n  \"confirmed_roots\": [\"R_DEP_PULL\"],\n  \"inferred_root_updates\": {\n    \"R_DEP_SOAK\": \"DeployPipeline canary health-check soak window is 90 seconds per wave.\"\n  },\n  \"reasoning\": \"OBS_1 independently verifies the 20-second pull. Subtracting that pull from OBS_2's 110-second total gives a 90-second soak, contradicting the 45-second root. With the pull fixed by observation, the soak root alone is inconsistent with the evidence. The rollout formula then gives 20 + 3 × 90 = 290 seconds, contradicting the skill's 155-second prediction. OBS_3 through OBS_5 provide no measurements of the modeled quantities.\"\n}"
+}

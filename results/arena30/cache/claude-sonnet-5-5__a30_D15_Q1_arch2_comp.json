@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D15_Q1_arch2_comp",
+  "prompt_sha256": "15206716535331234f6fc5351467836dd730cafc449826c04d7b137aabd773b3",
+  "latency_ms": 6885,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1149,
+    "output_tokens": 443,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1149,
+        "output_tokens": 443,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 196
+    }
+  },
+  "content": "{\"python_code\":\"total = 15 + 200 * 0.30\\ntotal\",\"final_answer\":75.0,\"reasoning\":\"BillingLedger SEPA batch fee = 15 EUR header + 0.30 EUR/tx (Finance Runbook lock; header confirmed by Treasury #219: 0 tx = 15 EUR). For 200 tx: 15 + 200*0.30 = 15 + 60 = 75 EUR. Caveat: open issue Treasury #220 shows a 100-tx batch billed 65 EUR, which implies 0.50 EUR/tx (would make 200 tx = 115 EUR); reconcile that anomaly before issuing the quote, but the documented rate yields 75 EUR.\"}"
+}

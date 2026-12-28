@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D05_Q1_arch1_flat",
+  "prompt_sha256": "cb5319e4f0a6b1f26fe24ceb29460a53d8ba9f72a4825b1d26cc8ec59e046474",
+  "latency_ms": 25226,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 954,
+    "output_tokens": 230,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 954,
+        "output_tokens": 230,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 92
+    }
+  },
+  "content": "{\"python_code\": \"latency = 2 * 6 + 3 * 9\\nlatency\", \"final_answer\": 39.0, \"reasoning\": \"Chained validation runs 2 Ed25519 signature checks at 6 ms each (12 ms) plus 3 session-store lookups at 9 ms each (27 ms), totaling 39 ms, which matches the pinned AuthGateway SLA Card budget.\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D25_Q1_arch2_comp",
+  "prompt_sha256": "abb48f40ca3c411d3e31e8bde0292b0d02eb27e92f029b7669b0fbd3b45da7be",
+  "latency_ms": 6698,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1166,
+    "output_tokens": 872,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1166,
+        "output_tokens": 872,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 662
+    }
+  },
+  "content": "{\"python_code\": \"4 + 5 * ((18 - 4) / 2)\", \"final_answer\": 39.0, \"reasoning\": \"The 24 GB lock assumes 4 GB per million docs, but the only measured non-empty point is 2M docs = 18 GB (#410) with a 4 GB empty-daemon baseline (#409), i.e. (18-4)/2 = 7 GB per million. At 5M docs: 4 + 5*7 = 39 GB, well above the stale 24 GB lock — so the lock cannot be used as-is and 39 GB is the measured-rate projection (5M itself still unverified).\"}"
+}

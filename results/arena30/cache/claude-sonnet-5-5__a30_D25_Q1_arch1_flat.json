@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D25_Q1_arch1_flat",
+  "prompt_sha256": "11858fae0e5f4dbb9c6e3ad31aa7b78e99c2194194cc3484e54bf5d7d2b5c12b",
+  "latency_ms": 7001,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 972,
+    "output_tokens": 975,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 972,
+        "output_tokens": 975,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 782
+    }
+  },
+  "content": "{\"python_code\":\"base_gb = 4\\nper_million_gb = (18 - 4) / 2\\nbase_gb + 5 * per_million_gb\",\"final_answer\":39.0,\"reasoning\":\"Profiler #409 shows the empty coordinator at 4 GB, so base_GB = 4. Profiler #410 shows 2M documents at 18 GB, giving per_million_GB = (18-4)/2 = 7 GB/M (not the stale 4 GB/M in the pinned skill card). For 5M documents: 4 + 5*7 = 39 GB.\"}"
+}

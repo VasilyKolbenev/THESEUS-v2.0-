@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D30_Q2_arch1_flat",
+  "prompt_sha256": "4f09842c97ca4fa3f546472be3b18e9ffeb1446ce35653d694a9ec15eb0082bb",
+  "latency_ms": 3336,
+  "usage": {
+    "input_tokens": 5633,
+    "input_tokens_details": {
+      "cached_tokens": 3311,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 112,
+    "output_tokens_details": {
+      "reasoning_tokens": 33
+    },
+    "total_tokens": 5745,
+    "attribution": {
+      "items": {
+        "msg_0c478d7150d1710d016b32bc09af0087d08df4f915b63aaddd": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c478d7150d1710d016b32bc09af0087d0a410aad8a90c4ef6": {
+          "input_tokens": 5063,
+          "cached_tokens": 5063,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 5063,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c478d7150d1710d016b32bc09af0087d0bcff85b612370f64": {
+          "input_tokens": 563,
+          "cached_tokens": 308,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 563,
+              "cached_tokens": 308,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c478d7150d1710d016b32bc0ade0887d0a1704290e4a45933": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 79,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 79
+            }
+          ]
+        },
+        "rs_0c478d7150d1710d016b32bc0a253c87d08ec97687382e3971": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 33
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"(2 * 6 + 3 * 9) + (4 + 5 * 4)\",\"final_answer\":63.0,\"reasoning\":\"The approved AuthGateway budget is 39 ms, and the approved SearchCluster sizing for a 5-million-document shard is 24 GB. Their numeric sum is 63.\"}"
+}

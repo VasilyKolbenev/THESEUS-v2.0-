@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D30_Q1_arch1_flat",
+  "prompt_sha256": "751df334ac221fbbb942178560e21b40ccfa020ef818a44e2da510cf05c10ff9",
+  "latency_ms": 6061,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 949,
+    "output_tokens": 954,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 949,
+        "output_tokens": 954,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 833
+    }
+  },
+  "content": "{\"python_code\":\"initial_timeout = 6\\nretry_wait = (48 - 6) / 3\\ninitial_timeout + 4 * retry_wait\",\"final_answer\":62.0,\"reasoning\":\"Trace #513 gives retry wait (48-6)/3 = 14 s; 4 retries takes 6 + 4*14 = 62 s.\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D15_Q2_arch1_flat",
+  "prompt_sha256": "4431abc43491dc1809da42cddd427a911525608eb7ccefabe7e7ea54c009a943",
+  "latency_ms": 2395,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 927,
+    "output_tokens": 190,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 927,
+        "output_tokens": 190,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 47
+    }
+  },
+  "content": "{\"python_code\":\"sig=2*6\\nstore=3*9\\ntotal=sig+store\\nprint(total)\\ntotal\",\"final_answer\":39.0,\"reasoning\":\"2 Ed25519 checks at 6 ms each = 12 ms; 3 session-store lookups at 9 ms each = 27 ms; total 12 + 27 = 39 ms, matching the locked AuthGateway SLA card budget.\"}"
+}

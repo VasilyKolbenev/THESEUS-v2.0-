@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D25_Q1_arch2_comp",
+  "prompt_sha256": "f15857e594f92d4a4d1595c673a6e2e465f2c25206ba00aee433fc163cb0614e",
+  "latency_ms": 2761,
+  "usage": {
+    "input_tokens": 5655,
+    "input_tokens_details": {
+      "cached_tokens": 3534,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 74,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5729,
+    "attribution": {
+      "items": {
+        "msg_0a37dc20eaa8dc90016b32bbcc279c87d091104475a5fcb498": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a37dc20eaa8dc90016b32bbcc279c87d0a0412dba48dac391": {
+          "input_tokens": 585,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 585,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a37dc20eaa8dc90016b32bbcc279c87d0bb77db097397cf08": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a37dc20eaa8dc90016b32bbccb61087d0845b61c8ce6ed47a": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 74,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 74
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"4 + 5 * 7\",\n  \"final_answer\": 39.0,\n  \"reasoning\": \"The empty node used 4 GB. The 2-million-document HNSW shard used 18 GB, implying 7 GB per million documents and 39 GB for 5 million.\"\n}"
+}

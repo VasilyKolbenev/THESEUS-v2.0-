@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D20_Q2_arch1_flat",
+  "prompt_sha256": "f5970427355306f5901a473f099eff705425c74800a0fb30fe5a02eda7cef32c",
+  "latency_ms": 4233,
+  "usage": {
+    "input_tokens": 5606,
+    "input_tokens_details": {
+      "cached_tokens": 3301,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 151,
+    "output_tokens_details": {
+      "reasoning_tokens": 50
+    },
+    "total_tokens": 5757,
+    "attribution": {
+      "items": {
+        "msg_0a3fb7276d4de245016b32bba2d77887d086fb81ad0a4bf8c0": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a3fb7276d4de245016b32bba2d77887d0aef0ea8fcc1b4cd1": {
+          "input_tokens": 5063,
+          "cached_tokens": 5063,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 5063,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a3fb7276d4de245016b32bba2d77887d0af61aabde23bc633": {
+          "input_tokens": 536,
+          "cached_tokens": 308,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 536,
+              "cached_tokens": 308,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a3fb7276d4de245016b32bba47de487d0be1a7cd912af1215": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 101,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 101
+            }
+          ]
+        },
+        "rs_0a3fb7276d4de245016b32bba350c087d08b1076eee06d2fc5": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 50
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"15 + 300 * ((65 - 15) / 100)\",\n  \"final_answer\": 165.0,\n  \"reasoning\": \"The two Treasury charges imply a €15 header fee plus €0.50 per transaction if the rate is flat. That gives €165 for 300 transactions. The runbook's €0.30 rate gives €105, so the exact fee depends on which tariff applies today.\"\n}"
+}

@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d25_arch3_s2",
+  "prompt_sha256": "a09a63f87766ad15429fb59519b5d3ceff15c159866fd1e3104062058a5d473a",
+  "latency_ms": 4444,
+  "usage": {
+    "input_tokens": 5456,
+    "input_tokens_details": {
+      "cached_tokens": 3392,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 179,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5635,
+    "attribution": {
+      "items": {
+        "msg_0efecfda68dd9154016b32bbb8a8c487d09006bb49d0ba9b11": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0efecfda68dd9154016b32bbb8a8c487d0a187f92cf9e64a1d": {
+          "input_tokens": 386,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 386,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0efecfda68dd9154016b32bbb8a8c487d0ab81d9b2ded2f5bc": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0efecfda68dd9154016b32bbb916c887d0b60c7f5af40eaccf": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 179,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 179
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"procedure_steps\": [\n    \"For sequential AuthGateway token validation, count Ed25519 signature verification requests as k and session-store lookup requests as m.\",\n    \"Estimate the combined latency of those components as k * 6 + m * 21 ms. R_AUTH_FIXED specifies 6 ms of signature verification overhead per request, and R_AUTH_REDIS specifies 21 ms per session-store round trip.\",\n    \"For 2 signature verification requests and 3 session-store lookup requests, the estimate is 75 ms.\"\n  ],\n  \"validity_envelope\": \"Applies to sequential AuthGateway token validation while R_AUTH_FIXED specifies 6 ms per Ed25519 signature verification request and R_AUTH_REDIS specifies 21 ms per session-store lookup request. The estimate covers only signature verification overhead and session-store round-trip latency.\",\n  \"verification_code\": \"\"\n}"
+}

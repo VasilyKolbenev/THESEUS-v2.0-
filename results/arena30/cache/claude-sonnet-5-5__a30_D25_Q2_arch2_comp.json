@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D25_Q2_arch2_comp",
+  "prompt_sha256": "e8b8dadb86bd721446505d1f2b5774ff36790c982d265abf93bfda019e936258",
+  "latency_ms": 2711,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1164,
+    "output_tokens": 335,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1164,
+        "output_tokens": 335,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 203
+    }
+  },
+  "content": "{\"python_code\":\"20 + 4 * 90\",\"final_answer\":380.0,\"reasoning\":\"Verified constants: pull/unpack 20 s (#331) and canary soak 90 s per wave (#332 derived from 110 s for 1 pull + 1 wave). With 4 waves: 20 + 4*90 = 380 s. The Release Playbook's 155 s lock is stale.\"}"
+}

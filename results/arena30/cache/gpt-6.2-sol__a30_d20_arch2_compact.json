@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d20_arch2_compact",
+  "prompt_sha256": "309516c3d369bc2d62a77a878451f7ef98823a35d86265e28a1532b341156bdc",
+  "latency_ms": 8271,
+  "usage": {
+    "input_tokens": 5688,
+    "input_tokens_details": {
+      "cached_tokens": 3256,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 480,
+    "output_tokens_details": {
+      "reasoning_tokens": 18
+    },
+    "total_tokens": 6168,
+    "attribution": {
+      "items": {
+        "msg_0011bb080cf0adae016b32bb7ec11c87d18109a43e43ab40d7": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0011bb080cf0adae016b32bb7ec11c87d1afcbaabea3d36c9c": {
+          "input_tokens": 618,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 618,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0011bb080cf0adae016b32bb7ec11c87d1b64bacf3c4f87408": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0011bb080cf0adae016b32bb7f894087d1be31fa13d04dbd0e": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 462,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 462
+            }
+          ]
+        },
+        "rs_0011bb080cf0adae016b32bb7f51fc87d1abdff5850e26b7b1": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 18
+        }
+      }
+    }
+  },
+  "content": "{\n  \"updated_memory_md\": \"## Skills & Runbooks\\n- [SKILL:auth-capacity-budget] AuthGateway SLA Card: 39 ms (2 Ed25519 checks × 6 ms + 3 session-store lookups × 9 ms). Jan 6 #104: 30 ms for 5 checks, no store calls. Jan 7 #108: 27 ms for 1 check + 1 store round-trip.\\n- [SKILL:billing-batch-quote] Finance Runbook: 75 EUR for 200 SEPA tx (15 EUR fixed + 0.30 EUR/tx). Treasury Jan 11 #219: 15 EUR header-only. Jan 12 #220: 65 EUR for 100 tx, implying 0.50 EUR/tx across observations.\\n- [SKILL:deploy-rollout-timer] Release Playbook: 155 s for 3 prod waves (20 s pull/unpack + 45 s/wave). Jan 16 #331: cold pull/unpack alone 20 s. Jan 17 #332: pull/unpack + 1 canary soak 110 s total, a 90 s increment over #331.\\n- [SKILL:search-node-sizing] Capacity Sheet: 24 GB RAM per 5M-doc shard (4 GB coordinator + 4 GB/million docs).\\n- [SKILL:webhook-deadline-calc] Partner Integration Card: 30 s to exhaust 4 retries (6 + 4 × 6 s).\\n\\n## January 2027\\n- Jan 2–5: CorePlatform onboarded, Auth/Billing docs verified, 142 CI suites green, Prometheus scrape 15 s, deploy dry run nominal.\\n- Jan 8–10: 14,000 EU edge Auth skill calls, Auth heartbeat green, Search snapshot uploaded with zero disk alerts.\\n- Jan 13–15: SEPA report sent to accounting, Auth SLA Card linked in onboarding wiki, Finance Runbook backed up to S3.\\n- Jan 18–20: Deploy rollout skill badge green in GitLab, BillingLedger monthly audit folder created, Release Playbook lint passed.\"\n}"
+}

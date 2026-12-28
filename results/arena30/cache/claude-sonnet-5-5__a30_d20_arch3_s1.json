@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_d20_arch3_s1",
+  "prompt_sha256": "64cff2f687ac1f16f3392ed8ffffbb2d54e666ff6b888e55a705052216dba326",
+  "latency_ms": 11354,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1911,
+    "output_tokens": 1572,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1911,
+        "output_tokens": 1572,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1191
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"R_DEP_SOAK\",\"SKILL:deploy-rollout-timer\"],\"minimal_root_nogoods\":[[\"R_DEP_SOAK\"]],\"confirmed_roots\":[\"R_DEP_PULL\"],\"inferred_root_updates\":{\"R_DEP_SOAK\":\"DeployPipeline canary health-check soak window is 90 seconds per wave.\"},\"reasoning\":\"OBS_1 confirms R_DEP_PULL exactly (20 s with 0 waves). OBS_2 then implies soak = 110 - 20 = 90 s per wave, contradicting R_DEP_SOAK = 45 s; since pull is independently confirmed, the minimal nogood is R_DEP_SOAK alone. The derived skill's locked 155 s (20 + 3*45) is therefore wrong—the true 3-wave duration is 20 + 3*90 = 290 s. OBS_3-5 are non-informative notes. Billing, webhook, and search roots are unconstrained by the observations, so they are neither confirmed nor contradicted.\"}"
+}

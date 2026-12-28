@@ -113,6 +113,14 @@ class HarnessRequestHandler(BaseHTTPRequestHandler):
             return self._serve_file(ROOT / "TIER1-PROOF.md", "text/plain")
         if route == "/THESEUS-CORE.md":
             return self._serve_file(ROOT / "THESEUS-CORE.md", "text/plain")
+        if route == "/media/arena30_memory_rot_curve.svg":
+            return self._serve_file(ROOT / "media" / "arena30_memory_rot_curve.svg", "image/svg+xml")
+        if route == "/api/theseus/arena30":
+            a30_path = ROOT / "results" / "arena30" / "arena30_results.json"
+            if not a30_path.exists():
+                return self._send_json({"ready": False})
+            doc = json.loads(a30_path.read_text(encoding="utf-8"))
+            return self._send_json({"ready": True, "sha256": doc.get("sha256"), "pooled": doc.get("pooled")})
         if route == "/api/theseus/cognition":
             cog_path = ROOT / "results" / "theseus_cognition" / "theseus_cognition_results.json"
             if not cog_path.exists():

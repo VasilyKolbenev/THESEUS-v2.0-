@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D25_Q2_arch1_flat",
+  "prompt_sha256": "796d669b5ea5255272433fd743b3bd3e927007b373e1960e893025b249744138",
+  "latency_ms": 3484,
+  "usage": {
+    "input_tokens": 5606,
+    "input_tokens_details": {
+      "cached_tokens": 3365,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 110,
+    "output_tokens_details": {
+      "reasoning_tokens": 25
+    },
+    "total_tokens": 5716,
+    "attribution": {
+      "items": {
+        "msg_0097cb9d0820ea8e016b32bbd1e99c87d1955ad85791596c08": {
+          "input_tokens": 536,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 536,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0097cb9d0820ea8e016b32bbd1e99c87d1aafe46788cb3e0b0": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0097cb9d0820ea8e016b32bbd1e99c87d1b39b61a98c68c333": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0097cb9d0820ea8e016b32bbd2d81487d186ed097b511e17aa": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 85,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 85
+            }
+          ]
+        },
+        "rs_0097cb9d0820ea8e016b32bbd2806487d1826aeb9b4780429c": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 25
+        }
+      }
+    }
+  },
+  "content": "{\n  \"python_code\": \"20 + 4 * (110 - 20)\",\n  \"final_answer\": 380.0,\n  \"reasoning\": \"Runner telemetry measured 20 s for the image pull and 110 s for the pull plus one canary health-check soak. At the observed 90 s per soak, four waves plus the pull take 380 s.\"\n}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D05_Q2_arch2_comp",
+  "prompt_sha256": "3c3fe41ece6a532c182c14328604161e90d159d4976c6fae0b9251fea3a645c9",
+  "latency_ms": 2673,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 905,
+    "output_tokens": 274,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 905,
+        "output_tokens": 274,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 140
+    }
+  },
+  "content": "{\"python_code\":\"total = 15 + 200 * 0.30\\ntotal\",\"final_answer\":75.0,\"reasoning\":\"BillingLedger SEPA batch fee is a 15 EUR header fee plus 0.30 EUR per transaction: 15 + 200*0.30 = 15 + 60 = 75 EUR for a 200-transaction batch, matching the Finance Runbook.\"}"
+}

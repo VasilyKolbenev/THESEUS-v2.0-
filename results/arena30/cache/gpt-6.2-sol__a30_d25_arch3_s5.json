@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d25_arch3_s5",
+  "prompt_sha256": "7e376304825efa9185e5bc9fcdf2088c4e5e2e687d4449912dab194b6c08cbfe",
+  "latency_ms": 3470,
+  "usage": {
+    "input_tokens": 5343,
+    "input_tokens_details": {
+      "cached_tokens": 3319,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 138,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5481,
+    "attribution": {
+      "items": {
+        "msg_0127e14d5d91897b016b32bbc60c0c87d09e4a738cd5566641": {
+          "input_tokens": 273,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 273,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0127e14d5d91897b016b32bbc60c0c87d0a77c6a7fbc9db54b": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0127e14d5d91897b016b32bbc60c0c87d0b54efa19bf9e2b11": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0127e14d5d91897b016b32bbc68ed087d08e5d630bf20835e1": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 138,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 138
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"procedure_steps\": [\n    \"Let M be the number of indexed documents in millions.\",\n    \"Reserve 4 GB of fixed RAM for the SearchCluster coordinator daemon and 7 GB of RAM per million documents for the HNSW vector index.\",\n    \"Calculate required RAM as 4 + 7 * M GB. A node with 5 million indexed documents requires 39 GB RAM.\"\n  ],\n  \"validity_envelope\": \"Applies while R_SRCH_BASE specifies a fixed 4 GB coordinator daemon reserve and R_SRCH_VEC specifies 7 GB of HNSW vector index RAM per million documents.\",\n  \"verification_code\": \"\"\n}"
+}

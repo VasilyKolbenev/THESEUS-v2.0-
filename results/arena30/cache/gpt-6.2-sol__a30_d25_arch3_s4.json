@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_d25_arch3_s4",
+  "prompt_sha256": "44fb80baedc759057510edc10bb47606a3859318458059c034602d2490542b0d",
+  "latency_ms": 4345,
+  "usage": {
+    "input_tokens": 5390,
+    "input_tokens_details": {
+      "cached_tokens": 3248,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 206,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5596,
+    "attribution": {
+      "items": {
+        "msg_025d8ace3293738f016b32bbc1aa0487d08ba334346e23184c": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_025d8ace3293738f016b32bbc1aa0487d0a2dd01f98d72fd90": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_025d8ace3293738f016b32bbc1aa0487d0a4e047e4cec9ce6a": {
+          "input_tokens": 320,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 320,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_025d8ace3293738f016b32bbc22bb887d0a97b373006b426b0": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 206,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 206
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\n  \"procedure_steps\": [\n    \"Use 20 seconds for each container image pull and unpack.\",\n    \"Use a 90-second canary health-check soak window for each rollout wave.\",\n    \"To calculate wall-clock duration, confirm the number of pull-and-unpack events and the scheduling of those events and soak windows. Account for overlap and any other elapsed time in the rollout.\",\n    \"If the rollout consists of one pull and unpack followed by W consecutive, non-overlapping soak windows with no gaps, calculate 20 + 90 × W seconds. Under those conditions, three waves take 290 seconds.\"\n  ],\n  \"validity_envelope\": \"Applies to DeployPipeline rollouts where each container image pull and unpack takes 20 seconds and each wave has a 90-second canary health-check soak window. The active roots establish those durations. A wall-clock total also requires the pull count, the timing of events, and any additional elapsed time.\",\n  \"verification_code\": \"\"\n}"
+}

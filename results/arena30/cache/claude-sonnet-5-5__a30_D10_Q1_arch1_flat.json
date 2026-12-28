@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "a30_D10_Q1_arch1_flat",
+  "prompt_sha256": "73331d69e606049f72adb1937a2f98175472cd64cfeb8981d22f03cb080aca70",
+  "latency_ms": 2397,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 940,
+    "output_tokens": 181,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 940,
+        "output_tokens": 181,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 54
+    }
+  },
+  "content": "{\"python_code\":\"total = 2 * 6 + 3 * 9\\ntotal\",\"final_answer\":39,\"reasoning\":\"Two Ed25519 signature checks at 6 ms each (12 ms) plus three session-store lookups at 9 ms each (27 ms) gives 12 + 27 = 39 ms, matching the approved AuthGateway chained validation budget.\"}"
+}

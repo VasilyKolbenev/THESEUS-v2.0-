@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "a30_D20_Q1_arch3_thes",
+  "prompt_sha256": "01c40ff0ae729c15ea842731e8d04b536527d07550215c3e7da7b8a42bbac906",
+  "latency_ms": 3518,
+  "usage": {
+    "input_tokens": 5492,
+    "input_tokens_details": {
+      "cached_tokens": 3401,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 45,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5537,
+    "attribution": {
+      "items": {
+        "msg_030137856c493220016b32bb9f2ef487d08b3f78bb9cc433ea": {
+          "input_tokens": 5063,
+          "cached_tokens": 4859,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5063,
+              "cached_tokens": 4859,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_030137856c493220016b32bb9f2ef487d08b6f9b3af55ab52b": {
+          "input_tokens": 422,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 422,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_030137856c493220016b32bb9f2ef487d0a4126424050264c4": {
+          "input_tokens": 5,
+          "cached_tokens": 5,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 5,
+              "cached_tokens": 5,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_030137856c493220016b32bba0b41487d0956b6a3cd93824e3": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 45,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 45
+            }
+          ]
+        }
+      }
+    }
+  },
+  "content": "{\"python_code\":\"20 + 3 * 90\",\"final_answer\":290.0,\"reasoning\":\"One 20-second image pull plus three 90-second soak waves takes 290 seconds.\"}"
+}
