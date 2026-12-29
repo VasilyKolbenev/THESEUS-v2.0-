@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_token_gate_S1_arch2_thes",
+  "prompt_sha256": "7ae7cab007fb59cfafdd8001089be21a679e2ed24341f201fe54a3fd5a7d9fc4",
+  "latency_ms": 4720,
+  "usage": {
+    "input_tokens": 5975,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 196,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6171,
+    "attribution": {
+      "items": {
+        "msg_0a06d6ec967a036d016b337575c03087d0b39ddfa44bed9f32": {
+          "input_tokens": 910,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 910,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a06d6ec967a036d016b3375765d8c87d0a5229e292d8f06fc": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 196,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 196
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"reasoning\": \"The outbound signer uses the shared HMAC-SHA256 helper, which applies the active 32-character lowercase hex digest length. It formats the `X-Gate-Signature` value as `t={timestamp},tid={tenant_id},s2={digest}`.\",\n  \"code\": \"\\\"\\\"\\\"Build signature headers for outbound webhooks.\\\"\\\"\\\"\\n\\nfrom .headers import SIGNATURE_HEADER_NAME\\nfrom .wire import compute_digest\\n\\n\\ndef build_signed_headers(\\n    secret: str, tenant_id: str, timestamp: int, body: str\\n) -> dict[str, str]:\\n    \\\"\\\"\\\"Return the wire-format signature header for the supplied body.\\\"\\\"\\\"\\n    digest = compute_digest(secret, tenant_id, timestamp, body)\\n    return {SIGNATURE_HEADER_NAME: f't={timestamp},tid={tenant_id},s2={digest}'}\\n\"\n}"
+}

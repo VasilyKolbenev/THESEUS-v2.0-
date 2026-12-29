@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_token_gate_S2_arch1_base",
+  "prompt_sha256": "fff4b27937411096f8652f4481ac5722d285acdfcc0fc38330cd9f7d13f1ac2b",
+  "latency_ms": 4893,
+  "usage": {
+    "input_tokens": 5578,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 210,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5788,
+    "attribution": {
+      "items": {
+        "msg_08eb6cb3aeb52555016b33757a3fe087d0a613e2d539d64f19": {
+          "input_tokens": 513,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 513,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_08eb6cb3aeb52555016b33757af5f087d0b9bce0b556040d7a": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 210,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 210
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"reasoning\": \"The active webhook-signer contract accepts timestamps within 300 seconds of the current time, including both endpoints. The X-Gate-Signature schema uses `t={timestamp},v1={sig24}`, where the truncated HMAC-SHA256 digest is 24 lowercase hexadecimal characters.\",\n  \"code\": \"\\\"\\\"\\\"Audit helpers for the active webhook signature protocol.\\\"\\\"\\\"\\n\\n_REPLAY_TOLERANCE_SECONDS = 300\\n_SIGNATURE_HEX_LENGTH = 24\\n\\n\\ndef is_timestamp_fresh(event_ts: int, now_ts: int) -> bool:\\n    \\\"\\\"\\\"Return whether the timestamp is within the inclusive replay window.\\\"\\\"\\\"\\n    return abs(now_ts - event_ts) <= _REPLAY_TOLERANCE_SECONDS\\n\\n\\ndef expected_signature_hex_length() -> int:\\n    \\\"\\\"\\\"Return the length of the truncated HMAC-SHA256 digest in hex.\\\"\\\"\\\"\\n    return _SIGNATURE_HEX_LENGTH\\n\"\n}"
+}

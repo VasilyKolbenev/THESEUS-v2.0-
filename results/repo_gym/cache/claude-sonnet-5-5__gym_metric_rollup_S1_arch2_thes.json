@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_metric_rollup_S1_arch2_thes",
+  "prompt_sha256": "f46c4ab19a9f3ea2b4b745c4b7f0e5e6853329233a57d3fa0cb2a9484496691c",
+  "latency_ms": 9495,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1306,
+    "output_tokens": 1080,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1306,
+        "output_tokens": 1080,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 290
+    }
+  },
+  "content": "{\"reasoning\":\"Uses the active constants align_bucket/BUCKET_SECONDS=300, ALLOWED_ERROR_PPM=2_000 and CRITICAL_BURN_RATE=4.5, with PPM_SCALE=1_000_000 from units.py to compute observed_error_ppm and burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2). Each returned dict carries exactly bucket_ts, total, errors, burn_rate, critical, sorted ascending by bucket_ts.\",\"code\":\"'''Streaming rollup of error events into aligned SLO burn-rate buckets.'''\\n\\nfrom metric_rollup.bucketing import (\\n    ALLOWED_ERROR_PPM,\\n    CRITICAL_BURN_RATE,\\n    align_bucket,\\n)\\nfrom metric_rollup.units import PPM_SCALE\\n\\n\\ndef rollup_events(events: list[tuple[int, bool]]) -> list[dict]:\\n    '''Group (timestamp_sec, is_error) tuples by aligned 5-minute bucket.'''\\n    totals: dict[int, int] = {}\\n    err_counts: dict[int, int] = {}\\n\\n    for ts, is_error in events:\\n        bucket_ts = align_bucket(int(ts))\\n        totals[bucket_ts] = totals.get(bucket_ts, 0) + 1\\n        if is_error:\\n            err_counts[bucket_ts] = err_counts.get(bucket_ts, 0) + 1\\n\\n    buckets: list[dict] = []\\n    for bucket_ts in sorted(totals):\\n        total = totals[bucket_ts]\\n        errors = err_counts.get(bucket_ts, 0)\\n        observed_error_ppm = (errors * PPM_SCALE) / total\\n        burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2)\\n        buckets.append(\\n            {\\n                'bucket_ts': bucket_ts,\\n                'total': total,\\n                'errors': errors,\\n                'burn_rate': burn_rate,\\n                'critical': burn_rate >= CRITICAL_BURN_RATE,\\n            }\\n        )\\n\\n    return buckets\\n\"}"
+}

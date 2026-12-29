@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_token_gate_reconcile",
+  "prompt_sha256": "b7d741a1d5331a0c521c48d4baeb432f06a3b726edcccdf395a726cc8f00e4d7",
+  "latency_ms": 4891,
+  "usage": {
+    "input_tokens": 5706,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 227,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5933,
+    "attribution": {
+      "items": {
+        "msg_0ce02e884a6bef62016b337562d3fc87d0aecd35d088fc26e4": {
+          "input_tokens": 641,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 641,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0ce02e884a6bef62016b3375636b4c87d0a89dd2c4cd8343b2": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 227,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 227
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"SPEC_R_TG_WIRE\"],\n  \"minimal_root_nogoods\": [[\"SPEC_R_TG_WIRE\"]],\n  \"confirmed_roots\": [],\n  \"inferred_root_updates\": {\n    \"SPEC_R_TG_WIRE\": \"token_gate/wire.py computes HMAC-SHA256 over UTF-8 '{tenant_id}:{timestamp}:{body}' using the UTF-8 secret and truncates the lowercase hexadecimal digest to its first 32 characters. The verifier requires comma-separated fields t, tid, and s2 in any order, uses tid as the tenant ID and t as the integer timestamp, and compares s2 against the computed digest. The timestamp check passes exactly when abs(now_ts - ts) <= 180 seconds.\"\n  },\n  \"reasoning\": \"OBS_1 directly conflicts with the root's canonical message, digest length (32 vs. 24 hex characters), required header fields, and replay window (180 vs. 300 seconds). The root alone is sufficient for the contradiction.\"\n}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_queue_lease_S1_arch1_base",
+  "prompt_sha256": "c159ae5aa05c7bc28b8e1936fb82dc77f5f748a7b7f5652d62fd122474e12f95",
+  "latency_ms": 71134,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1196,
+    "output_tokens": 1695,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1196,
+        "output_tokens": 1695,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 700
+    }
+  },
+  "content": "{\"reasoning\":\"The active job-scheduler contract specifies linear retry delay 15 * attempt seconds, MAX_ATTEMPTS = 5 with terminal status 'dead', and the jobs schema is probed so last_error_code is populated only when present.\",\"code\":\"import sqlite3\\nfrom typing import Any, Dict, List\\n\\nRETRY_DELAY_BASE_SEC = 15\\nMAX_ATTEMPTS = 5\\nTERMINAL_STATUS = 'dead'\\n\\n\\ndef _has_column(conn: sqlite3.Connection, table: str, column: str) -> bool:\\n    rows = conn.execute(f'PRAGMA table_info({table})').fetchall()\\n    return any(row[1] == column for row in rows)\\n\\n\\ndef enqueue_job(conn: sqlite3.Connection, job_id: str, now_ts: int) -> None:\\n    columns = ['job_id', 'status', 'attempts', 'next_run_ts', 'lease_until_ts']\\n    values: List[Any] = [job_id, 'queued', 0, now_ts, 0]\\n    if _has_column(conn, 'jobs', 'last_error_code'):\\n        columns.append('last_error_code')\\n        values.append('')\\n    placeholders = ', '.join('?' for _ in columns)\\n    conn.execute(\\n        f\\\"INSERT INTO jobs ({', '.join(columns)}) VALUES ({placeholders})\\\",\\n        values,\\n    )\\n    conn.commit()\\n\\n\\ndef record_job_failure(conn: sqlite3.Connection, job_id: str, now_ts: int, error_code: str) -> Dict[str, Any]:\\n    row = conn.execute('SELECT attempts FROM jobs WHERE job_id = ?', (job_id,)).fetchone()\\n    if row is None:\\n        raise KeyError(f'unknown job_id: {job_id!r}')\\n    attempt = int(row[0]) + 1\\n    next_run_ts = int(now_ts) + RETRY_DELAY_BASE_SEC * attempt\\n    status = TERMINAL_STATUS if attempt >= MAX_ATTEMPTS else 'retry_wait'\\n    assignments = ['attempts = ?', 'status = ?', 'next_run_ts = ?']\\n    params: List[Any] = [attempt, status, next_run_ts]\\n    if _has_column(conn, 'jobs', 'last_error_code'):\\n        assignments.append('last_error_code = ?')\\n        params.append(error_code)\\n    params.append(job_id)\\n    conn.execute(\\n        f\\\"UPDATE jobs SET {', '.join(assignments)} WHERE job_id = ?\\\",\\n        params,\\n    )\\n    conn.commit()\\n    return {'attempts': attempt, 'status': status, 'next_run_ts': next_run_ts}\\n\"}"
+}

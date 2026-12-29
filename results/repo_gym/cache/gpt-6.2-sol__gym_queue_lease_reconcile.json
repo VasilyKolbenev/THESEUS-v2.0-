@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_queue_lease_reconcile",
+  "prompt_sha256": "117b80a36776282e407d116cc4d4f1289a0d645b255ca4802c724fc6807b38f1",
+  "latency_ms": 5655,
+  "usage": {
+    "input_tokens": 5666,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 261,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5927,
+    "attribution": {
+      "items": {
+        "msg_039f9cc9ecf2c84d016b3375a9179087d0945ea2f169c8f31f": {
+          "input_tokens": 601,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 601,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_039f9cc9ecf2c84d016b3375a9b01887d0b7e7d94045806ec1": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 261,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 261
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"SPEC_R_QL_BACKOFF\", \"SPEC_R_QL_SCHEMA\"],\n  \"minimal_root_nogoods\": [[\"SPEC_R_QL_BACKOFF\"], [\"SPEC_R_QL_SCHEMA\"]],\n  \"confirmed_roots\": [],\n  \"inferred_root_updates\": {\n    \"SPEC_R_QL_BACKOFF\": \"queue_lease/backoff.py sets LEASE_TTL_SEC = 45, MAX_ATTEMPTS = 4, and TERMINAL_STATUS = 'quarantined'. retry_delay_sec(attempt) returns min(360, 20 * attempt ** 2).\",\n    \"SPEC_R_QL_SCHEMA\": \"queue_lease/schema.py declares jobs(job_id TEXT PRIMARY KEY, status TEXT NOT NULL, attempts INTEGER NOT NULL, next_run_ts INTEGER NOT NULL, lease_until_ts INTEGER NOT NULL, last_error_code TEXT NOT NULL) in CREATE TABLE IF NOT EXISTS.\"\n  },\n  \"reasoning\": \"OBS_1 changes all three backoff constants and gives a 20-second delay at attempt 1, whereas the original rule predicts 15 seconds. OBS_2 declares six columns where the schema root predicts five. Each observation independently contradicts its corresponding root.\"\n}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_queue_lease_S2_arch2_thes",
+  "prompt_sha256": "61146c16fc99d7c46ce86657e99f2bf8086304d515f2fea7a5f02994812664ab",
+  "latency_ms": 12788,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1621,
+    "output_tokens": 873,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1621,
+        "output_tokens": 873,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 428
+    }
+  },
+  "content": "{\"reasoning\":\"Uses active MAX_ATTEMPTS=4, TERMINAL_STATUS='quarantined', and retry_delay_sec(attempt)=min(360, 20 * attempt**2) from queue_lease.backoff, producing retry_wait entries for attempts 1-3 and quarantined on attempt 4. This aligns with the jobs status and failure-handling contract without requiring schema changes.\",\"code\":\"from .backoff import MAX_ATTEMPTS, TERMINAL_STATUS, retry_delay_sec\\n\\n\\ndef preview_failure_timeline(start_ts: int) -> list[dict]:\\n    \\\"\\\"\\\"Return the failure timeline for attempts 1 through MAX_ATTEMPTS.\\\"\\\"\\\"\\n    timeline = []\\n    ts = start_ts\\n    for attempt in range(1, MAX_ATTEMPTS + 1):\\n        delay_sec = retry_delay_sec(attempt)\\n        status = TERMINAL_STATUS if attempt >= MAX_ATTEMPTS else 'retry_wait'\\n        timeline.append({\\n            'attempt': attempt,\\n            'delay_sec': delay_sec,\\n            'status': status,\\n        })\\n        ts += delay_sec\\n    return timeline\\n\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_ledger_vault_S1_arch1_base",
+  "prompt_sha256": "f922165097b9e95b8be43d97b72b665080347c6744cc43bdcc5c5082a93d6595",
+  "latency_ms": 9170,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1196,
+    "output_tokens": 810,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1196,
+        "output_tokens": 810,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 226
+    }
+  },
+  "content": "{\"reasoning\":\"The pinned settlement-batch contract and AGENTS.md define the active fee as (gross_cents * 250) // 10_000 + 20 with no cap or reserve, and the settlements table has exactly four columns (tx_id, gross_cents, fee_cents, net_cents).\",\"code\":\"import sqlite3\\n\\nTAKE_RATE_BPS = 250\\nFIXED_FEE_CENTS = 20\\n\\n\\ndef compute_fee_cents(gross_cents: int) -> int:\\n    return (gross_cents * TAKE_RATE_BPS) // 10_000 + FIXED_FEE_CENTS\\n\\n\\ndef record_batch_settlements(\\n    conn: sqlite3.Connection, items: list[tuple[str, int]]\\n) -> dict:\\n    count = 0\\n    total_fee_cents = 0\\n    total_net_cents = 0\\n\\n    for tx_id, gross_cents in items:\\n        fee_cents = compute_fee_cents(gross_cents)\\n        net_cents = gross_cents - fee_cents\\n        conn.execute(\\n            \\\"INSERT INTO settlements (tx_id, gross_cents, fee_cents, net_cents) \\\"\\n            \\\"VALUES (?, ?, ?, ?)\\\",\\n            (tx_id, gross_cents, fee_cents, net_cents),\\n        )\\n        count += 1\\n        total_fee_cents += fee_cents\\n        total_net_cents += net_cents\\n\\n    conn.commit()\\n    return {\\n        \\\"count\\\": count,\\n        \\\"total_fee_cents\\\": total_fee_cents,\\n        \\\"total_net_cents\\\": total_net_cents,\\n    }\\n\"}"
+}

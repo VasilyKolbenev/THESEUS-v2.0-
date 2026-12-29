@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_ledger_vault_heal_1",
+  "prompt_sha256": "066658668b6446b0dde305d07759a8badf4e85800e9d2f308858fbd0076a7946",
+  "latency_ms": 7576,
+  "usage": {
+    "input_tokens": 5670,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 375,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6045,
+    "attribution": {
+      "items": {
+        "msg_0a71d4d65ea15d68016b33753d697087d1963e29a9a4f5975e": {
+          "input_tokens": 605,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 605,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0a71d4d65ea15d68016b33753e450c87d1a47742e1dff70604": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 375,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 375
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"procedure_steps\": [\n    \"Compute `fee_cents` using `ledger_vault.tariff.compute_fee_cents(gross_cents)`, which returns `min(950, (gross_cents * 180) // 10_000 + 35)`.\",\n    \"Compute `reserve_hold_cents` using `ledger_vault.tariff.compute_reserve_cents(gross_cents)`, which returns `(gross_cents * 500) // 10_000`.\",\n    \"Compute `net_cents = gross_cents - fee_cents - reserve_hold_cents`. The active roots specify the fee, reserve, and storage schema. This procedure treats net as the amount payable after both deductions.\",\n    \"Initialize the SQLite schema with `ledger_vault.db.init_db(conn)`. Use a parameterized `INSERT INTO settlements (tx_id, gross_cents, fee_cents, reserve_hold_cents, net_cents) VALUES (?, ?, ?, ?, ?)` and bind the five values in that order.\",\n    \"For merchant payout quotes, compute `disbursable_cents = gross_cents - fee_cents - reserve_hold_cents` using the same tariff helpers.\"\n  ],\n  \"validity_envelope\": \"Применимо, пока `ledger_vault/tariff.py` соответствует корню `R_LV_TARIFF` (`sha256:71cdaa7fa07e3f8c`) и спецификации `SPEC_R_LV_TARIFF`, а `ledger_vault/db.py` соответствует корню `R_LV_SCHEMA` (`sha256:3aa0685917f4629e`) и спецификации `SPEC_R_LV_SCHEMA`. При изменении любого из этих корней повторно проверьте процедуру.\",\n  \"verification_code\": \"\"\n}"
+}

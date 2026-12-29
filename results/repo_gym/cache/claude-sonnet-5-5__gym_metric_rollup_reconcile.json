@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_metric_rollup_reconcile",
+  "prompt_sha256": "e9e1eb405b81454246a21bf7e0a178b9fa10fd42f2f0f6bc0804721f18dbf50f",
+  "latency_ms": 5886,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 822,
+    "output_tokens": 604,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 822,
+        "output_tokens": 604,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 165
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"SPEC_R_MR_SLO\"],\"minimal_root_nogoods\":[],\"confirmed_roots\":[],\"inferred_root_updates\":{\"SPEC_R_MR_SLO\":\"metric_rollup/bucketing.py defines BUCKET_SECONDS=300, ALLOWED_ERROR_PPM=2_000, CRITICAL_BURN_RATE=4.5.\"},\"reasoning\":\"All three constants asserted by SPEC_R_MR_SLO are numerically falsified by OBS_1: 300 != 60 for BUCKET_SECONDS, 2_000 != 5000 for ALLOWED_ERROR_PPM, and 4.5 != 6.0 for CRITICAL_BURN_RATE. Since the file's align_bucket also uses the new 300-second bucket, the observed values are internally coherent rather than a partial edit, so the root's joint claim is contradicted as a whole. As the sole active root it cannot be exonerated by any other root (no confounded pair exists, hence no minimal nogood set), and nothing in the observation independently re-verifies the original values, so confirmed_roots is empty. The observation gives one unambiguous replacement triple, allowing the root to be updated directly.\"}"
+}

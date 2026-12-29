@@ -191,6 +191,28 @@ THESEUS_MCP_TOOLS: list[dict[str, Any]] = [
             "required": ["command"],
         },
     },
+    {
+        "name": "theseus_doctor",
+        "description": "Самодиагностика среды THESEUS v3.5 (0 токенов): проверить провайдеров (OpenAI/Anthropic/Gemini/OpenRouter/Ollama), целостность SQLite ATMS-цепи, песочницу Python и капсулы .theseus.json.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "workspace_dir": {"type": "string", "description": "Путь к рабочей директории (по умолчанию '.')"},
+            },
+        },
+    },
+    {
+        "name": "theseus_export_trajectories",
+        "description": "Экспорт верифицированных траекторий самокоррекции и контрфактических пар (W+ chosen vs W- rejected) в форматах DPO и OpenAI SFT JSONL для дообучения моделей.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "out_dir": {"type": "string", "description": "Директория выгрузки (по умолчанию runtime/trajectories)"},
+                "format": {"type": "string", "enum": ["all", "dpo", "openai-sft"]},
+                "source": {"type": "string", "enum": ["all", "sqlite", "benchmarks"]},
+            },
+        },
+    },
 ]
 
 
@@ -266,6 +288,14 @@ class TheseusMCPServer:
             )
         if name == "theseus_guard_command":
             return self.harness.guard_command(str(args["command"]), context=str(args.get("context") or ""))
+        if name == "theseus_doctor":
+            return self.harness.doctor(workspace_dir=str(args.get("workspace_dir") or "."), probe_ollama=False)
+        if name == "theseus_export_trajectories":
+            return self.harness.export_trajectories(
+                out_dir=str(args.get("out_dir") or "runtime/trajectories"),
+                fmt=str(args.get("format") or "all"),
+                source=str(args.get("source") or "all"),
+            )
         raise ValueError(f"Неизвестный инструмент THESEUS MCP: {name}")
 
     def handle_jsonrpc(self, msg: dict[str, Any]) -> dict[str, Any] | None:
@@ -282,7 +312,7 @@ class TheseusMCPServer:
                 "result": {
                     "protocolVersion": proto,
                     "capabilities": {"tools": {"listChanged": False}},
-                    "serverInfo": {"name": "theseus-cognitive-harness", "version": "3.0.0"},
+                    "serverInfo": {"name": "theseus-cognitive-harness", "version": "3.5.0"},
                 },
             }
         if method == "ping":

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_token_gate_S1_arch2_thes",
+  "prompt_sha256": "e0d383cfaf59c38b111b6512d379bacf75d29536ecfff78999f30cec22b23043",
+  "latency_ms": 6890,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1600,
+    "output_tokens": 901,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1600,
+        "output_tokens": 901,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 269
+    }
+  },
+  "content": "{\"reasoning\":\"The active wire protocol signs `f\\\"{tenant_id}:{timestamp}:{body}\\\"` with HMAC-SHA256 truncated to DIGEST_HEX_LEN=32, and emits the comma-separated header `t=...,tid=...,s2=...` under SIGNATURE_HEADER_NAME 'X-Gate-Signature' with no spaces, matching token_gate/wire.py and token_gate/headers.py.\",\"code\":\"\\\"\\\"\\\"Outbound request signing helpers for the token_gate wire protocol.\\\"\\\"\\\"\\n\\nimport hashlib\\nimport hmac\\n\\nSIGNATURE_HEADER_NAME = 'X-Gate-Signature'\\nDIGEST_HEX_LEN = 32\\n\\n\\ndef compute_digest(secret: str, tenant_id: str, timestamp: int, body: str) -> str:\\n    \\\"\\\"\\\"Return the truncated hex HMAC-SHA256 digest for the canonical payload.\\\"\\\"\\\"\\n    msg = f'{tenant_id}:{timestamp}:{body}'.encode('utf-8')\\n    return hmac.new(\\n        secret.encode('utf-8'), msg, hashlib.sha256\\n    ).hexdigest()[:DIGEST_HEX_LEN]\\n\\n\\ndef build_signed_headers(\\n    secret: str, tenant_id: str, timestamp: int, body: str\\n) -> dict[str, str]:\\n    \\\"\\\"\\\"Build outbound headers carrying the signed wire payload envelope.\\\"\\\"\\\"\\n    sig = compute_digest(secret, tenant_id, int(timestamp), body)\\n    header_val = f't={int(timestamp)},tid={tenant_id},s2={sig}'\\n    return {SIGNATURE_HEADER_NAME: header_val}\\n\"}"
+}

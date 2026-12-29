@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_queue_lease_reconcile",
+  "prompt_sha256": "117b80a36776282e407d116cc4d4f1289a0d645b255ca4802c724fc6807b38f1",
+  "latency_ms": 11387,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1107,
+    "output_tokens": 1576,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1107,
+        "output_tokens": 1576,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1030
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"SPEC_R_QL_BACKOFF\",\"SPEC_R_QL_SCHEMA\"],\"minimal_root_nogoods\":[[\"SPEC_R_QL_BACKOFF\"],[\"SPEC_R_QL_SCHEMA\"]],\"confirmed_roots\":[],\"inferred_root_updates\":{\"SPEC_R_QL_BACKOFF\":\"queue_lease/backoff.py sets LEASE_TTL_SEC=45, MAX_ATTEMPTS=4, TERMINAL_STATUS='quarantined', and retry_delay_sec(attempt)=min(360, 20*(attempt**2)).\",\"SPEC_R_QL_SCHEMA\":\"queue_lease/schema.py defines jobs(job_id TEXT PRIMARY KEY, status TEXT NOT NULL, attempts INTEGER NOT NULL, next_run_ts INTEGER NOT NULL, lease_until_ts INTEGER NOT NULL, last_error_code TEXT NOT NULL).\"},\"reasoning\":\"OBS_1 directly contradicts R1 on four independent values: 45 != 30, 4 != 5, min(360, 20*a^2) != 15*a, and 'quarantined' != 'dead'. OBS_2 directly contradicts R2 by adding the sixth NOT NULL column last_error_code to the jobs table. Each contradiction is attributable to a single root, so the minimal nogoods are the singleton sets. Neither root retains its original exact value, so no root is confirmed.\"}"
+}

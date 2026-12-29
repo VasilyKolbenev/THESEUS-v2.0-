@@ -1,0 +1,69 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_queue_lease_S2_arch2_thes",
+  "prompt_sha256": "4510306b823a43ca0f8bfb6afa8185dc2024c2c9f084ecc299ef8d6d2e4a4df9",
+  "latency_ms": 6865,
+  "usage": {
+    "input_tokens": 5889,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 348,
+    "output_tokens_details": {
+      "reasoning_tokens": 44
+    },
+    "total_tokens": 6237,
+    "attribution": {
+      "items": {
+        "msg_06f29d33743f4b3e016b3375d69a5087d29b604e747c58d1eb": {
+          "input_tokens": 824,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 824,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06f29d33743f4b3e016b3375d8188c87d2aa518069da5ce231": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 304,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 304
+            }
+          ]
+        },
+        "rs_06f29d33743f4b3e016b3375d745d887d293e0e05027f39fa3": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 44
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"reasoning\": \"The active backoff formula, min(360, 20 * attempt ** 2), advances the simulated timestamp by 20, 80, and 180 seconds for the first three failures. At MAX_ATTEMPTS = 4, the preview reports TERMINAL_STATUS ('quarantined') with a zero delay because no retry is scheduled.\",\n  \"code\": \"\\\"\\\"\\\"Preview retry delays and statuses for consecutive job failures.\\\"\\\"\\\"\\n\\nfrom .backoff import MAX_ATTEMPTS, TERMINAL_STATUS, retry_delay_sec\\n\\n\\ndef preview_failure_timeline(start_ts: int) -> list[dict]:\\n    \\\"\\\"\\\"Simulate failures from start_ts through the terminal attempt.\\\"\\\"\\\"\\n    timeline = []\\n    ts = start_ts\\n\\n    for attempt in range(1, MAX_ATTEMPTS + 1):\\n        if attempt == MAX_ATTEMPTS:\\n            timeline.append({\\n                \\\"attempt\\\": attempt,\\n                \\\"delay_sec\\\": 0,\\n                \\\"status\\\": TERMINAL_STATUS,\\n            })\\n            break\\n\\n        next_run_ts = ts + retry_delay_sec(attempt)\\n        timeline.append({\\n            \\\"attempt\\\": attempt,\\n            \\\"delay_sec\\\": next_run_ts - ts,\\n            \\\"status\\\": \\\"retry_wait\\\",\\n        })\\n        ts = next_run_ts\\n\\n    return timeline\\n\"\n}"
+}

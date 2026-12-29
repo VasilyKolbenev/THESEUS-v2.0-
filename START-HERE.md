@@ -88,7 +88,7 @@ python -B -X utf8 nous_bench.py --run-api --provider openai-api --model gpt-4.1 
 Никаких внешних библиотек ставить не нужно — используется чистый `Python 3.12` из коробки.
 
 ### Шаг 1. Открыть голографическую студию `THESEUS Spatial Lab`
-Дважды кликни **[Start-Theseus.cmd](Start-Theseus.cmd)** (или `Start-Nous6.cmd`) либо выполни в терминале:
+Дважды кликни **[Start-Theseus.cmd](Start-Theseus.cmd)** либо выполни в терминале:
 ```powershell
 python -B -X utf8 theseus_studio.py
 ```
@@ -114,6 +114,6 @@ python -B -X utf8 nous_bench.py --verify
 - **[THESEUS-CORE.md](THESEUS-CORE.md)** — **новое когнитивное ядро `THESEUS v2.0`: Предиктивный диссонанс без слов отмены + Контрфактическая репетиция `W+ / W-` без экранных подсказок `EVSI` (`47/48` на `Claude Sonnet 5.5` и `GPT-6.2-Sol` против `24/48` у `Strong 2026 Agent`, $p = 2.38 \times 10^{-7}$)**.
 - **[TIER1-PROOF.md](TIER1-PROOF.md)** — **главное внешнее досье (`N=120` нетронутых задач из `Princeton MQuAKE-CF`, `Apple GSM-Symbolic P2`, `Anthropic Sycophancy`, `ACL SelfAware` против `Strong 2026 Agent`, `p = 0.0017`, стресс-тест 40 «грязных» RFC, пересадка `Claude → 593 B → GPT` и таблица `TCO` в `\$`)**.
 - **[REDTEAM-AUDIT.md](REDTEAM-AUDIT.md)** — перекрёстный Red-Team аудит безопасности и матрица закрытия блокеров.
-- **[FRONTIER-7.md](FRONTIER-7.md)** — 5 прорывов Сезона II (эпистемическая мРНК для микро-моделей `0.6B`, дикая автокалибровка, парадокс одиночного Эго в команде, Сон `≤ 512` байт и 24ч Пульс).
-- **[FRONTIER-6.md](FRONTIER-6.md)** — рождение базовых органов самоконтроля (`N6-01..N6-05`).
-- **[EXPERIMENT-100.md](EXPERIMENT-100.md)** и **[PAPER-NOUS-2027.md](PAPER-NOUS-2027.md)** — двойной слепой экзамен финала серии `№01–100` и двуязычный научный препринт.
+- **[FRONTIER-7.md](docs/research-history/FRONTIER-7.md)** — 5 прорывов Сезона II (эпистемическая мРНК для микро-моделей `0.6B`, дикая автокалибровка, парадокс одиночного Эго в команде, Сон `≤ 512` байт и 24ч Пульс).
+- **[FRONTIER-6.md](docs/research-history/FRONTIER-6.md)** — рождение базовых органов самоконтроля (`N6-01..N6-05`).
+- **[EXPERIMENT-100.md](docs/research-history/EXPERIMENT-100.md)** и **[PAPER-NOUS-2027.md](docs/research-history/PAPER-NOUS-2027.md)** — двойной слепой экзамен финала серии `№01–100` и двуязычный научный препринт.

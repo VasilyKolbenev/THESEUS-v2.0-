@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_token_gate_S2_arch1_base",
+  "prompt_sha256": "fff4b27937411096f8652f4481ac5722d285acdfcc0fc38330cd9f7d13f1ac2b",
+  "latency_ms": 10752,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 929,
+    "output_tokens": 1414,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 929,
+        "output_tokens": 1414,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 575
+    }
+  },
+  "content": "{\"reasoning\":\"The pinned webhook-signer skill fixes the replay tolerance at 300 seconds and the HMAC-SHA256 digest truncated to 24 hex characters, so the module encodes those two constants and validates freshness with abs(now_ts - event_ts) <= 300.\",\"code\":\"\\\"\\\"\\\"Replay-audit helpers for webhook signatures.\\n\\nMirrors the active protocol constants from the pinned `webhook-signer`\\nskill (v1):\\n\\n* Replay tolerance window: 300 seconds.\\n* Signature digest: HMAC-SHA256 truncated to 24 lowercase hex chars.\\n\\\"\\\"\\\"\\n\\nfrom __future__ import annotations\\n\\nREPLAY_TOLERANCE_SECONDS = 300\\nSIGNATURE_HEX_LENGTH = 24\\n\\n__all__ = [\\n    \\\"REPLAY_TOLERANCE_SECONDS\\\",\\n    \\\"SIGNATURE_HEX_LENGTH\\\",\\n    \\\"is_timestamp_fresh\\\",\\n    \\\"expected_signature_hex_length\\\",\\n]\\n\\n\\ndef _coerce_timestamp(value: object, name: str) -> int:\\n    \\\"\\\"\\\"Validate a unix-epoch timestamp value as a plain integer.\\\"\\\"\\\"\\n    if isinstance(value, bool) or not isinstance(value, int):\\n        raise TypeError(f\\\"{name} must be an int, got {type(value).__name__}\\\")\\n    return value\\n\\n\\ndef is_timestamp_fresh(event_ts: int, now_ts: int) -> bool:\\n    \\\"\\\"\\\"Return True when the event timestamp is inside the replay window.\\n\\n    Freshness is symmetric: a timestamp is accepted when\\n    ``abs(now_ts - event_ts) <= REPLAY_TOLERANCE_SECONDS``.\\n    \\\"\\\"\\\"\\n    event_ts = _coerce_timestamp(event_ts, \\\"event_ts\\\")\\n    now_ts = _coerce_timestamp(now_ts, \\\"now_ts\\\")\\n    return abs(now_ts - event_ts) <= REPLAY_TOLERANCE_SECONDS\\n\\n\\ndef expected_signature_hex_length() -> int:\\n    \\\"\\\"\\\"Return the expected length of the truncated v1 signature digest.\\\"\\\"\\\"\\n    return SIGNATURE_HEX_LENGTH\\n\"}"
+}

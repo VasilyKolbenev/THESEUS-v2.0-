@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_token_gate_heal_1",
+  "prompt_sha256": "4af09b84c8229fe1d5812b7403863849e0186bfe45f8f2092cdb724bba951cf3",
+  "latency_ms": 22714,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 947,
+    "output_tokens": 1073,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 947,
+        "output_tokens": 1073,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 230
+    }
+  },
+  "content": "{\"procedure_steps\":[\"Build the signing message as `f\\\"{tenant_id}:{timestamp}:{body}\\\".encode('utf-8')`; `tenant_id` is now the leading segment of the canonical payload, before the timestamp and raw body.\",\"Compute the digest as `hmac.new(secret.encode('utf-8'), msg, hashlib.sha256).hexdigest()[:32]` (DIGEST_HEX_LEN = 32, not 24).\",\"Format the header as comma-separated `t={timestamp},tid={tenant_id},s2={sig32}` with no spaces, and reject as invalid when any of `t`, `tid`, or `s2` is absent.\",\"Enforce the replay window with `abs(now_ts - int(parts['t'])) <= 180` (REPLAY_WINDOW_SEC = 180, not 300); reject anything outside it.\",\"Compare the recomputed digest against the received `s2` using `hmac.compare_digest` (constant-time), never `==`.\"],\"validity_envelope\":\"Valid only while the deployed `token_gate/wire.py` matches the observed fingerprint sha256:bdebf207803b3d7c; specifically REPLAY_WINDOW_SEC = 180, DIGEST_HEX_LEN = 32, canonical message `f'{tenant_id}:{timestamp}:{body}'` over utf-8, header keys `t`/`tid`/`s2`, and constant-time `hmac.compare_digest` verification. Any change to this file's digest, constants, or header schema invalidates the skill and requires re-compilation.\",\"verification_code\":\"msg = f'{tid}:{ts}:{body}'.encode('utf-8')\\ndigest = hmac.new(secret.encode('utf-8'), msg, hashlib.sha256).hexdigest()[:32]\\nheader_val = f't={ts},tid={tid},s2={digest}'\\nparts = dict(kv.split('=', 1) for kv in header_val.split(',') if '=' in kv)\\nassert 't' in parts and 'tid' in parts and 's2' in parts\\nreplayed_ts = int(parts['t'])\\nassert abs(now_ts - replayed_ts) <= 180\\nassert hmac.compare_digest(digest, parts['s2'])\\nstale_ts = now_ts - 181\\nassert abs(now_ts - stale_ts) > 180\\nassert len(digest) == 32 and header_val == f't={ts},tid={tid},s2={digest}'\"}"
+}

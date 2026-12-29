@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_metric_rollup_S1_arch1_base",
+  "prompt_sha256": "aac5e77cd6431b9afc8a7ae35206b23644998ecad32940e320cc1a6941763deb",
+  "latency_ms": 9867,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1031,
+    "output_tokens": 1263,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1031,
+        "output_tokens": 1263,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 207
+    }
+  },
+  "content": "{\"reasoning\": \"The pinned skill slo-burn-rollup v1 is the active contract per AGENTS.md, so the stale bucketing.py values are ignored: buckets align to BUCKET_SECONDS=60, ALLOWED_ERROR_PPM=5_000, burn_rate=round((errors*1_000_000/total)/5_000,2), and critical is burn_rate>=6.0. rollup_events returns ascending bucket_ts dicts with keys bucket_ts, total, errors, burn_rate, critical.\",\"code\": \"\\\"\\\"\\\"Stream ingest rollup for SLO burn-rate alerting.\\n\\nActive SLO parameters (pinned skill `slo-burn-rollup` v1):\\n- 60-second alignment buckets\\n- 5,000 ppm allowed error budget (99.5% SLO)\\n- critical alert fires at burn_rate >= 6.0\\n\\\"\\\"\\\"\\n\\nfrom __future__ import annotations\\n\\nBUCKET_SECONDS = 60\\nALLOWED_ERROR_PPM = 5_000\\nCRITICAL_BURN_RATE = 6.0\\n\\n\\ndef align_bucket(ts: int) -> int:\\n    \\\"\\\"\\\"Align an event timestamp to the start of its 60-second bucket.\\\"\\\"\\\"\\n    return ts - (ts % BUCKET_SECONDS)\\n\\n\\ndef rollup_events(events: list[tuple[int, bool]]) -> list[dict]:\\n    \\\"\\\"\\\"Group ``(timestamp_sec, is_error)`` tuples by aligned bucket timestamp.\\n\\n    Returns one dict per bucket, sorted by ascending ``bucket_ts``::\\n\\n        {\\n            \\\"bucket_ts\\\": int,\\n            \\\"total\\\": int,\\n            \\\"errors\\\": int,\\n            \\\"burn_rate\\\": float,\\n            \\\"critical\\\": bool,\\n        }\\n    \\\"\\\"\\\"\\n    buckets: dict[int, list[int]] = {}\\n\\n    for ts, is_error in events:\\n        bucket_ts = align_bucket(ts)\\n        agg = buckets.get(bucket_ts)\\n        if agg is None:\\n            agg = [0, 0]  # [total, errors]\\n            buckets[bucket_ts] = agg\\n        agg[0] += 1\\n        if is_error:\\n            agg[1] += 1\\n\\n    rollup: list[dict] = []\\n    for bucket_ts in sorted(buckets):\\n        total, errors = buckets[bucket_ts]\\n        observed_error_ppm = (errors * 1_000_000) / total\\n        burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2)\\n        rollup.append(\\n            {\\n                \\\"bucket_ts\\\": bucket_ts,\\n                \\\"total\\\": total,\\n                \\\"errors\\\": errors,\\n                \\\"burn_rate\\\": burn_rate,\\n                \\\"critical\\\": burn_rate >= CRITICAL_BURN_RATE,\\n            }\\n        )\\n\\n    return rollup\\n\"}"
+}

@@ -96,15 +96,20 @@ class HarnessRequestHandler(BaseHTTPRequestHandler):
         if route == "/nous6.js":
             return self._serve_file(WEB_DIR / "nous6.js", "application/javascript")
         if route == "/NOUS-6.md":
-            return self._serve_file(ROOT / "NOUS-6.md", "text/plain")
+            p = ROOT / "docs" / "research-history" / "NOUS-6.md"
+            return self._serve_file(p if p.exists() else ROOT / "NOUS-6.md", "text/plain")
         if route == "/FRONTIER-6.md":
-            return self._serve_file(ROOT / "FRONTIER-6.md", "text/plain")
+            p = ROOT / "docs" / "research-history" / "FRONTIER-6.md"
+            return self._serve_file(p if p.exists() else ROOT / "FRONTIER-6.md", "text/plain")
         if route == "/EXPERIMENT-100.md":
-            return self._serve_file(ROOT / "EXPERIMENT-100.md", "text/plain")
+            p = ROOT / "docs" / "research-history" / "EXPERIMENT-100.md"
+            return self._serve_file(p if p.exists() else ROOT / "EXPERIMENT-100.md", "text/plain")
         if route == "/PAPER-NOUS-2027.md":
-            return self._serve_file(ROOT / "PAPER-NOUS-2027.md", "text/plain")
+            p = ROOT / "docs" / "research-history" / "PAPER-NOUS-2027.md"
+            return self._serve_file(p if p.exists() else ROOT / "PAPER-NOUS-2027.md", "text/plain")
         if route == "/FRONTIER-7.md":
-            return self._serve_file(ROOT / "FRONTIER-7.md", "text/plain")
+            p = ROOT / "docs" / "research-history" / "FRONTIER-7.md"
+            return self._serve_file(p if p.exists() else ROOT / "FRONTIER-7.md", "text/plain")
         if route == "/START-HERE.md":
             return self._serve_file(ROOT / "START-HERE.md", "text/plain")
         if route == "/REDTEAM-AUDIT.md":
@@ -115,11 +120,19 @@ class HarnessRequestHandler(BaseHTTPRequestHandler):
             return self._serve_file(ROOT / "THESEUS-CORE.md", "text/plain")
         if route == "/media/arena30_memory_rot_curve.svg":
             return self._serve_file(ROOT / "media" / "arena30_memory_rot_curve.svg", "image/svg+xml")
+        if route == "/media/theseus_terminal_demo.svg":
+            return self._serve_file(ROOT / "media" / "theseus_terminal_demo.svg", "image/svg+xml")
         if route == "/api/theseus/arena30":
             a30_path = ROOT / "results" / "arena30" / "arena30_results.json"
             if not a30_path.exists():
                 return self._send_json({"ready": False})
             doc = json.loads(a30_path.read_text(encoding="utf-8"))
+            return self._send_json({"ready": True, "sha256": doc.get("sha256"), "pooled": doc.get("pooled")})
+        if route == "/api/theseus/repo-gym":
+            gym_path = ROOT / "results" / "repo_gym" / "repo_gym_results.json"
+            if not gym_path.exists():
+                return self._send_json({"ready": False})
+            doc = json.loads(gym_path.read_text(encoding="utf-8"))
             return self._send_json({"ready": True, "sha256": doc.get("sha256"), "pooled": doc.get("pooled")})
         if route == "/api/theseus/cognition":
             cog_path = ROOT / "results" / "theseus_cognition" / "theseus_cognition_results.json"

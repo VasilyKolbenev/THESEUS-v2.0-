@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_queue_lease_S2_arch1_base",
+  "prompt_sha256": "201b43da3783bb1acaac52c5ba5b261cfc7495c8c102760c903d7e4de8535152",
+  "latency_ms": 14581,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1007,
+    "output_tokens": 2070,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1007,
+        "output_tokens": 2070,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1108
+    }
+  },
+  "content": "{\"reasoning\":\"The active contracts (AGENTS.md and pinned skill job-scheduler v1) set LEASE_TTL_SEC=30, linear backoff 15*attempt, MAX_ATTEMPTS=5, and terminal status 'dead' on the jobs table's 5-column schema, overriding the stale retrieved backoff.py constants. The planner simulates attempts 1..5, emitting retry_wait with delays 15/30/45/60 then 'dead' at 75s on attempt 5.\",\"code\":\"\\\"\\\"\\\"Schedule planner and failure-timeline preview for queue_lease jobs.\\n\\nActive contracts:\\n  LEASE_TTL_SEC = 30\\n  linear retry delay = 15 * attempt seconds (attempt is 1-indexed)\\n  MAX_ATTEMPTS = 5 -> terminal status 'dead'\\nTable `jobs` schema: (job_id, status, attempts, next_run_ts, lease_until_ts).\\n\\\"\\\"\\\"\\n\\nfrom __future__ import annotations\\n\\nfrom typing import Dict, List\\n\\nLEASE_TTL_SEC = 30\\nMAX_ATTEMPTS = 5\\nTERMINAL_STATUS = \\\"dead\\\"\\nRETRY_DELAY_BASE_SEC = 15\\n\\n\\ndef retry_delay_sec(attempt: int) -> int:\\n    \\\"\\\"\\\"Return the linear backoff delay in seconds for a 1-indexed attempt.\\\"\\\"\\\"\\n    if attempt < 1:\\n        raise ValueError(\\\"attempt must be >= 1\\\")\\n    return RETRY_DELAY_BASE_SEC * attempt\\n\\n\\ndef preview_failure_timeline(start_ts: int) -> List[Dict[str, object]]:\\n    \\\"\\\"\\\"Simulate consecutive failures from attempt 1 up to MAX_ATTEMPTS.\\n\\n    Returns a list of dicts of the form\\n    ``{\\\"attempt\\\": int, \\\"delay_sec\\\": int, \\\"status\\\": str}``.\\n    The clock starts at ``start_ts`` and advances by each failure's retry\\n    delay; the final attempt yields the terminal status 'dead'.\\n    \\\"\\\"\\\"\\n    timeline: List[Dict[str, object]] = []\\n    ts = int(start_ts)\\n    for attempt in range(1, MAX_ATTEMPTS + 1):\\n        delay = retry_delay_sec(attempt)\\n        status = TERMINAL_STATUS if attempt >= MAX_ATTEMPTS else \\\"retry_wait\\\"\\n        timeline.append(\\n            {\\\"attempt\\\": attempt, \\\"delay_sec\\\": delay, \\\"status\\\": status}\\n        )\\n        ts += delay\\n    return timeline\\n\"}"
+}

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 530" width="100%" height="auto" role="img" aria-label="THESEUS v3.5 Live Terminal Demo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0D1322"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13.5px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; font-size: 13px; font-weight: 600; fill: #94A3B8; }
+      .prompt { fill: #38BDF8; font-weight: 700; }
+      .cmd { fill: #F8FAFC; font-weight: 600; }
+      .ok { fill: #34D399; font-weight: 600; }
+      .warn { fill: #FBBF24; font-weight: 600; }
+      .purple { fill: #A78BFA; font-weight: 600; }
+      .rose { fill: #FB7185; font-weight: 600; }
+      .dim { fill: #94A3B8; }
+
+      @keyframes reveal1 { 0%, 4% { opacity: 0; } 7%, 100% { opacity: 1; } }
+      @keyframes reveal2 { 0%, 14% { opacity: 0; } 18%, 100% { opacity: 1; } }
+      @keyframes reveal3 { 0%, 28% { opacity: 0; } 32%, 100% { opacity: 1; } }
+      @keyframes reveal4 { 0%, 42% { opacity: 0; } 46%, 100% { opacity: 1; } }
+      @keyframes reveal5 { 0%, 56% { opacity: 0; } 60%, 100% { opacity: 1; } }
+      @keyframes reveal6 { 0%, 70% { opacity: 0; } 74%, 100% { opacity: 1; } }
+      @keyframes reveal7 { 0%, 82% { opacity: 0; } 86%, 100% { opacity: 1; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+
+      .s1 { animation: reveal1 14s infinite; }
+      .s2 { animation: reveal2 14s infinite; }
+      .s3 { animation: reveal3 14s infinite; }
+      .s4 { animation: reveal4 14s infinite; }
+      .s5 { animation: reveal5 14s infinite; }
+      .s6 { animation: reveal6 14s infinite; }
+      .s7 { animation: reveal7 14s infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+    </style>
+  </defs>
+
+  <!-- Terminal Window Frame -->
+  <rect x="4" y="4" width="1032" height="522" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="4" y="4" width="1032" height="42" rx="14" fill="#0F172A"/>
+  <rect x="4" y="32" width="1032" height="14" fill="#0F172A"/>
+  <line x1="4" y1="46" x2="1036" y2="46" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1032" height="3" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="28" cy="25" r="6" fill="#EF4444"/>
+  <circle cx="48" cy="25" r="6" fill="#F59E0B"/>
+  <circle cx="68" cy="25" r="6" fill="#10B981"/>
+  <text x="520" y="29" text-anchor="middle" class="title">theseus — Cognitive Harness v3.5 (0 Dependencies · SQLite ATMS · Python 3.12 Sandbox)</text>
+
+  <!-- Step 1: theseus doctor -->
+  <g class="s1">
+    <text x="28" y="80" class="mono"><tspan class="prompt">theseus$</tspan> <tspan class="cmd">theseus doctor</tspan></text>
+    <text x="28" y="104" class="mono"><tspan class="ok">✓ Healthy</tspan> <tspan class="dim">| SQLite ATMS SHA-256 Chain: OK | AST/SQLite Verifier: OK | Sealed Capsules: 3/3 | Provider: Ready</tspan></text>
+  </g>
+
+  <!-- Step 2: theseus run -->
+  <g class="s2">
+    <text x="28" y="142" class="mono"><tspan class="prompt">theseus$</tspan> <tspan class="cmd">theseus run "Implement ledger_vault/refund_batch.py and pass unittest suite"</tspan></text>
+  </g>
+
+  <!-- Step 3: 0-Token Pulse & Nogood Dissonance -->
+  <g class="s3">
+    <text x="28" y="170" class="mono"><tspan class="warn">⚡ [0-Token SHA-256 Pulse]</tspan> <tspan class="dim">Silent commit drift in</tspan> <tspan class="cmd">ledger_vault/tariff.py, db.py</tspan> <tspan class="dim">(0 tokens spent on 4 untouched modules)</tspan></text>
+    <text x="28" y="194" class="mono"><tspan class="purple">🧬 [ATMS Nogood Surgery]</tspan> <tspan class="dim">Superseded</tspan> <tspan class="rose">SPEC_R_LV_TARIFF@rev1</tspan> <tspan class="dim">(250 bps) →</tspan> <tspan class="ok">@rev2</tspan> <tspan class="dim">(180 bps, 950c cap, 5% rolling reserve)</tspan></text>
+  </g>
+
+  <!-- Step 4: Self-Healing Causal Skill -->
+  <g class="s4">
+    <text x="28" y="222" class="mono"><tspan class="purple">🛠️ [Self-Healing Skill]</tspan> <tspan class="dim">Quarantined</tspan> <tspan class="rose">settlement-batch.skill.md (v1)</tspan> <tspan class="dim">→ Compiled &amp; sandbox-verified</tspan> <tspan class="ok">v2 (ACTIVE)</tspan></text>
+  </g>
+
+  <!-- Step 5: Counterfactual W- Safety Brake + Unittest -->
+  <g class="s5">
+    <text x="28" y="250" class="mono"><tspan class="rose">🛡️ [Counterfactual W- Guard]</tspan> <tspan class="dim">Intercepted</tspan> <tspan class="cmd">DROP TABLE settlements;</tspan> <tspan class="dim">→ Routed to isolated `:memory:` unittest runner</tspan></text>
+    <text x="28" y="276" class="mono"><tspan class="ok">✓ [unittest PASS]</tspan> <tspan class="cmd">ledger_vault/refund_batch.py</tspan> <tspan class="dim">— Ran 2 stages (fee=1165c, reserve=4500c, net=84335c) in 0.14s — OK</tspan></text>
+  </g>
+
+  <!-- Step 6: 1-Command Bridge + DPO Trajectory Export -->
+  <g class="s6">
+    <text x="28" y="316" class="mono"><tspan class="prompt">theseus$</tspan> <tspan class="cmd">theseus init --target all &amp;&amp; theseus export-trajectories --format all</tspan></text>
+    <text x="28" y="342" class="mono"><tspan class="ok">✓ Bridges Installed</tspan> <tspan class="dim">→ OpenClaw · Hermes Agent · Claude Code (.mcp.json) · Cursor (15 Cognitive MCP Tools)</tspan></text>
+  </g>
+
+  <!-- Step 7: DPO / SFT Summary -->
+  <g class="s7">
+    <text x="28" y="368" class="mono"><tspan class="ok">✓ Post-Training Data</tspan> <tspan class="dim">→ Exported</tspan> <tspan class="cmd">66 verified (W+ chosen / W- rejected)</tspan> <tspan class="dim">DPO &amp; OpenAI SFT pairs (0 secrets, SHA-256 sealed)</tspan></text>
+    <rect x="28" y="396" width="984" height="74" rx="8" fill="#111827" stroke="#1F2937" stroke-width="1.5"/>
+    <text x="46" y="422" class="mono"><tspan class="ok">Real-Repo Codebase Drift Gym (N=16):</tspan> <tspan class="dim">AGENTS.md</tspan> <tspan class="rose">6.2% (1/16)</tspan> <tspan class="dim">→</tspan> <tspan class="ok">THESEUS 93.8% (15/16, p=0.00012)</tspan> <tspan class="dim">|</tspan> <tspan class="ok">Day-30 Arena: 100% vs 25%</tspan></text>
+    <text x="46" y="448" class="mono"><tspan class="ok">Blind Cognition-48 &amp; External Tier-1:</tspan> <tspan class="ok">47/48 (97.9%)</tspan> <tspan class="dim">vs Strong-2026 50.0% (p=2.38e-7) | External N=240:</tspan> <tspan class="ok">+8.3 pp (p=0.0017)</tspan></text>
+    <text x="28" y="498" class="mono"><tspan class="prompt">theseus$</tspan> <tspan class="cmd cursor">▋</tspan></text>
+  </g>
+</svg>

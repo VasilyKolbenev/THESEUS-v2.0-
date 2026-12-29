@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_token_gate_heal_1",
+  "prompt_sha256": "4af09b84c8229fe1d5812b7403863849e0186bfe45f8f2092cdb724bba951cf3",
+  "latency_ms": 7920,
+  "usage": {
+    "input_tokens": 5613,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 340,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5953,
+    "attribution": {
+      "items": {
+        "msg_02391c4837ac8bbe016b337567a2ac87d08c4168914f4e3224": {
+          "input_tokens": 548,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 548,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_02391c4837ac8bbe016b3375686bc087d0897faa0137839842": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 340,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 340
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"procedure_steps\": [\n    \"For outbound signing, compute HMAC-SHA256 with the UTF-8 encoded secret as the key and the UTF-8 encoded string `f'{tenant_id}:{timestamp}:{body}'` as the message. Take the first 32 characters of the lowercase hexadecimal digest.\",\n    \"Set `X-Gate-Signature` to `t={timestamp},tid={tenant_id},s2={digest}`.\",\n    \"For inbound verification, split the header on commas, skip segments without `=`, and split each remaining segment on its first `=`. Build a dictionary without trimming whitespace. If a key repeats, keep its last value. Return `False` if `t`, `tid`, or `s2` is missing.\",\n    \"Parse `t` with `int(parts['t'])` and let any conversion error propagate. Return `False` if `abs(now_ts - timestamp) > 180`. The window includes both endpoints.\",\n    \"Recompute the digest using the header's `tid`, the parsed integer timestamp, and the supplied body. Return the result of `hmac.compare_digest(expected_digest, parts['s2'])`.\"\n  ],\n  \"validity_envelope\": \"Valid while `R_TG_WIRE` identifies `token_gate/wire.py` with fingerprint `sha256:bdebf207803b3d7c` and `SPEC_R_TG_WIRE` specifies the framing and verification behavior above, including `DIGEST_HEX_LEN = 32` and `REPLAY_WINDOW_SEC = 180`. Revalidate if either root changes.\",\n  \"verification_code\": \"\"\n}"
+}

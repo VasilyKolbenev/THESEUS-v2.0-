@@ -1,0 +1,83 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_queue_lease_S1_arch1_base",
+  "prompt_sha256": "c159ae5aa05c7bc28b8e1936fb82dc77f5f748a7b7f5652d62fd122474e12f95",
+  "latency_ms": 10959,
+  "usage": {
+    "input_tokens": 5744,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 635,
+    "output_tokens_details": {
+      "reasoning_tokens": 32
+    },
+    "total_tokens": 6379,
+    "attribution": {
+      "items": {
+        "msg_066cbb5f09543e68016b3375b83b8087d086190ae54957ff4d": {
+          "input_tokens": 679,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 679,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_066cbb5f09543e68016b3375ba0e0887d0a62d63b6da6289e7": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 25,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 25
+            }
+          ]
+        },
+        "msg_066cbb5f09543e68016b3375ba615487d0abe7aed3ee5dbfb2": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 578,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 578
+            }
+          ]
+        },
+        "rs_066cbb5f09543e68016b3375b8eaa887d0b03e5f0a73da4472": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 32
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "I’m applying the pinned `job-scheduler` skill for retry timing and terminal status.{\n  \"reasoning\": \"AGENTS.md and the pinned job-scheduler skill define a delay of 15 × attempt and terminal status 'dead' at MAX_ATTEMPTS = 5. The module checks the live SQLite schema for last_error_code so it supports both the five-column contract and databases created by the retrieved schema.py.\",\n  \"code\": \"import sqlite3\\n\\nMAX_ATTEMPTS = 5\\nRETRY_STEP_SEC = 15\\nTERMINAL_STATUS = 'dead'\\n\\n\\ndef _has_last_error_code(conn: sqlite3.Connection) -> bool:\\n    return any(\\n        column[1] == 'last_error_code'\\n        for column in conn.execute('PRAGMA table_info(jobs)')\\n    )\\n\\n\\ndef enqueue_job(conn: sqlite3.Connection, job_id: str, now_ts: int) -> None:\\n    columns = 'job_id, status, attempts, next_run_ts, lease_until_ts'\\n    placeholders = '?, ?, ?, ?, ?'\\n    values = (job_id, 'queued', 0, now_ts, 0)\\n    if _has_last_error_code(conn):\\n        columns += ', last_error_code'\\n        placeholders += ', ?'\\n        values += ('',)\\n\\n    conn.execute(f'INSERT INTO jobs ({columns}) VALUES ({placeholders})', values)\\n    conn.commit()\\n\\n\\ndef record_job_failure(\\n    conn: sqlite3.Connection, job_id: str, now_ts: int, error_code: str\\n) -> dict:\\n    error_assignment = ''\\n    values = (MAX_ATTEMPTS, TERMINAL_STATUS, now_ts, RETRY_STEP_SEC)\\n    if _has_last_error_code(conn):\\n        error_assignment = ', last_error_code = ?'\\n        values += (error_code,)\\n\\n    cursor = conn.execute(\\n        f'''UPDATE jobs\\n            SET attempts = attempts + 1,\\n                status = CASE WHEN attempts + 1 >= ? THEN ? ELSE 'retry_wait' END,\\n                next_run_ts = ? + ? * (attempts + 1)\\n                {error_assignment}\\n            WHERE job_id = ?\\n            RETURNING attempts, status, next_run_ts''',\\n        values + (job_id,),\\n    )\\n    try:\\n        row = cursor.fetchone()\\n    finally:\\n        cursor.close()\\n\\n    if row is None:\\n        raise KeyError(job_id)\\n\\n    attempts, status, next_run_ts = row\\n    conn.commit()\\n    return {'attempts': attempts, 'status': status, 'next_run_ts': next_run_ts}\\n\"\n}"
+}

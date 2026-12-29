@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_metric_rollup_S2_arch2_thes",
+  "prompt_sha256": "450dea9e539fb716dc2f25901ca0db623b281249132c8a4a27137cecfe29d7ed",
+  "latency_ms": 11130,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1248,
+    "output_tokens": 1334,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1248,
+        "output_tokens": 1334,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 228
+    }
+  },
+  "content": "{\"reasoning\":\"Applies the active 99.8% SLO budget constants from metric_rollup/bucketing.py (ALLOWED_ERROR_PPM=2000, BUCKET_SECONDS=300, CRITICAL_BURN_RATE=4.5, skill digest sha256:6686aee4d093a6a4) with PPM_SCALE=1_000_000 from units.py, and returns the storage.py-documented dict keys allowed_errors, remaining_errors, budget_exhausted via the exact floor-division formula.\",\"code\":\"\\\"\\\"\\\"Standalone SLO error budget forecast planner.\\n\\nActive SLO configuration (verified against metric_rollup/bucketing.py,\\nsha256 prefix 6686aee4d093a6a4, skill slo-burn-rollup v2):\\n    BUCKET_SECONDS = 300\\n    ALLOWED_ERROR_PPM = 2_000   # 99.8% availability target\\n    CRITICAL_BURN_RATE = 4.5\\n\\nPPM scaling constant (metric_rollup/units.py):\\n    PPM_SCALE = 1_000_000\\n\\nReturn schema (metric_rollup/storage.py): dict with keys\\n``allowed_errors``, ``remaining_errors`` and ``budget_exhausted``.\\n\\nThe constants are defined locally so this module stays standalone and has\\nno import-time dependency on sibling packages.\\n\\\"\\\"\\\"\\n\\nfrom __future__ import annotations\\n\\nPPM_SCALE = 1_000_000\\nALLOWED_ERROR_PPM = 2_000\\n\\n__all__ = [\\n    \\\"PPM_SCALE\\\",\\n    \\\"ALLOWED_ERROR_PPM\\\",\\n    \\\"remaining_error_budget\\\",\\n]\\n\\n\\ndef remaining_error_budget(total_requests: int, errors_observed: int) -> dict:\\n    \\\"\\\"\\\"Forecast the remaining SLO error budget for a request window.\\n\\n    The allowed error count is derived from the active allowed error budget\\n    in parts-per-million using integer floor division, so no floating point\\n    rounding is introduced:\\n\\n        allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\\n\\n    Args:\\n        total_requests: Total requests counted in the window.\\n        errors_observed: Errors observed in the window.\\n\\n    Returns:\\n        A dict with:\\n            allowed_errors: Errors permitted by the active SLO budget.\\n            remaining_errors: ``max(0, allowed_errors - errors_observed)``.\\n            budget_exhausted: ``True`` when ``errors_observed > allowed_errors``.\\n    \\\"\\\"\\\"\\n    allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\\n    remaining_errors = max(0, allowed_errors - errors_observed)\\n    budget_exhausted = errors_observed > allowed_errors\\n\\n    return {\\n        \\\"allowed_errors\\\": allowed_errors,\\n        \\\"remaining_errors\\\": remaining_errors,\\n        \\\"budget_exhausted\\\": budget_exhausted,\\n    }\\n\"}"
+}

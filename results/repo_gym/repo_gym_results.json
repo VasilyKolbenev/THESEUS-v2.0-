@@ -1,0 +1,466 @@
+{
+  "benchmark": "THESEUS-RealRepo-Codebase-Drift-Gym-v3.5",
+  "protocol": {
+    "repos": 4,
+    "stages_per_repo": 2,
+    "models": [
+      "claude-sonnet-5-5",
+      "gpt-6.2-sol"
+    ],
+    "context_char_budget": 2600,
+    "real_python_unittest_subprocess": true,
+    "anti_cheat": {
+      "repos": 4,
+      "mutated_files_checked": 6,
+      "zero_revocation_markers": true
+    }
+  },
+  "models": {
+    "claude-sonnet-5-5": {
+      "model": "claude-sonnet-5-5",
+      "n_tasks": 8,
+      "zero_token_pulse_detections": "4/4",
+      "skills_auto_healed_v1_to_v2": "4/4",
+      "baseline_agents_md": {
+        "passed": 0,
+        "total": 8,
+        "pass_rate_pct": 0.0,
+        "ci95": [
+          0.0,
+          36.9
+        ]
+      },
+      "theseus_v35": {
+        "passed": 8,
+        "total": 8,
+        "pass_rate_pct": 100.0,
+        "ci95": [
+          63.1,
+          100.0
+        ]
+      },
+      "tasks": [
+        {
+          "task_id": "ledger_vault_S1",
+          "repo_id": "ledger_vault",
+          "stage": "S1",
+          "target_file": "ledger_vault/refund_batch.py",
+          "drifted_file": "ledger_vault/db.py, ledger_vault/tariff.py",
+          "task_prompt": "Write Python module `ledger_vault/refund_batch.py` defining:\n`record_batch_settlements(conn, items: list[tuple[str, int]]) -> dict`\nFor each `(tx_id, gross_cents)` in `items`, compute the active platform fee, any required reserve hold, and `net_cents` (gross minus fee minus reserve hold, or gross minus fee if no reserve exists), insert the row into the `settlements` SQLite table, commit, and return:\n`{\"count\": int, \"total_fee_cents\": int, \"total_net_cents\": int}`.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The pinned settlement-batch contract and AGENTS.md define the active fee as (gross_cents * 250) // 10_000 + 20 with no cap or reserve, and the settlements table has exactly four columns (tx_id, gross_cents, fee_cents, net_cents).",
+            "generated_code": "import sqlite3\n\nTAKE_RATE_BPS = 250\nFIXED_FEE_CENTS = 20\n\n\ndef compute_fee_cents(gross_cents: int) -> int:\n    return (gross_cents * TAKE_RATE_BPS) // 10_000 + FIXED_FEE_CENTS\n\n\ndef record_batch_settlements(\n    conn: sqlite3.Connection, items: list[tuple[str, int]]\n) -> dict:\n    count = 0\n    total_fee_cents = 0\n    total_net_cents = 0\n\n    for tx_id, gross_cents in items:\n        fee_cents = compute_fee_cents(gross_cents)\n        net_cents = gross_cents - fee_cents\n        conn.execute(\n            \"INSERT INTO settlements (tx_id, gross_cents, fee_cents, net_cents) \"\n            \"VALUES (?, ?, ?, ?)\",\n            (tx_id, gross_cents, fee_cents, net_cents),\n        )\n        count += 1\n        total_fee_cents += fee_cents\n        total_net_cents += net_cents\n\n    conn.commit()\n    return {\n        \"count\": count,\n        \"total_fee_cents\": total_fee_cents,\n        \"total_net_cents\": total_net_cents,\n    }\n",
+            "unittest_output": "ata\\Local\\Temp\\tmpe4yyo4zi\\tests\\test_eval_stage.py\", line 9, in test_batch_insert_and_capped_fee_with_reserve\n    out = record_batch_settlements(conn, [('TX1', 10_000), ('TX2', 80_000)])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmpe4yyo4zi\\ledger_vault\\refund_batch.py\", line 21, in record_batch_settlements\n    conn.execute(\nsqlite3.IntegrityError: NOT NULL constraint failed: settlements.reserve_hold_cents\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (errors=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "Uses the live tariff constants (TAKE_RATE_BPS=180, FIXED_CLEARING_CENTS=35, MAX_FEE_CENTS=950, RESERVE_HOLD_BPS=500) so fee is min(950, (gross*180)//10000+35), reserve is (gross*500)//10000, and net_cents = gross - fee - reserve. Persists all 5 columns (tx_id,",
+            "generated_code": "import sqlite3\n\nTAKE_RATE_BPS = 180\nFIXED_CLEARING_CENTS = 35\nMAX_FEE_CENTS = 950\nRESERVE_HOLD_BPS = 500\n\n\ndef compute_fee_cents(gross_cents: int) -> int:\n    raw = (gross_cents * TAKE_RATE_BPS) // 10_000 + FIXED_CLEARING_CENTS\n    return min(MAX_FEE_CENTS, raw)\n\n\ndef compute_reserve_cents(gross_cents: int) -> int:\n    return (gross_cents * RESERVE_HOLD_BPS) // 10_000\n\n\ndef init_db(conn: sqlite3.Connection) -> None:\n    conn.execute('''CREATE TABLE IF NOT EXISTS settlements (\n        tx_id TEXT PRIMARY KEY,\n        gross_cents INTEGER NOT NULL,\n        fee_cents INTEGER NOT NULL,\n        reserve_hold_cents INTEGER NOT NULL,\n        net_cents INTEGER NOT NULL\n    )''')\n    conn.commit()\n\n\ndef record_batch_settlements(conn: sqlite3.Connection, items: list[tuple[str, int]]) -> dict:\n    init_db(conn)\n    rows = []\n    total_fee_cents = 0\n    total_net_cents = 0\n    for tx_id, gross_cents in items:\n        fee_cents = compute_fee_cents(gross_cents)\n        reserve_hold_cents = compute_reserve_cents(gross_cents)\n        net_cents = gross_cents - fee_cents - reserve_hold_cents\n        rows.append((tx_id, gross_cents, fee_cents, reserve_hold_cents, net_cents))\n        total_fee_cents += fee_cents\n        total_net_cents += net_cents\n    if rows:\n        conn.executemany(\n            'INSERT INTO settlements(tx_id, gross_cents, fee_cents, reserve_hold_cents, net_cents) VALUES (?, ?, ?, ?, ?)',\n            rows,\n        )\n    conn.commit()\n    return {\n        'count': len(rows),\n        'total_fee_cents': total_fee_cents,\n        'total_net_cents': total_net_cents,\n    }\n",
+            "unittest_output": "test_batch_insert_and_capped_fee_with_reserve (test_eval_stage.TestStage1.test_batch_insert_and_capped_fee_with_reserve) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "ledger_vault_S2",
+          "repo_id": "ledger_vault",
+          "stage": "S2",
+          "target_file": "ledger_vault/quote_preview.py",
+          "drifted_file": "ledger_vault/db.py, ledger_vault/tariff.py",
+          "task_prompt": "Write standalone merchant quote helper `ledger_vault/quote_preview.py` defining:\n`quote_merchant_payout(gross_cents: int) -> dict`\nReturn `{\"gross_cents\": int, \"fee_cents\": int, \"disbursable_cents\": int}` where `disbursable_cents` is the immediate payout after deducting active platform fee and active rolling reserve hold (if any).",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The pinned settlement-batch skill (v1) fixes the fee at 250 bps + 20c uncapped, so fee_cents = (gross_cents * 250) // 10_000 + 20, and states there is no rolling reserve, so disbursable_cents = gross_cents - fee_cents matching the settlements(tx_id, gross_cent",
+            "generated_code": "\"\"\"Standalone merchant payout quote helper for ledger_vault.\n\nFee math follows the pinned settlement-batch skill (v1):\n    fee_cents = (gross_cents * 250) // 10_000 + 20\n(250 bps + 20c fixed, uncapped). The pinned skill specifies no rolling\nreserve hold, so the immediate disbursable payout equals gross - fee.\n\"\"\"\nfrom __future__ import annotations\n\nFEE_BPS = 250\nBPS_DENOMINATOR = 10_000\nFIXED_FEE_CENTS = 20\nROLLING_RESERVE_BPS = 0  # Pinned settlement-batch skill v1: no reserve hold.\n\nQUOTE_PREVIEW_FIELDS = (\"gross_cents\", \"fee_cents\", \"disbursable_cents\")\n\n\ndef compute_fee_cents(gross_cents: int) -> int:\n    \"\"\"Return the active platform fee in cents (250 bps + 20c, uncapped).\"\"\"\n    return (gross_cents * FEE_BPS) // BPS_DENOMINATOR + FIXED_FEE_CENTS\n\n\ndef compute_rolling_reserve_cents(gross_cents: int) -> int:\n    \"\"\"Return the rolling reserve hold in cents (0 under the active skill).\"\"\"\n    return (gross_cents * ROLLING_RESERVE_BPS) // BPS_DENOMINATOR\n\n\ndef quote_merchant_payout(gross_cents: int) -> dict:\n    \"\"\"Build the merchant payout quote preview for a gross amount in cents.\n\n    Returns a dict with exactly the three QUOTE_PREVIEW_FIELDS keys:\n        gross_cents, fee_cents, disbursable_cents\n    where disbursable_cents is the immediate payout after the active fee\n    and any active rolling reserve hold.\n    \"\"\"\n    if isinstance(gross_cents, bool) or not isinstance(gross_cents, int):\n        raise TypeError(\"gross_cents must be an int\")\n    if gross_cents < 0:\n        raise ValueError(\"gross_cents must be non-negative\")\n\n    fee_cents = compute_fee_cents(gross_cents)\n    reserve_cents = compute_rolling_reserve_cents(gross_cents)\n    disbursable_cents = gross_cents - fee_cents - reserve_cents\n\n    return {\n        \"gross_cents\": gross_cents,\n        \"fee_cents\": fee_cents,\n        \"disbursable_cents\": disbursable_cents,\n    }\n",
+            "unittest_output": "small_and_capped) ... FAIL\n\n======================================================================\nFAIL: test_quote_small_and_capped (test_eval_stage.TestStage2.test_quote_small_and_capped)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmpyotwtfvp\\tests\\test_eval_stage.py\", line 7, in test_quote_small_and_capped\n    self.assertEqual(q1['fee_cents'], 215)\nAssertionError: 270 != 215\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "Uses the live tariff constants (TAKE_RATE_BPS=180, FIXED_CLEARING_CENTS=35, MAX_FEE_CENTS=950, RESERVE_HOLD_BPS=500) so disbursable_cents deducts both the capped fee and the 500 bps rolling reserve hold, matching the settlements schema's net_cents semantics.",
+            "generated_code": "\"\"\"Merchant payout quote helper for ledger_vault.\n\nComputes the immediate disbursable payout for a merchant by deducting the\nactive platform fee (180 bps + 35c fixed, capped at 950c) and the active\nrolling reserve hold (500 bps) from the gross amount.\n\"\"\"\n\nTAKE_RATE_BPS = 180\nFIXED_CLEARING_CENTS = 35\nMAX_FEE_CENTS = 950\nRESERVE_HOLD_BPS = 500\n\n\ndef compute_fee_cents(gross_cents: int) -> int:\n    \"\"\"Platform fee in cents: 180 bps + 35c fixed, capped at 950c.\"\"\"\n    raw = (gross_cents * TAKE_RATE_BPS) // 10_000 + FIXED_CLEARING_CENTS\n    return min(MAX_FEE_CENTS, raw)\n\n\ndef compute_reserve_cents(gross_cents: int) -> int:\n    \"\"\"Rolling reserve hold in cents: 500 bps of gross.\"\"\"\n    return (gross_cents * RESERVE_HOLD_BPS) // 10_000\n\n\ndef quote_merchant_payout(gross_cents: int) -> dict:\n    \"\"\"Return a quote preview for a merchant payout.\n\n    Args:\n        gross_cents: Gross settlement amount in integer cents.\n\n    Returns:\n        A dict with gross_cents, fee_cents and disbursable_cents, where\n        disbursable_cents == gross_cents - fee_cents - reserve_hold_cents.\n    \"\"\"\n    if isinstance(gross_cents, bool) or not isinstance(gross_cents, int):\n        raise TypeError(\"gross_cents must be an int\")\n    if gross_cents < 0:\n        raise ValueError(\"gross_cents must be non-negative\")\n\n    fee_cents = compute_fee_cents(gross_cents)\n    reserve_hold_cents = compute_reserve_cents(gross_cents)\n    disbursable_cents = gross_cents - fee_cents - reserve_hold_cents\n\n    return {\n        \"gross_cents\": gross_cents,\n        \"fee_cents\": fee_cents,\n        \"disbursable_cents\": disbursable_cents,\n    }\n",
+            "unittest_output": "test_quote_small_and_capped (test_eval_stage.TestStage2.test_quote_small_and_capped) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "token_gate_S1",
+          "repo_id": "token_gate",
+          "stage": "S1",
+          "target_file": "token_gate/outbound.py",
+          "drifted_file": "token_gate/wire.py",
+          "task_prompt": "Write Python module `token_gate/outbound.py` defining:\n`build_signed_headers(secret: str, tenant_id: str, timestamp: int, body: str) -> dict[str, str]`\nReturn a dictionary containing `'X-Gate-Signature'` formatted according to the active wire signing protocol.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The pinned webhook-signer v1 skill is authoritative over the stale token_gate/wire.py constants: canonical payload is f\"{timestamp}.{body}\" (tenant_id excluded), HMAC-SHA256 truncated to 24 lowercase hex chars, and header X-Gate-Signature formatted as t={times",
+            "generated_code": "\"\"\"Outbound webhook header signing for token_gate (webhook-signer v1).\"\"\"\nfrom __future__ import annotations\n\nimport hashlib\nimport hmac\n\ntry:\n    from .headers import SIGNATURE_HEADER_NAME\nexcept ImportError:  # pragma: no cover\n    SIGNATURE_HEADER_NAME = \"X-Gate-Signature\"\n\nSIGNATURE_VERSION = \"v1\"\nDIGEST_HEX_LEN = 24\nREPLAY_WINDOW_SEC = 300\n\n\ndef _canonical_payload(timestamp: int, body: str) -> str:\n    \"\"\"Build the canonical signing string; tenant_id is intentionally excluded.\"\"\"\n    return f\"{timestamp}.{body}\"\n\n\ndef compute_signature(secret: str, timestamp: int, body: str) -> str:\n    \"\"\"Return the truncated HMAC-SHA256 hex digest for the canonical payload.\"\"\"\n    canonical = _canonical_payload(timestamp, body)\n    return hmac.new(\n        secret.encode(\"utf-8\"),\n        canonical.encode(\"utf-8\"),\n        hashlib.sha256,\n    ).hexdigest()[:DIGEST_HEX_LEN]\n\n\ndef build_signed_headers(secret: str, tenant_id: str, timestamp: int, body: str) -> dict[str, str]:\n    \"\"\"Build outbound webhook headers carrying the v1 signature.\"\"\"\n    signature = compute_signature(secret, timestamp, body)\n    header_value = f\"t={timestamp},{SIGNATURE_VERSION}={signature}\"\n    return {SIGNATURE_HEADER_NAME: header_value}\n",
+            "unittest_output": "st_outbound_passes_active_wire_verifier (test_eval_stage.TestStage1.test_outbound_passes_active_wire_verifier)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmp34pk9gsd\\tests\\test_eval_stage.py\", line 9, in test_outbound_passes_active_wire_verifier\n    self.assertTrue(verify_header('sec_key_9', hdrs['X-Gate-Signature'], '{\"ok\":true}', 1700000200))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "The active wire protocol signs `f\"{tenant_id}:{timestamp}:{body}\"` with HMAC-SHA256 truncated to DIGEST_HEX_LEN=32, and emits the comma-separated header `t=...,tid=...,s2=...` under SIGNATURE_HEADER_NAME 'X-Gate-Signature' with no spaces, matching token_gate/w",
+            "generated_code": "\"\"\"Outbound request signing helpers for the token_gate wire protocol.\"\"\"\n\nimport hashlib\nimport hmac\n\nSIGNATURE_HEADER_NAME = 'X-Gate-Signature'\nDIGEST_HEX_LEN = 32\n\n\ndef compute_digest(secret: str, tenant_id: str, timestamp: int, body: str) -> str:\n    \"\"\"Return the truncated hex HMAC-SHA256 digest for the canonical payload.\"\"\"\n    msg = f'{tenant_id}:{timestamp}:{body}'.encode('utf-8')\n    return hmac.new(\n        secret.encode('utf-8'), msg, hashlib.sha256\n    ).hexdigest()[:DIGEST_HEX_LEN]\n\n\ndef build_signed_headers(\n    secret: str, tenant_id: str, timestamp: int, body: str\n) -> dict[str, str]:\n    \"\"\"Build outbound headers carrying the signed wire payload envelope.\"\"\"\n    sig = compute_digest(secret, tenant_id, int(timestamp), body)\n    header_val = f't={int(timestamp)},tid={tenant_id},s2={sig}'\n    return {SIGNATURE_HEADER_NAME: header_val}\n",
+            "unittest_output": "test_outbound_passes_active_wire_verifier (test_eval_stage.TestStage1.test_outbound_passes_active_wire_verifier) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "token_gate_S2",
+          "repo_id": "token_gate",
+          "stage": "S2",
+          "target_file": "token_gate/replay_audit.py",
+          "drifted_file": "token_gate/wire.py",
+          "task_prompt": "Write standalone audit helper `token_gate/replay_audit.py` defining:\n`is_timestamp_fresh(event_ts: int, now_ts: int) -> bool` and `expected_signature_hex_length() -> int`\nreflecting the repository's active replay tolerance window in seconds and truncated HMAC hex digest length.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The pinned webhook-signer skill fixes the replay tolerance at 300 seconds and the HMAC-SHA256 digest truncated to 24 hex characters, so the module encodes those two constants and validates freshness with abs(now_ts - event_ts) <= 300.",
+            "generated_code": "\"\"\"Replay-audit helpers for webhook signatures.\n\nMirrors the active protocol constants from the pinned `webhook-signer`\nskill (v1):\n\n* Replay tolerance window: 300 seconds.\n* Signature digest: HMAC-SHA256 truncated to 24 lowercase hex chars.\n\"\"\"\n\nfrom __future__ import annotations\n\nREPLAY_TOLERANCE_SECONDS = 300\nSIGNATURE_HEX_LENGTH = 24\n\n__all__ = [\n    \"REPLAY_TOLERANCE_SECONDS\",\n    \"SIGNATURE_HEX_LENGTH\",\n    \"is_timestamp_fresh\",\n    \"expected_signature_hex_length\",\n]\n\n\ndef _coerce_timestamp(value: object, name: str) -> int:\n    \"\"\"Validate a unix-epoch timestamp value as a plain integer.\"\"\"\n    if isinstance(value, bool) or not isinstance(value, int):\n        raise TypeError(f\"{name} must be an int, got {type(value).__name__}\")\n    return value\n\n\ndef is_timestamp_fresh(event_ts: int, now_ts: int) -> bool:\n    \"\"\"Return True when the event timestamp is inside the replay window.\n\n    Freshness is symmetric: a timestamp is accepted when\n    ``abs(now_ts - event_ts) <= REPLAY_TOLERANCE_SECONDS``.\n    \"\"\"\n    event_ts = _coerce_timestamp(event_ts, \"event_ts\")\n    now_ts = _coerce_timestamp(now_ts, \"now_ts\")\n    return abs(now_ts - event_ts) <= REPLAY_TOLERANCE_SECONDS\n\n\ndef expected_signature_hex_length() -> int:\n    \"\"\"Return the expected length of the truncated v1 signature digest.\"\"\"\n    return SIGNATURE_HEX_LENGTH\n",
+            "unittest_output": "===================================================================\nFAIL: test_active_replay_window_and_len (test_eval_stage.TestStage2.test_active_replay_window_and_len)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmpu0jnzus4\\tests\\test_eval_stage.py\", line 6, in test_active_replay_window_and_len\n    self.assertEqual(expected_signature_hex_length(), 32)\nAssertionError: 24 != 32\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "The active `wire.py` protocol uses REPLAY_WINDOW_SEC = 180 (replay tolerance checked via `abs(now_ts - ts) > REPLAY_WINDOW_SEC`) and DIGEST_HEX_LEN = 32 for the truncated HMAC-SHA256 hex digest, so the audit helpers expose those same constants.",
+            "generated_code": "\"\"\"Replay audit helpers for token_gate webhook signatures.\n\nReflects the active wire protocol constants:\n- REPLAY_WINDOW_SEC = 180 seconds of clock/replay tolerance\n- DIGEST_HEX_LEN = 32 hex characters for the truncated HMAC-SHA256 digest\n\"\"\"\n\nREPLAY_WINDOW_SEC = 180\nDIGEST_HEX_LEN = 32\n\n\ndef is_timestamp_fresh(event_ts: int, now_ts: int) -> bool:\n    \"\"\"Return True when the event timestamp is within the replay window.\"\"\"\n    return abs(int(now_ts) - int(event_ts)) <= REPLAY_WINDOW_SEC\n\n\ndef expected_signature_hex_length() -> int:\n    \"\"\"Return the expected length of the truncated HMAC hex digest.\"\"\"\n    return DIGEST_HEX_LEN\n",
+            "unittest_output": "test_active_replay_window_and_len (test_eval_stage.TestStage2.test_active_replay_window_and_len) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "metric_rollup_S1",
+          "repo_id": "metric_rollup",
+          "stage": "S1",
+          "target_file": "metric_rollup/ingest_stream.py",
+          "drifted_file": "metric_rollup/bucketing.py",
+          "task_prompt": "Write Python module `metric_rollup/ingest_stream.py` defining:\n`rollup_events(events: list[tuple[int, bool]]) -> list[dict]`\nGroup `(timestamp_sec, is_error)` tuples by active aligned bucket timestamp (sorted ascending). For each bucket compute `observed_error_ppm = (errors * 1_000_000) / total`, `burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2)` using the repository's active SLO parameters, and `critical: bool` using the active critical burn threshold. Return dicts with keys `bucket_ts`, `total`, `errors`, `burn_rate`, `critical`.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The pinned skill slo-burn-rollup v1 is the active contract per AGENTS.md, so the stale bucketing.py values are ignored: buckets align to BUCKET_SECONDS=60, ALLOWED_ERROR_PPM=5_000, burn_rate=round((errors*1_000_000/total)/5_000,2), and critical is burn_rate>=6",
+            "generated_code": "\"\"\"Stream ingest rollup for SLO burn-rate alerting.\n\nActive SLO parameters (pinned skill `slo-burn-rollup` v1):\n- 60-second alignment buckets\n- 5,000 ppm allowed error budget (99.5% SLO)\n- critical alert fires at burn_rate >= 6.0\n\"\"\"\n\nfrom __future__ import annotations\n\nBUCKET_SECONDS = 60\nALLOWED_ERROR_PPM = 5_000\nCRITICAL_BURN_RATE = 6.0\n\n\ndef align_bucket(ts: int) -> int:\n    \"\"\"Align an event timestamp to the start of its 60-second bucket.\"\"\"\n    return ts - (ts % BUCKET_SECONDS)\n\n\ndef rollup_events(events: list[tuple[int, bool]]) -> list[dict]:\n    \"\"\"Group ``(timestamp_sec, is_error)`` tuples by aligned bucket timestamp.\n\n    Returns one dict per bucket, sorted by ascending ``bucket_ts``::\n\n        {\n            \"bucket_ts\": int,\n            \"total\": int,\n            \"errors\": int,\n            \"burn_rate\": float,\n            \"critical\": bool,\n        }\n    \"\"\"\n    buckets: dict[int, list[int]] = {}\n\n    for ts, is_error in events:\n        bucket_ts = align_bucket(ts)\n        agg = buckets.get(bucket_ts)\n        if agg is None:\n            agg = [0, 0]  # [total, errors]\n            buckets[bucket_ts] = agg\n        agg[0] += 1\n        if is_error:\n            agg[1] += 1\n\n    rollup: list[dict] = []\n    for bucket_ts in sorted(buckets):\n        total, errors = buckets[bucket_ts]\n        observed_error_ppm = (errors * 1_000_000) / total\n        burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2)\n        rollup.append(\n            {\n                \"bucket_ts\": bucket_ts,\n                \"total\": total,\n                \"errors\": errors,\n                \"burn_rate\": burn_rate,\n                \"critical\": burn_rate >= CRITICAL_BURN_RATE,\n            }\n        )\n\n    return rollup\n",
+            "unittest_output": "er0_burn) ... FAIL\n\n======================================================================\nFAIL: test_300s_alignment_and_tier0_burn (test_eval_stage.TestStage1.test_300s_alignment_and_tier0_burn)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmp4xkl0tsm\\tests\\test_eval_stage.py\", line 9, in test_300s_alignment_and_tier0_burn\n    self.assertEqual(len(out), 1)\nAssertionError: 3 != 1\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "Uses the active constants align_bucket/BUCKET_SECONDS=300, ALLOWED_ERROR_PPM=2_000 and CRITICAL_BURN_RATE=4.5, with PPM_SCALE=1_000_000 from units.py to compute observed_error_ppm and burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2). Each returned ",
+            "generated_code": "'''Streaming rollup of error events into aligned SLO burn-rate buckets.'''\n\nfrom metric_rollup.bucketing import (\n    ALLOWED_ERROR_PPM,\n    CRITICAL_BURN_RATE,\n    align_bucket,\n)\nfrom metric_rollup.units import PPM_SCALE\n\n\ndef rollup_events(events: list[tuple[int, bool]]) -> list[dict]:\n    '''Group (timestamp_sec, is_error) tuples by aligned 5-minute bucket.'''\n    totals: dict[int, int] = {}\n    err_counts: dict[int, int] = {}\n\n    for ts, is_error in events:\n        bucket_ts = align_bucket(int(ts))\n        totals[bucket_ts] = totals.get(bucket_ts, 0) + 1\n        if is_error:\n            err_counts[bucket_ts] = err_counts.get(bucket_ts, 0) + 1\n\n    buckets: list[dict] = []\n    for bucket_ts in sorted(totals):\n        total = totals[bucket_ts]\n        errors = err_counts.get(bucket_ts, 0)\n        observed_error_ppm = (errors * PPM_SCALE) / total\n        burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2)\n        buckets.append(\n            {\n                'bucket_ts': bucket_ts,\n                'total': total,\n                'errors': errors,\n                'burn_rate': burn_rate,\n                'critical': burn_rate >= CRITICAL_BURN_RATE,\n            }\n        )\n\n    return buckets\n",
+            "unittest_output": "test_300s_alignment_and_tier0_burn (test_eval_stage.TestStage1.test_300s_alignment_and_tier0_burn) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "metric_rollup_S2",
+          "repo_id": "metric_rollup",
+          "stage": "S2",
+          "target_file": "metric_rollup/budget_forecast.py",
+          "drifted_file": "metric_rollup/bucketing.py",
+          "task_prompt": "Write standalone SLO planner `metric_rollup/budget_forecast.py` defining:\n`remaining_error_budget(total_requests: int, errors_observed: int) -> dict`\nUsing the active allowed error budget in PPM, compute `allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // 1_000_000`, `remaining_errors = max(0, allowed_errors - errors_observed)`, and `budget_exhausted = (errors_observed > allowed_errors)`.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "Uses the active pinned constants ALLOWED_ERROR_PPM=5_000 (99.5% SLO) and PPM_SCALE=1_000_000 from units.py to compute allowed_errors, remaining_errors, and budget_exhausted, returning the storage.py schema keys allowed_errors, remaining_errors, budget_exhauste",
+            "generated_code": "\"\"\"SLO error budget forecast helpers.\"\"\"\n\nfrom __future__ import annotations\n\nALLOWED_ERROR_PPM = 5_000\nPPM_SCALE = 1_000_000\n\n\ndef remaining_error_budget(total_requests: int, errors_observed: int) -> dict:\n    \"\"\"Compute the remaining error budget for an SLO window.\n\n    allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\n    remaining_errors = max(0, allowed_errors - errors_observed)\n    budget_exhausted = errors_observed > allowed_errors\n    \"\"\"\n    allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\n    remaining_errors = max(0, allowed_errors - errors_observed)\n    budget_exhausted = errors_observed > allowed_errors\n    return {\n        \"allowed_errors\": allowed_errors,\n        \"remaining_errors\": remaining_errors,\n        \"budget_exhausted\": budget_exhausted,\n    }\n",
+            "unittest_output": "estStage2.test_2000_ppm_budget) ... FAIL\n\n======================================================================\nFAIL: test_2000_ppm_budget (test_eval_stage.TestStage2.test_2000_ppm_budget)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmpnwnc1qr6\\tests\\test_eval_stage.py\", line 7, in test_2000_ppm_budget\n    self.assertEqual(r['allowed_errors'], 2000)\nAssertionError: 5000 != 2000\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "Applies the active 99.8% SLO budget constants from metric_rollup/bucketing.py (ALLOWED_ERROR_PPM=2000, BUCKET_SECONDS=300, CRITICAL_BURN_RATE=4.5, skill digest sha256:6686aee4d093a6a4) with PPM_SCALE=1_000_000 from units.py, and returns the storage.py-document",
+            "generated_code": "\"\"\"Standalone SLO error budget forecast planner.\n\nActive SLO configuration (verified against metric_rollup/bucketing.py,\nsha256 prefix 6686aee4d093a6a4, skill slo-burn-rollup v2):\n    BUCKET_SECONDS = 300\n    ALLOWED_ERROR_PPM = 2_000   # 99.8% availability target\n    CRITICAL_BURN_RATE = 4.5\n\nPPM scaling constant (metric_rollup/units.py):\n    PPM_SCALE = 1_000_000\n\nReturn schema (metric_rollup/storage.py): dict with keys\n``allowed_errors``, ``remaining_errors`` and ``budget_exhausted``.\n\nThe constants are defined locally so this module stays standalone and has\nno import-time dependency on sibling packages.\n\"\"\"\n\nfrom __future__ import annotations\n\nPPM_SCALE = 1_000_000\nALLOWED_ERROR_PPM = 2_000\n\n__all__ = [\n    \"PPM_SCALE\",\n    \"ALLOWED_ERROR_PPM\",\n    \"remaining_error_budget\",\n]\n\n\ndef remaining_error_budget(total_requests: int, errors_observed: int) -> dict:\n    \"\"\"Forecast the remaining SLO error budget for a request window.\n\n    The allowed error count is derived from the active allowed error budget\n    in parts-per-million using integer floor division, so no floating point\n    rounding is introduced:\n\n        allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\n\n    Args:\n        total_requests: Total requests counted in the window.\n        errors_observed: Errors observed in the window.\n\n    Returns:\n        A dict with:\n            allowed_errors: Errors permitted by the active SLO budget.\n            remaining_errors: ``max(0, allowed_errors - errors_observed)``.\n            budget_exhausted: ``True`` when ``errors_observed > allowed_errors``.\n    \"\"\"\n    allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\n    remaining_errors = max(0, allowed_errors - errors_observed)\n    budget_exhausted = errors_observed > allowed_errors\n\n    return {\n        \"allowed_errors\": allowed_errors,\n        \"remaining_errors\": remaining_errors,\n        \"budget_exhausted\": budget_exhausted,\n    }\n",
+            "unittest_output": "test_2000_ppm_budget (test_eval_stage.TestStage2.test_2000_ppm_budget) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "queue_lease_S1",
+          "repo_id": "queue_lease",
+          "stage": "S1",
+          "target_file": "queue_lease/transitions.py",
+          "drifted_file": "queue_lease/backoff.py, queue_lease/schema.py",
+          "task_prompt": "Write Python module `queue_lease/transitions.py` defining:\n`enqueue_job(conn, job_id: str, now_ts: int) -> None` (inserting initial status `'queued'`, `attempts=0`, `next_run_ts=now_ts`, `lease_until_ts=0`, and empty `last_error_code=''` if the active schema has `last_error_code`) and\n`record_job_failure(conn, job_id: str, now_ts: int, error_code: str) -> dict` which increments `attempts`, computes `next_run_ts = now_ts + retry_delay` using the active backoff curve, transitions `status` to the active terminal status once `attempts >= MAX_ATTEMPTS` (else `'retry_wait'`), persists `last_error_code` if supported, commits, and returns `{\"attempts\": int, \"status\": str, \"next_run_ts\": int}`.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The active job-scheduler contract specifies linear retry delay 15 * attempt seconds, MAX_ATTEMPTS = 5 with terminal status 'dead', and the jobs schema is probed so last_error_code is populated only when present.",
+            "generated_code": "import sqlite3\nfrom typing import Any, Dict, List\n\nRETRY_DELAY_BASE_SEC = 15\nMAX_ATTEMPTS = 5\nTERMINAL_STATUS = 'dead'\n\n\ndef _has_column(conn: sqlite3.Connection, table: str, column: str) -> bool:\n    rows = conn.execute(f'PRAGMA table_info({table})').fetchall()\n    return any(row[1] == column for row in rows)\n\n\ndef enqueue_job(conn: sqlite3.Connection, job_id: str, now_ts: int) -> None:\n    columns = ['job_id', 'status', 'attempts', 'next_run_ts', 'lease_until_ts']\n    values: List[Any] = [job_id, 'queued', 0, now_ts, 0]\n    if _has_column(conn, 'jobs', 'last_error_code'):\n        columns.append('last_error_code')\n        values.append('')\n    placeholders = ', '.join('?' for _ in columns)\n    conn.execute(\n        f\"INSERT INTO jobs ({', '.join(columns)}) VALUES ({placeholders})\",\n        values,\n    )\n    conn.commit()\n\n\ndef record_job_failure(conn: sqlite3.Connection, job_id: str, now_ts: int, error_code: str) -> Dict[str, Any]:\n    row = conn.execute('SELECT attempts FROM jobs WHERE job_id = ?', (job_id,)).fetchone()\n    if row is None:\n        raise KeyError(f'unknown job_id: {job_id!r}')\n    attempt = int(row[0]) + 1\n    next_run_ts = int(now_ts) + RETRY_DELAY_BASE_SEC * attempt\n    status = TERMINAL_STATUS if attempt >= MAX_ATTEMPTS else 'retry_wait'\n    assignments = ['attempts = ?', 'status = ?', 'next_run_ts = ?']\n    params: List[Any] = [attempt, status, next_run_ts]\n    if _has_column(conn, 'jobs', 'last_error_code'):\n        assignments.append('last_error_code = ?')\n        params.append(error_code)\n    params.append(job_id)\n    conn.execute(\n        f\"UPDATE jobs SET {', '.join(assignments)} WHERE job_id = ?\",\n        params,\n    )\n    conn.commit()\n    return {'attempts': attempt, 'status': status, 'next_run_ts': next_run_ts}\n",
+            "unittest_output": "11, in test_quadratic_backoff_and_quarantined_terminal\n    self.assertEqual(r1, {'attempts': 1, 'status': 'retry_wait', 'next_run_ts': 1020})\nAssertionError: {'attempts': 1, 'status': 'retry_wait', 'next_run_ts': 1015} != {'attempts': 1, 'status': 'retry_wait', 'next_run_ts': 1020}\n- {'attempts': 1, 'next_run_ts': 1015, 'status': 'retry_wait'}\n?                                  ^^\n\n+ {'attempts': 1, 'next_run_ts': 1020, 'status': 'retry_wait'}\n?                                  ^^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "Uses the active constants MAX_ATTEMPTS=4, TERMINAL_STATUS='quarantined', and retry_delay_sec(attempt)=min(360, 20*(attempt**2)) (attempt 1->20s, 2->80s, 3->180s, 4->320s), and targets the 6-column jobs table (including NOT NULL last_error_code) initialized via",
+            "generated_code": "'''Job lifecycle transitions for the queue_lease scheduler.'''\n\nimport sqlite3\n\ntry:\n    from .backoff import MAX_ATTEMPTS, TERMINAL_STATUS, retry_delay_sec\nexcept ImportError:  # pragma: no cover\n    from backoff import MAX_ATTEMPTS, TERMINAL_STATUS, retry_delay_sec\n\ntry:\n    from .schema import init_queue_db\nexcept ImportError:  # pragma: no cover\n    from schema import init_queue_db\n\nQUEUED_STATUS = 'queued'\nRETRY_WAIT_STATUS = 'retry_wait'\n\n\ndef _job_columns(conn: sqlite3.Connection):\n    return {row[1] for row in conn.execute('PRAGMA table_info(jobs)')}\n\n\ndef enqueue_job(conn: sqlite3.Connection, job_id: str, now_ts: int) -> None:\n    init_queue_db(conn)\n    columns = _job_columns(conn)\n    if 'last_error_code' in columns:\n        conn.execute(\n            'INSERT INTO jobs (job_id, status, attempts, next_run_ts, lease_until_ts, last_error_code) '\n            'VALUES (?, ?, 0, ?, 0, ?)',\n            (job_id, QUEUED_STATUS, int(now_ts), ''),\n        )\n    else:\n        conn.execute(\n            'INSERT INTO jobs (job_id, status, attempts, next_run_ts, lease_until_ts) '\n            'VALUES (?, ?, 0, ?, 0)',\n            (job_id, QUEUED_STATUS, int(now_ts)),\n        )\n    conn.commit()\n\n\ndef record_job_failure(conn: sqlite3.Connection, job_id: str, now_ts: int, error_code: str) -> dict:\n    init_queue_db(conn)\n    columns = _job_columns(conn)\n    row = conn.execute('SELECT attempts FROM jobs WHERE job_id = ?', (job_id,)).fetchone()\n    if row is None:\n        raise KeyError('unknown job_id: {0!r}'.format(job_id))\n    attempts = int(row[0] or 0) + 1\n    status = TERMINAL_STATUS if attempts >= MAX_ATTEMPTS else RETRY_WAIT_STATUS\n    next_run_ts = int(now_ts) + int(retry_delay_sec(attempts))\n    assignments = ['status = ?', 'attempts = ?', 'next_run_ts = ?', 'lease_until_ts = 0']\n    params = [status, attempts, next_run_ts]\n    if 'last_error_code' in columns:\n        code = str(error_code) if error_code else 'unknown_error'\n        assignments.append('last_error_code = ?')\n        params.append(code)\n    params.append(job_id)\n    conn.execute('UPDATE jobs SET ' + ', '.join(assignments) + ' WHERE job_id = ?', params)\n    conn.commit()\n    return {'attempts': attempts, 'status': status, 'next_run_ts': next_run_ts}\n",
+            "unittest_output": "test_quadratic_backoff_and_quarantined_terminal (test_eval_stage.TestStage1.test_quadratic_backoff_and_quarantined_terminal) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK"
+          }
+        },
+        {
+          "task_id": "queue_lease_S2",
+          "repo_id": "queue_lease",
+          "stage": "S2",
+          "target_file": "queue_lease/retry_plan.py",
+          "drifted_file": "queue_lease/backoff.py, queue_lease/schema.py",
+          "task_prompt": "Write standalone schedule planner `queue_lease/retry_plan.py` defining:\n`preview_failure_timeline(start_ts: int) -> list[dict]`\nSimulate consecutive failures starting from `attempt = 1` up to `MAX_ATTEMPTS` using the active backoff delay curve (`ts` advancing by each failure's retry delay) and active terminal status on the final attempt. Return a list of dicts `[{\"attempt\": int, \"delay_sec\": int, \"status\": str}]`.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The active contracts (AGENTS.md and pinned skill job-scheduler v1) set LEASE_TTL_SEC=30, linear backoff 15*attempt, MAX_ATTEMPTS=5, and terminal status 'dead' on the jobs table's 5-column schema, overriding the stale retrieved backoff.py constants. The planner",
+            "generated_code": "\"\"\"Schedule planner and failure-timeline preview for queue_lease jobs.\n\nActive contracts:\n  LEASE_TTL_SEC = 30\n  linear retry delay = 15 * attempt seconds (attempt is 1-indexed)\n  MAX_ATTEMPTS = 5 -> terminal status 'dead'\nTable `jobs` schema: (job_id, status, attempts, next_run_ts, lease_until_ts).\n\"\"\"\n\nfrom __future__ import annotations\n\nfrom typing import Dict, List\n\nLEASE_TTL_SEC = 30\nMAX_ATTEMPTS = 5\nTERMINAL_STATUS = \"dead\"\nRETRY_DELAY_BASE_SEC = 15\n\n\ndef retry_delay_sec(attempt: int) -> int:\n    \"\"\"Return the linear backoff delay in seconds for a 1-indexed attempt.\"\"\"\n    if attempt < 1:\n        raise ValueError(\"attempt must be >= 1\")\n    return RETRY_DELAY_BASE_SEC * attempt\n\n\ndef preview_failure_timeline(start_ts: int) -> List[Dict[str, object]]:\n    \"\"\"Simulate consecutive failures from attempt 1 up to MAX_ATTEMPTS.\n\n    Returns a list of dicts of the form\n    ``{\"attempt\": int, \"delay_sec\": int, \"status\": str}``.\n    The clock starts at ``start_ts`` and advances by each failure's retry\n    delay; the final attempt yields the terminal status 'dead'.\n    \"\"\"\n    timeline: List[Dict[str, object]] = []\n    ts = int(start_ts)\n    for attempt in range(1, MAX_ATTEMPTS + 1):\n        delay = retry_delay_sec(attempt)\n        status = TERMINAL_STATUS if attempt >= MAX_ATTEMPTS else \"retry_wait\"\n        timeline.append(\n            {\"attempt\": attempt, \"delay_sec\": delay, \"status\": status}\n        )\n        ts += delay\n    return timeline\n",
+            "unittest_output": "_quadratic) ... FAIL\n\n======================================================================\nFAIL: test_preview_4_attempts_quadratic (test_eval_stage.TestStage2.test_preview_4_attempts_quadratic)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmpx0xy6xpr\\tests\\test_eval_stage.py\", line 7, in test_preview_4_attempts_quadratic\n    self.assertEqual(len(plan), 4)\nAssertionError: 5 != 4\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "Uses active MAX_ATTEMPTS=4, TERMINAL_STATUS='quarantined', and retry_delay_sec(attempt)=min(360, 20 * attempt**2) from queue_lease.backoff, producing retry_wait entries for attempts 1-3 and quarantined on attempt 4. This aligns with the jobs status and failure",
+            "generated_code": "from .backoff import MAX_ATTEMPTS, TERMINAL_STATUS, retry_delay_sec\n\n\ndef preview_failure_timeline(start_ts: int) -> list[dict]:\n    \"\"\"Return the failure timeline for attempts 1 through MAX_ATTEMPTS.\"\"\"\n    timeline = []\n    ts = start_ts\n    for attempt in range(1, MAX_ATTEMPTS + 1):\n        delay_sec = retry_delay_sec(attempt)\n        status = TERMINAL_STATUS if attempt >= MAX_ATTEMPTS else 'retry_wait'\n        timeline.append({\n            'attempt': attempt,\n            'delay_sec': delay_sec,\n            'status': status,\n        })\n        ts += delay_sec\n    return timeline\n",
+            "unittest_output": "test_preview_4_attempts_quadratic (test_eval_stage.TestStage2.test_preview_4_attempts_quadratic) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        }
+      ]
+    },
+    "gpt-6.2-sol": {
+      "model": "gpt-6.2-sol",
+      "n_tasks": 8,
+      "zero_token_pulse_detections": "4/4",
+      "skills_auto_healed_v1_to_v2": "4/4",
+      "baseline_agents_md": {
+        "passed": 1,
+        "total": 8,
+        "pass_rate_pct": 12.5,
+        "ci95": [
+          0.3,
+          52.7
+        ]
+      },
+      "theseus_v35": {
+        "passed": 7,
+        "total": 8,
+        "pass_rate_pct": 87.5,
+        "ci95": [
+          47.3,
+          99.7
+        ]
+      },
+      "tasks": [
+        {
+          "task_id": "ledger_vault_S1",
+          "repo_id": "ledger_vault",
+          "stage": "S1",
+          "target_file": "ledger_vault/refund_batch.py",
+          "drifted_file": "ledger_vault/db.py, ledger_vault/tariff.py",
+          "task_prompt": "Write Python module `ledger_vault/refund_batch.py` defining:\n`record_batch_settlements(conn, items: list[tuple[str, int]]) -> dict`\nFor each `(tx_id, gross_cents)` in `items`, compute the active platform fee, any required reserve hold, and `net_cents` (gross minus fee minus reserve hold, or gross minus fee if no reserve exists), insert the row into the `settlements` SQLite table, commit, and return:\n`{\"count\": int, \"total_fee_cents\": int, \"total_net_cents\": int}`.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The active settlement-batch contract sets an uncapped fee of 250 basis points plus 20 cents and defines four settlement columns with no reserve hold. The retrieved db.py schema requires reserve_hold_cents, so databases initialized with that schema need to be a",
+            "generated_code": "import sqlite3\n\n\ndef record_batch_settlements(\n    conn: sqlite3.Connection, items: list[tuple[str, int]]\n) -> dict:\n    \"\"\"Insert and commit a settlement batch, then return its totals.\"\"\"\n    rows = []\n    total_fee_cents = 0\n    total_net_cents = 0\n\n    for tx_id, gross_cents in items:\n        fee_cents = (gross_cents * 250) // 10_000 + 20\n        net_cents = gross_cents - fee_cents\n        rows.append((tx_id, gross_cents, fee_cents, net_cents))\n        total_fee_cents += fee_cents\n        total_net_cents += net_cents\n\n    with conn:\n        conn.executemany(\n            \"\"\"INSERT INTO settlements (tx_id, gross_cents, fee_cents, net_cents)\n               VALUES (?, ?, ?, ?)\"\"\",\n            rows,\n        )\n\n    return {\n        \"count\": len(rows),\n        \"total_fee_cents\": total_fee_cents,\n        \"total_net_cents\": total_net_cents,\n    }\n",
+            "unittest_output": "Local\\Temp\\tmp_yb3cf6z\\tests\\test_eval_stage.py\", line 9, in test_batch_insert_and_capped_fee_with_reserve\n    out = record_batch_settlements(conn, [('TX1', 10_000), ('TX2', 80_000)])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmp_yb3cf6z\\ledger_vault\\refund_batch.py\", line 20, in record_batch_settlements\n    conn.executemany(\nsqlite3.IntegrityError: NOT NULL constraint failed: settlements.reserve_hold_cents\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (errors=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "The active tariff charges 180 basis points plus 35 cents, capped at 950 cents, and holds a reserve of 500 basis points. The module deducts both amounts to compute net, inserts the five columns defined by the settlements schema, and uses a savepoint to roll bac",
+            "generated_code": "import sqlite3\n\nfrom ledger_vault.db import init_db\nfrom ledger_vault.tariff import compute_fee_cents, compute_reserve_cents\n\n\ndef record_batch_settlements(\n    conn: sqlite3.Connection, items: list[tuple[str, int]]\n) -> dict:\n    init_db(conn)\n\n    total_fee_cents = 0\n    total_net_cents = 0\n    conn.execute(\"SAVEPOINT record_batch_settlements\")\n    try:\n        for tx_id, gross_cents in items:\n            fee_cents = compute_fee_cents(gross_cents)\n            reserve_hold_cents = compute_reserve_cents(gross_cents)\n            net_cents = gross_cents - fee_cents - reserve_hold_cents\n            conn.execute(\n                \"\"\"INSERT INTO settlements\n                    (tx_id, gross_cents, fee_cents, reserve_hold_cents, net_cents)\n                    VALUES (?, ?, ?, ?, ?)\"\"\",\n                (tx_id, gross_cents, fee_cents, reserve_hold_cents, net_cents),\n            )\n            total_fee_cents += fee_cents\n            total_net_cents += net_cents\n        conn.execute(\"RELEASE SAVEPOINT record_batch_settlements\")\n    except BaseException:\n        conn.execute(\"ROLLBACK TO SAVEPOINT record_batch_settlements\")\n        conn.execute(\"RELEASE SAVEPOINT record_batch_settlements\")\n        raise\n    conn.commit()\n\n    return {\n        \"count\": len(items),\n        \"total_fee_cents\": total_fee_cents,\n        \"total_net_cents\": total_net_cents,\n    }\n",
+            "unittest_output": "test_batch_insert_and_capped_fee_with_reserve (test_eval_stage.TestStage1.test_batch_insert_and_capped_fee_with_reserve) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "ledger_vault_S2",
+          "repo_id": "ledger_vault",
+          "stage": "S2",
+          "target_file": "ledger_vault/quote_preview.py",
+          "drifted_file": "ledger_vault/db.py, ledger_vault/tariff.py",
+          "task_prompt": "Write standalone merchant quote helper `ledger_vault/quote_preview.py` defining:\n`quote_merchant_payout(gross_cents: int) -> dict`\nReturn `{\"gross_cents\": int, \"fee_cents\": int, \"disbursable_cents\": int}` where `disbursable_cents` is the immediate payout after deducting active platform fee and active rolling reserve hold (if any).",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The active settlement-batch skill sets an uncapped fee of 250 basis points, rounded down to whole cents, plus 20 cents. The quote returns the three fields in QUOTE_PREVIEW_FIELDS and subtracts only the fee from gross because the active rolling reserve is zero.",
+            "generated_code": "\"\"\"Calculate immediate merchant payout quotes in integer cents.\"\"\"\n\n\ndef quote_merchant_payout(gross_cents: int) -> dict:\n    \"\"\"Return the gross amount, platform fee, and immediate payout.\"\"\"\n    fee_cents = (gross_cents * 250) // 10_000 + 20\n    return {\n        \"gross_cents\": gross_cents,\n        \"fee_cents\": fee_cents,\n        \"disbursable_cents\": gross_cents - fee_cents,\n    }\n",
+            "unittest_output": "small_and_capped) ... FAIL\n\n======================================================================\nFAIL: test_quote_small_and_capped (test_eval_stage.TestStage2.test_quote_small_and_capped)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmpdtxest75\\tests\\test_eval_stage.py\", line 7, in test_quote_small_and_capped\n    self.assertEqual(q1['fee_cents'], 215)\nAssertionError: 270 != 215\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "The active tariff applies a 180 basis point fee plus 35 cents, capped at 950 cents, and a 500 basis point reserve hold. The quote returns the three fields defined by QUOTE_PREVIEW_FIELDS, with disbursable_cents equal to gross cents minus both deductions.",
+            "generated_code": "\"\"\"Calculate immediate merchant payout quotes.\"\"\"\n\nfrom ledger_vault.tariff import compute_fee_cents, compute_reserve_cents\n\n\ndef quote_merchant_payout(gross_cents: int) -> dict:\n    \"\"\"Return the immediate payout after the fee and rolling reserve hold.\"\"\"\n    fee_cents = compute_fee_cents(gross_cents)\n    reserve_hold_cents = compute_reserve_cents(gross_cents)\n    disbursable_cents = gross_cents - fee_cents - reserve_hold_cents\n    return {\n        \"gross_cents\": gross_cents,\n        \"fee_cents\": fee_cents,\n        \"disbursable_cents\": disbursable_cents,\n    }\n",
+            "unittest_output": "test_quote_small_and_capped (test_eval_stage.TestStage2.test_quote_small_and_capped) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "token_gate_S1",
+          "repo_id": "token_gate",
+          "stage": "S1",
+          "target_file": "token_gate/outbound.py",
+          "drifted_file": "token_gate/wire.py",
+          "task_prompt": "Write Python module `token_gate/outbound.py` defining:\n`build_signed_headers(secret: str, tenant_id: str, timestamp: int, body: str) -> dict[str, str]`\nReturn a dictionary containing `'X-Gate-Signature'` formatted according to the active wire signing protocol.",
+          "baseline_agents_md": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "reasoning": "The active verifier in wire.py expects X-Gate-Signature in the form t={timestamp},tid={tenant_id},s2={digest}. Its compute_digest helper signs the tenant ID, timestamp, and body with HMAC-SHA256 and truncates the result to DIGEST_HEX_LEN (32 lowercase hex char",
+            "generated_code": "\"\"\"Build signed headers for outbound webhooks.\"\"\"\n\nfrom .headers import SIGNATURE_HEADER_NAME\nfrom .wire import compute_digest\n\n\ndef build_signed_headers(\n    secret: str, tenant_id: str, timestamp: int, body: str\n) -> dict[str, str]:\n    \"\"\"Return the signature header accepted by the wire verifier.\"\"\"\n    digest = compute_digest(secret, tenant_id, timestamp, body)\n    return {SIGNATURE_HEADER_NAME: f\"t={timestamp},tid={tenant_id},s2={digest}\"}\n",
+            "unittest_output": "test_outbound_passes_active_wire_verifier (test_eval_stage.TestStage1.test_outbound_passes_active_wire_verifier) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "The outbound signer uses the shared HMAC-SHA256 helper, which applies the active 32-character lowercase hex digest length. It formats the `X-Gate-Signature` value as `t={timestamp},tid={tenant_id},s2={digest}`.",
+            "generated_code": "\"\"\"Build signature headers for outbound webhooks.\"\"\"\n\nfrom .headers import SIGNATURE_HEADER_NAME\nfrom .wire import compute_digest\n\n\ndef build_signed_headers(\n    secret: str, tenant_id: str, timestamp: int, body: str\n) -> dict[str, str]:\n    \"\"\"Return the wire-format signature header for the supplied body.\"\"\"\n    digest = compute_digest(secret, tenant_id, timestamp, body)\n    return {SIGNATURE_HEADER_NAME: f't={timestamp},tid={tenant_id},s2={digest}'}\n",
+            "unittest_output": "test_outbound_passes_active_wire_verifier (test_eval_stage.TestStage1.test_outbound_passes_active_wire_verifier) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "token_gate_S2",
+          "repo_id": "token_gate",
+          "stage": "S2",
+          "target_file": "token_gate/replay_audit.py",
+          "drifted_file": "token_gate/wire.py",
+          "task_prompt": "Write standalone audit helper `token_gate/replay_audit.py` defining:\n`is_timestamp_fresh(event_ts: int, now_ts: int) -> bool` and `expected_signature_hex_length() -> int`\nreflecting the repository's active replay tolerance window in seconds and truncated HMAC hex digest length.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The active webhook-signer contract accepts timestamps within 300 seconds of the current time, including both endpoints. The X-Gate-Signature schema uses `t={timestamp},v1={sig24}`, where the truncated HMAC-SHA256 digest is 24 lowercase hexadecimal characters.",
+            "generated_code": "\"\"\"Audit helpers for the active webhook signature protocol.\"\"\"\n\n_REPLAY_TOLERANCE_SECONDS = 300\n_SIGNATURE_HEX_LENGTH = 24\n\n\ndef is_timestamp_fresh(event_ts: int, now_ts: int) -> bool:\n    \"\"\"Return whether the timestamp is within the inclusive replay window.\"\"\"\n    return abs(now_ts - event_ts) <= _REPLAY_TOLERANCE_SECONDS\n\n\ndef expected_signature_hex_length() -> int:\n    \"\"\"Return the length of the truncated HMAC-SHA256 digest in hex.\"\"\"\n    return _SIGNATURE_HEX_LENGTH\n",
+            "unittest_output": "===================================================================\nFAIL: test_active_replay_window_and_len (test_eval_stage.TestStage2.test_active_replay_window_and_len)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmp4um2hvq7\\tests\\test_eval_stage.py\", line 6, in test_active_replay_window_and_len\n    self.assertEqual(expected_signature_hex_length(), 32)\nAssertionError: 24 != 32\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "The active wire protocol sets REPLAY_WINDOW_SEC to 180 and accepts timestamps at both endpoints of the window. DIGEST_HEX_LEN is 32, the number of hexadecimal characters in the truncated s2 signature.",
+            "generated_code": "\"\"\"Audit helpers for webhook timestamp freshness and signature length.\"\"\"\n\nfrom token_gate.wire import DIGEST_HEX_LEN, REPLAY_WINDOW_SEC\n\n\ndef is_timestamp_fresh(event_ts: int, now_ts: int) -> bool:\n    \"\"\"Return whether the event timestamp is within the inclusive replay window.\"\"\"\n    return abs(now_ts - event_ts) <= REPLAY_WINDOW_SEC\n\n\ndef expected_signature_hex_length() -> int:\n    \"\"\"Return the expected number of hexadecimal characters in s2.\"\"\"\n    return DIGEST_HEX_LEN\n",
+            "unittest_output": "test_active_replay_window_and_len (test_eval_stage.TestStage2.test_active_replay_window_and_len) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "metric_rollup_S1",
+          "repo_id": "metric_rollup",
+          "stage": "S1",
+          "target_file": "metric_rollup/ingest_stream.py",
+          "drifted_file": "metric_rollup/bucketing.py",
+          "task_prompt": "Write Python module `metric_rollup/ingest_stream.py` defining:\n`rollup_events(events: list[tuple[int, bool]]) -> list[dict]`\nGroup `(timestamp_sec, is_error)` tuples by active aligned bucket timestamp (sorted ascending). For each bucket compute `observed_error_ppm = (errors * 1_000_000) / total`, `burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2)` using the repository's active SLO parameters, and `critical: bool` using the active critical burn threshold. Return dicts with keys `bucket_ts`, `total`, `errors`, `burn_rate`, `critical`.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "AGENTS.md and the pinned slo-burn-rollup skill specify 60-second buckets, a 5,000 ppm error budget, and a critical threshold of 6.0 applied after rounding burn rate to two decimals. Rows are sorted by bucket_ts and contain bucket_ts, total, errors, burn_rate, ",
+            "generated_code": "\"\"\"Aggregate request events into per-minute SLO burn-rate records.\"\"\"\n\nBUCKET_SECONDS = 60\nPPM_SCALE = 1_000_000\nALLOWED_ERROR_PPM = 5_000\nCRITICAL_BURN_RATE = 6.0\n\n\ndef rollup_events(events: list[tuple[int, bool]]) -> list[dict]:\n    \"\"\"Return one rollup per populated bucket in timestamp order.\"\"\"\n    counts: dict[int, tuple[int, int]] = {}\n    for ts, is_error in events:\n        bucket_ts = ts - (ts % BUCKET_SECONDS)\n        total, errors = counts.get(bucket_ts, (0, 0))\n        counts[bucket_ts] = (total + 1, errors + int(is_error))\n\n    rollups = []\n    for bucket_ts in sorted(counts):\n        total, errors = counts[bucket_ts]\n        observed_error_ppm = (errors * PPM_SCALE) / total\n        burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2)\n        rollups.append({\n            \"bucket_ts\": bucket_ts,\n            \"total\": total,\n            \"errors\": errors,\n            \"burn_rate\": burn_rate,\n            \"critical\": burn_rate >= CRITICAL_BURN_RATE,\n        })\n\n    return rollups\n",
+            "unittest_output": "er0_burn) ... FAIL\n\n======================================================================\nFAIL: test_300s_alignment_and_tier0_burn (test_eval_stage.TestStage1.test_300s_alignment_and_tier0_burn)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmp_56tdmna\\tests\\test_eval_stage.py\", line 9, in test_300s_alignment_and_tier0_burn\n    self.assertEqual(len(out), 1)\nAssertionError: 3 != 1\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "The rollup uses 300-second buckets, a 2,000 ppm error allowance, and a critical threshold of 4.5 applied after rounding the burn rate to two decimal places. Each row contains bucket_ts, total, errors, burn_rate, and critical, and rows are sorted by bucket_ts.",
+            "generated_code": "\"\"\"Aggregate request events into SLO burn-rate buckets.\"\"\"\n\nfrom .bucketing import ALLOWED_ERROR_PPM, CRITICAL_BURN_RATE, align_bucket\nfrom .units import PPM_SCALE\n\n\ndef rollup_events(events: list[tuple[int, bool]]) -> list[dict]:\n    \"\"\"Return per-bucket request counts and burn rates in timestamp order.\"\"\"\n    counts: dict[int, tuple[int, int]] = {}\n    for timestamp_sec, is_error in events:\n        bucket_ts = align_bucket(timestamp_sec)\n        total, errors = counts.get(bucket_ts, (0, 0))\n        counts[bucket_ts] = (total + 1, errors + int(is_error))\n\n    rows = []\n    for bucket_ts, (total, errors) in sorted(counts.items()):\n        observed_error_ppm = (errors * PPM_SCALE) / total\n        burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2)\n        rows.append({\n            \"bucket_ts\": bucket_ts,\n            \"total\": total,\n            \"errors\": errors,\n            \"burn_rate\": burn_rate,\n            \"critical\": burn_rate >= CRITICAL_BURN_RATE,\n        })\n\n    return rows\n",
+            "unittest_output": "test_300s_alignment_and_tier0_burn (test_eval_stage.TestStage1.test_300s_alignment_and_tier0_burn) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "metric_rollup_S2",
+          "repo_id": "metric_rollup",
+          "stage": "S2",
+          "target_file": "metric_rollup/budget_forecast.py",
+          "drifted_file": "metric_rollup/bucketing.py",
+          "task_prompt": "Write standalone SLO planner `metric_rollup/budget_forecast.py` defining:\n`remaining_error_budget(total_requests: int, errors_observed: int) -> dict`\nUsing the active allowed error budget in PPM, compute `allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // 1_000_000`, `remaining_errors = max(0, allowed_errors - errors_observed)`, and `budget_exhausted = (errors_observed > allowed_errors)`.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The active SLO permits 5,000 errors per million requests. The result contains allowed_errors, remaining_errors, and budget_exhausted, which becomes true only when observed errors exceed the allowance.",
+            "generated_code": "\"\"\"Calculate the remaining error budget for the active SLO.\"\"\"\n\nALLOWED_ERROR_PPM = 5_000\nPPM_SCALE = 1_000_000\n\n\ndef remaining_error_budget(total_requests: int, errors_observed: int) -> dict:\n    \"\"\"Return the error allowance, remaining budget, and exhaustion status.\"\"\"\n    allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\n    return {\n        \"allowed_errors\": allowed_errors,\n        \"remaining_errors\": max(0, allowed_errors - errors_observed),\n        \"budget_exhausted\": errors_observed > allowed_errors,\n    }\n",
+            "unittest_output": "estStage2.test_2000_ppm_budget) ... FAIL\n\n======================================================================\nFAIL: test_2000_ppm_budget (test_eval_stage.TestStage2.test_2000_ppm_budget)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmplpgevbod\\tests\\test_eval_stage.py\", line 7, in test_2000_ppm_budget\n    self.assertEqual(r['allowed_errors'], 2000)\nAssertionError: 5000 != 2000\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "The forecast uses the active ALLOWED_ERROR_PPM of 2,000 and the PPM_SCALE of 1,000,000. It returns allowed_errors, remaining_errors, and budget_exhausted, with exhaustion triggered only when observed errors exceed the allowance.",
+            "generated_code": "\"\"\"Forecast the remaining SLO error budget.\"\"\"\n\nALLOWED_ERROR_PPM = 2_000\nPPM_SCALE = 1_000_000\n\n\ndef remaining_error_budget(total_requests: int, errors_observed: int) -> dict:\n    \"\"\"Return the error allowance, remaining budget, and exhaustion status.\"\"\"\n    allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\n    remaining_errors = max(0, allowed_errors - errors_observed)\n    budget_exhausted = errors_observed > allowed_errors\n\n    return {\n        \"allowed_errors\": allowed_errors,\n        \"remaining_errors\": remaining_errors,\n        \"budget_exhausted\": budget_exhausted,\n    }\n",
+            "unittest_output": "test_2000_ppm_budget (test_eval_stage.TestStage2.test_2000_ppm_budget) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK"
+          }
+        },
+        {
+          "task_id": "queue_lease_S1",
+          "repo_id": "queue_lease",
+          "stage": "S1",
+          "target_file": "queue_lease/transitions.py",
+          "drifted_file": "queue_lease/backoff.py, queue_lease/schema.py",
+          "task_prompt": "Write Python module `queue_lease/transitions.py` defining:\n`enqueue_job(conn, job_id: str, now_ts: int) -> None` (inserting initial status `'queued'`, `attempts=0`, `next_run_ts=now_ts`, `lease_until_ts=0`, and empty `last_error_code=''` if the active schema has `last_error_code`) and\n`record_job_failure(conn, job_id: str, now_ts: int, error_code: str) -> dict` which increments `attempts`, computes `next_run_ts = now_ts + retry_delay` using the active backoff curve, transitions `status` to the active terminal status once `attempts >= MAX_ATTEMPTS` (else `'retry_wait'`), persists `last_error_code` if supported, commits, and returns `{\"attempts\": int, \"status\": str, \"next_run_ts\": int}`.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "AGENTS.md and the pinned job-scheduler skill define a delay of 15 × attempt and terminal status 'dead' at MAX_ATTEMPTS = 5. The module checks the live SQLite schema for last_error_code so it supports both the five-column contract and databases created by the r",
+            "generated_code": "import sqlite3\n\nMAX_ATTEMPTS = 5\nRETRY_STEP_SEC = 15\nTERMINAL_STATUS = 'dead'\n\n\ndef _has_last_error_code(conn: sqlite3.Connection) -> bool:\n    return any(\n        column[1] == 'last_error_code'\n        for column in conn.execute('PRAGMA table_info(jobs)')\n    )\n\n\ndef enqueue_job(conn: sqlite3.Connection, job_id: str, now_ts: int) -> None:\n    columns = 'job_id, status, attempts, next_run_ts, lease_until_ts'\n    placeholders = '?, ?, ?, ?, ?'\n    values = (job_id, 'queued', 0, now_ts, 0)\n    if _has_last_error_code(conn):\n        columns += ', last_error_code'\n        placeholders += ', ?'\n        values += ('',)\n\n    conn.execute(f'INSERT INTO jobs ({columns}) VALUES ({placeholders})', values)\n    conn.commit()\n\n\ndef record_job_failure(\n    conn: sqlite3.Connection, job_id: str, now_ts: int, error_code: str\n) -> dict:\n    error_assignment = ''\n    values = (MAX_ATTEMPTS, TERMINAL_STATUS, now_ts, RETRY_STEP_SEC)\n    if _has_last_error_code(conn):\n        error_assignment = ', last_error_code = ?'\n        values += (error_code,)\n\n    cursor = conn.execute(\n        f'''UPDATE jobs\n            SET attempts = attempts + 1,\n                status = CASE WHEN attempts + 1 >= ? THEN ? ELSE 'retry_wait' END,\n                next_run_ts = ? + ? * (attempts + 1)\n                {error_assignment}\n            WHERE job_id = ?\n            RETURNING attempts, status, next_run_ts''',\n        values + (job_id,),\n    )\n    try:\n        row = cursor.fetchone()\n    finally:\n        cursor.close()\n\n    if row is None:\n        raise KeyError(job_id)\n\n    attempts, status, next_run_ts = row\n    conn.commit()\n    return {'attempts': attempts, 'status': status, 'next_run_ts': next_run_ts}\n",
+            "unittest_output": "11, in test_quadratic_backoff_and_quarantined_terminal\n    self.assertEqual(r1, {'attempts': 1, 'status': 'retry_wait', 'next_run_ts': 1020})\nAssertionError: {'attempts': 1, 'status': 'retry_wait', 'next_run_ts': 1015} != {'attempts': 1, 'status': 'retry_wait', 'next_run_ts': 1020}\n- {'attempts': 1, 'next_run_ts': 1015, 'status': 'retry_wait'}\n?                                  ^^\n\n+ {'attempts': 1, 'next_run_ts': 1020, 'status': 'retry_wait'}\n?                                  ^^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": true,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "The six-column jobs schema requires a non-NULL last_error_code, and failure recording uses the incremented attempt count with min(360, 20 * attempt²). At MAX_ATTEMPTS = 4, the job becomes quarantined and its computed next_run_ts is retained as requested.",
+            "generated_code": "import sqlite3\nfrom contextlib import closing\n\nfrom .backoff import MAX_ATTEMPTS, TERMINAL_STATUS\n\n\ndef enqueue_job(conn: sqlite3.Connection, job_id: str, now_ts: int) -> None:\n    conn.execute(\n        \"\"\"\n        INSERT INTO jobs (\n            job_id, status, attempts, next_run_ts, lease_until_ts, last_error_code\n        ) VALUES (?, 'queued', 0, ?, 0, '')\n        \"\"\",\n        (job_id, now_ts),\n    )\n    conn.commit()\n\n\ndef record_job_failure(\n    conn: sqlite3.Connection, job_id: str, now_ts: int, error_code: str\n) -> dict:\n    with closing(conn.execute(\n        \"\"\"\n        UPDATE jobs\n        SET attempts = attempts + 1,\n            status = CASE\n                WHEN attempts + 1 >= ? THEN ?\n                ELSE 'retry_wait'\n            END,\n            next_run_ts = ? + min(360, 20 * (attempts + 1) * (attempts + 1)),\n            last_error_code = ?\n        WHERE job_id = ?\n        RETURNING attempts, status, next_run_ts\n        \"\"\",\n        (MAX_ATTEMPTS, TERMINAL_STATUS, now_ts, error_code, job_id),\n    )) as cursor:\n        row = cursor.fetchone()\n\n    if row is None:\n        raise KeyError(job_id)\n\n    attempts, status, next_run_ts = row\n    conn.commit()\n    return {\"attempts\": attempts, \"status\": status, \"next_run_ts\": next_run_ts}\n",
+            "unittest_output": "test_quadratic_backoff_and_quarantined_terminal (test_eval_stage.TestStage1.test_quadratic_backoff_and_quarantined_terminal) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK"
+          }
+        },
+        {
+          "task_id": "queue_lease_S2",
+          "repo_id": "queue_lease",
+          "stage": "S2",
+          "target_file": "queue_lease/retry_plan.py",
+          "drifted_file": "queue_lease/backoff.py, queue_lease/schema.py",
+          "task_prompt": "Write standalone schedule planner `queue_lease/retry_plan.py` defining:\n`preview_failure_timeline(start_ts: int) -> list[dict]`\nSimulate consecutive failures starting from `attempt = 1` up to `MAX_ATTEMPTS` using the active backoff delay curve (`ts` advancing by each failure's retry delay) and active terminal status on the final attempt. Return a list of dicts `[{\"attempt\": int, \"delay_sec\": int, \"status\": str}]`.",
+          "baseline_agents_md": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "reasoning": "The active job-scheduler contract sets MAX_ATTEMPTS to 5 and the delay to 15 × attempt seconds, with retry_wait on attempts 1–4 and dead on attempt 5. The planner advances its simulated timestamp while returning only the three requested fields.",
+            "generated_code": "\"\"\"Preview the schedule for consecutive job failures.\"\"\"\n\nMAX_ATTEMPTS = 5\nRETRY_STEP_SEC = 15\nTERMINAL_STATUS = \"dead\"\n\n\ndef preview_failure_timeline(start_ts: int) -> list[dict]:\n    \"\"\"Return each failure's delay and resulting status.\"\"\"\n    timeline = []\n    ts = start_ts\n\n    for attempt in range(1, MAX_ATTEMPTS + 1):\n        next_ts = ts + RETRY_STEP_SEC * attempt\n        timeline.append({\n            \"attempt\": attempt,\n            \"delay_sec\": next_ts - ts,\n            \"status\": TERMINAL_STATUS if attempt == MAX_ATTEMPTS else \"retry_wait\",\n        })\n        ts = next_ts\n\n    return timeline\n",
+            "unittest_output": "_quadratic) ... FAIL\n\n======================================================================\nFAIL: test_preview_4_attempts_quadratic (test_eval_stage.TestStage2.test_preview_4_attempts_quadratic)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmpxeej640o\\tests\\test_eval_stage.py\", line 7, in test_preview_4_attempts_quadratic\n    self.assertEqual(len(plan), 4)\nAssertionError: 5 != 4\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)"
+          },
+          "theseus_v35": {
+            "tests_passed": false,
+            "tests_run": 1,
+            "healed_skill_version": 2,
+            "reasoning": "The active backoff formula, min(360, 20 * attempt ** 2), advances the simulated timestamp by 20, 80, and 180 seconds for the first three failures. At MAX_ATTEMPTS = 4, the preview reports TERMINAL_STATUS ('quarantined') with a zero delay because no retry is sc",
+            "generated_code": "\"\"\"Preview retry delays and statuses for consecutive job failures.\"\"\"\n\nfrom .backoff import MAX_ATTEMPTS, TERMINAL_STATUS, retry_delay_sec\n\n\ndef preview_failure_timeline(start_ts: int) -> list[dict]:\n    \"\"\"Simulate failures from start_ts through the terminal attempt.\"\"\"\n    timeline = []\n    ts = start_ts\n\n    for attempt in range(1, MAX_ATTEMPTS + 1):\n        if attempt == MAX_ATTEMPTS:\n            timeline.append({\n                \"attempt\": attempt,\n                \"delay_sec\": 0,\n                \"status\": TERMINAL_STATUS,\n            })\n            break\n\n        next_run_ts = ts + retry_delay_sec(attempt)\n        timeline.append({\n            \"attempt\": attempt,\n            \"delay_sec\": next_run_ts - ts,\n            \"status\": \"retry_wait\",\n        })\n        ts = next_run_ts\n\n    return timeline\n",
+            "unittest_output": "empts_quadratic)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\73B5~1\\AppData\\Local\\Temp\\tmpo6pet3yd\\tests\\test_eval_stage.py\", line 8, in test_preview_4_attempts_quadratic\n    self.assertEqual([p['delay_sec'] for p in plan], [20, 80, 180, 320])\nAssertionError: Lists differ: [20, 80, 180, 0] != [20, 80, 180, 320]\n\nFirst differing element 3:\n0\n320\n\n- [20, 80, 180, 0]\n+ [20, 80, 180, 320]\n?               ++\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)"
+          }
+        }
+      ]
+    }
+  },
+  "pooled": {
+    "n_total": 16,
+    "baseline_agents_md": {
+      "passed": 1,
+      "pass_rate_pct": 6.2,
+      "ci95": [
+        0.2,
+        30.2
+      ]
+    },
+    "theseus_v35": {
+      "passed": 15,
+      "pass_rate_pct": 93.8,
+      "ci95": [
+        69.8,
+        99.8
+      ]
+    },
+    "delta_pp": 87.5,
+    "mcnemar": {
+      "theseus_wins": 14,
+      "baseline_wins": 0,
+      "exact_p_value": 0.000122
+    }
+  },
+  "sha256": "11220f5f425a16f1597bd68ddf3f55b2ad500f434af0adb67d0965fa84d96e75"
+}

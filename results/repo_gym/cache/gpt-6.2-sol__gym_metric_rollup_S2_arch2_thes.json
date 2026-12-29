@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_metric_rollup_S2_arch2_thes",
+  "prompt_sha256": "96e022f1da1745cf30911f02fd687758e7c2e79e560a532926d445c582fe72e9",
+  "latency_ms": 4876,
+  "usage": {
+    "input_tokens": 5662,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 234,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5896,
+    "attribution": {
+      "items": {
+        "msg_00476a9955108ef2016b3375a3c06487d09a852c95ca8a07c7": {
+          "input_tokens": 597,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 597,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_00476a9955108ef2016b3375a462a087d0980009aa2fa0e27f": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 234,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 234
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"reasoning\": \"The forecast uses the active ALLOWED_ERROR_PPM of 2,000 and the PPM_SCALE of 1,000,000. It returns allowed_errors, remaining_errors, and budget_exhausted, with exhaustion triggered only when observed errors exceed the allowance.\",\n  \"code\": \"\\\"\\\"\\\"Forecast the remaining SLO error budget.\\\"\\\"\\\"\\n\\nALLOWED_ERROR_PPM = 2_000\\nPPM_SCALE = 1_000_000\\n\\n\\ndef remaining_error_budget(total_requests: int, errors_observed: int) -> dict:\\n    \\\"\\\"\\\"Return the error allowance, remaining budget, and exhaustion status.\\\"\\\"\\\"\\n    allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\\n    remaining_errors = max(0, allowed_errors - errors_observed)\\n    budget_exhausted = errors_observed > allowed_errors\\n\\n    return {\\n        \\\"allowed_errors\\\": allowed_errors,\\n        \\\"remaining_errors\\\": remaining_errors,\\n        \\\"budget_exhausted\\\": budget_exhausted,\\n    }\\n\"\n}"
+}

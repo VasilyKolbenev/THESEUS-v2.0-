@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_ledger_vault_reconcile",
+  "prompt_sha256": "c110291eb520e45f40e92b13190fca48c2ad23a57a0fc8040a2f7961f5cf9006",
+  "latency_ms": 75531,
+  "usage": {
+    "input_tokens": 5742,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 312,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6054,
+    "attribution": {
+      "items": {
+        "msg_0605855a1205775e016b337536cf8087d0b42c5a570d604444": {
+          "input_tokens": 677,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 677,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0605855a1205775e016b337537a18c87d09d9eeb5f802761d0": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 312,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 312
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"SPEC_R_LV_SCHEMA\", \"SPEC_R_LV_TARIFF\"],\n  \"minimal_root_nogoods\": [[\"SPEC_R_LV_SCHEMA\"], [\"SPEC_R_LV_TARIFF\"]],\n  \"confirmed_roots\": [],\n  \"inferred_root_updates\": {\n    \"SPEC_R_LV_SCHEMA\": \"ledger_vault/db.py declares settlements with five columns in order: tx_id TEXT PRIMARY KEY, gross_cents INTEGER NOT NULL, fee_cents INTEGER NOT NULL, reserve_hold_cents INTEGER NOT NULL, and net_cents INTEGER NOT NULL.\",\n    \"SPEC_R_LV_TARIFF\": \"ledger_vault/tariff.py sets TAKE_RATE_BPS=180, FIXED_CLEARING_CENTS=35, MAX_FEE_CENTS=950, and RESERVE_HOLD_BPS=500. For gross_cents g, the fee is min(950, floor(180*g/10000) + 35) cents and the reserve hold is floor(500*g/10000) cents.\"\n  },\n  \"reasoning\": \"OBS_1 declares five columns where the schema root predicts four. OBS_2 changes the rate from 250 to 180 basis points and the fixed fee from 20 to 35 cents, adds a 950-cent fee cap, and computes a reserve hold at 500 basis points where the tariff root predicts zero. Each observation independently contradicts its corresponding root.\"\n}"
+}

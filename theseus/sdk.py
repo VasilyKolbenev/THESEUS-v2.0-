@@ -228,5 +228,43 @@ class TheseusHarness(CognitiveHarness):
         """Verify and install a `.theseus.json` domain experience capsule."""
         return install_v3_capsule(self, capsule_doc_or_path)
 
+    def doctor(self, *, workspace_dir: str | Path = ".", probe_ollama: bool = False) -> dict[str, Any]:
+        """Run zero-token environment, provider, SQLite chain, and sandbox diagnostics."""
+        from theseus.agent import run_doctor
+        return run_doctor(self, workspace_dir=workspace_dir, probe_ollama=probe_ollama)
+
+    def run_agent_task(
+        self,
+        task: str,
+        *,
+        workspace_dir: str | Path = ".",
+        max_steps: int = 6,
+        llm_json: Callable[[str], dict[str, Any]] | None = None,
+        allow_shell: bool = True,
+        confirm_fn: Callable[[dict[str, Any]], bool] | None = None,
+    ) -> dict[str, Any]:
+        """Execute a multi-step autonomous coding/ops task with ATMS dissonance & W- shell safety."""
+        from theseus.agent import TheseusAutonomousAgent
+        agent = TheseusAutonomousAgent(
+            self,
+            workspace_dir=workspace_dir,
+            llm_json=llm_json,
+            allow_shell=allow_shell,
+            confirm_fn=confirm_fn,
+        )
+        return agent.run_task(task, max_steps=max_steps)
+
+    def export_trajectories(
+        self,
+        out_dir: str | Path = "runtime/trajectories",
+        *,
+        fmt: str = "all",
+        source: str = "all",
+    ) -> dict[str, Any]:
+        """Export causally verified DPO preference pairs & OpenAI SFT trajectories."""
+        from theseus.trajectories import CognitiveTrajectoryExporter
+        exporter = CognitiveTrajectoryExporter(self)
+        return exporter.export_to_disk(out_dir, fmt=fmt, source=source)
+
 
 __all__ = ["TheseusHarness", "CognitiveHarness"]

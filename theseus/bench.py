@@ -1012,7 +1012,7 @@ def _pinned_curl_post(url: str, headers: dict[str, str], payload: dict[str, Any]
     raise RuntimeError(last_err)
 
 
-def _fast_llm_call(base_url: str, api_key: str, model: str, prompt: str) -> dict[str, Any]:
+def _fast_llm_call(base_url: str, api_key: str, model: str, prompt: str, *, max_tokens: int = 1600) -> dict[str, Any]:
     t0 = time.perf_counter()
     root_host = base_url[:-3] if base_url.endswith("/v1") else base_url
     m_low = model.lower()
@@ -1022,7 +1022,7 @@ def _fast_llm_call(base_url: str, api_key: str, model: str, prompt: str) -> dict
         payload = {
             "model": model,
             "messages": [{"role": "user", "content": prompt}],
-            "max_tokens": 1600,
+            "max_tokens": max_tokens,
             "temperature": 0.0,
             "stream": True,
         }

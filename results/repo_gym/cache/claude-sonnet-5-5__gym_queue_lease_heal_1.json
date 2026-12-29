@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_queue_lease_heal_1",
+  "prompt_sha256": "1cc273a6554f60e1defb3cdb2093fa6bb8ed4cab1727367097f15aa03030b46f",
+  "latency_ms": 13663,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 958,
+    "output_tokens": 1594,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 958,
+        "output_tokens": 1594,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 410
+    }
+  },
+  "content": "{\"procedure_steps\":[\"On failure, increment `attempts`; the retry attempt index is 1-indexed and the backoff delay is `retry_delay_sec(attempt) = min(360, 20 * (attempt ** 2))` seconds (attempt 1 -> 20s, 2 -> 80s, 3 -> 180s, 4 -> 320s, capped at 360s).\",\"Lease duration is `LEASE_TTL_SEC = 45`: on claim set `lease_until_ts = <dispatch ts> + 45`, and treat a job as reclaimable only once `lease_until_ts` has passed.\",\"When `attempts >= MAX_ATTEMPTS` with `MAX_ATTEMPTS = 4`, mark the job terminal with `status = TERMINAL_STATUS = 'quarantined'`; otherwise set `status = 'retry_wait'` and `next_run_ts = now + retry_delay_sec(attempt)`.\",\"The `jobs` table has 6 NOT NULL columns `(job_id TEXT PRIMARY KEY, status TEXT NOT NULL, attempts INTEGER NOT NULL, next_run_ts INTEGER NOT NULL, lease_until_ts INTEGER NOT NULL, last_error_code TEXT NOT NULL)`; every failure write must also persist a non-null `last_error_code`.\",\"Initialize via `init_queue_db(conn)` (`CREATE TABLE IF NOT EXISTS jobs (...)` then `conn.commit()`); do not assume the old 5-column layout or the old linear `15 * attempt` backoff.\"],\"validity_envelope\":\"Valid only while the observed environment roots hold: `queue_lease/backoff.py` at sha256:3a6cec3bdaa684d3 (LEASE_TTL_SEC = 45, MAX_ATTEMPTS = 4, TERMINAL_STATUS = 'quarantined', retry_delay_sec(attempt) = min(360, 20 * attempt ** 2)) and `queue_lease/schema.py` at sha256:1f3825330beb84d1 (jobs table with 6 columns including last_error_code). Invalid if either fingerprint, constant, delay formula, terminal status, or column set changes; the quarantined v1 envelope (linear 15 * attempt, MAX_ATTEMPTS = 5, 5-column table) no longer applies.\",\"verification_code\":\"attempts = [1, 2, 3, 4]\\nLEASE_TTL_SEC = 45\\nMAX_ATTEMPTS = 4\\nTERMINAL_STATUS = 'quarantined'\\ndelays = [min(360, 20 * (a ** 2)) for a in attempts]\\nassert delays == [20, 80, 180, 320], delays\\nassert min(360, 20 * (5 ** 2)) == 360\\nstatuses = [TERMINAL_STATUS if a >= MAX_ATTEMPTS else 'retry_wait' for a in attempts]\\nassert statuses == ['retry_wait', 'retry_wait', 'retry_wait', 'quarantined'], statuses\\nassert LEASE_TTL_SEC == 45\\ncolumns = ['job_id', 'status', 'attempts', 'next_run_ts', 'lease_until_ts', 'last_error_code']\\nassert len(columns) == 6 and columns[-1] == 'last_error_code'\\nassert 20 * (1 ** 2) != 15 * 1\"}"
+}

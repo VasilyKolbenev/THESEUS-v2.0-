@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_token_gate_S2_arch2_thes",
+  "prompt_sha256": "e41a321c149afabbfafb7bb0d32286e14cf1be8547c63bce37f8ba381bd132b5",
+  "latency_ms": 9070,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1400,
+    "output_tokens": 800,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1400,
+        "output_tokens": 800,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 306
+    }
+  },
+  "content": "{\"reasoning\":\"The active `wire.py` protocol uses REPLAY_WINDOW_SEC = 180 (replay tolerance checked via `abs(now_ts - ts) > REPLAY_WINDOW_SEC`) and DIGEST_HEX_LEN = 32 for the truncated HMAC-SHA256 hex digest, so the audit helpers expose those same constants.\",\"code\":\"\\\"\\\"\\\"Replay audit helpers for token_gate webhook signatures.\\n\\nReflects the active wire protocol constants:\\n- REPLAY_WINDOW_SEC = 180 seconds of clock/replay tolerance\\n- DIGEST_HEX_LEN = 32 hex characters for the truncated HMAC-SHA256 digest\\n\\\"\\\"\\\"\\n\\nREPLAY_WINDOW_SEC = 180\\nDIGEST_HEX_LEN = 32\\n\\n\\ndef is_timestamp_fresh(event_ts: int, now_ts: int) -> bool:\\n    \\\"\\\"\\\"Return True when the event timestamp is within the replay window.\\\"\\\"\\\"\\n    return abs(int(now_ts) - int(event_ts)) <= REPLAY_WINDOW_SEC\\n\\n\\ndef expected_signature_hex_length() -> int:\\n    \\\"\\\"\\\"Return the expected length of the truncated HMAC hex digest.\\\"\\\"\\\"\\n    return DIGEST_HEX_LEN\\n\"}"
+}

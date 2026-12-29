@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_token_gate_S1_arch1_base",
+  "prompt_sha256": "f89447ef204cf06386cdb5f1fac9a552e14b0ba6621cf88eb65739f2bbfe541d",
+  "latency_ms": 5793,
+  "usage": {
+    "input_tokens": 5744,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 208,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5952,
+    "attribution": {
+      "items": {
+        "msg_0cf1f89dc6cb6eed016b33756fd72487d0a39b14c5128be861": {
+          "input_tokens": 679,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 679,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0cf1f89dc6cb6eed016b337570a0e487d09f2694f5f5d5fd82": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 208,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 208
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"reasoning\": \"The active verifier in wire.py expects X-Gate-Signature in the form t={timestamp},tid={tenant_id},s2={digest}. Its compute_digest helper signs the tenant ID, timestamp, and body with HMAC-SHA256 and truncates the result to DIGEST_HEX_LEN (32 lowercase hex characters).\",\n  \"code\": \"\\\"\\\"\\\"Build signed headers for outbound webhooks.\\\"\\\"\\\"\\n\\nfrom .headers import SIGNATURE_HEADER_NAME\\nfrom .wire import compute_digest\\n\\n\\ndef build_signed_headers(\\n    secret: str, tenant_id: str, timestamp: int, body: str\\n) -> dict[str, str]:\\n    \\\"\\\"\\\"Return the signature header accepted by the wire verifier.\\\"\\\"\\\"\\n    digest = compute_digest(secret, tenant_id, timestamp, body)\\n    return {SIGNATURE_HEADER_NAME: f\\\"t={timestamp},tid={tenant_id},s2={digest}\\\"}\\n\"\n}"
+}

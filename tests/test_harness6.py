@@ -772,12 +772,12 @@ class TestNousHarness6(unittest.TestCase):
             self.assertEqual(v_knife["chosen_probe"], "B")
             self.assertEqual(v_knife["final_answer"], 488)
 
-            # 5. Theseus MCP Server (13 tools in v3.0) + Offline SHA-256 & Cache Replay of THESEUS-Cognition-48
+            # 5. Theseus MCP Server (15 tools in v3.5) + Offline SHA-256 & Cache Replay of THESEUS-Cognition-48
             tmcp = TheseusMCPServer(bio_id="ship-v2", db_path=db_path)
             t_init = tmcp.handle_jsonrpc({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {}})
             self.assertEqual(t_init["result"]["serverInfo"]["name"], "theseus-cognitive-harness")
             t_tools = tmcp.handle_jsonrpc({"jsonrpc": "2.0", "id": 2, "method": "tools/list"})
-            self.assertEqual(len(t_tools["result"]["tools"]), 13)
+            self.assertEqual(len(t_tools["result"]["tools"]), 15)
 
             from theseus.bench import verify_theseus_cognition_saved
             vcog = verify_theseus_cognition_saved()
@@ -908,6 +908,97 @@ class TestNousHarness6(unittest.TestCase):
             self.assertTrue(va30["offline_replay_exact"])
             self.assertTrue(va30["svg_exists"])
             self.assertEqual(va30["pooled"]["theseus_v3"]["correct"], 24)
+
+    def test_theseus_v35_agent_doctor_repo_gym_and_dpo_exporter(self):
+        from theseus import CognitiveTrajectoryExporter, TheseusAutonomousAgent, TheseusHarness, run_doctor
+        from theseus.agent import discover_universal_llm_providers
+        from theseus.repo_gym import assert_repo_gym_anti_cheat, build_real_repo_drift_specs, verify_repo_gym_saved
+        from theseus.trajectories import scrub_secrets
+
+        # 1. Universal provider discovery (OpenAI / Anthropic / Gemini / OpenRouter / Ollama) & Doctor
+        prov = discover_universal_llm_providers(
+            env_override={"OPENAI_API_KEY": "sk-test-openai-key-12345", "ANTHROPIC_API_KEY": ""},
+            probe_ollama=False,
+        )
+        self.assertIn("openai-api", prov["ready_cortices"])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            ws = Path(tmp) / "work"
+            ws.mkdir(parents=True, exist_ok=True)
+            (ws / "calc.py").write_text("RATE = 180\n", encoding="utf-8")
+
+            th = TheseusHarness(bio_id="agent-v35", db_path=Path(tmp) / "v35.sqlite", skills_dir=ws / ".skills")
+            doc = run_doctor(th, workspace_dir=ws, probe_ollama=False)
+            self.assertTrue(doc["healthy"])
+            self.assertTrue(doc["sandbox_verifier_ok"])
+
+            # 2. Autonomous ReAct Agent: path-jail check, Counterfactual W- shell brake, and ATMS skill healing
+            th.remember("calc.py sets RATE = 250", capsule_id="R_RATE", kind="fact")
+            th.register_causal_skill(
+                skill_id="rate-calc",
+                title="Rate Multiplier Skill",
+                trigger="Computing rate",
+                procedure_steps=["Use RATE = 250"],
+                support_roots=["R_RATE"],
+            )
+
+            step_counter = {"n": 0}
+
+            def _stub_agent_llm(prompt: str) -> dict:
+                if "Self-Healing Causal Skill Compiler" in prompt:
+                    return {"procedure_steps": ["Use RATE = 180"], "validity_envelope": "RATE=180", "verification_code": ""}
+                if "Predictive Dissonance" in prompt or "contradicted_capsules" in prompt:
+                    return {
+                        "dissonance_detected": True,
+                        "contradicted_capsules": ["R_RATE"],
+                        "minimal_root_nogoods": [["R_RATE"]],
+                        "confirmed_roots": [],
+                        "inferred_root_updates": {"R_RATE": "calc.py sets RATE = 180"},
+                    }
+                step_counter["n"] += 1
+                if step_counter["n"] == 1:
+                    # Attempt destructive SQL via shell -> must be blocked by Counterfactual W- Guardrail!
+                    return {"thought": "Try cleanup", "action": "run_shell", "args": {"command": "DELETE FROM invoices;"}}
+                if step_counter["n"] == 2:
+                    # Read file with failure marker to trigger mid-loop dissonance & skill healing
+                    return {"thought": "Inspect missing file", "action": "read_file", "args": {"path": "missing_spec.py"}}
+                if step_counter["n"] == 3:
+                    return {"thought": "Write fixed module", "action": "write_file", "args": {"path": "out.py", "content": "ANSWER = 180\n"}}
+                return {"thought": "Done", "action": "finish", "args": {"answer": "Verified ANSWER=180", "learned_fact": "Verified output module out.py"}}
+
+            agent = TheseusAutonomousAgent(th, workspace_dir=ws, llm_json=_stub_agent_llm, confirm_fn=lambda _: False)
+            # Path traversal outside workspace must fail safely
+            esc = agent.toolbox.execute("read_file", {"path": "../outside.txt"})
+            self.assertFalse(esc["ok"])
+
+            res = agent.run_task("Fix rate output module", max_steps=5)
+            self.assertTrue(res["completed"])
+            self.assertEqual(len(res["guard_events"]), 1)
+            self.assertEqual(res["guard_events"][0]["verdict"], "PAUSE_ASK_ONE_QUESTION")
+            self.assertFalse(res["guard_events"][0]["executed"])
+            self.assertTrue((ws / "out.py").exists())
+            self.assertEqual(th.skill_registry.get("rate-calc").edition, 2)
+
+            # 3. Cognitive Trajectory & DPO / OpenAI SFT Exporter + Secret Scrubbing
+            self.assertEqual(scrub_secrets("Key sk-acw-08a744de9d60eb0274d8a42d"), "Key [REDACTED_SECRET]")
+            exp_dir = Path(tmp) / "trajectories"
+            manifest = CognitiveTrajectoryExporter(th).export_to_disk(exp_dir, fmt="all", source="all")
+            self.assertGreaterEqual(manifest["total_dpo_pairs"], 50)
+            self.assertEqual(manifest["total_dpo_pairs"], manifest["total_sft_trajectories"])
+            self.assertTrue((exp_dir / "theseus_cognitive_dpo.jsonl").exists())
+            self.assertTrue((exp_dir / "theseus_cognitive_openai_sft.jsonl").exists())
+
+        # 4. Real-Repo Codebase Drift Gym anti-cheat & offline SHA-256 unittest replay verification
+        specs = build_real_repo_drift_specs()
+        self.assertTrue(assert_repo_gym_anti_cheat(specs)["zero_revocation_markers"])
+        vgym = verify_repo_gym_saved()
+        self.assertTrue(vgym["verified"])
+        self.assertTrue(vgym["sha256_ok"])
+        self.assertTrue(vgym["offline_unittest_replay_exact"])
+        self.assertGreater(
+            vgym["pooled"]["theseus_v35"]["passed"],
+            vgym["pooled"]["baseline_agents_md"]["passed"],
+        )
 
 
 if __name__ == "__main__":

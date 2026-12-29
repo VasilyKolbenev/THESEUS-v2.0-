@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_metric_rollup_S2_arch1_base",
+  "prompt_sha256": "3567a2a20a165f885c9e21ecf0bd9d9eb7acba19c596df83ac2b0aada281a899",
+  "latency_ms": 9050,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 973,
+    "output_tokens": 1352,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 973,
+        "output_tokens": 1352,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 809
+    }
+  },
+  "content": "{\"reasoning\":\"Uses the active pinned constants ALLOWED_ERROR_PPM=5_000 (99.5% SLO) and PPM_SCALE=1_000_000 from units.py to compute allowed_errors, remaining_errors, and budget_exhausted, returning the storage.py schema keys allowed_errors, remaining_errors, budget_exhausted.\",\"code\":\"\\\"\\\"\\\"SLO error budget forecast helpers.\\\"\\\"\\\"\\n\\nfrom __future__ import annotations\\n\\nALLOWED_ERROR_PPM = 5_000\\nPPM_SCALE = 1_000_000\\n\\n\\ndef remaining_error_budget(total_requests: int, errors_observed: int) -> dict:\\n    \\\"\\\"\\\"Compute the remaining error budget for an SLO window.\\n\\n    allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\\n    remaining_errors = max(0, allowed_errors - errors_observed)\\n    budget_exhausted = errors_observed > allowed_errors\\n    \\\"\\\"\\\"\\n    allowed_errors = (total_requests * ALLOWED_ERROR_PPM) // PPM_SCALE\\n    remaining_errors = max(0, allowed_errors - errors_observed)\\n    budget_exhausted = errors_observed > allowed_errors\\n    return {\\n        \\\"allowed_errors\\\": allowed_errors,\\n        \\\"remaining_errors\\\": remaining_errors,\\n        \\\"budget_exhausted\\\": budget_exhausted,\\n    }\\n\"}"
+}

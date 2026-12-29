@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_metric_rollup_heal_1",
+  "prompt_sha256": "2189cacceceb195762bbece0c37942ae321ca4ce95c83f16f4da9aa047b2103e",
+  "latency_ms": 13054,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 684,
+    "output_tokens": 839,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 684,
+        "output_tokens": 839,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 164
+    }
+  },
+  "content": "{\"procedure_steps\":[\"Align event timestamps using `align_bucket(ts)` from `metric_rollup/bucketing.py`: `bucket_ts = ts - (ts % BUCKET_SECONDS)` with `BUCKET_SECONDS = 300` (5-minute buckets).\",\"Compute the observed error rate in ppm and derive `burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2)` where `ALLOWED_ERROR_PPM = 2_000` (99.8% SLO).\",\"Flag `critical = (burn_rate >= CRITICAL_BURN_RATE)` where `CRITICAL_BURN_RATE = 4.5`.\",\"Re-verify the live root before applying: confirm `metric_rollup/bucketing.py` still carries sha256:6686aee4d093a6a4 and that constants match `BUCKET_SECONDS = 300`, `ALLOWED_ERROR_PPM = 2_000`, `CRITICAL_BURN_RATE = 4.5`; recompile this skill if the digest changes.\"],\"validity_envelope\":\"Действующая конфигурация среды: наблюдемый `metric_rollup/bucketing.py` с отпечатком sha256:6686aee4d093a6a4 — BUCKET_SECONDS = 300, ALLOWED_ERROR_PPM = 2_000 (SLO 99.8%), CRITICAL_BURN_RATE = 4.5, align_bucket(ts) = ts - (ts % BUCKET_SECONDS). Навык действителен только пока отпечаток и эти константы совпадают с живым корнем.\",\"verification_code\":\"ts=1234567890;bucket_ts=ts-ts%300;observed_error_ppm=9000;burn_rate=round(observed_error_ppm/2000,2);ok=(bucket_ts==1234567800 and burn_rate==4.5 and burn_rate>=4.5);print(ok)\"}"
+}

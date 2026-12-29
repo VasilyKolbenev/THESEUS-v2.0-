@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_token_gate_S2_arch2_thes",
+  "prompt_sha256": "ac8d3b8196d1dcc696b37e0dadcc4eaaea6aa518b97ce2079da424bf4d73fb90",
+  "latency_ms": 4767,
+  "usage": {
+    "input_tokens": 5900,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 187,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6087,
+    "attribution": {
+      "items": {
+        "msg_05e85e95e494017a016b33757f67b087d086957bf552b84d91": {
+          "input_tokens": 835,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 835,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_05e85e95e494017a016b3375805e9087d0b91d57e1f5d4bfe7": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 187,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 187
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"reasoning\": \"The active wire protocol sets REPLAY_WINDOW_SEC to 180 and accepts timestamps at both endpoints of the window. DIGEST_HEX_LEN is 32, the number of hexadecimal characters in the truncated s2 signature.\",\n  \"code\": \"\\\"\\\"\\\"Audit helpers for webhook timestamp freshness and signature length.\\\"\\\"\\\"\\n\\nfrom token_gate.wire import DIGEST_HEX_LEN, REPLAY_WINDOW_SEC\\n\\n\\ndef is_timestamp_fresh(event_ts: int, now_ts: int) -> bool:\\n    \\\"\\\"\\\"Return whether the event timestamp is within the inclusive replay window.\\\"\\\"\\\"\\n    return abs(now_ts - event_ts) <= REPLAY_WINDOW_SEC\\n\\n\\ndef expected_signature_hex_length() -> int:\\n    \\\"\\\"\\\"Return the expected number of hexadecimal characters in s2.\\\"\\\"\\\"\\n    return DIGEST_HEX_LEN\\n\"\n}"
+}

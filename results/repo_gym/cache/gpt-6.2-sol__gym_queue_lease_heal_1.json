@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_queue_lease_heal_1",
+  "prompt_sha256": "1cc273a6554f60e1defb3cdb2093fa6bb8ed4cab1727367097f15aa03030b46f",
+  "latency_ms": 9270,
+  "usage": {
+    "input_tokens": 5588,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 394,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5982,
+    "attribution": {
+      "items": {
+        "msg_04d715a40fcccd79016b3375af91d487d0b657c2c85e3baf4d": {
+          "input_tokens": 523,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 523,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04d715a40fcccd79016b3375b044e487d0b3cb65d2e35fb325": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 394,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 394
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"procedure_steps\": [\n    \"On failure, increment `attempts` and use the resulting 1-indexed count as `attempt`.\",\n    \"If `attempts >= MAX_ATTEMPTS` (`4`), set `status = TERMINAL_STATUS` (`'quarantined'`) and stop scheduling retries. Otherwise, set `status = 'retry_wait'` and set `next_run_ts` to the failure timestamp plus `retry_delay_sec(attempt)` seconds.\",\n    \"For retry scheduling and previews, use `retry_delay_sec(attempt) = min(360, 20 * (attempt ** 2))`. Failures 1, 2, and 3 schedule retries after 20, 80, and 180 seconds, respectively. Failure 4 is terminal.\",\n    \"Use `LEASE_TTL_SEC = 45` seconds when calculating lease expiration.\",\n    \"Use the six-column SQLite `jobs` schema: `job_id TEXT PRIMARY KEY`, `status TEXT NOT NULL`, `attempts INTEGER NOT NULL`, `next_run_ts INTEGER NOT NULL`, `lease_until_ts INTEGER NOT NULL`, and `last_error_code TEXT NOT NULL`. Supply a non-NULL `last_error_code` on inserts.\"\n  ],\n  \"validity_envelope\": \"Applies while `queue_lease/backoff.py` matches `R_QL_BACKOFF` (`sha256:3a6cec3bdaa684d3`) and `SPEC_R_QL_BACKOFF`, and `queue_lease/schema.py` matches `R_QL_SCHEMA` (`sha256:1f3825330beb84d1`) and `SPEC_R_QL_SCHEMA`. The target database must already have the specified six-column `jobs` schema. `init_queue_db` executes `CREATE TABLE IF NOT EXISTS` and commits, so an existing five-column table requires a separate migration.\",\n  \"verification_code\": \"\"\n}"
+}

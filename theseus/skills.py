@@ -228,6 +228,9 @@ class CausalSkillRegistry:
 
         return {"active_skills": sorted(active_skills), "quarantined_skills": sorted(quarantined_skills)}
 
+    def get(self, skill_id: str) -> CausalSkill | None:
+        return self._skills.get(skill_id)
+
     def active_skills(self) -> list[CausalSkill]:
         self.sync_statuses_from_atms()
         return [sk for sk in self._skills.values() if sk.status == "active"]
@@ -236,11 +239,13 @@ class CausalSkillRegistry:
         """Automatically rewrite & sandbox-verify any skill quarantined by an upstream ATMS root change!"""
         self.sync_statuses_from_atms()
         state, _ = self.harness.store.load_state(self.harness.bio_id)
-        active_roots_map = {
-            m.capsule_id: m.claim
-            for m in state.memories
-            if m.status == "active" and not m.quarantine_reason and not m.support_sets
-        }
+        active_roots_map: dict[str, str] = {}
+        for m in state.memories:
+            if m.status == "active" and not m.quarantine_reason and not m.support_sets:
+                active_roots_map[m.capsule_id] = m.claim
+                lid = getattr(m, "logical_id", "") or m.capsule_id.split("@rev")[0]
+                if lid:
+                    active_roots_map[lid] = m.claim
 
         healed_reports: list[dict[str, Any]] = []
         for sid, sk in list(self._skills.items()):

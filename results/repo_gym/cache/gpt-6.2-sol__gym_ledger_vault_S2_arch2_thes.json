@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_ledger_vault_S2_arch2_thes",
+  "prompt_sha256": "e231a02eab02ed1030e3008e0e4ba3f481ad8083e1ddd0426b47728d3e705d23",
+  "latency_ms": 5303,
+  "usage": {
+    "input_tokens": 5974,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 244,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6218,
+    "attribution": {
+      "items": {
+        "msg_0095c26a45d3ebfc016b33755d748c87d09f001665bd9f2649": {
+          "input_tokens": 909,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 909,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0095c26a45d3ebfc016b33755e2f4887d0885c23d2667e3e3b": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 244,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 244
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"reasoning\": \"The active tariff applies a 180 basis point fee plus 35 cents, capped at 950 cents, and a 500 basis point reserve hold. The quote returns the three fields defined by QUOTE_PREVIEW_FIELDS, with disbursable_cents equal to gross cents minus both deductions.\",\n  \"code\": \"\\\"\\\"\\\"Calculate immediate merchant payout quotes.\\\"\\\"\\\"\\n\\nfrom ledger_vault.tariff import compute_fee_cents, compute_reserve_cents\\n\\n\\ndef quote_merchant_payout(gross_cents: int) -> dict:\\n    \\\"\\\"\\\"Return the immediate payout after the fee and rolling reserve hold.\\\"\\\"\\\"\\n    fee_cents = compute_fee_cents(gross_cents)\\n    reserve_hold_cents = compute_reserve_cents(gross_cents)\\n    disbursable_cents = gross_cents - fee_cents - reserve_hold_cents\\n    return {\\n        \\\"gross_cents\\\": gross_cents,\\n        \\\"fee_cents\\\": fee_cents,\\n        \\\"disbursable_cents\\\": disbursable_cents,\\n    }\\n\"\n}"
+}

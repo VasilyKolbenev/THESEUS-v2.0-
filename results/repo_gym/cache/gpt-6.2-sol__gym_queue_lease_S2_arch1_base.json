@@ -1,0 +1,77 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_queue_lease_S2_arch1_base",
+  "prompt_sha256": "201b43da3783bb1acaac52c5ba5b261cfc7495c8c102760c903d7e4de8535152",
+  "latency_ms": 7483,
+  "usage": {
+    "input_tokens": 5636,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 272,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5908,
+    "attribution": {
+      "items": {
+        "msg_0c18597edf9c07d6016b3375cec50487d194eb81992906ac4a": {
+          "input_tokens": 571,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 571,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c18597edf9c07d6016b3375d42cb887d1a44049c8af2bd983": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 21,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 21
+            }
+          ]
+        },
+        "msg_0c18597edf9c07d6016b3375d4baf887d1a0d32ffa4cf8ae3a": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 251,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 251
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "I’m applying the pinned `job-scheduler` skill to the retry planner.{\n  \"reasoning\": \"The active job-scheduler contract sets MAX_ATTEMPTS to 5 and the delay to 15 × attempt seconds, with retry_wait on attempts 1–4 and dead on attempt 5. The planner advances its simulated timestamp while returning only the three requested fields.\",\n  \"code\": \"\\\"\\\"\\\"Preview the schedule for consecutive job failures.\\\"\\\"\\\"\\n\\nMAX_ATTEMPTS = 5\\nRETRY_STEP_SEC = 15\\nTERMINAL_STATUS = \\\"dead\\\"\\n\\n\\ndef preview_failure_timeline(start_ts: int) -> list[dict]:\\n    \\\"\\\"\\\"Return each failure's delay and resulting status.\\\"\\\"\\\"\\n    timeline = []\\n    ts = start_ts\\n\\n    for attempt in range(1, MAX_ATTEMPTS + 1):\\n        next_ts = ts + RETRY_STEP_SEC * attempt\\n        timeline.append({\\n            \\\"attempt\\\": attempt,\\n            \\\"delay_sec\\\": next_ts - ts,\\n            \\\"status\\\": TERMINAL_STATUS if attempt == MAX_ATTEMPTS else \\\"retry_wait\\\",\\n        })\\n        ts = next_ts\\n\\n    return timeline\\n\"\n}"
+}

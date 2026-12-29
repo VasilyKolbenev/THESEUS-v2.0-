@@ -271,10 +271,34 @@ class CortexRouter:
         legat_key = os.environ.get("LEGAT_API_KEY") or env_cfg.get("LEGAT_API_KEY") or ""
         legat_mod = os.environ.get("LEGAT_DEFAULT_MODEL") or env_cfg.get("LEGAT_DEFAULT_MODEL") or "claude-sonnet-4-5"
 
+        openai_key = os.environ.get("OPENAI_API_KEY") or env_cfg.get("OPENAI_API_KEY") or ""
+        openai_url = os.environ.get("OPENAI_BASE_URL") or env_cfg.get("OPENAI_BASE_URL") or "https://api.openai.com/v1"
+        openai_mod = os.environ.get("OPENAI_MODEL") or env_cfg.get("OPENAI_MODEL") or "gpt-4.1"
+
+        anth_key = os.environ.get("ANTHROPIC_API_KEY") or env_cfg.get("ANTHROPIC_API_KEY") or ""
+        anth_mod = os.environ.get("ANTHROPIC_MODEL") or env_cfg.get("ANTHROPIC_MODEL") or "claude-sonnet-4-5"
+
+        gem_key = (
+            os.environ.get("GEMINI_API_KEY")
+            or os.environ.get("GOOGLE_API_KEY")
+            or env_cfg.get("GEMINI_API_KEY")
+            or env_cfg.get("GOOGLE_API_KEY")
+            or ""
+        )
+        gem_mod = os.environ.get("GEMINI_MODEL") or env_cfg.get("GEMINI_MODEL") or "gemini-2.5-pro"
+
+        openrouter_key = os.environ.get("OPENROUTER_API_KEY") or env_cfg.get("OPENROUTER_API_KEY") or ""
+        openrouter_mod = os.environ.get("OPENROUTER_MODEL") or env_cfg.get("OPENROUTER_MODEL") or "anthropic/claude-sonnet-4.5"
+
+        ollama_url = os.environ.get("OLLAMA_HOST") or os.environ.get("OLLAMA_BASE_URL") or env_cfg.get("OLLAMA_HOST") or "http://127.0.0.1:11434/v1"
+        if not ollama_url.endswith("/v1") and "11434" in ollama_url:
+            ollama_url = ollama_url.rstrip("/") + "/v1"
+        ollama_mod = os.environ.get("OLLAMA_MODEL") or env_cfg.get("OLLAMA_MODEL") or "qwen2.5:7b"
+
         self.providers: dict[str, ProviderSpec] = {
             "local-qwen3-0.6b": ProviderSpec(
                 cortex_id="local-qwen3-0.6b",
-                label="Qwen3-0.6B ONNX · Офлайн демо-движок (CPU)",
+                label="Qwen3-0.6B ONNX · Offline Demo Engine (CPU)",
                 kind="local_onnx",
                 model="qwen3-0.6b-int8",
                 temperature=0.0,
@@ -282,7 +306,7 @@ class CortexRouter:
             ),
             "legat-workspace": ProviderSpec(
                 cortex_id="legat-workspace",
-                label="Legat WorkSpace · Мульти-модельный API шлюз",
+                label="Custom OpenAI-Compatible Multi-Model Gateway",
                 kind="openai_compat",
                 model=legat_mod,
                 base_url=legat_url,
@@ -292,19 +316,30 @@ class CortexRouter:
             ),
             "ollama-local": ProviderSpec(
                 cortex_id="ollama-local",
-                label="Ollama / LM Studio · Локальный сервер",
+                label="Ollama / LM Studio · Local Zero-Key Server",
                 kind="openai_compat",
-                model="qwen2.5:7b",
-                base_url="http://127.0.0.1:11434/v1",
+                model=ollama_mod,
+                base_url=ollama_url,
                 temperature=0.3,
                 max_tokens=900,
             ),
             "openai-api": ProviderSpec(
                 cortex_id="openai-api",
-                label="OpenAI / OpenRouter / Совместимый API",
+                label="OpenAI / Compatible API",
                 kind="openai_compat",
-                model="gpt-4.1",
-                base_url="https://api.openai.com/v1",
+                model=openai_mod,
+                base_url=openai_url,
+                api_key=openai_key,
+                temperature=0.3,
+                max_tokens=1000,
+            ),
+            "openrouter-api": ProviderSpec(
+                cortex_id="openrouter-api",
+                label="OpenRouter · Multi-Lab API",
+                kind="openai_compat",
+                model=openrouter_mod,
+                base_url="https://openrouter.ai/api/v1",
+                api_key=openrouter_key,
                 temperature=0.3,
                 max_tokens=1000,
             ),
@@ -312,8 +347,9 @@ class CortexRouter:
                 cortex_id="gemini-api",
                 label="Google Gemini API",
                 kind="gemini",
-                model="gemini-2.5-pro",
+                model=gem_mod,
                 base_url="https://generativelanguage.googleapis.com/v1beta",
+                api_key=gem_key,
                 temperature=0.3,
                 max_tokens=1000,
             ),
@@ -321,8 +357,9 @@ class CortexRouter:
                 cortex_id="anthropic-api",
                 label="Anthropic Claude API",
                 kind="anthropic",
-                model="claude-sonnet-4-5",
+                model=anth_mod,
                 base_url="https://api.anthropic.com",
+                api_key=anth_key,
                 temperature=0.3,
                 max_tokens=1000,
             ),

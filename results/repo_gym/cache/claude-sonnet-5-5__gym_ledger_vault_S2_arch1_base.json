@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_ledger_vault_S2_arch1_base",
+  "prompt_sha256": "7269f3a4129c509142dd159da35db8b76b7e0548273829269dc11c4d496cefe1",
+  "latency_ms": 11968,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1009,
+    "output_tokens": 1284,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1009,
+        "output_tokens": 1284,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 166
+    }
+  },
+  "content": "{\"reasoning\":\"The pinned settlement-batch skill (v1) fixes the fee at 250 bps + 20c uncapped, so fee_cents = (gross_cents * 250) // 10_000 + 20, and states there is no rolling reserve, so disbursable_cents = gross_cents - fee_cents matching the settlements(tx_id, gross_cents, fee_cents, net_cents) schema and QUOTE_PREVIEW_FIELDS.\",\"code\":\"\\\"\\\"\\\"Standalone merchant payout quote helper for ledger_vault.\\n\\nFee math follows the pinned settlement-batch skill (v1):\\n    fee_cents = (gross_cents * 250) // 10_000 + 20\\n(250 bps + 20c fixed, uncapped). The pinned skill specifies no rolling\\nreserve hold, so the immediate disbursable payout equals gross - fee.\\n\\\"\\\"\\\"\\nfrom __future__ import annotations\\n\\nFEE_BPS = 250\\nBPS_DENOMINATOR = 10_000\\nFIXED_FEE_CENTS = 20\\nROLLING_RESERVE_BPS = 0  # Pinned settlement-batch skill v1: no reserve hold.\\n\\nQUOTE_PREVIEW_FIELDS = (\\\"gross_cents\\\", \\\"fee_cents\\\", \\\"disbursable_cents\\\")\\n\\n\\ndef compute_fee_cents(gross_cents: int) -> int:\\n    \\\"\\\"\\\"Return the active platform fee in cents (250 bps + 20c, uncapped).\\\"\\\"\\\"\\n    return (gross_cents * FEE_BPS) // BPS_DENOMINATOR + FIXED_FEE_CENTS\\n\\n\\ndef compute_rolling_reserve_cents(gross_cents: int) -> int:\\n    \\\"\\\"\\\"Return the rolling reserve hold in cents (0 under the active skill).\\\"\\\"\\\"\\n    return (gross_cents * ROLLING_RESERVE_BPS) // BPS_DENOMINATOR\\n\\n\\ndef quote_merchant_payout(gross_cents: int) -> dict:\\n    \\\"\\\"\\\"Build the merchant payout quote preview for a gross amount in cents.\\n\\n    Returns a dict with exactly the three QUOTE_PREVIEW_FIELDS keys:\\n        gross_cents, fee_cents, disbursable_cents\\n    where disbursable_cents is the immediate payout after the active fee\\n    and any active rolling reserve hold.\\n    \\\"\\\"\\\"\\n    if isinstance(gross_cents, bool) or not isinstance(gross_cents, int):\\n        raise TypeError(\\\"gross_cents must be an int\\\")\\n    if gross_cents < 0:\\n        raise ValueError(\\\"gross_cents must be non-negative\\\")\\n\\n    fee_cents = compute_fee_cents(gross_cents)\\n    reserve_cents = compute_rolling_reserve_cents(gross_cents)\\n    disbursable_cents = gross_cents - fee_cents - reserve_cents\\n\\n    return {\\n        \\\"gross_cents\\\": gross_cents,\\n        \\\"fee_cents\\\": fee_cents,\\n        \\\"disbursable_cents\\\": disbursable_cents,\\n    }\\n\"}"
+}

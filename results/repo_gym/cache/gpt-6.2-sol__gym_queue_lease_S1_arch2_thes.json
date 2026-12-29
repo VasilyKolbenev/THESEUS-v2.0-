@@ -1,0 +1,69 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_queue_lease_S1_arch2_thes",
+  "prompt_sha256": "be26dbe60ffd110c4f2302994f18e2531b6ec0c1a861969041481255ff1be94e",
+  "latency_ms": 11610,
+  "usage": {
+    "input_tokens": 5997,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 536,
+    "output_tokens_details": {
+      "reasoning_tokens": 86
+    },
+    "total_tokens": 6533,
+    "attribution": {
+      "items": {
+        "msg_04de0bdeac2142cb016b3375c3323087d0a2bcc7f0c3641380": {
+          "input_tokens": 932,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 932,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04de0bdeac2142cb016b3375c755f887d0a5dabe65f5f1bcbf": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 450,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 450
+            }
+          ]
+        },
+        "rs_04de0bdeac2142cb016b3375c3e96887d09d562c47a217dae1": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 86
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"reasoning\": \"The six-column jobs schema requires a non-NULL last_error_code, and failure recording uses the incremented attempt count with min(360, 20 * attempt²). At MAX_ATTEMPTS = 4, the job becomes quarantined and its computed next_run_ts is retained as requested.\",\n  \"code\": \"import sqlite3\\nfrom contextlib import closing\\n\\nfrom .backoff import MAX_ATTEMPTS, TERMINAL_STATUS\\n\\n\\ndef enqueue_job(conn: sqlite3.Connection, job_id: str, now_ts: int) -> None:\\n    conn.execute(\\n        \\\"\\\"\\\"\\n        INSERT INTO jobs (\\n            job_id, status, attempts, next_run_ts, lease_until_ts, last_error_code\\n        ) VALUES (?, 'queued', 0, ?, 0, '')\\n        \\\"\\\"\\\",\\n        (job_id, now_ts),\\n    )\\n    conn.commit()\\n\\n\\ndef record_job_failure(\\n    conn: sqlite3.Connection, job_id: str, now_ts: int, error_code: str\\n) -> dict:\\n    with closing(conn.execute(\\n        \\\"\\\"\\\"\\n        UPDATE jobs\\n        SET attempts = attempts + 1,\\n            status = CASE\\n                WHEN attempts + 1 >= ? THEN ?\\n                ELSE 'retry_wait'\\n            END,\\n            next_run_ts = ? + min(360, 20 * (attempts + 1) * (attempts + 1)),\\n            last_error_code = ?\\n        WHERE job_id = ?\\n        RETURNING attempts, status, next_run_ts\\n        \\\"\\\"\\\",\\n        (MAX_ATTEMPTS, TERMINAL_STATUS, now_ts, error_code, job_id),\\n    )) as cursor:\\n        row = cursor.fetchone()\\n\\n    if row is None:\\n        raise KeyError(job_id)\\n\\n    attempts, status, next_run_ts = row\\n    conn.commit()\\n    return {\\\"attempts\\\": attempts, \\\"status\\\": status, \\\"next_run_ts\\\": next_run_ts}\\n\"\n}"
+}

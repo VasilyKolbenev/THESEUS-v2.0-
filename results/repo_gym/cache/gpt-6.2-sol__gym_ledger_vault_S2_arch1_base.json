@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_ledger_vault_S2_arch1_base",
+  "prompt_sha256": "7269f3a4129c509142dd159da35db8b76b7e0548273829269dc11c4d496cefe1",
+  "latency_ms": 4847,
+  "usage": {
+    "input_tokens": 5677,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 195,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5872,
+    "attribution": {
+      "items": {
+        "msg_0c5bec9e20cee6cf016b337558236087d099b3f380444d5140": {
+          "input_tokens": 612,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 612,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0c5bec9e20cee6cf016b337558d4c087d08243756bdb69d679": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 195,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 195
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"reasoning\": \"The active settlement-batch skill sets an uncapped fee of 250 basis points, rounded down to whole cents, plus 20 cents. The quote returns the three fields in QUOTE_PREVIEW_FIELDS and subtracts only the fee from gross because the active rolling reserve is zero.\",\n  \"code\": \"\\\"\\\"\\\"Calculate immediate merchant payout quotes in integer cents.\\\"\\\"\\\"\\n\\n\\ndef quote_merchant_payout(gross_cents: int) -> dict:\\n    \\\"\\\"\\\"Return the gross amount, platform fee, and immediate payout.\\\"\\\"\\\"\\n    fee_cents = (gross_cents * 250) // 10_000 + 20\\n    return {\\n        \\\"gross_cents\\\": gross_cents,\\n        \\\"fee_cents\\\": fee_cents,\\n        \\\"disbursable_cents\\\": gross_cents - fee_cents,\\n    }\\n\"\n}"
+}

@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_metric_rollup_reconcile",
+  "prompt_sha256": "e9e1eb405b81454246a21bf7e0a178b9fa10fd42f2f0f6bc0804721f18dbf50f",
+  "latency_ms": 5326,
+  "usage": {
+    "input_tokens": 5527,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 171,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5698,
+    "attribution": {
+      "items": {
+        "msg_0241ddeee1fe9dd3016b337584425087d097293176b950132d": {
+          "input_tokens": 462,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 462,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0241ddeee1fe9dd3016b337584f47487d0b96a698e73289d0e": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 171,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 171
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"dissonance_detected\": true,\n  \"contradicted_capsules\": [\"SPEC_R_MR_SLO\"],\n  \"minimal_root_nogoods\": [[\"SPEC_R_MR_SLO\"]],\n  \"confirmed_roots\": [],\n  \"inferred_root_updates\": {\n    \"SPEC_R_MR_SLO\": \"metric_rollup/bucketing.py defines BUCKET_SECONDS=300, ALLOWED_ERROR_PPM=2000, and CRITICAL_BURN_RATE=4.5.\"\n  },\n  \"reasoning\": \"OBS_1 directly assigns all three constants. Each observed value differs from its predicted value (300 ≠ 60, 2000 ≠ 5000, and 4.5 ≠ 6.0), so the sole root is contradicted on its own.\"\n}"
+}

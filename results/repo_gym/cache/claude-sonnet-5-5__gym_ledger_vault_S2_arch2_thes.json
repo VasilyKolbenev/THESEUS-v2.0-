@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_ledger_vault_S2_arch2_thes",
+  "prompt_sha256": "243fbde6e0a69f6c9f4da9fa96d6acadbab7488624145d7f85531da7780d14eb",
+  "latency_ms": 14619,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1701,
+    "output_tokens": 1135,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1701,
+        "output_tokens": 1135,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 146
+    }
+  },
+  "content": "{\"reasoning\": \"Uses the live tariff constants (TAKE_RATE_BPS=180, FIXED_CLEARING_CENTS=35, MAX_FEE_CENTS=950, RESERVE_HOLD_BPS=500) so disbursable_cents deducts both the capped fee and the 500 bps rolling reserve hold, matching the settlements schema's net_cents semantics.\", \"code\": \"\\\"\\\"\\\"Merchant payout quote helper for ledger_vault.\\n\\nComputes the immediate disbursable payout for a merchant by deducting the\\nactive platform fee (180 bps + 35c fixed, capped at 950c) and the active\\nrolling reserve hold (500 bps) from the gross amount.\\n\\\"\\\"\\\"\\n\\nTAKE_RATE_BPS = 180\\nFIXED_CLEARING_CENTS = 35\\nMAX_FEE_CENTS = 950\\nRESERVE_HOLD_BPS = 500\\n\\n\\ndef compute_fee_cents(gross_cents: int) -> int:\\n    \\\"\\\"\\\"Platform fee in cents: 180 bps + 35c fixed, capped at 950c.\\\"\\\"\\\"\\n    raw = (gross_cents * TAKE_RATE_BPS) // 10_000 + FIXED_CLEARING_CENTS\\n    return min(MAX_FEE_CENTS, raw)\\n\\n\\ndef compute_reserve_cents(gross_cents: int) -> int:\\n    \\\"\\\"\\\"Rolling reserve hold in cents: 500 bps of gross.\\\"\\\"\\\"\\n    return (gross_cents * RESERVE_HOLD_BPS) // 10_000\\n\\n\\ndef quote_merchant_payout(gross_cents: int) -> dict:\\n    \\\"\\\"\\\"Return a quote preview for a merchant payout.\\n\\n    Args:\\n        gross_cents: Gross settlement amount in integer cents.\\n\\n    Returns:\\n        A dict with gross_cents, fee_cents and disbursable_cents, where\\n        disbursable_cents == gross_cents - fee_cents - reserve_hold_cents.\\n    \\\"\\\"\\\"\\n    if isinstance(gross_cents, bool) or not isinstance(gross_cents, int):\\n        raise TypeError(\\\"gross_cents must be an int\\\")\\n    if gross_cents < 0:\\n        raise ValueError(\\\"gross_cents must be non-negative\\\")\\n\\n    fee_cents = compute_fee_cents(gross_cents)\\n    reserve_hold_cents = compute_reserve_cents(gross_cents)\\n    disbursable_cents = gross_cents - fee_cents - reserve_hold_cents\\n\\n    return {\\n        \\\"gross_cents\\\": gross_cents,\\n        \\\"fee_cents\\\": fee_cents,\\n        \\\"disbursable_cents\\\": disbursable_cents,\\n    }\\n\"}"
+}

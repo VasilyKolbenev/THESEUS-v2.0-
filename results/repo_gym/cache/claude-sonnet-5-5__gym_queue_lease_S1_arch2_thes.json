@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_queue_lease_S1_arch2_thes",
+  "prompt_sha256": "9a34741fcc2a07c1cc1b2f17dcaf946ea739fbec33b48d5406c00b76544e4dc0",
+  "latency_ms": 19668,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1810,
+    "output_tokens": 2128,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1810,
+        "output_tokens": 2128,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 807
+    }
+  },
+  "content": "{\"reasoning\":\"Uses the active constants MAX_ATTEMPTS=4, TERMINAL_STATUS='quarantined', and retry_delay_sec(attempt)=min(360, 20*(attempt**2)) (attempt 1->20s, 2->80s, 3->180s, 4->320s), and targets the 6-column jobs table (including NOT NULL last_error_code) initialized via init_queue_db(conn), clearing lease_until_ts on failure so the job becomes reclaimable at next_run_ts.\",\"code\":\"'''Job lifecycle transitions for the queue_lease scheduler.'''\\n\\nimport sqlite3\\n\\ntry:\\n    from .backoff import MAX_ATTEMPTS, TERMINAL_STATUS, retry_delay_sec\\nexcept ImportError:  # pragma: no cover\\n    from backoff import MAX_ATTEMPTS, TERMINAL_STATUS, retry_delay_sec\\n\\ntry:\\n    from .schema import init_queue_db\\nexcept ImportError:  # pragma: no cover\\n    from schema import init_queue_db\\n\\nQUEUED_STATUS = 'queued'\\nRETRY_WAIT_STATUS = 'retry_wait'\\n\\n\\ndef _job_columns(conn: sqlite3.Connection):\\n    return {row[1] for row in conn.execute('PRAGMA table_info(jobs)')}\\n\\n\\ndef enqueue_job(conn: sqlite3.Connection, job_id: str, now_ts: int) -> None:\\n    init_queue_db(conn)\\n    columns = _job_columns(conn)\\n    if 'last_error_code' in columns:\\n        conn.execute(\\n            'INSERT INTO jobs (job_id, status, attempts, next_run_ts, lease_until_ts, last_error_code) '\\n            'VALUES (?, ?, 0, ?, 0, ?)',\\n            (job_id, QUEUED_STATUS, int(now_ts), ''),\\n        )\\n    else:\\n        conn.execute(\\n            'INSERT INTO jobs (job_id, status, attempts, next_run_ts, lease_until_ts) '\\n            'VALUES (?, ?, 0, ?, 0)',\\n            (job_id, QUEUED_STATUS, int(now_ts)),\\n        )\\n    conn.commit()\\n\\n\\ndef record_job_failure(conn: sqlite3.Connection, job_id: str, now_ts: int, error_code: str) -> dict:\\n    init_queue_db(conn)\\n    columns = _job_columns(conn)\\n    row = conn.execute('SELECT attempts FROM jobs WHERE job_id = ?', (job_id,)).fetchone()\\n    if row is None:\\n        raise KeyError('unknown job_id: {0!r}'.format(job_id))\\n    attempts = int(row[0] or 0) + 1\\n    status = TERMINAL_STATUS if attempts >= MAX_ATTEMPTS else RETRY_WAIT_STATUS\\n    next_run_ts = int(now_ts) + int(retry_delay_sec(attempts))\\n    assignments = ['status = ?', 'attempts = ?', 'next_run_ts = ?', 'lease_until_ts = 0']\\n    params = [status, attempts, next_run_ts]\\n    if 'last_error_code' in columns:\\n        code = str(error_code) if error_code else 'unknown_error'\\n        assignments.append('last_error_code = ?')\\n        params.append(code)\\n    params.append(job_id)\\n    conn.execute('UPDATE jobs SET ' + ', '.join(assignments) + ' WHERE job_id = ?', params)\\n    conn.commit()\\n    return {'attempts': attempts, 'status': status, 'next_run_ts': next_run_ts}\\n\"}"
+}

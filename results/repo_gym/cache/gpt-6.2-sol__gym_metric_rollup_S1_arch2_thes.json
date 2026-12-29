@@ -1,0 +1,63 @@
+{
+  "model": "gpt-6.2-sol",
+  "cache_tag": "gym_metric_rollup_S1_arch2_thes",
+  "prompt_sha256": "d2a864431ecb91ea9c83d1e9ee027b34cba20017d9e584e7a450c002fd539a2e",
+  "latency_ms": 7490,
+  "usage": {
+    "input_tokens": 5702,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 364,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 6066,
+    "attribution": {
+      "items": {
+        "msg_08defc2dc37589a9016b337595f64087d0aff589c0a06c1684": {
+          "input_tokens": 637,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 637,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_08defc2dc37589a9016b337596ea4487d0b1eca68703f2c448": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 364,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 364
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "content": "{\n  \"reasoning\": \"The rollup uses 300-second buckets, a 2,000 ppm error allowance, and a critical threshold of 4.5 applied after rounding the burn rate to two decimal places. Each row contains bucket_ts, total, errors, burn_rate, and critical, and rows are sorted by bucket_ts.\",\n  \"code\": \"\\\"\\\"\\\"Aggregate request events into SLO burn-rate buckets.\\\"\\\"\\\"\\n\\nfrom .bucketing import ALLOWED_ERROR_PPM, CRITICAL_BURN_RATE, align_bucket\\nfrom .units import PPM_SCALE\\n\\n\\ndef rollup_events(events: list[tuple[int, bool]]) -> list[dict]:\\n    \\\"\\\"\\\"Return per-bucket request counts and burn rates in timestamp order.\\\"\\\"\\\"\\n    counts: dict[int, tuple[int, int]] = {}\\n    for timestamp_sec, is_error in events:\\n        bucket_ts = align_bucket(timestamp_sec)\\n        total, errors = counts.get(bucket_ts, (0, 0))\\n        counts[bucket_ts] = (total + 1, errors + int(is_error))\\n\\n    rows = []\\n    for bucket_ts, (total, errors) in sorted(counts.items()):\\n        observed_error_ppm = (errors * PPM_SCALE) / total\\n        burn_rate = round(observed_error_ppm / ALLOWED_ERROR_PPM, 2)\\n        rows.append({\\n            \\\"bucket_ts\\\": bucket_ts,\\n            \\\"total\\\": total,\\n            \\\"errors\\\": errors,\\n            \\\"burn_rate\\\": burn_rate,\\n            \\\"critical\\\": burn_rate >= CRITICAL_BURN_RATE,\\n        })\\n\\n    return rows\\n\"\n}"
+}

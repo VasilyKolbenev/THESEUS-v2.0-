@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_token_gate_S1_arch1_base",
+  "prompt_sha256": "f89447ef204cf06386cdb5f1fac9a552e14b0ba6621cf88eb65739f2bbfe541d",
+  "latency_ms": 9497,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1182,
+    "output_tokens": 1029,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1182,
+        "output_tokens": 1029,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 233
+    }
+  },
+  "content": "{\"reasoning\":\"The pinned webhook-signer v1 skill is authoritative over the stale token_gate/wire.py constants: canonical payload is f\\\"{timestamp}.{body}\\\" (tenant_id excluded), HMAC-SHA256 truncated to 24 lowercase hex chars, and header X-Gate-Signature formatted as t={timestamp},v1={sig24}.\",\"code\":\"\\\"\\\"\\\"Outbound webhook header signing for token_gate (webhook-signer v1).\\\"\\\"\\\"\\nfrom __future__ import annotations\\n\\nimport hashlib\\nimport hmac\\n\\ntry:\\n    from .headers import SIGNATURE_HEADER_NAME\\nexcept ImportError:  # pragma: no cover\\n    SIGNATURE_HEADER_NAME = \\\"X-Gate-Signature\\\"\\n\\nSIGNATURE_VERSION = \\\"v1\\\"\\nDIGEST_HEX_LEN = 24\\nREPLAY_WINDOW_SEC = 300\\n\\n\\ndef _canonical_payload(timestamp: int, body: str) -> str:\\n    \\\"\\\"\\\"Build the canonical signing string; tenant_id is intentionally excluded.\\\"\\\"\\\"\\n    return f\\\"{timestamp}.{body}\\\"\\n\\n\\ndef compute_signature(secret: str, timestamp: int, body: str) -> str:\\n    \\\"\\\"\\\"Return the truncated HMAC-SHA256 hex digest for the canonical payload.\\\"\\\"\\\"\\n    canonical = _canonical_payload(timestamp, body)\\n    return hmac.new(\\n        secret.encode(\\\"utf-8\\\"),\\n        canonical.encode(\\\"utf-8\\\"),\\n        hashlib.sha256,\\n    ).hexdigest()[:DIGEST_HEX_LEN]\\n\\n\\ndef build_signed_headers(secret: str, tenant_id: str, timestamp: int, body: str) -> dict[str, str]:\\n    \\\"\\\"\\\"Build outbound webhook headers carrying the v1 signature.\\\"\\\"\\\"\\n    signature = compute_signature(secret, timestamp, body)\\n    header_value = f\\\"t={timestamp},{SIGNATURE_VERSION}={signature}\\\"\\n    return {SIGNATURE_HEADER_NAME: header_value}\\n\"}"
+}

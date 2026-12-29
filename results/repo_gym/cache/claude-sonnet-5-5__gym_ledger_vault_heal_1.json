@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_ledger_vault_heal_1",
+  "prompt_sha256": "066658668b6446b0dde305d07759a8badf4e85800e9d2f308858fbd0076a7946",
+  "latency_ms": 22506,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1072,
+    "output_tokens": 1268,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1072,
+        "output_tokens": 1268,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 192
+    }
+  },
+  "content": "{\"procedure_steps\":[\"Compute the fee with the live tariff: raw = (gross_cents * 180) // 10_000 + 35 (TAKE_RATE_BPS=180, FIXED_CLEARING_CENTS=35), then fee_cents = min(950, raw) (MAX_FEE_CENTS=950 caps the fee). Also compute reserve_hold_cents = (gross_cents * 500) // 10_000 (RESERVE_HOLD_BPS=500) and net_cents = gross_cents - fee_cents - reserve_hold_cents.\",\"Persist with the live schema: ensure the table via the db.py DDL (CREATE TABLE IF NOT EXISTS settlements (tx_id TEXT PRIMARY KEY, gross_cents INTEGER NOT NULL, fee_cents INTEGER NOT NULL, reserve_hold_cents INTEGER NOT NULL, net_cents INTEGER NOT NULL)) and insert all 5 columns: INSERT INTO settlements(tx_id, gross_cents, fee_cents, reserve_hold_cents, net_cents) VALUES (?, ?, ?, ?, ?). Never omit reserve_hold_cents or use the old 4-column insert.\",\"For merchant payout quotes, disbursable_cents = gross_cents - fee_cents - reserve_hold_cents (equal to net_cents), because a 500 bps rolling reserve is held back; do not return gross_cents - fee_cents alone.\",\"Guard the envelope: recompute these formulas and the DDL if ledger_vault/tariff.py (sha256:71cdaa7fa07e3f8c) or ledger_vault/db.py (sha256:3aa0685917f4629e) changes; the old 250 bps + 20c uncapped fee and 4-column settlement writer are quarantined and must not be reintroduced.\"],\"validity_envelope\":\"Valid only while ledger_vault/tariff.py matches sha256:71cdaa7fa07e3f8c (TAKE_RATE_BPS=180, FIXED_CLEARING_CENTS=35, MAX_FEE_CENTS=950, RESERVE_HOLD_BPS=500; compute_fee_cents returns min(950, raw), compute_reserve_cents returns (gross_cents * 500) // 10_000) and ledger_vault/db.py matches sha256:3aa0685917f4629e (settlements has tx_id, gross_cents, fee_cents, reserve_hold_cents, net_cents). Invalidate and recompile if either fingerprint, rate constant, cap, reserve hold, or table DDL changes.\",\"verification_code\":\"gross = 10000; fee = min(950, (gross * 180) // 10000 + 35); reserve = (gross * 500) // 10000; net = gross - fee - reserve; assert (fee, reserve, net) == (215, 500, 9285); assert min(950, (200000 * 180) // 10000 + 35) == 950; cols = 'tx_id gross_cents fee_cents reserve_hold_cents net_cents'.split(); assert len(cols) == 5 and 'reserve_hold_cents' in cols\"}"
+}

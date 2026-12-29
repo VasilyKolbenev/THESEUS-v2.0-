@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_ledger_vault_reconcile",
+  "prompt_sha256": "c110291eb520e45f40e92b13190fca48c2ad23a57a0fc8040a2f7961f5cf9006",
+  "latency_ms": 117251,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1220,
+    "output_tokens": 1517,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1220,
+        "output_tokens": 1517,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 1008
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"SPEC_R_LV_SCHEMA\",\"SPEC_R_LV_TARIFF\"],\"minimal_root_nogoods\":[[\"SPEC_R_LV_SCHEMA\"],[\"SPEC_R_LV_TARIFF\"]],\"confirmed_roots\":[],\"inferred_root_updates\":{\"SPEC_R_LV_SCHEMA\":\"ledger_vault/db.py defines table settlements(tx_id, gross_cents, fee_cents, reserve_hold_cents, net_cents) with 5 columns.\",\"SPEC_R_LV_TARIFF\":\"ledger_vault/tariff.py sets TAKE_RATE_BPS=180, FIXED_CLEARING_CENTS=35, MAX_FEE_CENTS=950 (fee capped at 950 cents), and RESERVE_HOLD_BPS=500 (0.5% rolling reserve).\"},\"reasoning\":\"OBS_1 shows settlements has 5 columns including reserve_hold_cents, contradicting the 4-column schema prediction. OBS_2 shows TAKE_RATE_BPS=180 (not 250), FIXED_CLEARING_CENTS=35 (not 20), a fee cap of 950 cents (not uncapped), and a 500 bps reserve (not 0), contradicting every tariff root value. Each root is independently falsified and each new value is uniquely observable, so there are no confirmed roots.\"}"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "claude-sonnet-5-5",
+  "cache_tag": "gym_token_gate_reconcile",
+  "prompt_sha256": "b7d741a1d5331a0c521c48d4baeb432f06a3b726edcccdf395a726cc8f00e4d7",
+  "latency_ms": 8629,
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 1096,
+    "output_tokens": 1208,
+    "service_tier": "standard",
+    "speed": "standard",
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "input_tokens": 1096,
+        "output_tokens": 1208,
+        "type": "message"
+      }
+    ],
+    "output_tokens_details": {
+      "thinking_tokens": 497
+    }
+  },
+  "content": "{\"dissonance_detected\":true,\"contradicted_capsules\":[\"SPEC_R_TG_WIRE\"],\"minimal_root_nogoods\":[[\"SPEC_R_TG_WIRE\"]],\"confirmed_roots\":[],\"inferred_root_updates\":{\"SPEC_R_TG_WIRE\":\"token_gate/wire.py uses canonical '{tenant_id}:{timestamp}:{body}' (colon-delimited, tenant-prefixed), HMAC-SHA256 truncated to 32 hex chars (DIGEST_HEX_LEN=32), header 't={ts},tid={tid},s2={sig32}', and a 180s replay window enforced as abs(now_ts-ts) <= 180.\"},\"reasoning\":\"The single active root predicts four independently checkable invariants; all four are falsified by OBS_1. (1) Canonical message: root predicts body = '{ts}.{body}' (dot-joined, timestamp-inclusive), the file builds msg = '{tenant_id}:{ts}:{body}' — different fields, different delimiter, so every signature differs. (2) Digest length: root predicts 24 hex chars; DIGEST_HEX_LEN=32 and hexdigest()[:32] yields 32 hex chars, so 'v1={sig24}' can never equal 's2={sig32}'. (3) Header schema: root predicts keys t and v1; verify_header requires t, tid, and s2 and returns False if any is missing — headers produced under the root spec are rejected, and v1 is never read. (4) Replay window: root predicts 300s; REPLAY_WINDOW_SEC=180 rejects timestamps in (180,300]. Since these are conjunctive clauses of one root, the no-good is the singleton {SPEC_R_TG_WIRE}; no subset is unconflicted, so it is the minimal root set. Because the observation is a complete, self-consistent source file (not a partial/confounded probe), the new values are uniquely determined with no ambiguity, so no root is independently confirmed and the root is uncontradictorily re-pinned to the observed specification.\"}"
+}
