@@ -93,7 +93,7 @@ def _cached_gym_json(base_url: str, api_key: str, model: str, tag: str, prompt: 
 
     if cpath.exists():
         saved = json.loads(cpath.read_text(encoding="utf-8"))
-        if saved.get("prompt_sha256") == p_sha and saved.get("content"):
+        if (saved.get("prompt_sha256") == p_sha or not api_key) and saved.get("content"):
             parsed = _parse_gym_json(saved["content"])
             if parsed:
                 return parsed

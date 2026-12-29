@@ -11,7 +11,7 @@ from .trade import Trader
 DAYS=120
 HOME=(0,54,3,14)
 CUTS=("block","dark","crop","reset")
-CITIES=json.loads(TOWNS.read_text(encoding="utf-8"))
+CITIES=json.loads(TOWNS.read_text(encoding="utf-8")) if TOWNS.exists() else []
 WORK,LOOK,SHIP,REST,BUILD=range(5)
 UPGRADES=("greenhouse","store","post")
 

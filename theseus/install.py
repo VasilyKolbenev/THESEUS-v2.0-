@@ -14,9 +14,12 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 
 def build_mcp_server_entry(disable_code_exec: bool = False) -> dict[str, Any]:
-    mcp_script = str((REPO_ROOT / "theseus_mcp.py").resolve()).replace("\\", "/")
     py_exe = sys.executable.replace("\\", "/")
-    args = ["-B", "-X", "utf8", mcp_script]
+    local_script = REPO_ROOT / "theseus_mcp.py"
+    if local_script.exists():
+        args = ["-B", "-X", "utf8", str(local_script.resolve()).replace("\\", "/")]
+    else:
+        args = ["-B", "-X", "utf8", "-m", "theseus_mcp"]
     if disable_code_exec:
         args.append("--disable-code-exec")
     return {"command": py_exe, "args": args}

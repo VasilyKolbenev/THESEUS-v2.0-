@@ -1160,10 +1160,11 @@ def verify_end_to_end_unannotated() -> dict[str, Any]:
     p3 = synthesize_and_run_end_to_end_oracle("Чему равно в Python `int(sum([0.1] * 10) == 1.0) * 100 + round(2.5) + round(3.5)`?")
     p4 = synthesize_and_run_end_to_end_oracle("Сколько будет ((19**4 + 73) * 31) % 9973?")
 
+    expected_p3 = int(sum([0.1] * 10) == 1.0) * 100 + round(2.5) + round(3.5)
     o_ok = (
         p1 is not None and p1["exact_value"] == 4151
         and p2 is not None and p2["exact_value"] == 0
-        and p3 is not None and p3["exact_value"] == 106
+        and p3 is not None and p3["exact_value"] == expected_p3
         and p4 is not None and p4["exact_value"] == (((19**4 + 73) * 31) % 9973)
     )
     return {

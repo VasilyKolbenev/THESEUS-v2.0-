@@ -4,14 +4,48 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "theseus-cognitive-harness"
-version = "3.5.0"
-description = "THESEUS (Агент Тесей) · Next-Generation Cognitive Harness around interchangeable LLMs (ATMS Causal Memory, Predictive Dissonance, Self-Healing Causal Skills, Counterfactual Command Guardrail, Portable .theseus Capsules, 0-Token Pulse Daemon, and 13-Tool MCP Server)."
+version = "3.5.1"
+description = "THESEUS · The Causal Cognitive Harness for Long-Horizon AI Agents (ATMS Belief Revision, Self-Healing SKILL.md, Counterfactual W- Command Guard, Portable .theseus Capsules, 15-Tool MCP Server, and DPO Trajectory Exporter — 0 External Dependencies)."
 readme = "README.md"
 requires-python = ">=3.11"
 license = {text = "MIT"}
-authors = [{name = "Project Theseus Contributors"}]
-keywords = ["ai-agents", "theseus", "cognitive-harness", "mcp", "atms", "openclaw", "hermes-agent", "counterfactual", "self-healing-skills"]
+authors = [{name = "Vasily Kolbenev"}]
+keywords = [
+    "ai-agents",
+    "theseus",
+    "cognitive-harness",
+    "mcp",
+    "model-context-protocol",
+    "atms",
+    "claude-code",
+    "cursor",
+    "openclaw",
+    "hermes-agent",
+    "counterfactual",
+    "self-healing-skills",
+    "dpo",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/VasilyKolbenev/THESEUS-v2.0-"
+Repository = "https://github.com/VasilyKolbenev/THESEUS-v2.0-"
+Documentation = "https://github.com/VasilyKolbenev/THESEUS-v2.0-#readme"
+"Bug Tracker" = "https://github.com/VasilyKolbenev/THESEUS-v2.0-/issues"
+"Security Policy" = "https://github.com/VasilyKolbenev/THESEUS-v2.0-/blob/main/SECURITY.md"
 
 [project.optional-dependencies]
 local-onnx = ["numpy>=1.26", "onnxruntime>=1.18", "tokenizers>=0.19"]
@@ -28,7 +62,7 @@ nous-bench = "nous_bench:main"
 nous-mcp = "nous_mcp:main"
 
 [tool.setuptools]
-py-modules = ["theseus_studio", "theseus_mcp", "nous6", "nous_bench", "nous_mcp"]
+py-modules = ["theseus_studio", "theseus_mcp", "nous6", "nous_bench", "nous_mcp", "nous_legat_audit"]
 
 [tool.setuptools.packages.find]
 include = ["theseus*", "nous*"]

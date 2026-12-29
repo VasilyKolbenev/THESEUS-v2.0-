@@ -20,7 +20,19 @@ from nous.harness.core import now_iso
 from theseus.skills import CausalSkill
 
 CAPSULE_SCHEMA_V3 = "theseus.capsule.v3"
-DEFAULT_CAPSULES_DIR = Path(__file__).resolve().parents[1] / "capsules"
+_REPO_CAPSULES_DIR = Path(__file__).resolve().parents[1] / "capsules"
+DEFAULT_CAPSULES_DIR = _REPO_CAPSULES_DIR if _REPO_CAPSULES_DIR.exists() else (Path.home() / ".theseus" / "capsules")
+
+
+def resolve_capsules_dir(*, ensure_starters: bool = True) -> Path:
+    """Resolve active `.theseus.json` directory across both Git checkouts and `pip install` wheels."""
+    target = _REPO_CAPSULES_DIR if _REPO_CAPSULES_DIR.exists() else (Path.home() / ".theseus" / "capsules")
+    if ensure_starters and (not target.exists() or not any(target.glob("*.theseus.json"))):
+        try:
+            build_builtin_starter_capsules(target)
+        except Exception:
+            pass
+    return target
 
 
 def compute_capsule_sha256(doc: dict[str, Any]) -> str:

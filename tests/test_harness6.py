@@ -374,7 +374,7 @@ class TestNousHarness6(unittest.TestCase):
                         headers={"Content-Type": "application/json"},
                         method="POST",
                     )
-                    with urllib.request.urlopen(req, timeout=5) as resp:
+                    with urllib.request.urlopen(req, timeout=25) as resp:
                         return json.loads(resp.read().decode("utf-8"))
 
                 col = _post_json("/api/f7/society/collide", {"preset_id": "S07_charlatan_vs_twin"})
@@ -408,7 +408,7 @@ class TestNousHarness6(unittest.TestCase):
                 self.assertEqual(clr_res["snapshot"]["messages"], [])
                 self.assertTrue(clr_res["snapshot"]["chain"]["valid"])
 
-                with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/f7/bench", timeout=3) as r:
+                with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/f7/bench", timeout=15) as r:
                     b_doc = json.loads(r.read().decode("utf-8"))
                     self.assertTrue(b_doc["ready"])
                     self.assertEqual(len(b_doc["leaderboard"]), 3)

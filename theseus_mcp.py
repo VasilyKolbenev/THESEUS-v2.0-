@@ -312,7 +312,7 @@ class TheseusMCPServer:
                 "result": {
                     "protocolVersion": proto,
                     "capabilities": {"tools": {"listChanged": False}},
-                    "serverInfo": {"name": "theseus-cognitive-harness", "version": "3.5.0"},
+                    "serverInfo": {"name": "theseus-cognitive-harness", "version": "3.5.1"},
                 },
             }
         if method == "ping":

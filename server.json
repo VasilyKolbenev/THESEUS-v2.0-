@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.VasilyKolbenev/theseus-cognitive-harness",
+  "description": "ATMS causal memory, self-healing SKILL.md compiler, counterfactual W- command guardrail, and DPO trajectory exporter (0 external dependencies).",
+  "repository": {
+    "url": "https://github.com/VasilyKolbenev/THESEUS-v2.0-",
+    "source": "github"
+  },
+  "version": "3.5.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "theseus-cognitive-harness",
+      "version": "3.5.1",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "theseus-mcp"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Smithery.ai MCP Server Auto-Deployment Configuration
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      bioId:
+        type: string
+        default: "theseus-core"
+        description: "Persistent biography ID in the local SQLite ATMS graph."
+      disableCodeExec:
+        type: boolean
+        default: false
+        description: "Disable isolated Python/SQLite verification oracle if strict read-only mode is desired."
+  commandFunction: |-
+    (config) => {
+      const args = ["-B", "-X", "utf8", "theseus_mcp.py", "--bio", config.bioId || "theseus-core"];
+      if (config.disableCodeExec) args.push("--disable-code-exec");
+      return { command: "python", args };
+    }

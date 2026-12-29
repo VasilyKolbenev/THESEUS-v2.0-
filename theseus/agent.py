@@ -27,7 +27,7 @@ import urllib.request
 
 from nous.frontier7.auto_oracle import run_sandboxed_verifier
 from nous.harness.cortex import _extract_json_object, _load_local_env
-from theseus.capsules import DEFAULT_CAPSULES_DIR, verify_capsule_document
+from theseus.capsules import resolve_capsules_dir, verify_capsule_document
 from theseus.sdk import TheseusHarness
 
 
@@ -157,8 +157,9 @@ def run_doctor(
 
     caps_ok = 0
     caps_total = 0
-    if DEFAULT_CAPSULES_DIR.exists():
-        for fp in sorted(DEFAULT_CAPSULES_DIR.glob("*.theseus.json")):
+    caps_dir = resolve_capsules_dir(ensure_starters=True)
+    if caps_dir.exists():
+        for fp in sorted(caps_dir.glob("*.theseus.json")):
             caps_total += 1
             try:
                 doc = json.loads(fp.read_text(encoding="utf-8"))
@@ -180,7 +181,7 @@ def run_doctor(
     ]
 
     return {
-        "theseus_version": "3.5.0",
+        "theseus_version": "3.5.1",
         "python_version": sys.version.split()[0],
         "workspace": str(ws),
         "sqlite_chain_valid": bool(status.get("chain_valid", True)),

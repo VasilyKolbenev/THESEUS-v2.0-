@@ -22,7 +22,7 @@ if TYPE_CHECKING:
     from theseus.skills import AutoATMSExtractor, CausalSkill, CausalSkillRegistry
     from theseus.trajectories import CognitiveTrajectoryExporter
 
-__version__ = "3.5.0"
+__version__ = "3.5.1"
 __all__ = [
     "TheseusHarness",
     "CognitiveHarness",
