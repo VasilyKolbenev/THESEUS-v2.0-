@@ -41,7 +41,11 @@ from .tools import ToolReceipt, execute_tool
 from .volition import evaluate_live_volition
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_DB = ROOT / "runtime" / "nous6.sqlite"
+DEFAULT_DB = (
+    (ROOT / "runtime" / "nous6.sqlite")
+    if (ROOT / "pyproject.toml").exists()
+    else (Path.home() / ".theseus" / "runtime" / "nous6.sqlite")
+)
 GENESIS_HASH = "0" * 64
 
 

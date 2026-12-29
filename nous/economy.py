@@ -10,7 +10,7 @@ from .economy_data import FILE
 from .core2 import Models
 from .foresight import mix
 
-REG=json.loads(FILE.read_text(encoding="utf-8"))
+REG=json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else {"regions":{},"towns":{}}
 GOODS='FTE'
 PEOPLE=range(4)
 PAST=['запасы','прогноз','взаимопомощь','отдых']
